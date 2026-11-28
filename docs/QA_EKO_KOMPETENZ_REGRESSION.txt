@@ -1,0 +1,230 @@
+TAP version 13
+# Subtest: existing regular launch retains the same decision owners
+ok 1 - existing regular launch retains the same decision owners
+  ---
+  duration_ms: 4.32372
+  type: 'test'
+  ...
+# Subtest: mind handoff blocks competing automatic settlement, not canonical governance
+ok 2 - mind handoff blocks competing automatic settlement, not canonical governance
+  ---
+  duration_ms: 0.350508
+  type: 'test'
+  ...
+# Subtest: no government or settlement dispatcher is manufactured in opt-out
+ok 3 - no government or settlement dispatcher is manufactured in opt-out
+  ---
+  duration_ms: 0.191078
+  type: 'test'
+  ...
+# Subtest: need pilot is actor- and layout-gated, not a world permission
+ok 4 - need pilot is actor- and layout-gated, not a world permission
+  ---
+  duration_ms: 0.31806
+  type: 'test'
+  ...
+# Subtest: unknown policies and invalid contexts fail closed
+ok 5 - unknown policies and invalid contexts fail closed
+  ---
+  duration_ms: 0.833788
+  type: 'test'
+  ...
+# Subtest: the decision policy is immutable read-only projection
+ok 6 - the decision policy is immutable read-only projection
+  ---
+  duration_ms: 0.363418
+  type: 'test'
+  ...
+# Subtest: OPEN chooses an existing exploration offer, legacy AUTO does not
+ok 7 - OPEN chooses an existing exploration offer, legacy AUTO does not
+  ---
+  duration_ms: 2.511557
+  type: 'test'
+  ...
+# Subtest: verified personal arrival changes later destination; foreign or unproved arrival does not
+ok 8 - verified personal arrival changes later destination; foreign or unproved arrival does not
+  ---
+  duration_ms: 1.009733
+  type: 'test'
+  ...
+# Subtest: arrival cooldown, failed target, urgent needs, low curiosity and pending intentions prevent inappropriate roaming
+ok 9 - arrival cooldown, failed target, urgent needs, low curiosity and pending intentions prevent inappropriate roaming
+  ---
+  duration_ms: 0.529078
+  type: 'test'
+  ...
+# Subtest: invalid, unavailable or already visited targets cannot be fabricated by the planner
+ok 10 - invalid, unavailable or already visited targets cannot be fabricated by the planner
+  ---
+  duration_ms: 0.177017
+  type: 'test'
+  ...
+# Subtest: private remembered location changes a later choice even after the recent intent ring is empty
+ok 11 - private remembered location changes a later choice even after the recent intent ring is empty
+  ---
+  duration_ms: 0.304809
+  type: 'test'
+  ...
+# Subtest: landmark episode uses sight, context and ownership, not the global map; legacy arrivals stay unchanged
+ok 12 - landmark episode uses sight, context and ownership, not the global map; legacy arrivals stay unchanged
+  ---
+  duration_ms: 0.696651
+  type: 'test'
+  ...
+# Subtest: workshop discovery must be an owned, confirmed canonical exploration in the actual workshop
+ok 13 - workshop discovery must be an owned, confirmed canonical exploration in the actual workshop
+  ---
+  duration_ms: 46.242617
+  type: 'test'
+  ...
+# Subtest: OPEN only tries offered work after a personal discovery; curiosity changes selection, not rights
+ok 14 - OPEN only tries offered work after a personal discovery; curiosity changes selection, not rights
+  ---
+  duration_ms: 0.522348
+  type: 'test'
+  ...
+# Subtest: unpaid study is an independent OPEN motive, not a commission or an invented skill
+ok 15 - unpaid study is an independent OPEN motive, not a commission or an invented skill
+  ---
+  duration_ms: 0.496949
+  type: 'test'
+  ...
+# Subtest: structured landmark references, not localized text, control remembered discovery
+ok 16 - structured landmark references, not localized text, control remembered discovery
+  ---
+  duration_ms: 0.785724
+  type: 'test'
+  ...
+# Subtest: shared study catalogue handles distinct landmarks and rejects unrelated or repeated experience
+ok 17 - shared study catalogue handles distinct landmarks and rejects unrelated or repeated experience
+  ---
+  duration_ms: 1.798452
+  type: 'test'
+  ...
+# (node:4996) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: persistent database refuses a different canonical world identity without changing existing journal
+ok 18 - persistent database refuses a different canonical world identity without changing existing journal
+  ---
+  duration_ms: 18.117889
+  type: 'test'
+  ...
+# Subtest: reopening canonical world restores same journal and identity
+ok 19 - reopening canonical world restores same journal and identity
+  ---
+  duration_ms: 277.316761
+  type: 'test'
+  ...
+# Subtest: an existing non-world file is not overwritten
+ok 20 - an existing non-world file is not overwritten
+  ---
+  duration_ms: 3.590243
+  type: 'test'
+  ...
+# Subtest: transactional single-world invariant prevents a second bootstrap in the same database
+ok 21 - transactional single-world invariant prevents a second bootstrap in the same database
+  ---
+  duration_ms: 36.899956
+  type: 'test'
+  ...
+# Subtest: previously journaled navigation V2 seed reopens with its original policy, not a silent upgrade
+ok 22 - previously journaled navigation V2 seed reopens with its original policy, not a silent upgrade
+  ---
+  duration_ms: 113.677588
+  type: 'test'
+  ...
+# Subtest: new journal opts into navigation V4 without changing existing V2/V3 journals
+ok 23 - new journal opts into navigation V4 without changing existing V2/V3 journals
+  ---
+  duration_ms: 59.827736
+  type: 'test'
+  ...
+# Subtest: AP04 practice is explicit and requires V4; refusing a V3 save leaves the journal unchanged
+ok 24 - AP04 practice is explicit and requires V4; refusing a V3 save leaves the journal unchanged
+  ---
+  duration_ms: 292.013667
+  type: 'test'
+  ...
+# (node:5027) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: ALW-008: owner/perception/private-memory event chain is atomic; public observers never read private effects
+ok 25 - ALW-008: owner/perception/private-memory event chain is atomic; public observers never read private effects
+  ---
+  duration_ms: 57.217147
+  type: 'test'
+  ...
+# Subtest: ALW-008: a start is not completion; completed memory uses actual scheduled time and no new episodes arise from absence
+ok 26 - ALW-008: a start is not completion; completed memory uses actual scheduled time and no new episodes arise from absence
+  ---
+  duration_ms: 73.806552
+  type: 'test'
+  ...
+# Subtest: ALW-009: owned inferences, consenting reports and conflicting alternatives never become canonical world facts
+ok 27 - ALW-009: owned inferences, consenting reports and conflicting alternatives never become canonical world facts
+  ---
+  duration_ms: 23.091858
+  type: 'test'
+  ...
+# Subtest: ALW-009: consolidation retains source IDs and searchable entities; limits bound episodes, summaries and belief keys
+ok 28 - ALW-009: consolidation retains source IDs and searchable entities; limits bound episodes, summaries and belief keys
+  ---
+  duration_ms: 39.017159
+  type: 'test'
+  ...
+# Subtest: ALW-008/009: memory survives SQLite reopen, snapshot/import and deterministic continuation
+ok 29 - ALW-008/009: memory survives SQLite reopen, snapshot/import and deterministic continuation
+  ---
+  duration_ms: 42.146947
+  type: 'test'
+  ...
+# Subtest: ALW-008: source, perception and memory roll back together; omitted, reordered or fabricated records fail replay
+ok 30 - ALW-008: source, perception and memory roll back together; omitted, reordered or fabricated records fail replay
+  ---
+  duration_ms: 16.0968
+  type: 'test'
+  ...
+# Subtest: ALW-008/009: memory is explicit, versions/limits are validated, and disabled worlds are not backfilled
+ok 31 - ALW-008/009: memory is explicit, versions/limits are validated, and disabled worlds are not backfilled
+  ---
+  duration_ms: 5.920858
+  type: 'test'
+  ...
+# Subtest: TAP summary reports only completed actual test counts
+ok 32 - TAP summary reports only completed actual test counts
+  ---
+  duration_ms: 1.506021
+  type: 'test'
+  ...
+# Subtest: failed child process is never reported as success
+ok 33 - failed child process is never reported as success
+  ---
+  duration_ms: 68.784258
+  type: 'test'
+  ...
+# Subtest: hung child is terminated, not silently marked as passed
+ok 34 - hung child is terminated, not silently marked as passed
+  ---
+  duration_ms: 303.927137
+  type: 'test'
+  ...
+# Subtest: a real subprocess succeeds with an attributable duration
+ok 35 - a real subprocess succeeds with an attributable duration
+  ---
+  duration_ms: 39.331532
+  type: 'test'
+  ...
+# Subtest: FULL QA includes the real market sale and replay with a feasible timeout
+ok 36 - FULL QA includes the real market sale and replay with a feasible timeout
+  ---
+  duration_ms: 0.743171
+  type: 'test'
+  ...
+1..36
+# tests 36
+# suites 0
+# pass 36
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1113.349718

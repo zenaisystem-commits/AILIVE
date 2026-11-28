@@ -1,0 +1,28 @@
+
+> @ai-living-world/simulation@2.0.0 test:city-survey
+> node --test sandbox-web/city-survey.integration.test.mjs
+
+TAP version 13
+# (node:37455) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: surveyed lots are authoritative, journaled, restart-safe, yet never built or assigned rights
+ok 1 - surveyed lots are authoritative, journaled, restart-safe, yet never built or assigned rights
+  ---
+  duration_ms: 472.873726
+  type: 'test'
+  ...
+# Subtest: survey registration rejects stale, forged and altered proposals
+ok 2 - survey registration rejects stale, forged and altered proposals
+  ---
+  duration_ms: 49.038768
+  type: 'test'
+  ...
+1..2
+# tests 2
+# suites 0
+# pass 2
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 781.814398

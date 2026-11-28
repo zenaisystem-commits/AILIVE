@@ -1,0 +1,47 @@
+{
+  "status": "PASS",
+  "seed": 17,
+  "layoutRevision": "P07",
+  "elapsed": 4320,
+  "simMinute": 4800,
+  "goalPilotPersonIds": [
+    "mia",
+    "lea"
+  ],
+  "goalPilotGoalId": "AUTO",
+  "verify": {
+    "stateHash": "3f36b6e945b9da6c0b75e3cf04db27e3d35542c562eb45a609fc6a1e38ee82f0",
+    "version": 28224,
+    "events": 28224
+  },
+  "reopen": {
+    "stateHash": "3f36b6e945b9da6c0b75e3cf04db27e3d35542c562eb45a609fc6a1e38ee82f0",
+    "version": 28224,
+    "events": 28224
+  },
+  "cycle": {
+    "id": "y-garden-2:1161",
+    "plotId": "y-garden-2",
+    "plantedAt": 1161,
+    "tendedAt": 1372,
+    "pickedAt": 4474,
+    "storedAt": 4537,
+    "yieldUnits": 4,
+    "actors": {
+      "planted": "tim",
+      "tended": "mia",
+      "picked": "jonas",
+      "stored": "jonas"
+    },
+    "receiptIds": {
+      "planted": "garden-5117",
+      "tended": "garden-6556",
+      "picked": "garden-26226",
+      "stored": "garden-26529"
+    }
+  },
+  "completedCycles": 1,
+  "historyComplete": true,
+  "archivedRecords": 0,
+  "durationSeconds": 203.19
+}

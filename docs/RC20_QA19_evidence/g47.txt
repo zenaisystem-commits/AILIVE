@@ -1,0 +1,166 @@
+TAP version 13
+# Subtest: cash already excludes food and project escrow and prior spending
+ok 1 - cash already excludes food and project escrow and prior spending
+  ---
+  duration_ms: 1.613358
+  type: 'test'
+  ...
+# Subtest: late delivery outside horizon receives no credit, within horizon conditional only
+ok 2 - late delivery outside horizon receives no credit, within horizon conditional only
+  ---
+  duration_ms: 0.350637
+  type: 'test'
+  ...
+# Subtest: no new income assumed even with previous earnings
+ok 3 - no new income assumed even with previous earnings
+  ---
+  duration_ms: 0.183096
+  type: 'test'
+  ...
+# Subtest: cottage excluded and own/private assets not counted as shared cash
+ok 4 - cottage excluded and own/private assets not counted as shared cash
+  ---
+  duration_ms: 1.948352
+  type: 'test'
+  ...
+# Subtest: own wallet only, distinguish actual affordable purchase from reserve scenario
+ok 5 - own wallet only, distinguish actual affordable purchase from reserve scenario
+  ---
+  duration_ms: 0.286351
+  type: 'test'
+  ...
+# Subtest: own wallet hypothetical basket is not a household expense or mandatory savings
+ok 6 - own wallet hypothetical basket is not a household expense or mandatory savings
+  ---
+  duration_ms: 0.241823
+  type: 'test'
+  ...
+# Subtest: new hypothetical obligations counted once only within horizon
+ok 7 - new hypothetical obligations counted once only within horizon
+  ---
+  duration_ms: 0.3255
+  type: 'test'
+  ...
+# Subtest: reject duplicated obligations and already reserved/paid ones
+ok 8 - reject duplicated obligations and already reserved/paid ones
+  ---
+  duration_ms: 0.309085
+  type: 'test'
+  ...
+# Subtest: unreconciled escrow and malformed amounts fail closed
+ok 9 - unreconciled escrow and malformed amounts fail closed
+  ---
+  duration_ms: 0.41206
+  type: 'test'
+  ...
+# Subtest: forecasts are pure and non-binding, emergency affordability remains separate
+ok 10 - forecasts are pure and non-binding, emergency affordability remains separate
+  ---
+  duration_ms: 1.293727
+  type: 'test'
+  ...
+# Subtest: unsafe combined obligations rejected
+ok 11 - unsafe combined obligations rejected
+  ---
+  duration_ms: 0.254323
+  type: 'test'
+  ...
+# Subtest: pressure derives from actual basket and cash, never creates money
+ok 12 - pressure derives from actual basket and cash, never creates money
+  ---
+  duration_ms: 0.760494
+  type: 'test'
+  ...
+# Subtest: wallet only: no reserve subtracted twice from daily claim; never exceed allowed budget
+ok 13 - wallet only: no reserve subtracted twice from daily claim; never exceed allowed budget
+  ---
+  duration_ms: 0.267653
+  type: 'test'
+  ...
+# Subtest: actual autonomous furniture selection responds to declining funds and recovers after income
+ok 14 - actual autonomous furniture selection responds to declining funds and recovers after income
+  ---
+  duration_ms: 0.885112
+  type: 'test'
+  ...
+# Subtest: physical ready stock differs from depot and reserved future delivery; no double subtraction of cash
+ok 15 - physical ready stock differs from depot and reserved future delivery; no double subtraction of cash
+  ---
+  duration_ms: 1.563683
+  type: 'test'
+  ...
+# Subtest: wealthy household stops buying unnecessary supplies; legacy mode remains unchanged
+ok 16 - wealthy household stops buying unnecessary supplies; legacy mode remains unchanged
+  ---
+  duration_ms: 6.933192
+  type: 'test'
+  ...
+# Subtest: cash shortage reduces stock target, buys when necessary and never overspends
+ok 17 - cash shortage reduces stock target, buys when necessary and never overspends
+  ---
+  duration_ms: 0.992764
+  type: 'test'
+  ...
+# Subtest: food exhaustion permits cheapest viable alternative; ranking respects actual domain ceiling
+ok 18 - food exhaustion permits cheapest viable alternative; ranking respects actual domain ceiling
+  ---
+  duration_ms: 0.220852
+  type: 'test'
+  ...
+# Subtest: forecast differentiates private stock, missing prices and separate households
+ok 19 - forecast differentiates private stock, missing prices and separate households
+  ---
+  duration_ms: 0.278769
+  type: 'test'
+  ...
+# Subtest: pending deliveries are not reordered and delayed deliveries wait
+ok 20 - pending deliveries are not reordered and delayed deliveries wait
+  ---
+  duration_ms: 0.124057
+  type: 'test'
+  ...
+# Subtest: paid work has distinct household reserve and own earning motives; no legacy claim becomes a wallet
+ok 21 - paid work has distinct household reserve and own earning motives; no legacy claim becomes a wallet
+  ---
+  duration_ms: 0.401223
+  type: 'test'
+  ...
+# Subtest: coordination chooses eligible bread for an existing collection and retains cheap legacy alternative
+ok 22 - coordination chooses eligible bread for an existing collection and retains cheap legacy alternative
+  ---
+  duration_ms: 0.33884
+  type: 'test'
+  ...
+# Subtest: no collection, nonempty bread fridge, sufficient depot or empty other fridge keep baseline
+ok 23 - no collection, nonempty bread fridge, sufficient depot or empty other fridge keep baseline
+  ---
+  duration_ms: 0.740364
+  type: 'test'
+  ...
+# Subtest: cash reserve, unavailable product, pending order and price premium preserve existing guards
+ok 24 - cash reserve, unavailable product, pending order and price premium preserve existing guards
+  ---
+  duration_ms: 1.174658
+  type: 'test'
+  ...
+# Subtest: coordination leaves inputs unchanged and never introduces or resizes an offer
+ok 25 - coordination leaves inputs unchanged and never introduces or resizes an offer
+  ---
+  duration_ms: 0.39885
+  type: 'test'
+  ...
+# Subtest: rejected coordinated order falls back to the original eligible food
+ok 26 - rejected coordinated order falls back to the original eligible food
+  ---
+  duration_ms: 0.275715
+  type: 'test'
+  ...
+1..26
+# tests 26
+# suites 0
+# pass 26
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 196.069813

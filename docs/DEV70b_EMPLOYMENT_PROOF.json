@@ -1,0 +1,31 @@
+{
+  "gate": "DOMAIN_PASS_ECONOMIC_CYCLE_OPEN",
+  "targetedTests": {
+    "passed": 60,
+    "failed": 0,
+    "exit": 0
+  },
+  "domainFixture": {
+    "reservedCents": 1350,
+    "paidMinutes": 2,
+    "wageCents": 30,
+    "saleBonusCents": 25,
+    "refundCents": 1320,
+    "moneyConserved": true
+  },
+  "physicalCycle": {
+    "status": "FAILED",
+    "builtAtMinute": 1085,
+    "stockingWindowMinutes": 800,
+    "stockDelivered": 0,
+    "error": "No actual stock delivered"
+  },
+  "followup": {
+    "status": "FAILED",
+    "snapshotMinute": 1730,
+    "snapshotVersion": 9625,
+    "error": "LIFE_SUPPLY_NOT_NEEDED"
+  },
+  "paidShiftPhysicalVerified": false,
+  "paidContractColdReplayVerified": false
+}

@@ -1,0 +1,220 @@
+{
+  "scope": "P07 legacy default, 90 minute free run, no production DB",
+  "command": "node scripts/verify-long-run.mjs --layout P07 --minutes 90 --seeds 17,41,73",
+  "result": "PASS",
+  "seeds": [
+    {
+      "seed": 17,
+      "layoutRevision": "P07",
+      "minutes": 90,
+      "elapsedSeconds": 7.3,
+      "worldHash": "5fd25539099819345f9b86118ffc2c5dc089fbc578f80d8ba577b3f88b4e0aea",
+      "events": 729,
+      "status": {
+        "version": 729,
+        "simMinute": 570,
+        "consumed": {
+          "apple": 0,
+          "bread": 2
+        },
+        "foodStock": {
+          "apple": 4,
+          "bread": 1
+        },
+        "waterRemaining": 60,
+        "marketProduction": null,
+        "accountBalanceCents": 58560,
+        "workIncomeCents": 0,
+        "foodLiveness": {
+          "simMinute": 570,
+          "hungerThreshold": 78,
+          "residents": {
+            "jonas": {
+              "hunger": 45,
+              "access": "NOT_URGENT",
+              "task": "CARE",
+              "minutesSinceMeal": 33
+            },
+            "lea": {
+              "hunger": 72,
+              "access": "NOT_URGENT",
+              "task": null,
+              "minutesSinceMeal": null
+            },
+            "mia": {
+              "hunger": 43,
+              "access": "NOT_URGENT",
+              "task": "CARE",
+              "minutesSinceMeal": 29
+            },
+            "nora": {
+              "hunger": 86,
+              "access": "TRAVELLING_OR_UNPLACED",
+              "task": null,
+              "minutesSinceMeal": null
+            },
+            "sarah": {
+              "hunger": 83,
+              "access": "TRAVELLING_OR_UNPLACED",
+              "task": null,
+              "minutesSinceMeal": null
+            },
+            "tim": {
+              "hunger": 76,
+              "access": "NOT_URGENT",
+              "task": "GARDEN",
+              "minutesSinceMeal": null
+            }
+          }
+        }
+      },
+      "timing": {
+        "httpAdvanceSeconds": 2.77,
+        "auditSeconds": 2.85,
+        "coldReopenSeconds": 1.56
+      }
+    },
+    {
+      "seed": 41,
+      "layoutRevision": "P07",
+      "minutes": 90,
+      "elapsedSeconds": 6.5,
+      "worldHash": "9adca7ec217a8e033f688fc41bebacad5f713f7e06dfc398c4de58271dc3524a",
+      "events": 733,
+      "status": {
+        "version": 733,
+        "simMinute": 570,
+        "consumed": {
+          "apple": 0,
+          "bread": 2
+        },
+        "foodStock": {
+          "apple": 4,
+          "bread": 1
+        },
+        "waterRemaining": 60,
+        "marketProduction": null,
+        "accountBalanceCents": 58560,
+        "workIncomeCents": 0,
+        "foodLiveness": {
+          "simMinute": 570,
+          "hungerThreshold": 78,
+          "residents": {
+            "jonas": {
+              "hunger": 45,
+              "access": "NOT_URGENT",
+              "task": "CARE",
+              "minutesSinceMeal": 33
+            },
+            "lea": {
+              "hunger": 72,
+              "access": "NOT_URGENT",
+              "task": null,
+              "minutesSinceMeal": null
+            },
+            "mia": {
+              "hunger": 43,
+              "access": "NOT_URGENT",
+              "task": "CARE",
+              "minutesSinceMeal": 29
+            },
+            "nora": {
+              "hunger": 86,
+              "access": "TRAVELLING_OR_UNPLACED",
+              "task": null,
+              "minutesSinceMeal": null
+            },
+            "sarah": {
+              "hunger": 83,
+              "access": "TRAVELLING_OR_UNPLACED",
+              "task": null,
+              "minutesSinceMeal": null
+            },
+            "tim": {
+              "hunger": 76,
+              "access": "NOT_URGENT",
+              "task": "GARDEN",
+              "minutesSinceMeal": null
+            }
+          }
+        }
+      },
+      "timing": {
+        "httpAdvanceSeconds": 2.74,
+        "auditSeconds": 2.41,
+        "coldReopenSeconds": 1.28
+      }
+    },
+    {
+      "seed": 73,
+      "layoutRevision": "P07",
+      "minutes": 90,
+      "elapsedSeconds": 6.2,
+      "worldHash": "ad3e01abcc2533274fced0fb8a6af91ef80fee7681de798e54b3564e8a2e6a0f",
+      "events": 738,
+      "status": {
+        "version": 738,
+        "simMinute": 570,
+        "consumed": {
+          "apple": 0,
+          "bread": 2
+        },
+        "foodStock": {
+          "apple": 4,
+          "bread": 1
+        },
+        "waterRemaining": 60,
+        "marketProduction": null,
+        "accountBalanceCents": 58560,
+        "workIncomeCents": 0,
+        "foodLiveness": {
+          "simMinute": 570,
+          "hungerThreshold": 78,
+          "residents": {
+            "jonas": {
+              "hunger": 45,
+              "access": "NOT_URGENT",
+              "task": "CARE",
+              "minutesSinceMeal": 33
+            },
+            "lea": {
+              "hunger": 72,
+              "access": "NOT_URGENT",
+              "task": null,
+              "minutesSinceMeal": null
+            },
+            "mia": {
+              "hunger": 43,
+              "access": "NOT_URGENT",
+              "task": "CARE",
+              "minutesSinceMeal": 29
+            },
+            "nora": {
+              "hunger": 86,
+              "access": "TRAVELLING_OR_UNPLACED",
+              "task": null,
+              "minutesSinceMeal": null
+            },
+            "sarah": {
+              "hunger": 83,
+              "access": "TRAVELLING_OR_UNPLACED",
+              "task": null,
+              "minutesSinceMeal": null
+            },
+            "tim": {
+              "hunger": 76,
+              "access": "NOT_URGENT",
+              "task": "GARDEN",
+              "minutesSinceMeal": null
+            }
+          }
+        }
+      },
+      "timing": {
+        "httpAdvanceSeconds": 2.47,
+        "auditSeconds": 2.37,
+        "coldReopenSeconds": 1.29
+      }
+    }
+  ]
+}

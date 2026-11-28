@@ -1,0 +1,48 @@
+(node:38048) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+TAP version 13
+# Subtest: four distinct combinations reuse only existing isolated policies
+ok 1 - four distinct combinations reuse only existing isolated policies
+  ---
+  duration_ms: 0.683659
+  type: 'test'
+  ...
+# Subtest: summary counts actual deltas not opening stock or pending money as income
+ok 2 - summary counts actual deltas not opening stock or pending money as income
+  ---
+  duration_ms: 0.841357
+  type: 'test'
+  ...
+# Subtest: rejects wrong starting condition, stock, incomplete horizon and failed reopen
+ok 3 - rejects wrong starting condition, stock, incomplete horizon and failed reopen
+  ---
+  duration_ms: 6.61205
+  type: 'test'
+  ...
+# Subtest: rejects nonmatching history rather than attributing archived or replaced rows
+ok 4 - rejects nonmatching history rather than attributing archived or replaced rows
+  ---
+  duration_ms: 0.538781
+  type: 'test'
+  ...
+# Subtest: combiner rejects missing, repeated or mismatched arms and tampered metrics
+ok 5 - combiner rejects missing, repeated or mismatched arms and tampered metrics
+  ---
+  duration_ms: 2.843429
+  type: 'test'
+  ...
+# Subtest: rejects invalid input before opening database
+ok 6 - rejects invalid input before opening database
+  ---
+  duration_ms: 0.464309
+  type: 'test'
+  ...
+1..6
+# tests 6
+# suites 0
+# pass 6
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 20.843026

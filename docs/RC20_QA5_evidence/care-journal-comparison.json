@@ -1,0 +1,236 @@
+[
+  {
+    "release": "QA4",
+    "careEvents": [
+      {
+        "minute": 577,
+        "type": "HouseCareStartedV1",
+        "personId": "sarah",
+        "kind": "TOILET",
+        "roomId": "shared-bath",
+        "waterConsumed": null
+      },
+      {
+        "minute": 577,
+        "type": "HouseCareStartedV1",
+        "personId": "jonas",
+        "kind": "TOILET",
+        "roomId": "shared-wc",
+        "waterConsumed": null
+      },
+      {
+        "minute": 580,
+        "type": "HouseCareCompletedV1",
+        "personId": "sarah",
+        "kind": "TOILET",
+        "roomId": "shared-bath",
+        "waterConsumed": 1
+      },
+      {
+        "minute": 580,
+        "type": "HouseCareCompletedV1",
+        "personId": "jonas",
+        "kind": "TOILET",
+        "roomId": "shared-wc",
+        "waterConsumed": 1
+      },
+      {
+        "minute": 634,
+        "type": "HouseCareStartedV1",
+        "personId": "mia",
+        "kind": "TOILET",
+        "roomId": "shared-bath",
+        "waterConsumed": null
+      },
+      {
+        "minute": 634,
+        "type": "HouseCareStartedV1",
+        "personId": "nora",
+        "kind": "TOILET",
+        "roomId": "shared-wc",
+        "waterConsumed": null
+      },
+      {
+        "minute": 637,
+        "type": "HouseCareCompletedV1",
+        "personId": "mia",
+        "kind": "TOILET",
+        "roomId": "shared-bath",
+        "waterConsumed": 1
+      },
+      {
+        "minute": 637,
+        "type": "HouseCareCompletedV1",
+        "personId": "nora",
+        "kind": "TOILET",
+        "roomId": "shared-wc",
+        "waterConsumed": 1
+      },
+      {
+        "minute": 700,
+        "type": "HouseCareStartedV1",
+        "personId": "lea",
+        "kind": "TOILET",
+        "roomId": "shared-bath",
+        "waterConsumed": null
+      },
+      {
+        "minute": 700,
+        "type": "HouseCareStartedV1",
+        "personId": "tim",
+        "kind": "TOILET",
+        "roomId": "shared-wc",
+        "waterConsumed": null
+      },
+      {
+        "minute": 703,
+        "type": "HouseCareCompletedV1",
+        "personId": "lea",
+        "kind": "TOILET",
+        "roomId": "shared-bath",
+        "waterConsumed": 1
+      },
+      {
+        "minute": 703,
+        "type": "HouseCareCompletedV1",
+        "personId": "tim",
+        "kind": "TOILET",
+        "roomId": "shared-wc",
+        "waterConsumed": 1
+      },
+      {
+        "minute": 713,
+        "type": "HouseCareStartedV1",
+        "personId": "lea",
+        "kind": "SHOWER",
+        "roomId": "shared-bath",
+        "waterConsumed": null
+      },
+      {
+        "minute": 719,
+        "type": "HouseCareCompletedV1",
+        "personId": "lea",
+        "kind": "SHOWER",
+        "roomId": "shared-bath",
+        "waterConsumed": 5
+      }
+    ]
+  },
+  {
+    "release": "QA5",
+    "careEvents": [
+      {
+        "minute": 569,
+        "type": "HouseCareStartedV1",
+        "personId": "jonas",
+        "kind": "TOILET",
+        "roomId": "shared-wc",
+        "waterConsumed": null
+      },
+      {
+        "minute": 572,
+        "type": "HouseCareCompletedV1",
+        "personId": "jonas",
+        "kind": "TOILET",
+        "roomId": "shared-wc",
+        "waterConsumed": 1
+      },
+      {
+        "minute": 577,
+        "type": "HouseCareStartedV1",
+        "personId": "sarah",
+        "kind": "TOILET",
+        "roomId": "shared-bath",
+        "waterConsumed": null
+      },
+      {
+        "minute": 580,
+        "type": "HouseCareCompletedV1",
+        "personId": "sarah",
+        "kind": "TOILET",
+        "roomId": "shared-bath",
+        "waterConsumed": 1
+      },
+      {
+        "minute": 609,
+        "type": "HouseCareStartedV1",
+        "personId": "nora",
+        "kind": "TOILET",
+        "roomId": "shared-wc",
+        "waterConsumed": null
+      },
+      {
+        "minute": 612,
+        "type": "HouseCareCompletedV1",
+        "personId": "nora",
+        "kind": "TOILET",
+        "roomId": "shared-wc",
+        "waterConsumed": 1
+      },
+      {
+        "minute": 635,
+        "type": "HouseCareStartedV1",
+        "personId": "mia",
+        "kind": "TOILET",
+        "roomId": "shared-bath",
+        "waterConsumed": null
+      },
+      {
+        "minute": 638,
+        "type": "HouseCareCompletedV1",
+        "personId": "mia",
+        "kind": "TOILET",
+        "roomId": "shared-bath",
+        "waterConsumed": 1
+      },
+      {
+        "minute": 650,
+        "type": "HouseCareStartedV1",
+        "personId": "tim",
+        "kind": "TOILET",
+        "roomId": "shared-wc",
+        "waterConsumed": null
+      },
+      {
+        "minute": 653,
+        "type": "HouseCareCompletedV1",
+        "personId": "tim",
+        "kind": "TOILET",
+        "roomId": "shared-wc",
+        "waterConsumed": 1
+      },
+      {
+        "minute": 693,
+        "type": "HouseCareStartedV1",
+        "personId": "lea",
+        "kind": "TOILET",
+        "roomId": "shared-bath",
+        "waterConsumed": null
+      },
+      {
+        "minute": 696,
+        "type": "HouseCareCompletedV1",
+        "personId": "lea",
+        "kind": "TOILET",
+        "roomId": "shared-bath",
+        "waterConsumed": 1
+      },
+      {
+        "minute": 706,
+        "type": "HouseCareStartedV1",
+        "personId": "lea",
+        "kind": "SHOWER",
+        "roomId": "shared-bath",
+        "waterConsumed": null
+      },
+      {
+        "minute": 712,
+        "type": "HouseCareCompletedV1",
+        "personId": "lea",
+        "kind": "SHOWER",
+        "roomId": "shared-bath",
+        "waterConsumed": 5
+      }
+    ]
+  }
+]

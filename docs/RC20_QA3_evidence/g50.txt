@@ -1,0 +1,58 @@
+TAP version 13
+# Subtest: real namespaced recipe topic survives projection; single success remains tentative
+ok 1 - real namespaced recipe topic survives projection; single success remains tentative
+  ---
+  duration_ms: 2.817784
+  type: 'test'
+  ...
+# Subtest: two independent recent completions yield a provisional repeat hypothesis, not an action
+ok 2 - two independent recent completions yield a provisional repeat hypothesis, not an action
+  ---
+  duration_ms: 0.440052
+  type: 'test'
+  ...
+# Subtest: new interruption suspends previous success and further evidence can revise the hypothesis in both directions
+ok 3 - new interruption suspends previous success and further evidence can revise the hypothesis in both directions
+  ---
+  duration_ms: 1.249249
+  type: 'test'
+  ...
+# Subtest: old observations lose weight and expire, not treated as failures
+ok 4 - old observations lose weight and expire, not treated as failures
+  ---
+  duration_ms: 0.752232
+  type: 'test'
+  ...
+# Subtest: no pooling across recipes, contexts or people
+ok 5 - no pooling across recipes, contexts or people
+  ---
+  duration_ms: 0.903098
+  type: 'test'
+  ...
+# Subtest: same-minute duplicates and contradictory results do not amplify certainty
+ok 6 - same-minute duplicates and contradictory results do not amplify certainty
+  ---
+  duration_ms: 0.264177
+  type: 'test'
+  ...
+# Subtest: deterministic and non-mutating; empty evidence is not a negative judgment
+ok 7 - deterministic and non-mutating; empty evidence is not a negative judgment
+  ---
+  duration_ms: 0.848857
+  type: 'test'
+  ...
+# Subtest: conflicting source records prevent provisional conclusion and malformed recipe names are excluded
+ok 8 - conflicting source records prevent provisional conclusion and malformed recipe names are excluded
+  ---
+  duration_ms: 0.51895
+  type: 'test'
+  ...
+1..8
+# tests 8
+# suites 0
+# pass 8
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 16.558965

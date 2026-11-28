@@ -1,0 +1,49 @@
+TAP version 13
+# (node:74343) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# {"minute":526,"memories":[{"owner":"jonas","topic":"alltag:erkundung:39:9","source":"ai-living-world-main:398","entities":["jonas","cafe","landmark-evidence:v1","landmark:house-pantry","discovery:incidental:v1"]}]}
+# Subtest: real step creates owned structured discovery without a ROAM intent; V2 retains historical behavior
+ok 1 - real step creates owned structured discovery without a ROAM intent; V2 retains historical behavior
+  ---
+  duration_ms: 28.612052
+  type: 'test'
+  ...
+# Subtest: standing still, failed movement, context entry and unrelated events cannot create incidental evidence
+ok 2 - standing still, failed movement, context entry and unrelated events cannot create incidental evidence
+  ---
+  duration_ms: 16.942712
+  type: 'test'
+  ...
+# Subtest: walls, closed doors, foreign private areas and physical attention radius prevent discovery
+ok 3 - walls, closed doors, foreign private areas and physical attention radius prevent discovery
+  ---
+  duration_ms: 17.438638
+  type: 'test'
+  ...
+# Subtest: only own confirmed recent discovery deduplicates; no foreign or reported memory suppresses it
+ok 4 - only own confirmed recent discovery deduplicates; no foreign or reported memory suppresses it
+  ---
+  duration_ms: 11.788217
+  type: 'test'
+  ...
+# Subtest: actual ordinary movement without personal goal pilot yields private discovery and cold replays
+ok 5 - actual ordinary movement without personal goal pilot yields private discovery and cold replays
+  ---
+  duration_ms: 3721.753842
+  type: 'test'
+  ...
+# Subtest: incidental audit counts retained marked episodes and distinct actor/object pairs, not ordinary ROAM memories
+ok 6 - incidental audit counts retained marked episodes and distinct actor/object pairs, not ordinary ROAM memories
+  ---
+  duration_ms: 1.932658
+  type: 'test'
+  ...
+1..6
+# tests 6
+# suites 0
+# pass 6
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 4146.56205

@@ -1,0 +1,40 @@
+TAP version 13
+# Subtest: own confirmed structured observation and known recipe practice influence preference; discovery alone is neutral
+ok 1 - own confirmed structured observation and known recipe practice influence preference; discovery alone is neutral
+  ---
+  duration_ms: 1.108707
+  type: 'test'
+  ...
+# Subtest: evidence is deduplicated, bounded, fades and interruption is weak negative evidence
+ok 2 - evidence is deduplicated, bounded, fades and interruption is weak negative evidence
+  ---
+  duration_ms: 0.846543
+  type: 'test'
+  ...
+# Subtest: same feasible actions, different personal experience changes study target and goal priority
+ok 3 - same feasible actions, different personal experience changes study target and goal priority
+  ---
+  duration_ms: 0.76494
+  type: 'test'
+  ...
+# Subtest: preference can rank a practical opportunity but never changes canonical competence
+ok 4 - preference can rank a practical opportunity but never changes canonical competence
+  ---
+  duration_ms: 0.257918
+  type: 'test'
+  ...
+# Subtest: shared ordering preserves category-local deduplication and does not retain stale profiles
+ok 5 - shared ordering preserves category-local deduplication and does not retain stale profiles
+  ---
+  duration_ms: 0.41265
+  type: 'test'
+  ...
+1..5
+# tests 5
+# suites 0
+# pass 5
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 10.962646

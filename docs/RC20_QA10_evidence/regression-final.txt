@@ -1,0 +1,264 @@
+TAP version 13
+# (node:49106) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: mind records are journaled, counted, replay-safe and survive a restart of the same world
+ok 1 - mind records are journaled, counted, replay-safe and survive a restart of the same world
+  ---
+  duration_ms: 740.733557
+  type: 'test'
+  ...
+# Subtest: intentions are validated against feasible options and executed through the canonical path
+ok 2 - intentions are validated against feasible options and executed through the canonical path
+  ---
+  duration_ms: 902.678984
+  type: 'test'
+  ...
+# Subtest: domain invariants: only the trusted host may record; rings and counters stay consistent
+ok 3 - domain invariants: only the trusted host may record; rings and counters stay consistent
+  ---
+  duration_ms: 11.456387
+  type: 'test'
+  ...
+# Subtest: stale pantry intent releases only at a free boundary, with no invented meal
+ok 4 - stale pantry intent releases only at a free boundary, with no invented meal
+  ---
+  duration_ms: 1.471139
+  type: 'test'
+  ...
+# Subtest: stale owned-food and superseded pantry intentions wait for a free decision boundary
+ok 5 - stale owned-food and superseded pantry intentions wait for a free decision boundary
+  ---
+  duration_ms: 0.554269
+  type: 'test'
+  ...
+# Subtest: care movement is limited to the actor’s live reserved fixture, no general commands or spoofed actor
+ok 6 - care movement is limited to the actor’s live reserved fixture, no general commands or spoofed actor
+  ---
+  duration_ms: 2.92956
+  type: 'test'
+  ...
+# Subtest: care reserve, observation, expiry and finish have separate live evidence
+ok 7 - care reserve, observation, expiry and finish have separate live evidence
+  ---
+  duration_ms: 0.782159
+  type: 'test'
+  ...
+# Subtest: Mind movement requires the current actor, trace, kind and exact target
+ok 8 - Mind movement requires the current actor, trace, kind and exact target
+  ---
+  duration_ms: 0.65573
+  type: 'test'
+  ...
+# Subtest: Mind food and social commands use the registered food, partner and receipt/trace
+ok 9 - Mind food and social commands use the registered food, partner and receipt/trace
+  ---
+  duration_ms: 0.347269
+  type: 'test'
+  ...
+# Subtest: goal context is detached, lazy, actor-bound and does not expose a WorldStore
+ok 10 - goal context is detached, lazy, actor-bound and does not expose a WorldStore
+  ---
+  duration_ms: 1.824417
+  type: 'test'
+  ...
+# Subtest: travel execution cannot issue arbitrary actions or interrupt a stale/unassigned route
+ok 11 - travel execution cannot issue arbitrary actions or interrupt a stale/unassigned route
+  ---
+  duration_ms: 0.719846
+  type: 'test'
+  ...
+# (node:49141) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: registered pantry intent stays executable when the original food is acquired before dispatch, including restart
+ok 12 - registered pantry intent stays executable when the original food is acquired before dispatch, including restart
+  ---
+  duration_ms: 3480.127572
+  type: 'test'
+  ...
+# Subtest: registered eat intent is invalidated when its last portion is transferred, not falsely confirmed
+ok 13 - registered eat intent is invalidated when its last portion is transferred, not falsely confirmed
+  ---
+  duration_ms: 2209.691177
+  type: 'test'
+  ...
+# Subtest: registered pantry intent yields to a different owned food even while original stock remains
+ok 14 - registered pantry intent yields to a different owned food even while original stock remains
+  ---
+  duration_ms: 1134.652989
+  type: 'test'
+  ...
+# (node:49161) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: registered and in-progress intentions survive restart in the SAME world; arrival is not invented
+ok 15 - registered and in-progress intentions survive restart in the SAME world; arrival is not invented
+  ---
+  duration_ms: 7046.741481
+  type: 'test'
+  ...
+# Subtest: cancelled task remains cancelled after restart and no false completion is recorded
+ok 16 - cancelled task remains cancelled after restart and no false completion is recorded
+  ---
+  duration_ms: 1008.315944
+  type: 'test'
+  ...
+# Subtest: a social approach cannot claim a real conversation or verified relationship outcome
+ok 17 - a social approach cannot claim a real conversation or verified relationship outcome
+  ---
+  duration_ms: 415.090751
+  type: 'test'
+  ...
+# Subtest: route help spends only the time left on the original intention
+ok 18 - route help spends only the time left on the original intention
+  ---
+  duration_ms: 0.503838
+  type: 'test'
+  ...
+# Subtest: internal help waits for a blocked door and retries the same intention after reopening
+ok 19 - internal help waits for a blocked door and retries the same intention after reopening
+  ---
+  duration_ms: 1726.34057
+  type: 'test'
+  ...
+# Subtest: internal help records a second verified obstruction as failure
+ok 20 - internal help records a second verified obstruction as failure
+  ---
+  duration_ms: 1757.070484
+  type: 'test'
+  ...
+# (node:49172) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: WORK reconciles accepted commission if activation was not journaled
+ok 21 - WORK reconciles accepted commission if activation was not journaled
+  ---
+  duration_ms: 7210.029395
+  type: 'test'
+  ...
+# Subtest: WORK reconciles completed commission if activation was not journaled
+ok 22 - WORK reconciles completed commission if activation was not journaled
+  ---
+  duration_ms: 9163.851783
+  type: 'test'
+  ...
+# (node:49194) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: leisure requires explicit opt-in and actor-scoped eligible offer; never synthesizes a command
+ok 23 - leisure requires explicit opt-in and actor-scoped eligible offer; never synthesizes a command
+  ---
+  duration_ms: 2.596136
+  type: 'test'
+  ...
+# Subtest: acute needs and own recent outcome gate both leisure goals; another resident does not
+ok 24 - acute needs and own recent outcome gate both leisure goals; another resident does not
+  ---
+  duration_ms: 0.434554
+  type: 'test'
+  ...
+# Subtest: rest requires actual own protected rest, contiguous 30 minutes and an energy gain
+ok 25 - rest requires actual own protected rest, contiguous 30 minutes and an energy gain
+  ---
+  duration_ms: 9.642816
+  type: 'test'
+  ...
+# Subtest: rest fails away from the owned bed, at night or if urgent care takes priority
+ok 26 - rest fails away from the owned bed, at night or if urgent care takes priority
+  ---
+  duration_ms: 14.085669
+  type: 'test'
+  ...
+# Subtest: social confirmation requires the exact canonically completed own contact; invitation or unrelated contact is not success
+ok 27 - social confirmation requires the exact canonically completed own contact; invitation or unrelated contact is not success
+  ---
+  duration_ms: 3.7496
+  type: 'test'
+  ...
+# Subtest: V2 waits for a delayed canonical accrual, never fabricates energy, and preserves V1
+ok 28 - V2 waits for a delayed canonical accrual, never fabricates energy, and preserves V1
+  ---
+  duration_ms: 5.745042
+  type: 'test'
+  ...
+# Subtest: V2 cannot extend beyond 42 protected minutes or skip an observation
+ok 29 - V2 cannot extend beyond 42 protected minutes or skip an observation
+  ---
+  duration_ms: 2.947053
+  type: 'test'
+  ...
+# (node:49205) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: verified paid work at the P06 workstation survives a journal reopen
+ok 30 - verified paid work at the P06 workstation survives a journal reopen
+  ---
+  duration_ms: 4027.228249
+  type: 'test'
+  ...
+# Subtest: verified paid work at the P07 workstation survives a journal reopen
+ok 31 - verified paid work at the P07 workstation survives a journal reopen
+  ---
+  duration_ms: 5676.660985
+  type: 'test'
+  ...
+# Subtest: P07 cognition offers and validates work at the actual shared desk
+ok 32 - P07 cognition offers and validates work at the actual shared desk
+  ---
+  duration_ms: 133.761193
+  type: 'test'
+  ...
+# Subtest: workstation access is layout-specific and rejects fake/unreachable attendance
+ok 33 - workstation access is layout-specific and rejects fake/unreachable attendance
+  ---
+  duration_ms: 0.601866
+  type: 'test'
+  ...
+# Subtest: finite offers, authorizations and the physical attendance gate reject phantom pay
+ok 34 - finite offers, authorizations and the physical attendance gate reject phantom pay
+  ---
+  duration_ms: 1.068477
+  type: 'test'
+  ...
+# Subtest: cancelled contract restores limited offer and never pays unverified work
+ok 35 - cancelled contract restores limited offer and never pays unverified work
+  ---
+  duration_ms: 0.23898
+  type: 'test'
+  ...
+# Subtest: renewed commissions stay at one offer per day and pay only verified work
+ok 36 - renewed commissions stay at one offer per day and pay only verified work
+  ---
+  duration_ms: 2.879061
+  type: 'test'
+  ...
+# Subtest: V2 work credits require the saved layout access while V1 remains replay-compatible
+ok 37 - V2 work credits require the saved layout access while V1 remains replay-compatible
+  ---
+  duration_ms: 0.286642
+  type: 'test'
+  ...
+# (node:49221) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: one resident intent reserves only that resident, not the whole community
+ok 38 - one resident intent reserves only that resident, not the whole community
+  ---
+  duration_ms: 1.513617
+  type: 'test'
+  ...
+# Subtest: only executable Mind work or garden is preferred, without broadening its authority
+ok 39 - only executable Mind work or garden is preferred, without broadening its authority
+  ---
+  duration_ms: 0.181723
+  type: 'test'
+  ...
+# Subtest: local elective arbitration can exclude an actor without excluding everyone
+ok 40 - local elective arbitration can exclude an actor without excluding everyone
+  ---
+  duration_ms: 151.571081
+  type: 'test'
+  ...
+# Subtest: online Mind heartbeat alone never pauses unrelated offline residents
+ok 41 - online Mind heartbeat alone never pauses unrelated offline residents
+  ---
+  duration_ms: 244.265138
+  type: 'test'
+  ...
+# (node:49232) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# {"seed":17,"personId":"nora","registeredAt":549,"arrivedAt":553,"target":{"x":42,"y":5},"evidenceVersion":648,"memory":"Ich war bei (42,5) im Bereich cafe. Sichtbare Orientierungspunkte: house-pantry.","source":"ai-living-world-main:649","restarted":true}

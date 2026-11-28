@@ -1,0 +1,148 @@
+TAP version 13
+# Subtest: garden worker tries a valid plot neighbor rather than illegally working from two tiles away
+ok 1 - garden worker tries a valid plot neighbor rather than illegally working from two tiles away
+  ---
+  duration_ms: 5.435607
+  type: 'test'
+  ...
+# Subtest: Mind and offline dispatch agree when a garden plot is occupied but a neighbor is reachable
+ok 2 - Mind and offline dispatch agree when a garden plot is occupied but a neighbor is reachable
+  ---
+  duration_ms: 8.552379
+  type: 'test'
+  ...
+# Subtest: station approach excludes another resident reserved destination
+ok 3 - station approach excludes another resident reserved destination
+  ---
+  duration_ms: 0.404968
+  type: 'test'
+  ...
+# Subtest: returning borrowed soap waits for the active job instead of pulling a worker off the P07 desk
+ok 4 - returning borrowed soap waits for the active job instead of pulling a worker off the P07 desk
+  ---
+  duration_ms: 5.196377
+  type: 'test'
+  ...
+# Subtest: water source that becomes empty produces authorized cancellation instead of repeated empty pumping
+ok 5 - water source that becomes empty produces authorized cancellation instead of repeated empty pumping
+  ---
+  duration_ms: 0.651078
+  type: 'test'
+  ...
+# Subtest: a paused full canister can physically change hands and resume delivery
+ok 6 - a paused full canister can physically change hands and resume delivery
+  ---
+  duration_ms: 2.284041
+  type: 'test'
+  ...
+# Subtest: household can try another valid food if the first purchase is rejected
+ok 7 - household can try another valid food if the first purchase is rejected
+  ---
+  duration_ms: 8.316491
+  type: 'test'
+  ...
+# Subtest: water failure reason is validated against the source and survives the canonical event
+ok 8 - water failure reason is validated against the source and survives the canonical event
+  ---
+  duration_ms: 0.634013
+  type: 'test'
+  ...
+# Subtest: garden releases a long-inaccessible elective job instead of holding it indefinitely
+ok 9 - garden releases a long-inaccessible elective job instead of holding it indefinitely
+  ---
+  duration_ms: 2.612935
+  type: 'test'
+  ...
+# Subtest: purpose-driven property dispatch suppresses speculative loans but preserves physical recovery
+ok 10 - purpose-driven property dispatch suppresses speculative loans but preserves physical recovery
+  ---
+  duration_ms: 9.196147
+  type: 'test'
+  ...
+# Subtest: normal water refill respects personal reservations, emergency and carried cargo do not
+ok 11 - normal water refill respects personal reservations, emergency and carried cargo do not
+  ---
+  duration_ms: 0.856988
+  type: 'test'
+  ...
+# Subtest: a completed legacy loan must not reclaim a newly borrowed workshop material
+ok 12 - a completed legacy loan must not reclaim a newly borrowed workshop material
+  ---
+  duration_ms: 2.039173
+  type: 'test'
+  ...
+# Subtest: multi-room care before cottage construction starts the actual reserved second room
+not ok 13 - multi-room care before cottage construction starts the actual reserved second room
+  ---
+  duration_ms: 1.200674
+  type: 'test'
+  location: '/mnt/data/rc20_qa5_work/AI_Living_World/simulation/sandbox-web/task-recovery-policy.test.mjs:222:1'
+  failureType: 'testCodeFailure'
+  error: 'CARE_BATH_OCCUPIED'
+  code: 'CARE_BATH_OCCUPIED'
+  name: 'WorldError'
+  stack: |-
+    raise (file:///mnt/data/rc20_qa5_work/AI_Living_World/simulation/dist/core/domain-house-care.js:5:30)
+    prepareCareV2 (file:///mnt/data/rc20_qa5_work/AI_Living_World/simulation/dist/core/domain-house-care.js:119:13)
+    prepareCareAction (file:///mnt/data/rc20_qa5_work/AI_Living_World/simulation/dist/core/domain-house-care.js:206:16)
+    act (file:///mnt/data/rc20_qa5_work/AI_Living_World/simulation/sandbox-web/task-recovery-policy.test.mjs:218:35)
+    TestContext.<anonymous> (file:///mnt/data/rc20_qa5_work/AI_Living_World/simulation/sandbox-web/task-recovery-policy.test.mjs:224:15)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+  ...
+# Subtest: multi-room care cancellation releases only the real owner lease before cottage construction
+not ok 14 - multi-room care cancellation releases only the real owner lease before cottage construction
+  ---
+  duration_ms: 1.215796
+  type: 'test'
+  location: '/mnt/data/rc20_qa5_work/AI_Living_World/simulation/sandbox-web/task-recovery-policy.test.mjs:228:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly deep-equal:
+    + actual - expected
+    
+    + Comparison {}
+    - Comparison {
+    -   code: 'CARE_NOT_OWNER'
+    - }
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+    code: 'CARE_NOT_OWNER'
+  actual:
+  error: "Cannot read properties of null (reading 'kind')"
+  name: 'TypeError'
+  stack: |-
+    prepareCareV2 (file:///mnt/data/rc20_qa5_work/AI_Living_World/simulation/dist/core/domain-house-care.js:134:53)
+    prepareCareAction (file:///mnt/data/rc20_qa5_work/AI_Living_World/simulation/dist/core/domain-house-care.js:206:16)
+    act (file:///mnt/data/rc20_qa5_work/AI_Living_World/simulation/sandbox-web/task-recovery-policy.test.mjs:218:35)
+    assert.throws.code (file:///mnt/data/rc20_qa5_work/AI_Living_World/simulation/sandbox-web/task-recovery-policy.test.mjs:230:20)
+    getActual (node:assert:531:5)
+    Function.throws (node:assert:677:24)
+    TestContext.<anonymous> (file:///mnt/data/rc20_qa5_work/AI_Living_World/simulation/sandbox-web/task-recovery-policy.test.mjs:230:9)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+  operator: 'throws'
+  stack: |-
+    TestContext.<anonymous> (file:///mnt/data/rc20_qa5_work/AI_Living_World/simulation/sandbox-web/task-recovery-policy.test.mjs:230:9)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+1..14
+# tests 14
+# suites 0
+# pass 12
+# fail 2
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 195.310258

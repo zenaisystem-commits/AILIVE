@@ -1,0 +1,51 @@
+import type { LocalSpaceConfigV1 } from '../core/domain-local-space.js';
+import type { PortableTraitOverrides } from '../core/portable-personality.js';
+import type { DomainSeedV3, WorldContext } from '../core/domain-v2.js';
+import type { ActionPackV1 } from '../core/capabilities.js';
+import type { DomainMemoryOptions } from '../core/domain-memory.js';
+import type { DomainDecisionOptions } from '../core/domain-decision.js';
+import type { DomainPlanningOptions } from '../core/domain-planning.js';
+import type { SocialCommitmentConfig } from '../core/domain-commitments.js';
+import type { DomainContactConfig } from '../core/domain-contacts.js';
+import type { SocialVisitConfig } from '../core/domain-visits.js';
+import type { HomeRecoveryConfigV1 } from '../core/domain-home-recovery.js';
+import type { WorldInteractionConfig } from '../core/domain-world-interactions.js';
+export interface DomainWorldInput {
+    worldId: string;
+    simMinute?: number;
+    personalitySeed?: number;
+    contexts?: WorldContext[];
+    founderAuthorityVersion?: 1 | 2;
+    actionPack?: ActionPackV1;
+    memory?: boolean | DomainMemoryOptions;
+    decision?: boolean | DomainDecisionOptions;
+    planning?: DomainPlanningOptions;
+    socialCommitments?: boolean | Partial<SocialCommitmentConfig>;
+    socialContacts?: DomainContactConfig;
+    socialVisits?: SocialVisitConfig;
+    homeRecovery?: HomeRecoveryConfigV1;
+    worldInteractions?: WorldInteractionConfig;
+    localSpace?: LocalSpaceConfigV1;
+    npcs: {
+        id: string;
+        name: string;
+        contextId?: string;
+        traits?: PortableTraitOverrides;
+        interests?: string[];
+    }[];
+}
+/** Explicit domain opt-in. No PLAYER, home/work placeholders or physical map. */
+export declare function createDomainSeedV3(input: DomainWorldInput): DomainSeedV3;
+export type { WorldInteractionConfigV1, WorldInteractionConfigV2, WorldInteractionConfigV3, WorldInteractionConfig, WorldObjectV1, WorldInteractionTraceV1, WorldInteractionOptionV1 } from '../core/domain-world-interactions.js';
+export type { DomainSeedV3, WorldContext } from '../core/domain-v2.js';
+export type { HomeRecoveryConfigV1, HomeRecoveryRoutine } from '../core/domain-home-recovery.js';
+export type { SocialCommitmentAction, SocialCommitmentV1, SocialCommitmentConfigV1, SocialCommitmentConfigV2, SocialCommitmentConfigV3, SocialCommitmentConfigV4, SocialCommitmentConfig, SocialResponseTraceV1, SocialCommitmentStatus, PartnerExperienceV1 } from '../core/domain-commitments.js';
+export type { DomainActorPortV2, DomainWorldPortV2, CreateDomainWorldOptionsV2 } from './domain-contracts.js';
+export type { ActionPackV1, ActionDefinitionV1, ExecuteActionV1, NumericConditionV1, NumericEffectV1, ActionExecutionV1 } from '../core/capabilities.js';
+export type { DomainMemoryConfig, DomainDevelopmentView, DomainMemoryOptions, DomainMemoryRecord, DomainRecallOptions, DomainBelief, MemoryAction, KnowledgeType } from '../core/domain-memory.js';
+export type { DomainDecisionPolicyV1, DomainDecisionOptions, DecisionTraceV1, DecisionOptionV1 } from '../core/domain-decision.js';
+export type { DomainPlanningPolicyV1, DomainPlanningPolicyV2, DomainPlanningPolicyV3, DomainPlanningPolicyV4, DomainPlanningPolicyV5, DomainCommitmentV3, DomainRiskProfileV3, DomainActionRiskV3, DomainGoalPriorityV3, DomainPlanningOptions, DomainGoalV1, PlanTraceV1, PlanTraceV2, PlanTraceV3, PlanTraceV4, PlanTraceV5, PartnerExperienceTraceV1, ConsideredSocialCommitmentV5, PlanOptionV1, PlanStepV2 } from '../core/domain-planning.js';
+export type { SocialVisitConfigV1, SocialVisitConfigV2, SocialVisitConfigV3, SocialVisitConfigV4, SocialVisitConfigV5, SocialVisitConfigV6, SocialVisitConfigV7, SocialVisitConfigV8, SocialVisitConfigV9, WorkFairnessStateV1, WorkChoiceOptionV4, RestRecoveryPolicyV5, WorkChoicePolicyV4, WorkChoiceTraceV4, WorkAssignmentV3, SocialVisitConfig, SocialVisitTraceV1, SocialVisitOptionV1 } from '../core/domain-visits.js';
+export type { DomainContactConfigV1, DomainContactConfigV2, DomainContactConfigV3, DomainContactConfigV4, DomainContactConfigV5, DomainContactConfigV6, DomainContactConfigV7, ContactAttentionTraceV1, DirectedReliabilityV1 } from '../core/domain-contacts.js';
+export type { MeetingPolicyV1, SocialMeetingV1, MeetingAction, MeetingEvaluationV1 } from '../core/domain-meetings.js';
+export type { SocialClaimAction, ClaimTopic, ClaimAssessment, ReceivedClaim, OwnSocialClaims } from '../core/domain-social-claims.js';

@@ -1,0 +1,64 @@
+
+> @ai-living-world/simulation@2.0.0 test:housing:fast
+> node --test sandbox-web/residential-housing.test.mjs sandbox-web/admission-evidence.test.mjs
+
+TAP version 13
+# (node:78869) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: P07 admission evidence uses two actual cycles and counts only recurring pay
+ok 1 - P07 admission evidence uses two actual cycles and counts only recurring pay
+  ---
+  duration_ms: 2.451477
+  type: 'test'
+  ...
+# Subtest: the P07 operator state exposes the free bed and pending supply evidence
+ok 2 - the P07 operator state exposes the free bed and pending supply evidence
+  ---
+  duration_ms: 407.677681
+  type: 'test'
+  ...
+# Subtest: admission readiness remains blocked when supply history is not yet measurable
+ok 3 - admission readiness remains blocked when supply history is not yet measurable
+  ---
+  duration_ms: 0.242545
+  type: 'test'
+  ...
+# Subtest: journaled courtyard visit updates only visit evidence, never admission authorization
+ok 4 - journaled courtyard visit updates only visit evidence, never admission authorization
+  ---
+  duration_ms: 0.324088
+  type: 'test'
+  ...
+# Subtest: an actual housing offer temporarily excludes the room from *other* open capacity, without assigning any resident
+ok 5 - an actual housing offer temporarily excludes the room from *other* open capacity, without assigning any resident
+  ---
+  duration_ms: 0.340562
+  type: 'test'
+  ...
+# Subtest: verified unit and community support allow only a reversible conditional room offer
+ok 6 - verified unit and community support allow only a reversible conditional room offer
+  ---
+  duration_ms: 4.12175
+  type: 'test'
+  ...
+# Subtest: expiry frees the bed without mutating rights, while corrupt terms and double claims are refused
+ok 7 - expiry frees the bed without mutating rights, while corrupt terms and double claims are refused
+  ---
+  duration_ms: 3.164781
+  type: 'test'
+  ...
+# Subtest: the outside contact can refuse a current offer while offers alone cannot register a resident
+ok 8 - the outside contact can refuse a current offer while offers alone cannot register a resident
+  ---
+  duration_ms: 2.181711
+  type: 'test'
+  ...
+1..8
+# tests 8
+# suites 0
+# pass 8
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 693.128402

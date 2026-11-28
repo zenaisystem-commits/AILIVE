@@ -1,0 +1,13 @@
+(node:64285) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+{"stage":"before-admission","simMinute":960,"version":3944,"prospects":[],"waterCycles":0,"blockers":[],"minutes":480,"seconds":21.32,"rssMiB":150,"heapMiB":55}
+{"stage":"before-admission","simMinute":1440,"version":7335,"prospects":[],"waterCycles":0,"blockers":[],"minutes":960,"seconds":54.15,"rssMiB":169,"heapMiB":51}
+{"stage":"before-admission","simMinute":1920,"version":10548,"prospects":[],"waterCycles":1,"blockers":[],"minutes":1440,"seconds":85.36,"rssMiB":201,"heapMiB":48}
+{"stage":"before-admission","simMinute":2400,"version":13841,"prospects":[["emil","SUPPORTED"]],"waterCycles":1,"blockers":[],"minutes":1920,"seconds":132.87,"rssMiB":214,"heapMiB":105}
+{"stage":"before-admission","simMinute":2880,"version":17300,"prospects":[["emil","SUPPORTED"]],"waterCycles":1,"blockers":[],"minutes":2400,"seconds":181.95,"rssMiB":191,"heapMiB":43}
+{"stage":"before-admission","simMinute":3360,"version":20075,"prospects":[["emil","SUPPORTED"]],"waterCycles":2,"blockers":[],"minutes":2880,"seconds":227.07,"rssMiB":205,"heapMiB":87}
+{"stage":"before-admission","simMinute":3480,"version":21007,"prospects":[["emil","SUPPORTED"]],"waterCycles":2,"blockers":["MEALS","SANITATION"],"minutes":3000,"seconds":241.9,"rssMiB":224,"heapMiB":125}
+{"stage":"admitted","personId":"emil","admittedAt":3395,"sequence":20332,"arrival":{"x":77,"y":39},"bed":"vacant-bed","voters":["jonas","lea","mia","nora","sarah","tim"],"water":{"dailyDemand":48,"renewableLimit":60,"rechargePerDay":60,"extractionPerDay":60,"readyInHouse":57,"atSource":110,"dailyDeficit":0}}
+{"stage":"resident-life","simMinute":3720,"version":22996,"minutes":240,"seconds":49.23,"rssMiB":200,"heapMiB":62}
+{"stage":"resident-life","simMinute":3960,"version":24954,"minutes":480,"seconds":101.5,"rssMiB":208,"heapMiB":97}
+{"stage":"resident-life","simMinute":4200,"version":27005,"minutes":720,"seconds":155.87,"rssMiB":210,"heapMiB":84}

@@ -1,0 +1,174 @@
+
+> @ai-living-world/simulation@2.0.0 test:needs
+> node --test sandbox-web/local-market-policy.test.mjs sandbox-web/cottage-household.test.mjs sandbox-web/food-supply-priority.test.mjs
+
+TAP version 13
+# (node:78281) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: P07 residents deliberate, procure and build from supported housing demand in a prepared world
+ok 1 - P07 residents deliberate, procure and build from supported housing demand in a prepared world
+  ---
+  duration_ms: 6837.660668
+  type: 'test'
+  ...
+# (node:78282) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: alternative depot routes stay within verified pickup tiles and cannot bypass care
+ok 2 - alternative depot routes stay within verified pickup tiles and cannot bypass care
+  ---
+  duration_ms: 2.409942
+  type: 'test'
+  ...
+# Subtest: depot routing is restricted to explicit P07 verification mode
+ok 3 - depot routing is restricted to explicit P07 verification mode
+  ---
+  duration_ms: 1.794225
+  type: 'test'
+  ...
+# Subtest: restock volunteers keep a basic-needs reserve while kitchen food exists
+ok 4 - restock volunteers keep a basic-needs reserve while kitchen food exists
+  ---
+  duration_ms: 0.200542
+  type: 'test'
+  ...
+# Subtest: P07 host lets hungry residents eat before assigning a new depot run; reopen preserves receipts
+ok 5 - P07 host lets hungry residents eat before assigning a new depot run; reopen preserves receipts
+  ---
+  duration_ms: 12029.455968
+  type: 'test'
+  ...
+# Subtest: a short elective activity may delay precautionary restocking but never emergency supply
+ok 6 - a short elective activity may delay precautionary restocking but never emergency supply
+  ---
+  duration_ms: 0.298789
+  type: 'test'
+  ...
+# Subtest: early voluntary shopping requires real wallet, stock, proximity and a capable seller
+ok 7 - early voluntary shopping requires real wallet, stock, proximity and a capable seller
+  ---
+  duration_ms: 35.532848
+  type: 'test'
+  ...
+# Subtest: P16 chooses one provisioning action from own stock, kitchen and market
+ok 8 - P16 chooses one provisioning action from own stock, kitchen and market
+  ---
+  duration_ms: 36.875469
+  type: 'test'
+  ...
+# Subtest: the same early purchase changes with the buyer’s own meal evidence and revises after a contrary outcome
+ok 9 - the same early purchase changes with the buyer’s own meal evidence and revises after a contrary outcome
+  ---
+  duration_ms: 155.129347
+  type: 'test'
+  ...
+# Subtest: in the real P07 topology, a funded customer must travel to the counter before a buy action
+ok 10 - in the real P07 topology, a funded customer must travel to the counter before a buy action
+  ---
+  duration_ms: 1.245868
+  type: 'test'
+  ...
+# Subtest: market read model exposes only actual shift and receipt times
+ok 11 - market read model exposes only actual shift and receipt times
+  ---
+  duration_ms: 0.399482
+  type: 'test'
+  ...
+# Subtest: read-only market demand explains the absence or presence of an actual possible buyer
+ok 12 - read-only market demand explains the absence or presence of an actual possible buyer
+  ---
+  duration_ms: 61.379038
+  type: 'test'
+  ...
+# Subtest: a funded buyer travels to the counter while the confirmed seller is still approaching
+ok 13 - a funded buyer travels to the counter while the confirmed seller is still approaching
+  ---
+  duration_ms: 1.081731
+  type: 'test'
+  ...
+# Subtest: an imminent basic need prevents accepting an optional sales shift
+ok 14 - an imminent basic need prevents accepting an optional sales shift
+  ---
+  duration_ms: 6.267909
+  type: 'test'
+  ...
+# Subtest: market diagnostics distinguish a reserved customer route from a blocked counter
+ok 15 - market diagnostics distinguish a reserved customer route from a blocked counter
+  ---
+  duration_ms: 1.336575
+  type: 'test'
+  ...
+# Subtest: an unfunded customer does not trigger route searches, and an apple-only balance still enables buying
+ok 16 - an unfunded customer does not trigger route searches, and an apple-only balance still enables buying
+  ---
+  duration_ms: 1.41935
+  type: 'test'
+  ...
+# Subtest: market diagnostics do not mistake busy, traveling customers for blocked physical paths
+ok 17 - market diagnostics do not mistake busy, traveling customers for blocked physical paths
+  ---
+  duration_ms: 0.282245
+  type: 'test'
+  ...
+# Subtest: a short free walk can inform staffing without advancing or redirecting its buyer
+ok 18 - a short free walk can inform staffing without advancing or redirecting its buyer
+  ---
+  duration_ms: 7.042085
+  type: 'test'
+  ...
+# Subtest: a normal autonomous tick volunteers an eligible seller and sends a funded buyer toward the counter
+ok 19 - a normal autonomous tick volunteers an eligible seller and sends a funded buyer toward the counter
+  ---
+  duration_ms: 9.935228
+  type: 'test'
+  ...
+# Subtest: a single voluntary-task arbiter considers a real market opportunity before assigning garden or paid work
+ok 20 - a single voluntary-task arbiter considers a real market opportunity before assigning garden or paid work
+  ---
+  duration_ms: 1.70453
+  type: 'test'
+  ...
+# Subtest: a live policy dispatch executes only the seller picked by the shared arbiter
+ok 21 - a live policy dispatch executes only the seller picked by the shared arbiter
+  ---
+  duration_ms: 6.244283
+  type: 'test'
+  ...
+# Subtest: an ongoing sales shift ends through a domain action when hunger becomes urgent
+ok 22 - an ongoing sales shift ends through a domain action when hunger becomes urgent
+  ---
+  duration_ms: 0.346893
+  type: 'test'
+  ...
+# Subtest: short encounters still respect forecast toilet and hygiene needs
+ok 23 - short encounters still respect forecast toilet and hygiene needs
+  ---
+  duration_ms: 0.678493
+  type: 'test'
+  ...
+# Subtest: market staffing diagnosis separates missing buyers, protected rest, and voluntary staff
+ok 24 - market staffing diagnosis separates missing buyers, protected rest, and voluntary staff
+  ---
+  duration_ms: 31.822062
+  type: 'test'
+  ...
+# Subtest: market dispatch uses the same opt-in learning gate, only at the counter
+ok 25 - market dispatch uses the same opt-in learning gate, only at the counter
+  ---
+  duration_ms: 1.826874
+  type: 'test'
+  ...
+# Subtest: market routes bind seller and buyer to real market stations, not arbitrary tiles
+ok 26 - market routes bind seller and buyer to real market stations, not arbitrary tiles
+  ---
+  duration_ms: 2.828303
+  type: 'test'
+  ...
+1..26
+# tests 26
+# suites 0
+# pass 26
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 12590.949146

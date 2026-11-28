@@ -1,0 +1,28 @@
+
+> @ai-living-world/simulation@2.0.0 test:city-civic:contracts
+> node --test --test-name-pattern='park lots' sandbox-web/city-civic-autonomy.integration.test.mjs
+
+TAP version 13
+# (node:37573) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: park lots remain surveyed suggestions until a real construction process is authorized
+ok 1 - park lots remain surveyed suggestions until a real construction process is authorized
+  ---
+  duration_ms: 8.304614
+  type: 'test'
+  ...
+# Subtest: park lots cannot be bypassed by forging an approved community proposal for a legacy building lot
+ok 2 - park lots cannot be bypassed by forging an approved community proposal for a legacy building lot
+  ---
+  duration_ms: 121.012578
+  type: 'test'
+  ...
+1..2
+# tests 2
+# suites 0
+# pass 2
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 499.351851

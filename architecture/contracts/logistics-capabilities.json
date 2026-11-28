@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "purpose": "Read-only common logistics contract for canonical property, food and garden ledgers. It never grants permissions or creates a second inventory.",
+  "sources": {
+    "property": {"authority": "domain-property", "storage": "PropertyState.storages", "stock": "PropertyState.items", "verbs": ["TAKE", "STORE"], "outcomes": ["TAKE", "STORE", "DENIED"]},
+    "food": {"authority": "domain-life", "storage": "LifeState.fridge + supply.depot", "stock": "LifeState.fridge.stock + supply.remaining + residents.inventory + task.quantity", "verbs": ["PICKUP", "DEPOSIT"], "outcomes": ["PICKED_UP", "DELIVERED"]},
+    "garden": {"authority": "domain-garden", "storage": "GardenState.stored", "stock": "GardenState.stored + job.carried", "verbs": ["DEPOSIT"], "outcomes": ["STORED"]}
+  },
+  "invariants": ["STABLE_IDENTITIES", "NONNEGATIVE_QUANTITIES", "SOURCE_SPECIFIC_STOCK", "CANONICAL_REVALIDATION", "RECEIPT_REQUIRED", "NO_INVENTORY_REPLICATION"],
+  "migration": "SHADOW_ONLY_NOT_NEW_WORLD_AUTHORITY"
+}

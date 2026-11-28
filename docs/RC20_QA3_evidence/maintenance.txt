@@ -1,0 +1,398 @@
+TAP version 13
+# (node:36572) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: canonical boundary still denies an unauthorized cottage import and room offer
+ok 1 - canonical boundary still denies an unauthorized cottage import and room offer
+  ---
+  duration_ms: 9.044315
+  type: 'test'
+  ...
+# Subtest: V2 cottage supply should defer an unauthorized external order without aborting (no affordable stock)
+ok 2 - V2 cottage supply should defer an unauthorized external order without aborting (no affordable stock)
+  ---
+  duration_ms: 4.662614
+  type: 'test'
+  ...
+# Subtest: V2 room offer should defer or seek a voluntary valid mandate without aborting
+ok 3 - V2 room offer should defer or seek a voluntary valid mandate without aborting
+  ---
+  duration_ms: 4.178867
+  type: 'test'
+  ...
+# Subtest: willing founder first renews an expired admission mandate, then submits the exact housing offer
+ok 4 - willing founder first renews an expired admission mandate, then submits the exact housing offer
+  ---
+  duration_ms: 3.182871
+  type: 'test'
+  ...
+# Subtest: nonfounder sponsorship cannot acquire admission privileges; unrelated errors remain visible
+ok 5 - nonfounder sponsorship cannot acquire admission privileges; unrelated errors remain visible
+  ---
+  duration_ms: 4.4933
+  type: 'test'
+  ...
+# Subtest: private tool purchasing waits for live founder procurement mandate; local work remains separate
+ok 6 - private tool purchasing waits for live founder procurement mandate; local work remains separate
+  ---
+  duration_ms: 14.842034
+  type: 'test'
+  ...
+# (node:36573) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: finite initial resources; actual gardening uses one tool per observed minute and speeds work; breakage falls back to manual
+ok 7 - finite initial resources; actual gardening uses one tool per observed minute and speeds work; breakage falls back to manual
+  ---
+  duration_ms: 33.464026
+  type: 'test'
+  ...
+# Subtest: craft: requires carried components, exclusive station, consecutive minutes, atomic consumption, output in hands
+ok 8 - craft: requires carried components, exclusive station, consecutive minutes, atomic consumption, output in hands
+  ---
+  duration_ms: 9.863055
+  type: 'test'
+  ...
+# Subtest: repair consumes one matching kit, restores the same tool; private materials cannot be used for community repair
+ok 9 - repair consumes one matching kit, restores the same tool; private materials cannot be used for community repair
+  ---
+  duration_ms: 5.506881
+  type: 'test'
+  ...
+# Subtest: SQLite activation survives strict journal replay without duplicate starter stock
+ok 10 - SQLite activation survives strict journal replay without duplicate starter stock
+  ---
+  duration_ms: 159.773478
+  type: 'test'
+  ...
+# Subtest: paid order uses the same discretionary allowance as furniture; finite delivery and owner pickup
+ok 11 - paid order uses the same discretionary allowance as furniture; finite delivery and owner pickup
+  ---
+  duration_ms: 6.028836
+  type: 'test'
+  ...
+# Subtest: DEV68b diagnosis is observed, exclusive, invalidated by wear; repair requires the exact matching part
+ok 12 - DEV68b diagnosis is observed, exclusive, invalidated by wear; repair requires the exact matching part
+  ---
+  duration_ms: 7.027887
+  type: 'test'
+  ...
+# Subtest: DEV68b preventive maintenance consumes supplies, repairs only part of wear; screwdriver at zero is irreparable
+ok 13 - DEV68b preventive maintenance consumes supplies, repairs only part of wear; screwdriver at zero is irreparable
+  ---
+  duration_ms: 5.174472
+  type: 'test'
+  ...
+# Subtest: DEV68b procedure selection distinguishes lubrication, sharpening and replacement; legacy catalogue prices unchanged
+ok 14 - DEV68b procedure selection distinguishes lubrication, sharpening and replacement; legacy catalogue prices unchanged
+  ---
+  duration_ms: 0.23321
+  type: 'test'
+  ...
+# Subtest: DEV68c paid raw stock to distinct intermediate components to finished tool, no duplication on cancellation
+ok 15 - DEV68c paid raw stock to distinct intermediate components to finished tool, no duplication on cancellation
+  ---
+  duration_ms: 11.452652
+  type: 'test'
+  ...
+# Subtest: DEV68c irreversible salvage needs current write-off diagnosis, consumes the whole tool once, conserves ownership
+ok 16 - DEV68c irreversible salvage needs current write-off diagnosis, consumes the whole tool once, conserves ownership
+  ---
+  duration_ms: 5.43243
+  type: 'test'
+  ...
+# Subtest: DEV68c rejects mixed owner recipes; no activation stock or legacy order changes
+ok 17 - DEV68c rejects mixed owner recipes; no activation stock or legacy order changes
+  ---
+  duration_ms: 3.960919
+  type: 'test'
+  ...
+# Subtest: DEV68c autonomous planner avoids surplus output and chooses intermediate for a concrete missing tool
+ok 18 - DEV68c autonomous planner avoids surplus output and chooses intermediate for a concrete missing tool
+  ---
+  duration_ms: 25.8836
+  type: 'test'
+  ...
+# Subtest: DEV68d sale requires both residents, preserves material identity and transfers only existing daily allowance
+ok 19 - DEV68d sale requires both residents, preserves material identity and transfers only existing daily allowance
+  ---
+  duration_ms: 9.963025
+  type: 'test'
+  ...
+# Subtest: DEV68d loan allows actual garden wear without ownership transfer, prohibits gift/storage and stops use on due date
+ok 20 - DEV68d loan allows actual garden wear without ownership transfer, prohibits gift/storage and stops use on due date
+  ---
+  duration_ms: 10.683949
+  type: 'test'
+  ...
+# Subtest: DEV68d expired or declined offers release item, no funds or ownership change; insufficient funds rejects atomic sale
+ok 21 - DEV68d expired or declined offers release item, no funds or ownership change; insufficient funds rejects atomic sale
+  ---
+  duration_ms: 5.556927
+  type: 'test'
+  ...
+# Subtest: DEV68d borrower uses tool in actual credited garden work; no wear at first uncredited observation
+ok 22 - DEV68d borrower uses tool in actual credited garden work; no wear at first uncredited observation
+  ---
+  duration_ms: 3.263362
+  type: 'test'
+  ...
+# Subtest: DEV68d directed relationship and prior late returns affect willingness; expired offers are projected accurately
+ok 23 - DEV68d directed relationship and prior late returns affect willingness; expired offers are projected accurately
+  ---
+  duration_ms: 3.226115
+  type: 'test'
+  ...
+# Subtest: DEV68d personal wallets preserve combined cash and existing market accounting
+ok 24 - DEV68d personal wallets preserve combined cash and existing market accounting
+  ---
+  duration_ms: 7.506255
+  type: 'test'
+  ...
+# Subtest: DEV68d2 craft service reserves customer allowance, protects components, preserves ownership and pays only after handover
+ok 25 - DEV68d2 craft service reserves customer allowance, protects components, preserves ownership and pays only after handover
+  ---
+  duration_ms: 19.105297
+  type: 'test'
+  ...
+# Subtest: DEV68d2 interrupted service returns unconsumed property and refunds the fee; no duplicated work
+ok 26 - DEV68d2 interrupted service returns unconsumed property and refunds the fee; no duplicated work
+  ---
+  duration_ms: 14.423856
+  type: 'test'
+  ...
+# Subtest: DEV68d2 repair service preserves original identity and cannot be used while held for return
+ok 27 - DEV68d2 repair service preserves original identity and cannot be used while held for return
+  ---
+  duration_ms: 4.638828
+  type: 'test'
+  ...
+# Subtest: DEV68d2 declined and expired offers unlock items; insufficient budget cannot accept
+ok 28 - DEV68d2 declined and expired offers unlock items; insufficient budget cannot accept
+  ---
+  duration_ms: 3.268739
+  type: 'test'
+  ...
+# Subtest: DEV68d2 personal wallet escrow conserves total cash across acceptance, completion and settlement
+ok 29 - DEV68d2 personal wallet escrow conserves total cash across acceptance, completion and settlement
+  ---
+  duration_ms: 5.744559
+  type: 'test'
+  ...
+# Subtest: DEV68d2 autonomous runtime accepts an eligible local offer on a later tick and starts the authorized work at the bench
+ok 30 - DEV68d2 autonomous runtime accepts an eligible local offer on a later tick and starts the authorized work at the bench
+  ---
+  duration_ms: 4.190335
+  type: 'test'
+  ...
+# Subtest: DEV68e actual use wears furniture, defunct furniture stays physical, repair requires reserved hammer and real minutes
+ok 31 - DEV68e actual use wears furniture, defunct furniture stays physical, repair requires reserved hammer and real minutes
+  ---
+  duration_ms: 141.260355
+  type: 'test'
+  ...
+# Subtest: DEV68e maintenance interruption preserves wear, grants no repair and frees tool reservation
+ok 32 - DEV68e maintenance interruption preserves wear, grants no repair and frees tool reservation
+  ---
+  duration_ms: 82.023877
+  type: 'test'
+  ...
+# Subtest: DEV68e2 workbench wears only on credited minutes; no start if remaining capacity insufficient; interruption keeps wear and parts
+ok 33 - DEV68e2 workbench wears only on credited minutes; no start if remaining capacity insufficient; interruption keeps wear and parts
+  ---
+  duration_ms: 6.170629
+  type: 'test'
+  ...
+# Subtest: DEV68e2 failed workbench can be recovered without a tool, no free restoration on abort; hammer halves time and is reserved
+ok 34 - DEV68e2 failed workbench can be recovered without a tool, no free restoration on abort; hammer halves time and is reserved
+  ---
+  duration_ms: 6.553414
+  type: 'test'
+  ...
+# Subtest: DEV68e2 stove maintenance requires physical kitchen presence and uses a carried screwdriver
+ok 35 - DEV68e2 stove maintenance requires physical kitchen presence and uses a carried screwdriver
+  ---
+  duration_ms: 3.853067
+  type: 'test'
+  ...
+# Subtest: DEV68e3 pump wear is limited to observed physical pumping; exact capacity and water balance
+ok 36 - DEV68e3 pump wear is limited to observed physical pumping; exact capacity and water balance
+  ---
+  duration_ms: 6.524251
+  type: 'test'
+  ...
+# Subtest: DEV68e3 empty pump denies extraction, maintenance is physical, exclusive and consumes tool wear
+ok 37 - DEV68e3 empty pump denies extraction, maintenance is physical, exclusive and consumes tool wear
+  ---
+  duration_ms: 5.244187
+  type: 'test'
+  ...
+# Subtest: DEV68e3 pump activation is persisted and replays without resetting other equipment
+ok 38 - DEV68e3 pump activation is persisted and replays without resetting other equipment
+  ---
+  duration_ms: 180.441603
+  type: 'test'
+  ...
+# Subtest: DEV68e3 no-water emergency permits manual pump recovery despite unavailable hygiene and toilet
+ok 39 - DEV68e3 no-water emergency permits manual pump recovery despite unavailable hygiene and toilet
+  ---
+  duration_ms: 4.401842
+  type: 'test'
+  ...
+# Subtest: DEV68e3b shared computer: paid minutes and paid tool orders wear it; no work or purchase at zero; repair restores access
+ok 40 - DEV68e3b shared computer: paid minutes and paid tool orders wear it; no work or purchase at zero; repair restores access
+  ---
+  duration_ms: 6.092852
+  type: 'test'
+  ...
+# Subtest: DEV68e3b computer manual maintenance needs actual desk and consecutive minutes; no wear from failed orders
+ok 41 - DEV68e3b computer manual maintenance needs actual desk and consecutive minutes; no wear from failed orders
+  ---
+  duration_ms: 4.034641
+  type: 'test'
+  ...
+# Subtest: DEV68e3c door wear is tied to successful state changes; zero permits opening but not closing; older events remain unchanged
+ok 42 - DEV68e3c door wear is tied to successful state changes; zero permits opening but not closing; older events remain unchanged
+  ---
+  duration_ms: 3.40836
+  type: 'test'
+  ...
+# Subtest: DEV68e3c repair consumes one physical kit only on completion; cancellation releases it and private access is enforced
+ok 43 - DEV68e3c repair consumes one physical kit only on completion; cancellation releases it and private access is enforced
+  ---
+  duration_ms: 4.339178
+  type: 'test'
+  ...
+# Subtest: DEV68e3c manual door repair reserves material, accepts a newly registered door and does not require a tool
+ok 44 - DEV68e3c manual door repair reserves material, accepts a newly registered door and does not require a tool
+  ---
+  duration_ms: 3.56854
+  type: 'test'
+  ...
+# Subtest: DEV68e3d communal replenishment requires actual shortage, unanimous approval, protected funds and physical delivery
+ok 45 - DEV68e3d communal replenishment requires actual shortage, unanimous approval, protected funds and physical delivery
+  ---
+  duration_ms: 19.600602
+  type: 'test'
+  ...
+# Subtest: paid commission and renewal authority are separate, control receipts tied to current job
+ok 46 - paid commission and renewal authority are separate, control receipts tied to current job
+  ---
+  duration_ms: 2.641287
+  type: 'test'
+  ...
+# Subtest: garden workers may only collect a tool for their current garden phase; export is separate
+ok 47 - garden workers may only collect a tool for their current garden phase; export is separate
+  ---
+  duration_ms: 0.877889
+  type: 'test'
+  ...
+# Subtest: maintenance cannot complete another resident job or trigger general control or proposal
+ok 48 - maintenance cannot complete another resident job or trigger general control or proposal
+  ---
+  duration_ms: 0.71226
+  type: 'test'
+  ...
+# Subtest: workshop continuation is actor-owned and cannot start or acquire materials
+ok 49 - workshop continuation is actor-owned and cannot start or acquire materials
+  ---
+  duration_ms: 0.384127
+  type: 'test'
+  ...
+# Subtest: workshop input receipts bind actor, actual station, material and version; read snapshots detached
+ok 50 - workshop input receipts bind actor, actual station, material and version; read snapshots detached
+  ---
+  duration_ms: 1.282677
+  type: 'test'
+  ...
+# Subtest: paid work and garden moves are restricted to actual work, kitchen or tool stations
+ok 51 - paid work and garden moves are restricted to actual work, kitchen or tool stations
+  ---
+  duration_ms: 0.922585
+  type: 'test'
+  ...
+# Subtest: house workshop finished output returns only with its canonical actor-owned completion receipt
+ok 52 - house workshop finished output returns only with its canonical actor-owned completion receipt
+  ---
+  duration_ms: 0.658149
+  type: 'test'
+  ...
+# Subtest: maintenance dispatcher can make a voluntary repair-material vote using the resident personality
+ok 53 - maintenance dispatcher can make a voluntary repair-material vote using the resident personality
+  ---
+  duration_ms: 2.364021
+  type: 'test'
+  ...
+# Subtest: maintenance pickup is bound to the delivered order, not personal ownership of a communal repair kit
+ok 54 - maintenance pickup is bound to the delivered order, not personal ownership of a communal repair kit
+  ---
+  duration_ms: 0.674013
+  type: 'test'
+  ...
+# Subtest: real operational dispatcher wiring passes
+ok 55 - real operational dispatcher wiring passes
+  ---
+  duration_ms: 8.396532
+  type: 'test'
+  ...
+# Subtest: cross-branch mutation is rejected by source check
+ok 56 - cross-branch mutation is rejected by source check
+  ---
+  duration_ms: 7.231533
+  type: 'test'
+  ...
+# Subtest: unbounded raw world dispatcher call is rejected
+ok 57 - unbounded raw world dispatcher call is rejected
+  ---
+  duration_ms: 1.789889
+  type: 'test'
+  ...
+# Subtest: file edits cannot silently expand operational policy
+ok 58 - file edits cannot silently expand operational policy
+  ---
+  duration_ms: 1.690139
+  type: 'test'
+  ...
+# Subtest: all new production dispatch call sites reject raw world
+ok 59 - all new production dispatch call sites reject raw world
+  ---
+  duration_ms: 6.402997
+  type: 'test'
+  ...
+# Subtest: an additional aliased or wrong-port invocation cannot evade the wiring guard
+ok 60 - an additional aliased or wrong-port invocation cannot evade the wiring guard
+  ---
+  duration_ms: 2.401348
+  type: 'test'
+  ...
+# Subtest: all five supply host entrypoints reject bypass and w alias is checked
+ok 61 - all five supply host entrypoints reject bypass and w alias is checked
+  ---
+  duration_ms: 7.123731
+  type: 'test'
+  ...
+# Subtest: food dispatcher first arguments and both callback bindings are fail-closed
+ok 62 - food dispatcher first arguments and both callback bindings are fail-closed
+  ---
+  duration_ms: 7.460036
+  type: 'test'
+  ...
+# Subtest: all seven work dispatcher bindings reject a raw world argument
+ok 63 - all seven work dispatcher bindings reject a raw world argument
+  ---
+  duration_ms: 6.229998
+  type: 'test'
+  ...
+# Subtest: all four furnishing and residency dispatchers reject a raw world argument
+ok 64 - all four furnishing and residency dispatchers reject a raw world argument
+  ---
+  duration_ms: 5.109845
+  type: 'test'
+  ...
+1..64
+# tests 64
+# suites 0
+# pass 64
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1097.022445

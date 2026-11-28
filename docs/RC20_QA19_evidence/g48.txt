@@ -1,0 +1,66 @@
+(node:74424) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+TAP version 13
+# Subtest: conditional pay is 800 personal and 1600 other account, never 2400 personal
+ok 1 - conditional pay is 800 personal and 1600 other account, never 2400 personal
+  ---
+  duration_ms: 1.383389
+  type: 'test'
+  ...
+# Subtest: known personal reserve deficit expands optional work reason, unchanged default
+ok 2 - known personal reserve deficit expands optional work reason, unchanged default
+  ---
+  duration_ms: 0.596246
+  type: 'test'
+  ...
+# Subtest: sufficient reserve returns to legacy motivation
+ok 3 - sufficient reserve returns to legacy motivation
+  ---
+  duration_ms: 0.730278
+  type: 'test'
+  ...
+# Subtest: missing wallet, market, cottage, and invalid price evidence keep existing rules
+ok 4 - missing wallet, market, cottage, and invalid price evidence keep existing rules
+  ---
+  duration_ms: 0.443536
+  type: 'test'
+  ...
+# Subtest: no other wallet or personal incentive overrides shared shortage priority
+ok 5 - no other wallet or personal incentive overrides shared shortage priority
+  ---
+  duration_ms: 0.355004
+  type: 'test'
+  ...
+# Subtest: zero existing wallet differs from absent wallet; unknown and overflow are not predictions
+ok 6 - zero existing wallet differs from absent wallet; unknown and overflow are not predictions
+  ---
+  duration_ms: 0.270987
+  type: 'test'
+  ...
+# Subtest: canonical controlled domain commission creates a market wallet, subsequent earned payment reduces shortage
+ok 7 - canonical controlled domain commission creates a market wallet, subsequent earned payment reduces shortage
+  ---
+  duration_ms: 2.080888
+  type: 'test'
+  ...
+# Subtest: INCOME research marker separated from FINANCIAL, offline only, cold replay
+ok 8 - INCOME research marker separated from FINANCIAL, offline only, cold replay
+  ---
+  duration_ms: 1089.905822
+  type: 'test'
+  ...
+# Subtest: shared arbiter applies experimental motive only to reachable free residents; urgent needs still veto
+ok 9 - shared arbiter applies experimental motive only to reachable free residents; urgent needs still veto
+  ---
+  duration_ms: 156.499781
+  type: 'test'
+  ...
+1..9
+# tests 9
+# suites 0
+# pass 9
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1336.641602

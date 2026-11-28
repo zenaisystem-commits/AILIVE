@@ -1,0 +1,25 @@
+
+> @ai-living-world/simulation@2.0.0 test:goal-shadow
+> node --test scripts/verify-goal-shadow.test.mjs && node scripts/verify-goal-shadow.mjs --minutes 12 --seeds 17,41,73
+
+TAP version 13
+# (node:39900) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: P07 goal shadow is read-only, restart-stable and has referenced options only
+ok 1 - P07 goal shadow is read-only, restart-stable and has referenced options only
+  ---
+  duration_ms: 1378.125254
+  type: 'test'
+  ...
+1..1
+# tests 1
+# suites 0
+# pass 1
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1448.819514
+(node:39933) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+{"status":"PASS","mode":"SHADOW_NO_AUTONOMY_CLAIM","layout":"P07","results":[{"seed":17,"simulatedMinutes":12,"worldVersion":132,"hash":"90b3031fa9730958af205234cc13d93121e405e59d44373d76f79f7d4348f32a","observations":78,"goals":{"NOURISH:POSSIBLE":6,"IMPROVE:POSSIBLE":3,"RECOVER:POSSIBLE":3,"CONNECT:POSSIBLE":3,"CULTIVATE:POSSIBLE":3,"EXPLORE:POSSIBLE":3,"NOURISH:UNMET":48}},{"seed":41,"simulatedMinutes":12,"worldVersion":132,"hash":"dfcdb0272405590d90ca2ad1d7e413409df453179e804095ab387f0d69def423","observations":78,"goals":{"NOURISH:POSSIBLE":6,"RECOVER:POSSIBLE":3,"IMPROVE:POSSIBLE":3,"CULTIVATE:POSSIBLE":3,"CONNECT:POSSIBLE":3,"EXPLORE:POSSIBLE":3,"NOURISH:UNMET":48}},{"seed":73,"simulatedMinutes":12,"worldVersion":132,"hash":"da45cbf69479723e9c832594eb86cf379a733f52d34896a1970d17d890b16d69","observations":78,"goals":{"NOURISH:POSSIBLE":6,"IMPROVE:POSSIBLE":3,"RECOVER:POSSIBLE":3,"CULTIVATE:POSSIBLE":3,"CONNECT:POSSIBLE":3,"EXPLORE:POSSIBLE":3,"NOURISH:UNMET":48}}]}

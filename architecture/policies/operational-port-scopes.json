@@ -1,0 +1,725 @@
+{
+  "schemaVersion": 1,
+  "purpose": "Documentation only: runtime ceilings are fixed in operational-world-ports.mjs and canonical WorldStore retains final authority.",
+  "ports": {
+    "market": {
+      "jurisdictionId": "local-food-stalls",
+      "reads": [
+        "frame",
+        "constructionState",
+        "lifeState",
+        "livelihoodState",
+        "waterState",
+        "gardenState",
+        "careState",
+        "localMarketState",
+        "cottageState",
+        "constructionWorkerOnDuty",
+        "marketWorkerOnDuty",
+        "workshopWorkerOnDuty",
+        "constructionWorkerBlock",
+        "marketSellerPresent"
+      ],
+      "actorReads": [
+        "personality"
+      ],
+      "actorCommands": [
+        "MARKET_END_SHIFT",
+        "MARKET_START_SHIFT",
+        "MARKET_VOLUNTEER",
+        "MARKET_ACCEPT_EMPLOYMENT",
+        "MARKET_BUY",
+        "MOVE_LOCAL",
+        "USE_LOCAL_DOOR"
+      ],
+      "controlCommands": []
+    },
+    "construction": {
+      "jurisdictionId": "approved-construction",
+      "reads": [
+        "frame",
+        "constructionState",
+        "communityConsentState",
+        "citySurveyState",
+        "needsCottage",
+        "housingBuildFinance",
+        "constructionWorkerBlock",
+        "careState",
+        "founderAuthorityState",
+        "lifeState"
+      ],
+      "actorReads": [
+        "personality"
+      ],
+      "actorCommands": [
+        "MOVE_LOCAL",
+        "USE_LOCAL_DOOR",
+        "FOUNDER_MANDATE_SET",
+        "FOUNDER_CONSTRUCTION_APPROVE"
+      ],
+      "controlCommands": [
+        "CONSTRUCTION_REGISTER",
+        "CONSTRUCTION_CANCEL",
+        "CONSTRUCTION_ORDER",
+        "CONSTRUCTION_DELIVER",
+        "CONSTRUCTION_PAUSE",
+        "CONSTRUCTION_START",
+        "CONSTRUCTION_WORK_MINUTE",
+        "CONSTRUCTION_COMPLETE"
+      ]
+    },
+    "supplier": {
+      "jurisdictionId": "external-supplier-response",
+      "reads": [
+        "frame",
+        "communityConsentState"
+      ],
+      "actorReads": [],
+      "actorCommands": [],
+      "controlCommands": [
+        "SUPPLIER_REPLY"
+      ]
+    },
+    "civicGreen": {
+      "jurisdictionId": "public-green-care",
+      "reads": [
+        "frame",
+        "civicGreenState",
+        "constructionState",
+        "gardenState",
+        "careState",
+        "waterState",
+        "livelihoodState",
+        "lifeState"
+      ],
+      "actorReads": [],
+      "actorCommands": [
+        "CIVIC_GREEN_ASSIGN",
+        "CIVIC_GREEN_STEP",
+        "CIVIC_GREEN_RELEASE",
+        "MOVE_LOCAL"
+      ],
+      "controlCommands": []
+    },
+    "cottage": {
+      "jurisdictionId": "cottage-supply",
+      "reads": [
+        "frame",
+        "cottageState",
+        "founderAuthorityState",
+        "lifeState",
+        "householdState",
+        "careState"
+      ],
+      "actorReads": [
+        "personality"
+      ],
+      "actorCommands": [
+        "COTTAGE_ORDER",
+        "COTTAGE_REQUEST",
+        "COTTAGE_REQUEST_CANCEL",
+        "COTTAGE_REQUEST_APPROVE",
+        "FOUNDER_MANDATE_SET"
+      ],
+      "controlCommands": [
+        "COTTAGE_RAIN",
+        "COTTAGE_DELIVER"
+      ]
+    },
+    "visitor": {
+      "jurisdictionId": "external-visitor-contact",
+      "reads": [
+        "frame",
+        "founderAuthorityState",
+        "careState"
+      ],
+      "actorReads": [
+        "personality"
+      ],
+      "actorCommands": [
+        "EXTERNAL_VISIT_INVITE",
+        "EXTERNAL_VISIT_MEET",
+        "FOUNDER_MANDATE_SET",
+        "MOVE_LOCAL",
+        "USE_LOCAL_DOOR",
+        "INTERRUPT_LOCAL"
+      ],
+      "controlCommands": []
+    },
+    "water": {
+      "jurisdictionId": "household-water",
+      "reads": [
+        "frame",
+        "careState",
+        "waterState",
+        "propertyState",
+        "lifeState",
+        "gardenState",
+        "livelihoodState",
+        "civicGreenState",
+        "furnishingUserBusy",
+        "constructionWorkerOnDuty",
+        "marketWorkerOnDuty",
+        "workshopWorkerOnDuty",
+        "founderAuthorityState"
+      ],
+      "actorReads": [],
+      "actorCommands": [
+        "MOVE_LOCAL",
+        "WATER_PLAN",
+        "WATER_STEP",
+        "WATER_CANCEL",
+        "PROPERTY_TAKE",
+        "PROPERTY_STORE",
+        "PROPERTY_HANDOVER"
+      ],
+      "controlCommands": [
+        "WATER_RECHARGE",
+        "WATER_WAIT",
+        "WATER_OBSERVE"
+      ]
+    },
+    "catchment": {
+      "jurisdictionId": "water-catchment",
+      "reads": [
+        "frame",
+        "careState",
+        "waterState",
+        "propertyState",
+        "lifeState",
+        "gardenState",
+        "livelihoodState",
+        "civicGreenState",
+        "furnishingUserBusy",
+        "constructionWorkerOnDuty",
+        "marketWorkerOnDuty",
+        "workshopWorkerOnDuty",
+        "governanceState",
+        "communityConsentState",
+        "householdState",
+        "founderAuthorityState"
+      ],
+      "actorReads": [
+        "personality"
+      ],
+      "actorCommands": [
+        "COMMUNITY_VOTE",
+        "COMMUNITY_PROPOSE",
+        "FOUNDER_MANDATE_SET",
+        "WATER_CATCHMENT_ORDER",
+        "WATER_CATCHMENT_WORK",
+        "MOVE_LOCAL"
+      ],
+      "controlCommands": [
+        "WATER_CATCHMENT_DELIVER"
+      ]
+    },
+    "property": {
+      "jurisdictionId": "household-loans",
+      "reads": [
+        "frame",
+        "propertyState",
+        "careState",
+        "waterState",
+        "lifeState",
+        "livelihoodState",
+        "gardenState",
+        "constructionWorkerOnDuty",
+        "marketWorkerOnDuty"
+      ],
+      "actorReads": [],
+      "actorCommands": [
+        "MOVE_LOCAL",
+        "PROPERTY_TAKE",
+        "PROPERTY_STORE"
+      ],
+      "controlCommands": []
+    },
+    "foodSupply": {
+      "jurisdictionId": "household-food-transport",
+      "reads": [
+        "frame",
+        "careState",
+        "waterState",
+        "propertyState",
+        "lifeState",
+        "gardenState",
+        "livelihoodState",
+        "civicGreenState",
+        "furnishingUserBusy",
+        "constructionWorkerOnDuty",
+        "marketWorkerOnDuty",
+        "workshopWorkerOnDuty",
+        "localSpaceState",
+        "activityAuditState",
+        "furnishingState",
+        "cottageState",
+        "localMarketState",
+        "constructionState"
+      ],
+      "actorReads": [],
+      "actorCommands": [
+        "MOVE_LOCAL",
+        "USE_LOCAL_DOOR",
+        "LIFE_SUPPLY_ASSIGN",
+        "LIFE_SUPPLY_PICKUP",
+        "LIFE_SUPPLY_DEPOSIT",
+        "LIFE_SUPPLY_RELEASE",
+        "PROPERTY_TAKE",
+        "PROPERTY_STORE"
+      ],
+      "controlCommands": []
+    },
+    "residentMeal": {
+      "jurisdictionId": "resident-meal",
+      "reads": [
+        "frame",
+        "lifeState",
+        "careState",
+        "gardenState",
+        "livelihoodState",
+        "propertyState",
+        "cottageState",
+        "waterState"
+      ],
+      "actorReads": [],
+      "actorCommands": [
+        "LIFE_TAKE",
+        "LIFE_EAT",
+        "GARDEN_EAT",
+        "GARDEN_COOK_EAT",
+        "GARDEN_COOK_START",
+        "MOVE_LOCAL"
+      ],
+      "controlCommands": []
+    },
+    "foodNeeds": {
+      "jurisdictionId": "food-need-choice",
+      "reads": [
+        "frame",
+        "lifeState",
+        "careState",
+        "gardenState",
+        "livelihoodState",
+        "propertyState",
+        "cottageState",
+        "waterState",
+        "furnishingUserBusy",
+        "constructionWorkerOnDuty",
+        "workshopWorkerOnDuty",
+        "marketWorkerOnDuty",
+        "civicGreenState",
+        "constructionState",
+        "localMarketState",
+        "marketSellerPresent"
+      ],
+      "actorReads": [],
+      "actorCommands": [
+        "LIFE_TAKE",
+        "LIFE_EAT",
+        "GARDEN_EAT",
+        "GARDEN_COOK_EAT",
+        "GARDEN_COOK_START",
+        "MOVE_LOCAL",
+        "MARKET_BUY",
+        "USE_LOCAL_DOOR"
+      ],
+      "controlCommands": []
+    },
+    "cooking": {
+      "jurisdictionId": "active-cooking",
+      "reads": [
+        "frame",
+        "gardenState"
+      ],
+      "actorReads": [],
+      "actorCommands": [
+        "GARDEN_COOK_STEP"
+      ],
+      "controlCommands": []
+    },
+    "socialFood": {
+      "jurisdictionId": "voluntary-food-sharing",
+      "reads": [
+        "frame",
+        "lifeState",
+        "careState",
+        "gardenState",
+        "livelihoodState",
+        "propertyState",
+        "waterState",
+        "furnishingUserBusy",
+        "constructionWorkerOnDuty",
+        "workshopWorkerOnDuty",
+        "marketWorkerOnDuty",
+        "civicGreenState"
+      ],
+      "actorReads": [
+        "relationshipTo"
+      ],
+      "actorCommands": [
+        "LIFE_TAKE",
+        "LIFE_OFFER",
+        "LIFE_OFFER_TIMED",
+        "LIFE_RESPOND",
+        "LIFE_EXPIRE_OFFER",
+        "LIFE_WITHDRAW_OFFER",
+        "LIFE_AID_REQUEST_LOCAL",
+        "LIFE_AID_ANSWER_LOCAL"
+      ],
+      "controlCommands": []
+    },
+    "foodAid": {
+      "jurisdictionId": "delivery-delay-food-aid",
+      "reads": [
+        "frame",
+        "householdState",
+        "lifeState",
+        "careState",
+        "waterState",
+        "gardenState",
+        "livelihoodState"
+      ],
+      "actorReads": [
+        "relationshipTo"
+      ],
+      "actorCommands": [
+        "LIFE_AID_REQUEST",
+        "LIFE_AID_ANSWER",
+        "LIFE_AID_RECEIVE",
+        "LIFE_TAKE",
+        "LIFE_EAT"
+      ],
+      "controlCommands": []
+    },
+    "livelihood": {
+      "jurisdictionId": "paid-commission",
+      "reads": [
+        "frame",
+        "lifeState",
+        "careState",
+        "waterState",
+        "gardenState",
+        "livelihoodState",
+        "propertyState",
+        "furnishingUserBusy",
+        "constructionWorkerOnDuty",
+        "workshopWorkerOnDuty",
+        "marketWorkerOnDuty",
+        "civicGreenState",
+        "householdState",
+        "localMarketState",
+        "cottageState",
+        "founderAuthorityState"
+      ],
+      "actorReads": [
+        "personality"
+      ],
+      "actorCommands": [
+        "MOVE_LOCAL",
+        "LIVELIHOOD_AUTHORIZE",
+        "LIVELIHOOD_CLAIM",
+        "LIVELIHOOD_ACCEPT",
+        "FOUNDER_MANDATE_SET"
+      ],
+      "controlCommands": [
+        "LIVELIHOOD_OBSERVE_V2",
+        "LIVELIHOOD_CANCEL"
+      ]
+    },
+    "livelihoodOffers": {
+      "jurisdictionId": "commission-renewal",
+      "reads": [
+        "frame",
+        "livelihoodState"
+      ],
+      "actorReads": [],
+      "actorCommands": [],
+      "controlCommands": [
+        "LIVELIHOOD_AUTH_EXPIRE",
+        "LIVELIHOOD_RENEW"
+      ]
+    },
+    "garden": {
+      "jurisdictionId": "garden-work",
+      "reads": [
+        "frame",
+        "lifeState",
+        "careState",
+        "waterState",
+        "gardenState",
+        "livelihoodState",
+        "propertyState",
+        "furnishingUserBusy",
+        "constructionWorkerOnDuty",
+        "workshopWorkerOnDuty",
+        "marketWorkerOnDuty",
+        "civicGreenState",
+        "activityAuditState"
+      ],
+      "actorReads": [],
+      "actorCommands": [
+        "MOVE_LOCAL",
+        "GARDEN_ASSIGN",
+        "GARDEN_STEP",
+        "GARDEN_RELEASE",
+        "GARDEN_HANDOVER",
+        "GARDEN_SAVE_SEED",
+        "PROPERTY_TAKE"
+      ],
+      "controlCommands": []
+    },
+    "gardenExport": {
+      "jurisdictionId": "garden-surplus-export",
+      "reads": [
+        "frame",
+        "lifeState",
+        "careState",
+        "waterState",
+        "gardenState",
+        "livelihoodState",
+        "propertyState",
+        "furnishingUserBusy",
+        "constructionWorkerOnDuty",
+        "workshopWorkerOnDuty",
+        "marketWorkerOnDuty",
+        "civicGreenState",
+        "householdState",
+        "founderAuthorityState"
+      ],
+      "actorReads": [
+        "personality"
+      ],
+      "actorCommands": [
+        "GARDEN_EXPORT",
+        "FOUNDER_MANDATE_SET"
+      ],
+      "controlCommands": []
+    },
+    "maintenance": {
+      "jurisdictionId": "tool-and-equipment-maintenance",
+      "reads": [
+        "frame",
+        "lifeState",
+        "careState",
+        "waterState",
+        "gardenState",
+        "livelihoodState",
+        "propertyState",
+        "furnishingUserBusy",
+        "constructionWorkerOnDuty",
+        "workshopWorkerOnDuty",
+        "marketWorkerOnDuty",
+        "civicGreenState",
+        "cognitionState",
+        "communityConsentState",
+        "cottageState",
+        "founderAuthorityState",
+        "furnishingState",
+        "furnishingUseState",
+        "householdState"
+      ],
+      "actorReads": [
+        "relationshipTo",
+        "personality"
+      ],
+      "actorCommands": [
+        "MOVE_LOCAL",
+        "USE_LOCAL_DOOR",
+        "PROPERTY_TAKE",
+        "PROPERTY_STORE",
+        "TOOL_RETURN",
+        "TOOL_OFFER",
+        "TOOL_ACCEPT",
+        "TOOL_DECLINE",
+        "TOOL_SERVICE_RETURN",
+        "TOOL_SERVICE_ABORT",
+        "TOOL_SERVICE_START",
+        "TOOL_SERVICE_OFFER",
+        "TOOL_SERVICE_ACCEPT",
+        "TOOL_SERVICE_DECLINE",
+        "TOOL_EQUIPMENT_STEP",
+        "TOOL_EQUIPMENT_CANCEL",
+        "TOOL_STEP",
+        "TOOL_CANCEL",
+        "TOOL_EQUIPMENT_START",
+        "TOOL_COLLECT",
+        "COMMUNITY_VOTE",
+        "TOOL_COMMUNITY_ORDER",
+        "COMMUNITY_PROPOSE",
+        "TOOL_START",
+        "TOOL_ORDER"
+      ],
+      "controlCommands": [
+        "TOOL_DELIVER"
+      ]
+    },
+    "workContinuation": {
+      "jurisdictionId": "existing-workshop-order",
+      "reads": [
+        "frame",
+        "careState",
+        "lifeState",
+        "propertyState",
+        "constructionState",
+        "gardenState",
+        "livelihoodState"
+      ],
+      "actorReads": [],
+      "actorCommands": [
+        "MOVE_LOCAL",
+        "USE_LOCAL_DOOR",
+        "WORKSHOP_WORK_MINUTE",
+        "WORKSHOP_COMPLETE",
+        "WORKSHOP_CANCEL"
+      ],
+      "controlCommands": []
+    },
+    "workshop": {
+      "jurisdictionId": "workshop-initiative",
+      "reads": [
+        "frame",
+        "lifeState",
+        "careState",
+        "waterState",
+        "gardenState",
+        "livelihoodState",
+        "propertyState",
+        "furnishingUserBusy",
+        "constructionWorkerOnDuty",
+        "workshopWorkerOnDuty",
+        "marketWorkerOnDuty",
+        "civicGreenState",
+        "constructionState",
+        "cognitionState",
+        "furnishingState"
+      ],
+      "actorReads": [
+        "recall",
+        "development",
+        "personality"
+      ],
+      "actorCommands": [
+        "MOVE_LOCAL",
+        "USE_LOCAL_DOOR",
+        "PROPERTY_TAKE",
+        "PROPERTY_STORE",
+        "WORKSHOP_START"
+      ],
+      "controlCommands": []
+    },
+    "furnishing": {
+      "jurisdictionId": "furnishing-design-and-delivery",
+      "reads": [
+        "frame",
+        "lifeState",
+        "careState",
+        "waterState",
+        "gardenState",
+        "livelihoodState",
+        "propertyState",
+        "furnishingUserBusy",
+        "constructionWorkerOnDuty",
+        "workshopWorkerOnDuty",
+        "marketWorkerOnDuty",
+        "civicGreenState",
+        "furnishingDeliveryDue",
+        "furnishingWorkPending",
+        "furnishingState",
+        "constructionWorkerBlock",
+        "founderAuthorityState",
+        "localMarketState",
+        "householdState",
+        "cottageState"
+      ],
+      "actorReads": [
+        "personality"
+      ],
+      "actorCommands": [
+        "FURNISH_APPOINT",
+        "FURNISH_COLLECT",
+        "FURNISH_PLACE",
+        "FURNISH_PROPOSE",
+        "FURNISH_ORDER",
+        "MOVE_LOCAL",
+        "USE_LOCAL_DOOR"
+      ],
+      "controlCommands": [
+        "FURNISH_DELIVER"
+      ]
+    },
+    "furnishingUse": {
+      "jurisdictionId": "installed-furnishing-use",
+      "reads": [
+        "frame",
+        "lifeState",
+        "careState",
+        "waterState",
+        "gardenState",
+        "livelihoodState",
+        "propertyState",
+        "furnishingUserBusy",
+        "constructionWorkerOnDuty",
+        "workshopWorkerOnDuty",
+        "marketWorkerOnDuty",
+        "civicGreenState",
+        "furnishingUseState"
+      ],
+      "actorReads": [
+        "personality"
+      ],
+      "actorCommands": [
+        "FURNISH_USE_START",
+        "FURNISH_USE_CANCEL",
+        "FURNISH_USE_REPAIR",
+        "FURNISH_USE_RESERVE",
+        "MOVE_LOCAL",
+        "USE_LOCAL_DOOR"
+      ],
+      "controlCommands": [
+        "FURNISH_USE_OBSERVE"
+      ]
+    },
+    "residencyDiscussion": {
+      "jurisdictionId": "residency-prospect-discussion",
+      "reads": [
+        "frame"
+      ],
+      "actorReads": [
+        "personality"
+      ],
+      "actorCommands": [
+        "RESIDENCE_EXPLORE"
+      ],
+      "controlCommands": []
+    },
+    "residencyDecision": {
+      "jurisdictionId": "residency-vote-and-room-offer",
+      "reads": [
+        "frame",
+        "lifeState",
+        "careState",
+        "founderAuthorityState",
+        "housingOffers",
+        "housingUnits",
+        "admissionSupply",
+        "cottageState"
+      ],
+      "actorReads": [
+        "personality"
+      ],
+      "actorCommands": [
+        "RESIDENCE_VOTE",
+        "RESIDENCE_ROOM_OFFER",
+        "FOUNDER_MANDATE_SET"
+      ],
+      "controlCommands": []
+    }
+  },
+  "security": {
+    "unknownMethods": "DENY",
+    "unknownCommands": "DENY",
+    "settingsCannotGrantRights": true,
+    "canonicalValidation": "REQUIRED"
+  }
+}

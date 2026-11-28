@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "purpose": "Read-only QA contract registry. This is not a gameplay permission source and must not modify historical worlds.",
+  "entityCategories": {
+    "PLACE": ["IDENTITY", "GEOMETRY", "ACCESS"],
+    "BUILDING": ["IDENTITY", "GEOMETRY", "CAPABILITIES", "RESOURCE_ACCOUNTING", "DOMAIN_AUTHORIZATION"],
+    "PRODUCTION_SITE": ["IDENTITY", "GEOMETRY", "RESOURCE_ACCOUNTING", "DOMAIN_AUTHORIZATION"],
+    "OBJECT": ["IDENTITY", "GEOMETRY", "OWNERSHIP", "DOMAIN_AUTHORIZATION"],
+    "ACTOR": ["IDENTITY", "DOMAIN_AUTHORIZATION", "EVENT_EVIDENCE"]
+  },
+  "buildingServices": {
+    "SHARED_STORAGE": {"requirements": []},
+    "PAID_WORK": {"requirements": ["dailyOffers", "offset"]},
+    "DWELLING": {"requirements": []},
+    "FOOD_RETAIL": {"requirements": ["stockCapacity", "seller", "counter", "delivery"]}
+  },
+  "rules": {
+    "unknownCapabilities": "REJECT",
+    "worldMutations": "CANONICAL_DOMAIN_ONLY",
+    "objectIdentifiers": "STABLE_UNIQUE",
+    "historicEvents": "DO_NOT_REINTERPRET",
+    "runtimePermissions": "EXISTING_WORLDSTORE_AUTHORITY"
+  }
+}

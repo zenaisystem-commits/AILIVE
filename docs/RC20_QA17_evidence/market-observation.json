@@ -1,0 +1,20 @@
+{
+  "scope": "Interim actual QA17 SQLite journal observation; not a completed integration test",
+  "minute": 2590,
+  "sequence": 14942,
+  "sales": [
+    {
+      "buyerId": "sarah",
+      "feeCents": 25,
+      "food": "bread",
+      "id": "market-sale-13514",
+      "minute": 2365,
+      "priceCents": 225,
+      "sellerId": "nora",
+      "stallId": "markt-hofmitte"
+    }
+  ],
+  "journalEventSequences": [
+    13514
+  ]
+}

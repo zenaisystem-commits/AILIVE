@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "policyVersion": 1,
+  "purpose": "Static read-only evidence contract. Describes existing canonical events; grants no actions, recipes, inventory, skill levels or world writes.",
+  "authority": "CANONICAL_WORLDSTORE_ONLY",
+  "writePermission": "NONE",
+  "unknownCapability": "REJECT",
+  "defaultRuntimeMode": "OPT_IN_OWNER_READ_ONLY",
+  "sources": {
+    "direct-action-effect": {
+      "authority": "domain-memory + domain-v2",
+      "sourceEventTypes": ["ActionCompletedV2"],
+      "knowledgeTypes": ["EXPERIENCED"],
+      "scope": ["ACTOR", "TARGET", "NEED"],
+      "requiredProof": ["sourceEventId", "memoryEventId", "asOfEventId", "ownerId", "contextId", "effectAfter"]
+    },
+    "interpretation": {
+      "authority": "domain-memory",
+      "sourceEventTypes": ["MemoryInterpretedV2"],
+      "knowledgeTypes": ["INFERRED"],
+      "scope": ["ACTOR", "TARGET", "NEED"],
+      "requiredProof": ["sourceEventId", "memoryEventId", "asOfEventId", "ownerId", "derivedFrom"]
+    },
+    "consented-report": {
+      "authority": "domain-memory",
+      "sourceEventTypes": ["MemoryReportedV2"],
+      "knowledgeTypes": ["REPORTED"],
+      "scope": ["TARGET"],
+      "requiredProof": ["sourceEventId", "memoryEventId", "asOfEventId", "ownerId", "derivedFrom", "reportChain", "recipientId"]
+    }
+  },
+  "creationEventType": "PrivateMemoryAddedV2",
+  "perceptionEventType": "NpcObservedV2",
+  "invariants": [
+    "ACTOR_SCOPED_PRIVATE_READ",
+    "CANONICAL_SOURCE_EVENT_REQUIRED",
+    "CANONICAL_MEMORY_CREATION_REQUIRED",
+    "EXACT_CONTEXT_AND_TIME_ANCHOR",
+    "REPORTED_IS_NOT_WORLD_VERIFIED",
+    "NO_DUPLICATE_EVIDENCE_REWEIGHTING",
+    "OLDER_MUTABLE_SNAPSHOTS_ARE_NOT_CONTRADICTIONS",
+    "DETERMINISTIC_REPLAY",
+    "NO_WORLD_WRITES"
+  ],
+  "migration": "NO_PERSISTED_CHANGE_TO_MEMORY_RULE_V1_V2_V3",
+  "notes": "The contract describes the first opt-in projection of claims about action effects only. Household outcomes without numeric propositions remain episodes, and acquired skills or new actions are explicitly not implemented in A2."
+}

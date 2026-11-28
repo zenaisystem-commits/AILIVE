@@ -1,0 +1,21 @@
+# Alpha 0.1 RC6 — First Home · Research Handoff
+
+## User workflow
+
+1. Open a running local Alpha world from the Studio in the same browser tab.
+2. In **Analyse**, select a resident if desired and click **Beobachtung festhalten**, or use **Als Forschungsnotiz** beside a current signal or a specific public event.
+3. The Studio opens a draft in its existing research editor. Review and add context. Notes begin as `observation` with normal priority and open status. Saving is explicit; nothing is written by navigation. The world continues to run.
+4. If justified, classify a note as **Vermuteter Fehler** or **Entwicklungsauftrag**. After stopping the world, use the existing Agentenuntersuchung. The local mode searches project sources without API cost. External analysis, isolated verification and release approval retain all existing manual gates.
+5. The optional existing run source is verified against the run inventory by the existing store on save. It may be detached before the first save if unavailable, without removing the textual references. The store schema, revision checks, backup path and investigation restrictions are unchanged.
+
+## Provenance and boundaries
+
+- Draft schema 1 includes world identity, version, world minute, optional actor, optional Studio run reference, and for a selected public event its sequence/type/minute. A signal contains its current observed condition and investigation question. Selecting a signal does not assert a causal link to an event. No private dossier or raw world/event payload is transferred. A user-reviewed textual reference is not canonical journal evidence; it does not prove event authenticity, completeness, causal links or an actual bug. Run existence is checked, not the referenced sequence. Historical journal lookup remains a separate operation against the currently saved world; no automatic attribution to an older run.
+- The draft moves via bounded URL fragment to the pre-existing local numeric Studio link, in the same tab, and the receiving Studio immediately clears the fragment. No token is included. Only the local authenticated observation UI exposes the controls; disconnected or clock-error state, public mode or no Studio return link disables them. Unavailable or future event references are rejected. The receiver independently validates the exact draft schema and bounded values (untrusted client data); its pure module belongs to the tools block, no production cross-block import was added. The original attempted cross-block import failed the architecture check and was replaced before release.
+- Only ordinary text fields and the existing run-source link are persisted by the existing protected POST endpoint. The fragment may be lost on reload before saving; the browser is not a draft storage service. No auto-investigation, no automatic experiment, no code or world changes, no automatic provider request, no new dependency. Local operation still uses separate per-origin credentials. This is not a new server-side signed evidence API.
+
+## Tests and scope
+
+- 31 targeted Node tests: semantics, research store and investigation, including 4 new tests for handoff validation/explicit persistence. 5 Studio menu integration tests (4 targeted security/version tests plus the actual starter test separately); the actual starter test initially failed due to the rejected import and passed after the repair.
+- Chromium public/authorized layout tests use captured real Alpha API snapshots, simulated transport and explicit public downgrade; the handoff URL is captured instead of navigating to the local server. Public layout tested at 1440/1024/768/390 pixels. The receiving Studio browser fixture exercises the actual form and parser with simulated responses, proves no automatic POST and manual save/optional detach. Actual local Studio server/operation tested separately. Not a complete cross-origin live browser end-to-end test. macOS/Safari remains open.
+- The 48-hour Alpha Home evidence from RC1 is inherited, not repeated. The 168-hour run is open; V2 opt-in remains experimental. Practical Stable acceptance remains a priority over more new UI features. Next: use explicit references for decision and cause analysis; no inferred inner monologues or automatically confirmed causes.

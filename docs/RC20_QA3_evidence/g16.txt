@@ -1,0 +1,40 @@
+TAP version 13
+# Subtest: design scope allows own private purchase only with live founder mandate; spots are detached
+ok 1 - design scope allows own private purchase only with live founder mandate; spots are detached
+  ---
+  duration_ms: 2.497713
+  type: 'test'
+  ...
+# Subtest: production furnishing dispatcher reaches scoped purchase with unchanged action
+ok 2 - production furnishing dispatcher reaches scoped purchase with unchanged action
+  ---
+  duration_ms: 1.800525
+  type: 'test'
+  ...
+# Subtest: delivery, placement and use controls are separated and tied to current order
+ok 3 - delivery, placement and use controls are separated and tied to current order
+  ---
+  duration_ms: 0.86539
+  type: 'test'
+  ...
+# Subtest: discussion requires own met visitor, cannot approve admission
+ok 4 - discussion requires own met visitor, cannot approve admission
+  ---
+  duration_ms: 0.689196
+  type: 'test'
+  ...
+# Subtest: admission votes, sponsorship and mandates stay separate from unrelated powers
+ok 5 - admission votes, sponsorship and mandates stay separate from unrelated powers
+  ---
+  duration_ms: 1.328186
+  type: 'test'
+  ...
+1..5
+# tests 5
+# suites 0
+# pass 5
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 14.401181

@@ -1,0 +1,94 @@
+TAP version 13
+# Subtest: all six original crops complete physical planting, care, harvest and delivery, with correct journal identity and quantities
+ok 1 - all six original crops complete physical planting, care, harvest and delivery, with correct journal identity and quantities
+  ---
+  duration_ms: 64.542893
+  type: 'test'
+  ...
+# Subtest: work catalog matches actual crop requirements
+ok 2 - work catalog matches actual crop requirements
+  ---
+  duration_ms: 1.267695
+  type: 'test'
+  ...
+# Subtest: visual stages use confirmed plot state, not the wall clock
+ok 3 - visual stages use confirmed plot state, not the wall clock
+  ---
+  duration_ms: 0.216886
+  type: 'test'
+  ...
+# Subtest: adaptive selection favors fast crops under shortage and larger yields with reserves
+ok 4 - adaptive selection favors fast crops under shortage and larger yields with reserves
+  ---
+  duration_ms: 0.844829
+  type: 'test'
+  ...
+# Subtest: adaptive assignment locks variety and conserves harvest through delivery
+ok 5 - adaptive assignment locks variety and conserves harvest through delivery
+  ---
+  duration_ms: 3.338768
+  type: 'test'
+  ...
+# Subtest: unknown selected crop is rejected
+ok 6 - unknown selected crop is rejected
+  ---
+  duration_ms: 0.387442
+  type: 'test'
+  ...
+# Subtest: typed produce is conserved through meals, seed saving and repeated history archival
+ok 7 - typed produce is conserved through meals, seed saving and repeated history archival
+  ---
+  duration_ms: 342.865197
+  type: 'test'
+  ...
+# Subtest: legacy garden never acquires typed stock on replay; typed stock requires adaptive plots
+ok 8 - legacy garden never acquires typed stock on replay; typed stock requires adaptive plots
+  ---
+  duration_ms: 0.303566
+  type: 'test'
+  ...
+# Subtest: recipes consume real ingredients atomically, preserve reserves, replay and survive archival
+ok 9 - recipes consume real ingredients atomically, preserve reserves, replay and survive archival
+  ---
+  duration_ms: 332.114006
+  type: 'test'
+  ...
+# Subtest: all twelve recipes have bounded deterministic ingredient requirements and no invented food
+ok 10 - all twelve recipes have bounded deterministic ingredient requirements and no invented food
+  ---
+  duration_ms: 0.774995
+  type: 'test'
+  ...
+# Subtest: invalid recipe and absent stock do not mutate the world
+ok 11 - invalid recipe and absent stock do not mutate the world
+  ---
+  duration_ms: 0.588084
+  type: 'test'
+  ...
+# Subtest: new recipes preserve the six historical definitions and diversify repeated meal choices
+ok 12 - new recipes preserve the six historical definitions and diversify repeated meal choices
+  ---
+  duration_ms: 0.328283
+  type: 'test'
+  ...
+# Subtest: every recipe consumes exactly its declared ingredients; remote or competing consumption is rejected
+ok 13 - every recipe consumes exactly its declared ingredients; remote or competing consumption is rejected
+  ---
+  duration_ms: 2.028699
+  type: 'test'
+  ...
+# Subtest: DEV66: actual planted and delivered crops feed a timed recipe with validated conservation each minute
+ok 14 - DEV66: actual planted and delivered crops feed a timed recipe with validated conservation each minute
+  ---
+  duration_ms: 16.425945
+  type: 'test'
+  ...
+1..14
+# tests 14
+# suites 0
+# pass 14
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 802.308699

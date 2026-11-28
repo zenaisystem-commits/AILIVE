@@ -1,0 +1,329 @@
+
+▶ Runtime-Fingerabdruck
+✓ PASS · 0.1 s
+
+▶ Architekturgrenzen
+✓ PASS · 0.1 s
+
+▶ Architektur-Kernvertrag und Gegenproben
+✓ PASS · 0.2 s · 19/19 Tests
+
+▶ Kanonische Regelbausteine und kompatible Exporte
+✓ PASS · 0.2 s · 26/26 Tests
+
+▶ Exklusive Entscheidungs-Einstiegspunkte
+✓ PASS · 0.2 s
+
+▶ Berechtigte und gesperrte Dispatcher-Imports
+✓ PASS · 0.1 s · 9/9 Tests
+
+▶ Aktivierungsrichtlinien und schreibfreie Schnittstellen
+✓ PASS · 0.1 s · 6/6 Tests
+
+▶ Gebundene Befugnisse, getrennte Weltports und verweigerte Fremdbefehle
+✓ PASS · 0.1 s · 7/7 Tests
+
+▶ Statische Zuständigkeitsgrenze und Missbrauchs-Gegenproben
+✓ PASS · 0.0 s · 4/4 Tests
+
+▶ Abgeschirmte Siedlungs- und Beschaffungszweige
+✓ PASS · 0.1 s · 7/7 Tests
+
+▶ Statische Siedlungs- und Beschaffungsgrenzen
+✓ PASS · 0.1 s · 4/4 Tests
+
+▶ Markt, Bauausfuehrung und Lieferanten: eingeschraenkte Befugnisse
+✓ PASS · 0.1 s · 12/12 Tests
+
+▶ Wasser, Eigentum, Lebensmittel und read-only Routenberater
+✓ PASS · 0.1 s · 7/7 Tests
+
+▶ Mahlzeiten, Kochen, soziale Hilfe und begrenzte Callbacks
+✓ PASS · 0.1 s · 6/6 Tests
+
+▶ Erwerbsarbeit, Garten, Wartung und Werkstatt
+✓ PASS · 0.1 s · 10/10 Tests
+
+▶ Werkzeugrückgabe, Dienstabbruch und Bestellstornierung
+✓ PASS · 3.9 s · 47/47 Tests
+
+▶ Einrichtung und Aufnahme: begrenzte Zuständigkeiten
+✓ PASS · 0.1 s · 5/5 Tests
+
+▶ Mind, Pflege, Wegunterbrechung, Absichtslebenszyklus und Planungskontext
+✓ PASS · 4.4 s · 18/18 Tests
+
+▶ Mind: Gesprächs-, Arbeits- und Gartenbelege nach SQLite-Neustart
+✓ PASS · 43.6 s · 9/9 Tests
+
+▶ Statische Grenzen der operativen Dispatcher
+✓ PASS · 0.1 s · 11/11 Tests
+
+▶ Welt: Bewegungen und Bauanimationen
+✓ PASS · 0.9 s · 27/27 Tests
+
+▶ Einrichtung: Kauf, Rechte, Lieferung und Replay
+✓ PASS · 27.3 s · 8/8 Tests
+
+▶ Einrichtung: Nutzung, Zeitnachweis und Unterbrechung
+✓ PASS · 1.4 s · 5/5 Tests
+
+▶ Einrichtung: Kollision, Raumzugang und sichere Platzierung
+✓ PASS · 1.0 s · 5/5 Tests
+
+▶ Nahrungsanbau: Sorten, Wachstum, Pflege und Ernte
+✓ PASS · 0.7 s · 14/14 Tests
+
+▶ Betriebssperre und historische Direktstarts
+✓ PASS · 2.2 s · 3/3 Tests
+
+▶ Einheitliche Weltbenennung und kompatible Einstiegspunkte
+✓ PASS · 0.0 s
+
+▶ Generische Orts-, Bau-, Lager-, Transport- und Arbeitsvertraege
+✓ PASS · 3.8 s · 143/143 Tests
+
+▶ Freiwillige Arbeit, Lohnreservierung und Geldbilanz
+✓ PASS · 0.1 s · 3/3 Tests
+
+▶ Gebaeude, Betrieb und realer Arbeitsvorrat
+✓ PASS · 0.7 s · 8/8 Tests
+
+▶ Stadtterrain: Anschluss, Navigationsgrenzen und SQLite-Replay
+✓ PASS · 1.7 s · 4/4 Tests
+
+▶ Stadtteil- und Grundstücksregister: Journal, Rechte, Manipulation und Neustart
+✓ PASS · 1.3 s · 2/2 Tests
+
+▶ Stadtgrundstücke: gültige Standorte, Identität und verweigerte Schreibrechte
+✓ PASS · 1.6 s · 4/4 Tests
+
+▶ Bewohnerinitiative für reale Stadtgrundstücke ohne vorgegebenen Bauvorschlag
+✓ PASS · 8.4 s · 1/1 Tests
+
+▶ Freiwillige Bauarbeit über lange Stadtwege ohne erfundene Routen
+✓ PASS · 0.3 s · 3/3 Tests
+
+▶ Öffentliche Freiflächen: Vermessung und Baurechte
+✓ PASS · 0.7 s · 2/2 Tests
+
+▶ Öffentliche Gestaltungsvarianten: Persönlichkeit, Ressourcen und weitere Parks
+✓ PASS · 0.3 s · 5/5 Tests
+
+▶ Öffentliche Pflanzungen: knappe Samen, belegte Arbeit, Pflege, Wachstum und Verwelken
+✓ PASS · 0.6 s · 7/7 Tests
+
+▶ Tests des Testläufers
+✓ PASS · 2.3 s · 9/9 Tests
+
+▶ Zielbeobachtung und Neustartsicherheit
+✓ PASS · 1.9 s · 1/1 Tests
+
+▶ AP06.5c: Aktivitaetskoordination, Wegursprung, Zweckbindung und Vergleich
+✓ PASS · 15.3 s · 43/43 Tests
+
+▶ DEV68f3b2: Adaptive Versorgung, Türabkürzungen, Aufgabenkontinuität und Reiseunterbrechung
+✓ PASS · 28.8 s · 170/170 Tests
+
+▶ AP06.6: beiläufige Sicht, private Belege und SQLite-Kaltstart
+✓ PASS · 5.7 s · 6/6 Tests
+
+▶ AP06.8: erfahrungsbasierte Interessen
+✓ PASS · 0.2 s · 5/5 Tests
+
+▶ AP06.7: freiwillige Erholung und bestätigte soziale Kontakte
+✓ PASS · 0.5 s · 7/7 Tests
+
+▶ AP06.4: Aktivitaetsbudget, schreibfreie Diagnostik und Abbruchbelege
+✓ PASS · 1.8 s · 5/5 Tests
+
+▶ DEV68f3d1: Finanzvorschau und bestehende Budgetregeln
+✓ PASS · 0.1 s · 26/26 Tests
+
+▶ DEV68f3d4: persönliche Einkommenspräferenz, kanonische Lohnaufteilung und Profilgrenzen
+✓ PASS · 1.3 s · 9/9 Tests
+
+▶ DEV68f4b2: isolierte Ressourcenknappheit und Koordinationsprofil
+✓ PASS · 0.7 s · 5/5 Tests
+
+▶ DEV68f4a: isolierte Lieferverzögerung und Interventionsgrenzen
+✓ PASS · 0.3 s · 2/2 Tests
+
+▶ DEV68f4c2: autonome Ausfallbeobachtung und Messgrenzen
+✓ PASS · 0.4 s · 5/5 Tests
+
+▶ DEV68f5b: kontextgebundene Reflexion, Gegenbelege und Zeitabwertung
+✓ PASS · 0.1 s · 8/8 Tests
+
+▶ DEV68f5b2: begrenzte eigene Reflexion bei freiwilliger Werkstattwahl
+✓ PASS · 2.7 s · 13/13 Tests
+
+▶ DEV68f5e2d: Zeitbudget, Versorgung und Wohlergehen im Vergleich
+✓ PASS · 0.2 s · 5/5 Tests
+
+▶ DEV68f5e3b: bestaetigte Lernabschluesse und Korbrueckgabe
+✓ PASS · 0.1 s · 3/3 Tests
+
+▶ DEV68f5e: lückenlose Zielplaner- und Aktivitätsbeobachtung
+✓ PASS · 1.4 s · 5/5 Tests
+
+▶ DEV68f5c2: individuelle Verlaufsbelege ohne Kausalbehauptung
+✓ PASS · 0.8 s · 4/4 Tests
+
+▶ DEV68f5d: tatsächliche Nahrungshilfe und private Empfängererinnerung
+✓ PASS · 16.9 s · 3/3 Tests
+
+▶ DEV68f5d2: kontextgebundene revidierbare Erwartungen
+✓ PASS · 0.6 s · 7/7 Tests
+
+▶ DEV68f5d3: private Behauptungsherkunft ohne falsche Bestätigung
+✓ PASS · 0.2 s · 6/6 Tests
+
+▶ DEV69a2c: lokale Hilfsanfragen, freiwillige Ruecknahme, Archiv und Neustart
+✓ PASS · 11.2 s · 10/10 Tests
+
+▶ DEV69a2b: befristete freiwillige Angebote, Belege und Neustart
+✓ PASS · 11.2 s · 2/2 Tests
+
+▶ DEV69a2: physische freiwillige Nahrungshilfe und Profilgrenzen
+✓ PASS · 6.6 s · 2/2 Tests
+
+▶ DEV69a: freiwillige autonome Vereinbarungen, Zustimmung und private Fristen
+✓ PASS · 0.9 s · 6/6 Tests
+
+▶ DEV68f5d4: private freiwillige Kontaktpraeferenz
+✓ PASS · 0.6 s · 6/6 Tests
+
+▶ DEV68f5d3b: private ereignisbezogene Meinungskorrektur
+✓ PASS · 0.9 s · 5/5 Tests
+
+▶ DEV68f5d: private soziale Belege, Rollen und Kontext
+✓ PASS · 0.6 s · 7/7 Tests
+
+▶ DEV68f5a: eigene bestätigte Erfahrungen und Beleggrenzen
+✓ PASS · 0.1 s · 6/6 Tests
+
+▶ DEV68f4d: kombinierte Krisen und Vergleichsgrenzen
+✓ PASS · 0.4 s · 6/6 Tests
+
+▶ DEV68f4c3: Wartungsvorschau und gemeinsame Verfügbarkeitsprüfung
+✓ PASS · 2.1 s · 8/8 Tests
+
+▶ DEV68f4c3: Wartungsdiagnostik
+✓ PASS · 0.3 s · 1/1 Tests
+
+▶ DEV68f3d3: isolierte Kaufpräferenz und kanonische Ausgabe
+✓ PASS · 1.0 s · 9/9 Tests
+
+▶ DEV68f3d2: kanonische Finanzbelege, Storno, Auszahlung und Replay
+✓ PASS · 4.6 s · 10/10 Tests
+
+▶ DEV68f3c3: Zeitliche Handlungsalternativen
+✓ PASS · 0.1 s · 10/10 Tests
+
+▶ DEV68f3c2: Aktivitaet und Erholungsbelege
+✓ PASS · 0.3 s · 9/9 Tests
+
+▶ Alpha: gemeinsames Profil und Spielstandvertrag
+✓ PASS · 0.3 s · 3/3 Tests
+
+▶ Basket research: isolierte Pilot- und Kontrollwelt
+✓ PASS · 3.2 s · 2/2 Tests
+
+▶ Alpha: Erststart, Agentengrenzen und Prozessabschluss
+✓ PASS · 0.6 s · 5/5 Tests
+
+▶ Alpha: lokales Gateway, Web-Bridge und Absturz/Neustart
+✓ PASS · 4.3 s · 4/4 Tests
+
+▶ Alpha: externer Lebenslauf-Waechter
+✓ PASS · 3.0 s · 10/10 Tests
+
+▶ Alpha: rotierende Beobachtung und Offline-Bericht
+✓ PASS · 0.1 s · 6/6 Tests
+
+▶ Alpha: datensparsamer Testbericht
+✓ PASS · 0.2 s · 6/6 Tests
+
+▶ Alpha: Gemini-Kosten, Datenisolation und Provider-Vertrag
+✓ PASS · 3.1 s · 19/19 Tests
+
+▶ Studio: sämtliche Forschungs-, Labor-, Provider- und Bedienungstests
+✗ INTERRUPTED · 5.3 s
+on
+  ---
+  duration_ms: 50.343885
+  type: 'test'
+  ...
+# Subtest: intent trace preserves explicit evidence reference, not inferred cause
+ok 33 - intent trace preserves explicit evidence reference, not inferred cause
+  ---
+  duration_ms: 13.492981
+  type: 'test'
+  ...
+# Subtest: automatic selection compares same actor and action, preserves exact reference hashes, does not assert causes
+ok 34 - automatic selection compares same actor and action, preserves exact reference hashes, does not assert causes
+  ---
+  duration_ms: 19.693009
+  type: 'test'
+  ...
+# Subtest: automatic selection is bounded to the current tail and cannot silently use old journal anchors
+ok 35 - automatic selection is bounded to the current tail and cannot silently use old journal anchors
+  ---
+  duration_ms: 144.334322
+  type: 'test'
+  ...
+# Subtest: authorized journal job waits for idle, persists evidence by revision, leaves world bytes unchanged
+ok 36 - authorized journal job waits for idle, persists evidence by revision, leaves world bytes unchanged
+  ---
+  duration_ms: 24.199137
+  type: 'test'
+  ...
+# Subtest: legacy jobs do not acquire journal permission, missing journal blocks explicitly
+ok 37 - legacy jobs do not acquire journal permission, missing journal blocks explicitly
+  ---
+  duration_ms: 10.724956
+  type: 'test'
+  ...
+# (node:59239) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: incremental partial line, rotation, deduplication, restart reconstruction, no raw fields
+ok 38 - incremental partial line, rotation, deduplication, restart reconstruction, no raw fields
+  ---
+  duration_ms: 17.875984
+  type: 'test'
+  ...
+# Subtest: bounded sample window, null data, distinct sequence and repeated intent deduplication
+ok 39 - bounded sample window, null data, distinct sequence and repeated intent deduplication
+  ---
+  duration_ms: 3.400225
+  type: 'test'
+  ...
+# Subtest: malformed, repeated, skipped or regressing records are never clean evidence
+ok 40 - malformed, repeated, skipped or regressing records are never clean evidence
+  ---
+  duration_ms: 3.598524
+  type: 'test'
+  ...
+# Subtest: completed status without observation end, incomplete tail, and oversized record are explicit
+ok 41 - completed status without observation end, incomplete tail, and oversized record are explicit
+  ---
+  duration_ms: 12.007651
+  type: 'test'
+  ...
+# Subtest: source replacement and symlink are refused
+ok 42 - source replacement and symlink are refused
+  ---
+  duration_ms: 4.72575
+  type: 'test'
+  ...
+# Subtest: authenticated endpoint only, rejects outside observation directory, never invokes a provider or starts world
+ok 43 - authenticated endpoint only, rejects outside observation directory, never invokes a provider or starts world
+  ---
+  duration_ms: 38.660583
+  type: 'test'
+  ...
+# Externer Beobachtungswächter: /tmp/alw-live-evidence-wpUeqE/logs/alpha-watchdog/run-watch
+
+
+Ergebnis: INTERRUPTED · 250.0 s · /mnt/data/rc20_qa12_work/AI_Living_World/test-reports/2026-11-26T20-30-54-114Z-51409-full.json

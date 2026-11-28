@@ -1,0 +1,60 @@
+(node:38553) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+TAP version 13
+# Subtest: P07 furnishing plans require an exact, unanimous ballot, then purchase and delayed delivery survive SQLite replay
+ok 1 - P07 furnishing plans require an exact, unanimous ballot, then purchase and delayed delivery survive SQLite replay
+  ---
+  duration_ms: 35553.030695
+  type: 'test'
+  ...
+# Subtest: private decoration uses earned cash, requires pickup and placement, and experience does not bypass community voting
+ok 2 - private decoration uses earned cash, requires pickup and placement, and experience does not bypass community voting
+  ---
+  duration_ms: 142.301466
+  type: 'test'
+  ...
+# Subtest: before a market exists, only verified daily earnings can fund private furnishing, reserve stays protected
+ok 3 - before a market exists, only verified daily earnings can fund private furnishing, reserve stays protected
+  ---
+  duration_ms: 26.323789
+  type: 'test'
+  ...
+# Subtest: expanded catalog preserves valid legacy items and offers distinct styles and drawings
+ok 4 - expanded catalog preserves valid legacy items and offers distinct styles and drawings
+  ---
+  duration_ms: 5.38282
+  type: 'test'
+  ...
+# Subtest: actual seed personalities develop diverse deterministic collections, limited by budget and stock
+ok 5 - actual seed personalities develop diverse deterministic collections, limited by budget and stock
+  ---
+  duration_ms: 22.717683
+  type: 'test'
+  ...
+# Subtest: private design continues beyond three pieces but respects own room, pending orders and capacity
+ok 6 - private design continues beyond three pieces but respects own room, pending orders and capacity
+  ---
+  duration_ms: 8.082071
+  type: 'test'
+  ...
+# Subtest: large furniture reserves every tile while ordered, placed or moved
+ok 7 - large furniture reserves every tile while ordered, placed or moved
+  ---
+  duration_ms: 42.331176
+  type: 'test'
+  ...
+# Subtest: autonomous choice skips large articles with no valid footprint
+ok 8 - autonomous choice skips large articles with no valid footprint
+  ---
+  duration_ms: 5.945345
+  type: 'test'
+  ...
+1..8
+# tests 8
+# suites 0
+# pass 8
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 35815.598739

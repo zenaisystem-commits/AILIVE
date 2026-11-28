@@ -1,0 +1,122 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {mkdtempSync,rmSync} from 'node:fs';
+import {tmpdir} from 'node:os';
+import {join} from 'node:path';
+import {createSandboxServer} from './server.mjs';
+import {MARKET_BLUEPRINT_ID} from '../dist/core/construction-catalog.js';
+import {projectLocalMarket} from './local-market-policy.mjs';
+import {describeConstructionProposal,listConstructionChoices} from './construction-policy.mjs';
+import {describeTradeInvitation} from './settlement-development.mjs';
+import {houseLayout} from './layout-registry.mjs';
+
+// Full-profile only: a real autonomous household sale, not a unit fixture.
+// P07 remains the persisted geometry schema ID, not a distinct world.
+test('residents build, stock and use a local market; sale and meal survive a SQLite cold restart', {timeout:1_500_000}, async()=>{
+ const root=mkdtempSync(join(tmpdir(),'alw-local-market-')),databaseFile=join(root,'world.sqlite');
+ const config={databaseFile,port:0,layoutRevision:'P07',enableNeedDecisions:true};
+ const layout=houseLayout('P07').HOUSE_LAYOUT;
+ let app=createSandboxServer(config);
+ try{
+  const w=app.world;
+  assert.equal(w.localMarketState(),null);
+  let sequence=0;
+  const command=prefix=>({idempotencyKey:`${prefix}-market-test-${++sequence}`,expectedVersion:w.frame().worldVersion});
+  const submit=(action,context=command('market-test'))=>w.npc(action.actorId).submit({...context,action});
+  const approve=proposalId=>{
+   for(const resident of w.frame().residents)submit({type:'COMMUNITY_VOTE',actorId:resident.id,proposalId,vote:'YES'});
+  };
+  let supplierProposalId=null;
+  for(let attempt=1;attempt<=5&&!supplierProposalId;attempt++){
+   const request=command('trade-propose');
+   const invitation=describeTradeInvitation({...request,actorId:'lea',category:'building',attempt},w);
+   submit(invitation.action,request);
+   approve(invitation.proposalId);
+   submit({type:'COMMUNITY_SEARCH_SUPPLIER',actorId:'lea',proposalId:invitation.proposalId});
+   app.advance(45);
+   if(w.communityConsentState().supplierResponses[invitation.proposalId]?.outcome==='QUOTED')supplierProposalId=invitation.proposalId;
+  }
+  assert.ok(supplierProposalId,'No supplier quote');
+  const request=command('construction-propose');
+  const build=describeConstructionProposal({...request,actorId:'lea',supplierProposalId,
+   blueprintId:MARKET_BLUEPRINT_ID,parcelId:'hofmitte'},w,layout);
+  submit(build.action,request);
+  approve(build.proposalId);
+
+  let market=null,openingVersion=null;
+  for(let elapsed=0;elapsed<2700;elapsed++){
+   const project=w.constructionState()?.project;
+   if(project&&!project.workerId&&['MATERIALS_READY','PAUSED'].includes(project.status)){
+    const volunteer=listConstructionChoices(w,layout).filter(c=>c.kind==='CONSTRUCTION_VOLUNTEER').sort((a,b)=>a.steps-b.steps)[0];
+    if(volunteer)submit({type:'CONSTRUCTION_VOLUNTEER',actorId:volunteer.personId,projectId:project.id},command('construction-volunteer'));
+   }
+   app.advance(1);
+   market=w.localMarketState();
+   if(market&&openingVersion===null){
+    openingVersion=w.frame().worldVersion;
+    assert.deepEqual(market.wallets,{});
+    assert.deepEqual(market.recentSales,[]);
+   }
+   if(market?.recentSales.length)break;
+  }
+  assert.ok(market?.recentSales.length,`No MarketSaleCompletedV1 by minute ${w.frame().simMinute}`);
+  const [sale]=market.recentSales,stall=market.stalls[sale.stallId];
+  const project=w.constructionState().project;
+  assert.equal(project.status,'COMPLETED');
+  assert.equal(project.workMinutes,150);
+  assert.ok(app.world.lifeState().supply.history.some(r=>
+   r.kind==='DELIVERED'&&r.marketId===sale.stallId&&r.food===sale.food&&r.minute<=sale.minute));
+  assert.ok(market.wallets[sale.buyerId].commissionCents>=800);
+  assert.equal(market.wallets[sale.buyerId].spentCents,sale.priceCents);
+  assert.equal(market.wallets[sale.sellerId].serviceCents,sale.feeCents);
+  assert.equal(stall.stock[sale.food],stall.received[sale.food]-1);
+  const memories=w.npc(sale.sellerId).recall({query:'Handel Verkauf',knowledgeType:'EXPERIENCED'});
+  assert.ok(memories.some(({memory})=>memory.topic==='alltag:handel:verkauf'));
+  const saleSequence=Number(sale.id.slice('market-sale-'.length));
+  const feed=app.world.events({after:saleSequence-1});
+  const journalSale=feed.items.find(item=>item.type==='MarketSaleCompletedV1'&&item.sellerId===sale.sellerId);
+  assert.ok(journalSale,'the sale must exist as one canonical journal event');
+  // The public event feed intentionally does not disclose raw journal payloads
+  // or causation keys. Validate its safe receipt projection instead.
+  assert.deepEqual({buyerId:journalSale.personId,sellerId:journalSale.sellerId,
+   stallId:journalSale.stallId,food:journalSale.food,priceCents:journalSale.priceCents},
+   {buyerId:sale.buyerId,sellerId:sale.sellerId,stallId:sale.stallId,
+    food:sale.food,priceCents:sale.priceCents});
+  // The REAL checkout key is generated by submitMarketPurchase as
+  // market-${actorId}-${expectedVersion}. Re-sending it must not charge twice.
+  const beforeRetry={version:w.frame().worldVersion,market:w.localMarketState(),household:w.householdState()};
+  const repeated=w.npc(sale.buyerId).submit({expectedVersion:saleSequence-1,
+   idempotencyKey:`market-${sale.buyerId}-${saleSequence-1}`,
+   action:{type:'MARKET_BUY',actorId:sale.buyerId,stallId:sale.stallId,food:sale.food}});
+  assert.equal(repeated.duplicate,true,'checkout retry must return the existing receipt');
+  assert.equal(w.frame().worldVersion,beforeRetry.version,'retry must not add another event');
+  assert.deepEqual(w.localMarketState(),beforeRetry.market,'retry must not resell the item');
+  assert.deepEqual(w.householdState(),beforeRetry.household,'retry must not charge twice');
+  for(let waited=0;waited<960&&!w.lifeState().history.some(entry=>entry.kind==='EAT'&&
+      entry.actorId===sale.buyerId&&entry.food===sale.food&&entry.minute>=sale.minute);waited+=15)app.advance(15);
+  assert.ok(w.lifeState().history.some(entry=>entry.kind==='EAT'&&entry.actorId===sale.buyerId&&
+    entry.food===sale.food&&entry.minute>=sale.minute),'the bought meal must eventually be eaten');
+  market=w.localMarketState();
+  const projection=projectLocalMarket(app.world);
+  const inventory=app.world.lifeState(),accounts=app.world.householdState();
+  const version=app.world.frame().worldVersion;
+  await app.stop();
+  // A strict cold open already replays and verifies the complete journal.
+  app=createSandboxServer(config);
+  assert.equal(app.world.frame().worldVersion,version);
+  assert.deepEqual(app.world.localMarketState(),market);
+  assert.deepEqual(projectLocalMarket(app.world),projection);
+  assert.deepEqual(app.world.lifeState(),inventory);
+  assert.deepEqual(app.world.householdState(),accounts);
+  const port=await app.start();
+  const {world}=await fetch(`http://127.0.0.1:${port}/api/state`).then(response=>response.json());
+  const {stands,...balances}=world.house.market;
+  assert.deepEqual({...balances,stands:stands.map(({demand,...stand})=>{
+   assert.ok(demand,'the live dashboard also explains current demand');
+   return stand;
+  })},projection);
+ }finally{
+  await app.stop();
+  rmSync(root,{recursive:true,force:true});
+ }
+});

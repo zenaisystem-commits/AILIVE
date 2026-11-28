@@ -1,0 +1,1224 @@
+{
+  "schemaVersion": 1,
+  "scope": "Synthetic logical room, goal assigned in seed, existing V3 consent and V5 planning, no actor commands after creation; not the Alpha household.",
+  "arms": [
+    {
+      "mode": "ACCEPT",
+      "initial": {
+        "minute": 0,
+        "version": 2,
+        "level": 10,
+        "coordination": {
+          "ada": {
+            "schemaVersion": 1,
+            "authority": "READ_ONLY_OWN_COORDINATION",
+            "personId": "ada",
+            "at": 0,
+            "enabled": true,
+            "open": [],
+            "terminalCounts": {}
+          },
+          "bea": {
+            "schemaVersion": 1,
+            "authority": "READ_ONLY_OWN_COORDINATION",
+            "personId": "bea",
+            "at": 0,
+            "enabled": true,
+            "open": [],
+            "terminalCounts": {}
+          },
+          "cy": {
+            "schemaVersion": 1,
+            "authority": "READ_ONLY_OWN_COORDINATION",
+            "personId": "cy",
+            "at": 0,
+            "enabled": true,
+            "open": [],
+            "terminalCounts": {}
+          }
+        },
+        "records": [],
+        "helperRecords": [],
+        "outsiderRecords": []
+      },
+      "proposed": {
+        "minute": 1,
+        "version": 13,
+        "level": 10,
+        "coordination": {
+          "ada": {
+            "schemaVersion": 1,
+            "authority": "READ_ONLY_OWN_COORDINATION",
+            "personId": "ada",
+            "at": 1,
+            "enabled": true,
+            "open": [
+              {
+                "id": "autoprop_2",
+                "partnerId": "bea",
+                "role": "BENEFICIARY",
+                "origin": "REQUEST",
+                "actionId": "repair",
+                "contextId": "room",
+                "targetId": "device",
+                "dueAt": 241,
+                "remainingMinutes": 240,
+                "status": "PROPOSED",
+                "next": "AWAIT_RESPONSE"
+              }
+            ],
+            "terminalCounts": {}
+          },
+          "bea": {
+            "schemaVersion": 1,
+            "authority": "READ_ONLY_OWN_COORDINATION",
+            "personId": "bea",
+            "at": 1,
+            "enabled": true,
+            "open": [
+              {
+                "id": "autoprop_2",
+                "partnerId": "ada",
+                "role": "HELPER",
+                "origin": "REQUEST",
+                "actionId": "repair",
+                "contextId": "room",
+                "targetId": "device",
+                "dueAt": 241,
+                "remainingMinutes": 240,
+                "status": "PROPOSED",
+                "next": "CONSIDER_RESPONSE"
+              }
+            ],
+            "terminalCounts": {}
+          },
+          "cy": {
+            "schemaVersion": 1,
+            "authority": "READ_ONLY_OWN_COORDINATION",
+            "personId": "cy",
+            "at": 1,
+            "enabled": true,
+            "open": [],
+            "terminalCounts": {}
+          }
+        },
+        "records": [
+          {
+            "acceptedAt": null,
+            "actionId": "repair",
+            "cancelledBy": null,
+            "contextId": "room",
+            "dueAt": 241,
+            "id": "autoprop_2",
+            "promisorId": "bea",
+            "proofEventId": null,
+            "proposedAt": 1,
+            "proposedEventId": "coordination_lab:6",
+            "requesterId": "ada",
+            "responseEventId": null,
+            "status": "PROPOSED",
+            "targetId": "device",
+            "terminalAt": null,
+            "terminalEventId": null
+          }
+        ],
+        "helperRecords": [
+          {
+            "acceptedAt": null,
+            "actionId": "repair",
+            "cancelledBy": null,
+            "contextId": "room",
+            "dueAt": 241,
+            "id": "autoprop_2",
+            "promisorId": "bea",
+            "proofEventId": null,
+            "proposedAt": 1,
+            "proposedEventId": "coordination_lab:6",
+            "requesterId": "ada",
+            "responseEventId": null,
+            "status": "PROPOSED",
+            "targetId": "device",
+            "terminalAt": null,
+            "terminalEventId": null
+          }
+        ],
+        "outsiderRecords": []
+      },
+      "responded": {
+        "minute": 2,
+        "version": 23,
+        "level": 10,
+        "coordination": {
+          "ada": {
+            "schemaVersion": 1,
+            "authority": "READ_ONLY_OWN_COORDINATION",
+            "personId": "ada",
+            "at": 2,
+            "enabled": true,
+            "open": [
+              {
+                "id": "autoprop_2",
+                "partnerId": "bea",
+                "role": "BENEFICIARY",
+                "origin": "REQUEST",
+                "actionId": "repair",
+                "contextId": "room",
+                "targetId": "device",
+                "dueAt": 241,
+                "remainingMinutes": 239,
+                "status": "ACCEPTED",
+                "next": "AWAIT_PERFORMANCE"
+              }
+            ],
+            "terminalCounts": {}
+          },
+          "bea": {
+            "schemaVersion": 1,
+            "authority": "READ_ONLY_OWN_COORDINATION",
+            "personId": "bea",
+            "at": 2,
+            "enabled": true,
+            "open": [
+              {
+                "id": "autoprop_2",
+                "partnerId": "ada",
+                "role": "HELPER",
+                "origin": "REQUEST",
+                "actionId": "repair",
+                "contextId": "room",
+                "targetId": "device",
+                "dueAt": 241,
+                "remainingMinutes": 239,
+                "status": "ACCEPTED",
+                "next": "PLAN_OWN_ACCEPTED_WORK"
+              }
+            ],
+            "terminalCounts": {}
+          },
+          "cy": {
+            "schemaVersion": 1,
+            "authority": "READ_ONLY_OWN_COORDINATION",
+            "personId": "cy",
+            "at": 2,
+            "enabled": true,
+            "open": [],
+            "terminalCounts": {}
+          }
+        },
+        "records": [
+          {
+            "acceptedAt": 2,
+            "actionId": "repair",
+            "cancelledBy": null,
+            "contextId": "room",
+            "dueAt": 241,
+            "id": "autoprop_2",
+            "promisorId": "bea",
+            "proofEventId": null,
+            "proposedAt": 1,
+            "proposedEventId": "coordination_lab:6",
+            "requesterId": "ada",
+            "responseEventId": "coordination_lab:14",
+            "status": "ACCEPTED",
+            "targetId": "device",
+            "terminalAt": null,
+            "terminalEventId": null
+          }
+        ],
+        "helperRecords": [
+          {
+            "acceptedAt": 2,
+            "actionId": "repair",
+            "cancelledBy": null,
+            "contextId": "room",
+            "dueAt": 241,
+            "id": "autoprop_2",
+            "promisorId": "bea",
+            "proofEventId": null,
+            "proposedAt": 1,
+            "proposedEventId": "coordination_lab:6",
+            "requesterId": "ada",
+            "responseEventId": "coordination_lab:14",
+            "status": "ACCEPTED",
+            "targetId": "device",
+            "terminalAt": null,
+            "terminalEventId": null
+          }
+        ],
+        "outsiderRecords": []
+      },
+      "final": {
+        "minute": 250,
+        "version": 37,
+        "level": 20,
+        "coordination": {
+          "ada": {
+            "schemaVersion": 1,
+            "authority": "READ_ONLY_OWN_COORDINATION",
+            "personId": "ada",
+            "at": 250,
+            "enabled": true,
+            "open": [],
+            "terminalCounts": {
+              "FULFILLED": 1
+            }
+          },
+          "bea": {
+            "schemaVersion": 1,
+            "authority": "READ_ONLY_OWN_COORDINATION",
+            "personId": "bea",
+            "at": 250,
+            "enabled": true,
+            "open": [],
+            "terminalCounts": {
+              "FULFILLED": 1
+            }
+          },
+          "cy": {
+            "schemaVersion": 1,
+            "authority": "READ_ONLY_OWN_COORDINATION",
+            "personId": "cy",
+            "at": 250,
+            "enabled": true,
+            "open": [],
+            "terminalCounts": {}
+          }
+        },
+        "records": [
+          {
+            "acceptedAt": 2,
+            "actionId": "repair",
+            "cancelledBy": null,
+            "contextId": "room",
+            "dueAt": 241,
+            "id": "autoprop_2",
+            "promisorId": "bea",
+            "proofEventId": "coordination_lab:24",
+            "proposedAt": 1,
+            "proposedEventId": "coordination_lab:6",
+            "requesterId": "ada",
+            "responseEventId": "coordination_lab:14",
+            "status": "FULFILLED",
+            "targetId": "device",
+            "terminalAt": 8,
+            "terminalEventId": "coordination_lab:27"
+          }
+        ],
+        "helperRecords": [
+          {
+            "acceptedAt": 2,
+            "actionId": "repair",
+            "cancelledBy": null,
+            "contextId": "room",
+            "dueAt": 241,
+            "id": "autoprop_2",
+            "promisorId": "bea",
+            "proofEventId": "coordination_lab:24",
+            "proposedAt": 1,
+            "proposedEventId": "coordination_lab:6",
+            "requesterId": "ada",
+            "responseEventId": "coordination_lab:14",
+            "status": "FULFILLED",
+            "targetId": "device",
+            "terminalAt": 8,
+            "terminalEventId": "coordination_lab:27"
+          }
+        ],
+        "outsiderRecords": []
+      },
+      "own": {
+        "ada": {
+          "schemaVersion": 1,
+          "authority": "READ_ONLY_OWN_SOCIAL_EVIDENCE",
+          "personId": "ada",
+          "at": 250,
+          "worldVersion": 37,
+          "coverage": "BOUNDED_OWN_RECALL_AND_RETAINED_RECORDS_NOT_REPUTATION",
+          "modules": {
+            "contacts": false,
+            "commitments": true
+          },
+          "saturatedQueries": 0,
+          "conflictingSources": 0,
+          "episodes": [
+            {
+              "domain": "COMMITMENT",
+              "partnerId": "bea",
+              "recordId": "autoprop_2",
+              "outcome": "FULFILLED",
+              "role": "REQUESTER",
+              "actionId": "repair",
+              "contextId": "room",
+              "targetId": "device",
+              "acceptedAt": 2,
+              "proofEventId": "coordination_lab:24",
+              "cancelledBy": null,
+              "minute": 8,
+              "sourceEventId": "coordination_lab:27",
+              "perceptionEventId": "coordination_lab:28",
+              "memoryEventId": "coordination_lab:29"
+            }
+          ]
+        },
+        "bea": {
+          "schemaVersion": 1,
+          "authority": "READ_ONLY_OWN_SOCIAL_EVIDENCE",
+          "personId": "bea",
+          "at": 250,
+          "worldVersion": 37,
+          "coverage": "BOUNDED_OWN_RECALL_AND_RETAINED_RECORDS_NOT_REPUTATION",
+          "modules": {
+            "contacts": false,
+            "commitments": true
+          },
+          "saturatedQueries": 0,
+          "conflictingSources": 0,
+          "episodes": [
+            {
+              "domain": "COMMITMENT",
+              "partnerId": "ada",
+              "recordId": "autoprop_2",
+              "outcome": "FULFILLED",
+              "role": "PROMISOR",
+              "actionId": "repair",
+              "contextId": "room",
+              "targetId": "device",
+              "acceptedAt": 2,
+              "proofEventId": "coordination_lab:24",
+              "cancelledBy": null,
+              "minute": 8,
+              "sourceEventId": "coordination_lab:27",
+              "perceptionEventId": "coordination_lab:30",
+              "memoryEventId": "coordination_lab:31"
+            }
+          ]
+        },
+        "cy": {
+          "schemaVersion": 1,
+          "authority": "READ_ONLY_OWN_SOCIAL_EVIDENCE",
+          "personId": "cy",
+          "at": 250,
+          "worldVersion": 37,
+          "coverage": "BOUNDED_OWN_RECALL_AND_RETAINED_RECORDS_NOT_REPUTATION",
+          "modules": {
+            "contacts": false,
+            "commitments": true
+          },
+          "saturatedQueries": 0,
+          "conflictingSources": 0,
+          "episodes": []
+        }
+      },
+      "proof": {
+        "stateHash": "30ff6357f89f7dbc8e3ddff459fe1dd9181b6dfdacc25175f5210184b455feb7",
+        "version": 37,
+        "events": 37
+      },
+      "coldReopen": true
+    },
+    {
+      "mode": "DECLINE",
+      "initial": {
+        "minute": 0,
+        "version": 2,
+        "level": 10,
+        "coordination": {
+          "ada": {
+            "schemaVersion": 1,
+            "authority": "READ_ONLY_OWN_COORDINATION",
+            "personId": "ada",
+            "at": 0,
+            "enabled": true,
+            "open": [],
+            "terminalCounts": {}
+          },
+          "bea": {
+            "schemaVersion": 1,
+            "authority": "READ_ONLY_OWN_COORDINATION",
+            "personId": "bea",
+            "at": 0,
+            "enabled": true,
+            "open": [],
+            "terminalCounts": {}
+          },
+          "cy": {
+            "schemaVersion": 1,
+            "authority": "READ_ONLY_OWN_COORDINATION",
+            "personId": "cy",
+            "at": 0,
+            "enabled": true,
+            "open": [],
+            "terminalCounts": {}
+          }
+        },
+        "records": [],
+        "helperRecords": [],
+        "outsiderRecords": []
+      },
+      "proposed": {
+        "minute": 1,
+        "version": 13,
+        "level": 10,
+        "coordination": {
+          "ada": {
+            "schemaVersion": 1,
+            "authority": "READ_ONLY_OWN_COORDINATION",
+            "personId": "ada",
+            "at": 1,
+            "enabled": true,
+            "open": [
+              {
+                "id": "autoprop_2",
+                "partnerId": "bea",
+                "role": "BENEFICIARY",
+                "origin": "REQUEST",
+                "actionId": "repair",
+                "contextId": "room",
+                "targetId": "device",
+                "dueAt": 241,
+                "remainingMinutes": 240,
+                "status": "PROPOSED",
+                "next": "AWAIT_RESPONSE"
+              }
+            ],
+            "terminalCounts": {}
+          },
+          "bea": {
+            "schemaVersion": 1,
+            "authority": "READ_ONLY_OWN_COORDINATION",
+            "personId": "bea",
+            "at": 1,
+            "enabled": true,
+            "open": [
+              {
+                "id": "autoprop_2",
+                "partnerId": "ada",
+                "role": "HELPER",
+                "origin": "REQUEST",
+                "actionId": "repair",
+                "contextId": "room",
+                "targetId": "device",
+                "dueAt": 241,
+                "remainingMinutes": 240,
+                "status": "PROPOSED",
+                "next": "CONSIDER_RESPONSE"
+              }
+            ],
+            "terminalCounts": {}
+          },
+          "cy": {
+            "schemaVersion": 1,
+            "authority": "READ_ONLY_OWN_COORDINATION",
+            "personId": "cy",
+            "at": 1,
+            "enabled": true,
+            "open": [],
+            "terminalCounts": {}
+          }
+        },
+        "records": [
+          {
+            "acceptedAt": null,
+            "actionId": "repair",
+            "cancelledBy": null,
+            "contextId": "room",
+            "dueAt": 241,
+            "id": "autoprop_2",
+            "promisorId": "bea",
+            "proofEventId": null,
+            "proposedAt": 1,
+            "proposedEventId": "coordination_lab:6",
+            "requesterId": "ada",
+            "responseEventId": null,
+            "status": "PROPOSED",
+            "targetId": "device",
+            "terminalAt": null,
+            "terminalEventId": null
+          }
+        ],
+        "helperRecords": [
+          {
+            "acceptedAt": null,
+            "actionId": "repair",
+            "cancelledBy": null,
+            "contextId": "room",
+            "dueAt": 241,
+            "id": "autoprop_2",
+            "promisorId": "bea",
+            "proofEventId": null,
+            "proposedAt": 1,
+            "proposedEventId": "coordination_lab:6",
+            "requesterId": "ada",
+            "responseEventId": null,
+            "status": "PROPOSED",
+            "targetId": "device",
+            "terminalAt": null,
+            "terminalEventId": null
+          }
+        ],
+        "outsiderRecords": []
+      },
+      "responded": {
+        "minute": 2,
+        "version": 19,
+        "level": 10,
+        "coordination": {
+          "ada": {
+            "schemaVersion": 1,
+            "authority": "READ_ONLY_OWN_COORDINATION",
+            "personId": "ada",
+            "at": 2,
+            "enabled": true,
+            "open": [],
+            "terminalCounts": {
+              "DECLINED": 1
+            }
+          },
+          "bea": {
+            "schemaVersion": 1,
+            "authority": "READ_ONLY_OWN_COORDINATION",
+            "personId": "bea",
+            "at": 2,
+            "enabled": true,
+            "open": [],
+            "terminalCounts": {
+              "DECLINED": 1
+            }
+          },
+          "cy": {
+            "schemaVersion": 1,
+            "authority": "READ_ONLY_OWN_COORDINATION",
+            "personId": "cy",
+            "at": 2,
+            "enabled": true,
+            "open": [],
+            "terminalCounts": {}
+          }
+        },
+        "records": [
+          {
+            "acceptedAt": null,
+            "actionId": "repair",
+            "cancelledBy": null,
+            "contextId": "room",
+            "dueAt": 241,
+            "id": "autoprop_2",
+            "promisorId": "bea",
+            "proofEventId": null,
+            "proposedAt": 1,
+            "proposedEventId": "coordination_lab:6",
+            "requesterId": "ada",
+            "responseEventId": "coordination_lab:14",
+            "status": "DECLINED",
+            "targetId": "device",
+            "terminalAt": 2,
+            "terminalEventId": "coordination_lab:14"
+          }
+        ],
+        "helperRecords": [
+          {
+            "acceptedAt": null,
+            "actionId": "repair",
+            "cancelledBy": null,
+            "contextId": "room",
+            "dueAt": 241,
+            "id": "autoprop_2",
+            "promisorId": "bea",
+            "proofEventId": null,
+            "proposedAt": 1,
+            "proposedEventId": "coordination_lab:6",
+            "requesterId": "ada",
+            "responseEventId": "coordination_lab:14",
+            "status": "DECLINED",
+            "targetId": "device",
+            "terminalAt": 2,
+            "terminalEventId": "coordination_lab:14"
+          }
+        ],
+        "outsiderRecords": []
+      },
+      "final": {
+        "minute": 250,
+        "version": 25,
+        "level": 10,
+        "coordination": {
+          "ada": {
+            "schemaVersion": 1,
+            "authority": "READ_ONLY_OWN_COORDINATION",
+            "personId": "ada",
+            "at": 250,
+            "enabled": true,
+            "open": [],
+            "terminalCounts": {
+              "DECLINED": 1
+            }
+          },
+          "bea": {
+            "schemaVersion": 1,
+            "authority": "READ_ONLY_OWN_COORDINATION",
+            "personId": "bea",
+            "at": 250,
+            "enabled": true,
+            "open": [],
+            "terminalCounts": {
+              "DECLINED": 1
+            }
+          },
+          "cy": {
+            "schemaVersion": 1,
+            "authority": "READ_ONLY_OWN_COORDINATION",
+            "personId": "cy",
+            "at": 250,
+            "enabled": true,
+            "open": [],
+            "terminalCounts": {}
+          }
+        },
+        "records": [
+          {
+            "acceptedAt": null,
+            "actionId": "repair",
+            "cancelledBy": null,
+            "contextId": "room",
+            "dueAt": 241,
+            "id": "autoprop_2",
+            "promisorId": "bea",
+            "proofEventId": null,
+            "proposedAt": 1,
+            "proposedEventId": "coordination_lab:6",
+            "requesterId": "ada",
+            "responseEventId": "coordination_lab:14",
+            "status": "DECLINED",
+            "targetId": "device",
+            "terminalAt": 2,
+            "terminalEventId": "coordination_lab:14"
+          }
+        ],
+        "helperRecords": [
+          {
+            "acceptedAt": null,
+            "actionId": "repair",
+            "cancelledBy": null,
+            "contextId": "room",
+            "dueAt": 241,
+            "id": "autoprop_2",
+            "promisorId": "bea",
+            "proofEventId": null,
+            "proposedAt": 1,
+            "proposedEventId": "coordination_lab:6",
+            "requesterId": "ada",
+            "responseEventId": "coordination_lab:14",
+            "status": "DECLINED",
+            "targetId": "device",
+            "terminalAt": 2,
+            "terminalEventId": "coordination_lab:14"
+          }
+        ],
+        "outsiderRecords": []
+      },
+      "own": {
+        "ada": {
+          "schemaVersion": 1,
+          "authority": "READ_ONLY_OWN_SOCIAL_EVIDENCE",
+          "personId": "ada",
+          "at": 250,
+          "worldVersion": 25,
+          "coverage": "BOUNDED_OWN_RECALL_AND_RETAINED_RECORDS_NOT_REPUTATION",
+          "modules": {
+            "contacts": false,
+            "commitments": true
+          },
+          "saturatedQueries": 0,
+          "conflictingSources": 0,
+          "episodes": [
+            {
+              "domain": "COMMITMENT",
+              "partnerId": "bea",
+              "recordId": "autoprop_2",
+              "outcome": "DECLINED",
+              "role": "REQUESTER",
+              "actionId": "repair",
+              "contextId": "room",
+              "targetId": "device",
+              "acceptedAt": null,
+              "proofEventId": null,
+              "cancelledBy": null,
+              "minute": 2,
+              "sourceEventId": "coordination_lab:14",
+              "perceptionEventId": "coordination_lab:15",
+              "memoryEventId": "coordination_lab:16"
+            }
+          ]
+        },
+        "bea": {
+          "schemaVersion": 1,
+          "authority": "READ_ONLY_OWN_SOCIAL_EVIDENCE",
+          "personId": "bea",
+          "at": 250,
+          "worldVersion": 25,
+          "coverage": "BOUNDED_OWN_RECALL_AND_RETAINED_RECORDS_NOT_REPUTATION",
+          "modules": {
+            "contacts": false,
+            "commitments": true
+          },
+          "saturatedQueries": 0,
+          "conflictingSources": 0,
+          "episodes": [
+            {
+              "domain": "COMMITMENT",
+              "partnerId": "ada",
+              "recordId": "autoprop_2",
+              "outcome": "DECLINED",
+              "role": "PROMISOR",
+              "actionId": "repair",
+              "contextId": "room",
+              "targetId": "device",
+              "acceptedAt": null,
+              "proofEventId": null,
+              "cancelledBy": null,
+              "minute": 2,
+              "sourceEventId": "coordination_lab:14",
+              "perceptionEventId": "coordination_lab:17",
+              "memoryEventId": "coordination_lab:18"
+            }
+          ]
+        },
+        "cy": {
+          "schemaVersion": 1,
+          "authority": "READ_ONLY_OWN_SOCIAL_EVIDENCE",
+          "personId": "cy",
+          "at": 250,
+          "worldVersion": 25,
+          "coverage": "BOUNDED_OWN_RECALL_AND_RETAINED_RECORDS_NOT_REPUTATION",
+          "modules": {
+            "contacts": false,
+            "commitments": true
+          },
+          "saturatedQueries": 0,
+          "conflictingSources": 0,
+          "episodes": []
+        }
+      },
+      "proof": {
+        "stateHash": "372d7249cc07162b3ca544431d2681cc17ed7d866a4998fceab72d9d1cb9472b",
+        "version": 25,
+        "events": 25
+      },
+      "coldReopen": true
+    },
+    {
+      "mode": "UNANSWERED",
+      "initial": {
+        "minute": 0,
+        "version": 2,
+        "level": 10,
+        "coordination": {
+          "ada": {
+            "schemaVersion": 1,
+            "authority": "READ_ONLY_OWN_COORDINATION",
+            "personId": "ada",
+            "at": 0,
+            "enabled": true,
+            "open": [],
+            "terminalCounts": {}
+          },
+          "bea": {
+            "schemaVersion": 1,
+            "authority": "READ_ONLY_OWN_COORDINATION",
+            "personId": "bea",
+            "at": 0,
+            "enabled": true,
+            "open": [],
+            "terminalCounts": {}
+          },
+          "cy": {
+            "schemaVersion": 1,
+            "authority": "READ_ONLY_OWN_COORDINATION",
+            "personId": "cy",
+            "at": 0,
+            "enabled": true,
+            "open": [],
+            "terminalCounts": {}
+          }
+        },
+        "records": [],
+        "helperRecords": [],
+        "outsiderRecords": []
+      },
+      "proposed": {
+        "minute": 1,
+        "version": 13,
+        "level": 10,
+        "coordination": {
+          "ada": {
+            "schemaVersion": 1,
+            "authority": "READ_ONLY_OWN_COORDINATION",
+            "personId": "ada",
+            "at": 1,
+            "enabled": true,
+            "open": [
+              {
+                "id": "autoprop_2",
+                "partnerId": "bea",
+                "role": "BENEFICIARY",
+                "origin": "REQUEST",
+                "actionId": "repair",
+                "contextId": "room",
+                "targetId": "device",
+                "dueAt": 241,
+                "remainingMinutes": 240,
+                "status": "PROPOSED",
+                "next": "AWAIT_RESPONSE"
+              }
+            ],
+            "terminalCounts": {}
+          },
+          "bea": {
+            "schemaVersion": 1,
+            "authority": "READ_ONLY_OWN_COORDINATION",
+            "personId": "bea",
+            "at": 1,
+            "enabled": true,
+            "open": [
+              {
+                "id": "autoprop_2",
+                "partnerId": "ada",
+                "role": "HELPER",
+                "origin": "REQUEST",
+                "actionId": "repair",
+                "contextId": "room",
+                "targetId": "device",
+                "dueAt": 241,
+                "remainingMinutes": 240,
+                "status": "PROPOSED",
+                "next": "CONSIDER_RESPONSE"
+              }
+            ],
+            "terminalCounts": {}
+          },
+          "cy": {
+            "schemaVersion": 1,
+            "authority": "READ_ONLY_OWN_COORDINATION",
+            "personId": "cy",
+            "at": 1,
+            "enabled": true,
+            "open": [],
+            "terminalCounts": {}
+          }
+        },
+        "records": [
+          {
+            "acceptedAt": null,
+            "actionId": "repair",
+            "cancelledBy": null,
+            "contextId": "room",
+            "dueAt": 241,
+            "id": "autoprop_2",
+            "promisorId": "bea",
+            "proofEventId": null,
+            "proposedAt": 1,
+            "proposedEventId": "coordination_lab:6",
+            "requesterId": "ada",
+            "responseEventId": null,
+            "status": "PROPOSED",
+            "targetId": "device",
+            "terminalAt": null,
+            "terminalEventId": null
+          }
+        ],
+        "helperRecords": [
+          {
+            "acceptedAt": null,
+            "actionId": "repair",
+            "cancelledBy": null,
+            "contextId": "room",
+            "dueAt": 241,
+            "id": "autoprop_2",
+            "promisorId": "bea",
+            "proofEventId": null,
+            "proposedAt": 1,
+            "proposedEventId": "coordination_lab:6",
+            "requesterId": "ada",
+            "responseEventId": null,
+            "status": "PROPOSED",
+            "targetId": "device",
+            "terminalAt": null,
+            "terminalEventId": null
+          }
+        ],
+        "outsiderRecords": []
+      },
+      "responded": {
+        "minute": 2,
+        "version": 15,
+        "level": 10,
+        "coordination": {
+          "ada": {
+            "schemaVersion": 1,
+            "authority": "READ_ONLY_OWN_COORDINATION",
+            "personId": "ada",
+            "at": 2,
+            "enabled": true,
+            "open": [
+              {
+                "id": "autoprop_2",
+                "partnerId": "bea",
+                "role": "BENEFICIARY",
+                "origin": "REQUEST",
+                "actionId": "repair",
+                "contextId": "room",
+                "targetId": "device",
+                "dueAt": 241,
+                "remainingMinutes": 239,
+                "status": "PROPOSED",
+                "next": "AWAIT_RESPONSE"
+              }
+            ],
+            "terminalCounts": {}
+          },
+          "bea": {
+            "schemaVersion": 1,
+            "authority": "READ_ONLY_OWN_COORDINATION",
+            "personId": "bea",
+            "at": 2,
+            "enabled": true,
+            "open": [
+              {
+                "id": "autoprop_2",
+                "partnerId": "ada",
+                "role": "HELPER",
+                "origin": "REQUEST",
+                "actionId": "repair",
+                "contextId": "room",
+                "targetId": "device",
+                "dueAt": 241,
+                "remainingMinutes": 239,
+                "status": "PROPOSED",
+                "next": "CONSIDER_RESPONSE"
+              }
+            ],
+            "terminalCounts": {}
+          },
+          "cy": {
+            "schemaVersion": 1,
+            "authority": "READ_ONLY_OWN_COORDINATION",
+            "personId": "cy",
+            "at": 2,
+            "enabled": true,
+            "open": [],
+            "terminalCounts": {}
+          }
+        },
+        "records": [
+          {
+            "acceptedAt": null,
+            "actionId": "repair",
+            "cancelledBy": null,
+            "contextId": "room",
+            "dueAt": 241,
+            "id": "autoprop_2",
+            "promisorId": "bea",
+            "proofEventId": null,
+            "proposedAt": 1,
+            "proposedEventId": "coordination_lab:6",
+            "requesterId": "ada",
+            "responseEventId": null,
+            "status": "PROPOSED",
+            "targetId": "device",
+            "terminalAt": null,
+            "terminalEventId": null
+          }
+        ],
+        "helperRecords": [
+          {
+            "acceptedAt": null,
+            "actionId": "repair",
+            "cancelledBy": null,
+            "contextId": "room",
+            "dueAt": 241,
+            "id": "autoprop_2",
+            "promisorId": "bea",
+            "proofEventId": null,
+            "proposedAt": 1,
+            "proposedEventId": "coordination_lab:6",
+            "requesterId": "ada",
+            "responseEventId": null,
+            "status": "PROPOSED",
+            "targetId": "device",
+            "terminalAt": null,
+            "terminalEventId": null
+          }
+        ],
+        "outsiderRecords": []
+      },
+      "final": {
+        "minute": 250,
+        "version": 25,
+        "level": 10,
+        "coordination": {
+          "ada": {
+            "schemaVersion": 1,
+            "authority": "READ_ONLY_OWN_COORDINATION",
+            "personId": "ada",
+            "at": 250,
+            "enabled": true,
+            "open": [],
+            "terminalCounts": {
+              "EXPIRED": 1
+            }
+          },
+          "bea": {
+            "schemaVersion": 1,
+            "authority": "READ_ONLY_OWN_COORDINATION",
+            "personId": "bea",
+            "at": 250,
+            "enabled": true,
+            "open": [],
+            "terminalCounts": {
+              "EXPIRED": 1
+            }
+          },
+          "cy": {
+            "schemaVersion": 1,
+            "authority": "READ_ONLY_OWN_COORDINATION",
+            "personId": "cy",
+            "at": 250,
+            "enabled": true,
+            "open": [],
+            "terminalCounts": {}
+          }
+        },
+        "records": [
+          {
+            "acceptedAt": null,
+            "actionId": "repair",
+            "cancelledBy": null,
+            "contextId": "room",
+            "dueAt": 241,
+            "id": "autoprop_2",
+            "promisorId": "bea",
+            "proofEventId": null,
+            "proposedAt": 1,
+            "proposedEventId": "coordination_lab:6",
+            "requesterId": "ada",
+            "responseEventId": null,
+            "status": "EXPIRED",
+            "targetId": "device",
+            "terminalAt": 242,
+            "terminalEventId": "coordination_lab:19"
+          }
+        ],
+        "helperRecords": [
+          {
+            "acceptedAt": null,
+            "actionId": "repair",
+            "cancelledBy": null,
+            "contextId": "room",
+            "dueAt": 241,
+            "id": "autoprop_2",
+            "promisorId": "bea",
+            "proofEventId": null,
+            "proposedAt": 1,
+            "proposedEventId": "coordination_lab:6",
+            "requesterId": "ada",
+            "responseEventId": null,
+            "status": "EXPIRED",
+            "targetId": "device",
+            "terminalAt": 242,
+            "terminalEventId": "coordination_lab:19"
+          }
+        ],
+        "outsiderRecords": []
+      },
+      "own": {
+        "ada": {
+          "schemaVersion": 1,
+          "authority": "READ_ONLY_OWN_SOCIAL_EVIDENCE",
+          "personId": "ada",
+          "at": 250,
+          "worldVersion": 25,
+          "coverage": "BOUNDED_OWN_RECALL_AND_RETAINED_RECORDS_NOT_REPUTATION",
+          "modules": {
+            "contacts": false,
+            "commitments": true
+          },
+          "saturatedQueries": 0,
+          "conflictingSources": 0,
+          "episodes": [
+            {
+              "domain": "COMMITMENT",
+              "partnerId": "bea",
+              "recordId": "autoprop_2",
+              "outcome": "EXPIRED",
+              "role": "REQUESTER",
+              "actionId": "repair",
+              "contextId": "room",
+              "targetId": "device",
+              "acceptedAt": null,
+              "proofEventId": null,
+              "cancelledBy": null,
+              "minute": 242,
+              "sourceEventId": "coordination_lab:19",
+              "perceptionEventId": "coordination_lab:20",
+              "memoryEventId": "coordination_lab:21"
+            }
+          ]
+        },
+        "bea": {
+          "schemaVersion": 1,
+          "authority": "READ_ONLY_OWN_SOCIAL_EVIDENCE",
+          "personId": "bea",
+          "at": 250,
+          "worldVersion": 25,
+          "coverage": "BOUNDED_OWN_RECALL_AND_RETAINED_RECORDS_NOT_REPUTATION",
+          "modules": {
+            "contacts": false,
+            "commitments": true
+          },
+          "saturatedQueries": 0,
+          "conflictingSources": 0,
+          "episodes": [
+            {
+              "domain": "COMMITMENT",
+              "partnerId": "ada",
+              "recordId": "autoprop_2",
+              "outcome": "EXPIRED",
+              "role": "PROMISOR",
+              "actionId": "repair",
+              "contextId": "room",
+              "targetId": "device",
+              "acceptedAt": null,
+              "proofEventId": null,
+              "cancelledBy": null,
+              "minute": 242,
+              "sourceEventId": "coordination_lab:19",
+              "perceptionEventId": "coordination_lab:22",
+              "memoryEventId": "coordination_lab:23"
+            }
+          ]
+        },
+        "cy": {
+          "schemaVersion": 1,
+          "authority": "READ_ONLY_OWN_SOCIAL_EVIDENCE",
+          "personId": "cy",
+          "at": 250,
+          "worldVersion": 25,
+          "coverage": "BOUNDED_OWN_RECALL_AND_RETAINED_RECORDS_NOT_REPUTATION",
+          "modules": {
+            "contacts": false,
+            "commitments": true
+          },
+          "saturatedQueries": 0,
+          "conflictingSources": 0,
+          "episodes": []
+        }
+      },
+      "proof": {
+        "stateHash": "469bd4c8458eac47eb201f53a29fdc941b297d6b8e0c95f0212346d7b2cb9685",
+        "version": 25,
+        "events": 25
+      },
+      "coldReopen": true
+    }
+  ]
+}

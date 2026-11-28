@@ -1,0 +1,850 @@
+
+> @ai-living-world/simulation@2.0.0 test:world-contracts
+> node --test sandbox-web/http-authority.test.mjs ../tools/verify-learning-contract.test.mjs sandbox-web/world-contracts.test.mjs sandbox-web/logistics-capabilities.test.mjs sandbox-web/work-capabilities.test.mjs sandbox-web/workshop-production.test.mjs sandbox-web/work-continuation-policy.test.mjs sandbox-web/workshop-initiative.test.mjs sandbox-web/work-experience-policy.test.mjs sandbox-web/resident-task-arbiter.test.mjs ../mind/claim-evidence.test.mjs ../mind/claim-evidence.integration.test.mjs ../tools/verify-strategy-contract.test.mjs sandbox-web/meal-strategy-learning.test.mjs
+
+TAP version 13
+# (node:37208) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: A4 host endpoint is authenticated, owner-scoped, version-bound and read-only
+ok 1 - A4 host endpoint is authenticated, owner-scoped, version-bound and read-only
+  ---
+  duration_ms: 801.313689
+  type: 'test'
+  ...
+# Subtest: A4: enabled mind sees both proven and refuted claims; no extra permissions
+ok 2 - A4: enabled mind sees both proven and refuted claims; no extra permissions
+  ---
+  duration_ms: 4.821405
+  type: 'test'
+  ...
+# Subtest: A4: hypothesis never becomes a confirmed fact when delivered to Mind
+ok 3 - A4: hypothesis never becomes a confirmed fact when delivered to Mind
+  ---
+  duration_ms: 0.965831
+  type: 'test'
+  ...
+# Subtest: A4: stale, cross-actor or forged claims fail closed before quota/provider call
+ok 4 - A4: stale, cross-actor or forged claims fail closed before quota/provider call
+  ---
+  duration_ms: 1.497341
+  type: 'test'
+  ...
+# Subtest: A4: controlled mock decision changes with evidence but only already offered actions execute
+ok 5 - A4: controlled mock decision changes with evidence but only already offered actions execute
+  ---
+  duration_ms: 4.954305
+  type: 'test'
+  ...
+# Subtest: supported and refuted are distinguishable with no free text, rule grants or mutable source
+ok 6 - supported and refuted are distinguishable with no free text, rule grants or mutable source
+  ---
+  duration_ms: 4.812742
+  type: 'test'
+  ...
+# Subtest: unconfirmed report cannot be promoted to verified knowledge
+ok 7 - unconfirmed report cannot be promoted to verified knowledge
+  ---
+  duration_ms: 0.613492
+  type: 'test'
+  ...
+# Subtest: conflicting second-hand reports remain disputed
+ok 8 - conflicting second-hand reports remain disputed
+  ---
+  duration_ms: 0.236726
+  type: 'test'
+  ...
+# Subtest: wrong owner, world or tick always fail closed
+ok 9 - wrong owner, world or tick always fail closed
+  ---
+  duration_ms: 0.274623
+  type: 'test'
+  ...
+# Subtest: counterfeit and duplicate evidence fails closed
+ok 10 - counterfeit and duplicate evidence fails closed
+  ---
+  duration_ms: 0.800914
+  type: 'test'
+  ...
+# Subtest: newer observations cannot become false contradictions through metadata
+ok 11 - newer observations cannot become false contradictions through metadata
+  ---
+  duration_ms: 0.588334
+  type: 'test'
+  ...
+# Subtest: maximum eight returned; excessive alternatives do not silently hide disagreement
+ok 12 - maximum eight returned; excessive alternatives do not silently hide disagreement
+  ---
+  duration_ms: 1.287074
+  type: 'test'
+  ...
+# Subtest: arbitrary status, line breaks and fake commands in evidence are rejected
+ok 13 - arbitrary status, line breaks and fake commands in evidence are rejected
+  ---
+  duration_ms: 0.357387
+  type: 'test'
+  ...
+# Subtest: learning contract recognizes only actual canonical event sources
+ok 14 - learning contract recognizes only actual canonical event sources
+  ---
+  duration_ms: 2.055569
+  type: 'test'
+  ...
+# Subtest: new unknown capabilities, verbs or grant authority fail closed
+ok 15 - new unknown capabilities, verbs or grant authority fail closed
+  ---
+  duration_ms: 3.817887
+  type: 'test'
+  ...
+# Subtest: all provenance requirements are mandatory; registry never authorizes indirect reports as first-hand truth
+ok 16 - all provenance requirements are mandatory; registry never authorizes indirect reports as first-hand truth
+  ---
+  duration_ms: 0.358369
+  type: 'test'
+  ...
+# Subtest: tampering with declared event in source is detected, not silently accepted
+ok 17 - tampering with declared event in source is detected, not silently accepted
+  ---
+  duration_ms: 0.21304
+  type: 'test'
+  ...
+# Subtest: static strategy registry permits only actual read-only strategies
+ok 18 - static strategy registry permits only actual read-only strategies
+  ---
+  duration_ms: 2.352255
+  type: 'test'
+  ...
+# Subtest: a new action, synthetic evidence, loosened threshold or write permission fails closed
+ok 19 - a new action, synthetic evidence, loosened threshold or write permission fails closed
+  ---
+  duration_ms: 0.837658
+  type: 'test'
+  ...
+# (node:37252) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: method and credential matrix
+ok 20 - method and credential matrix
+  ---
+  duration_ms: 3.871258
+  type: 'test'
+  ...
+# Subtest: canonical targets, host and origin
+ok 21 - canonical targets, host and origin
+  ---
+  duration_ms: 0.240722
+  type: 'test'
+  ...
+# Subtest: real observation host: denied routes never mutate journal
+ok 22 - real observation host: denied routes never mutate journal
+  ---
+  duration_ms: 1241.149354
+  type: 'test'
+  ...
+# Subtest: isolated operator host preserves commands but rejects malformed JSON
+ok 23 - isolated operator host preserves commands but rejects malformed JSON
+  ---
+  duration_ms: 364.209472
+  type: 'test'
+  ...
+# (node:37258) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: versioned registry declares distinct ledger authorities, never new write permissions
+ok 24 - versioned registry declares distinct ledger authorities, never new write permissions
+  ---
+  duration_ms: 1.577561
+  type: 'test'
+  ...
+# Subtest: P06: every existing storage and cargo is projected without world mutation
+ok 25 - P06: every existing storage and cargo is projected without world mutation
+  ---
+  duration_ms: 284.990745
+  type: 'test'
+  ...
+# Subtest: P07: every existing storage and cargo is projected without world mutation
+ok 26 - P07: every existing storage and cargo is projected without world mutation
+  ---
+  duration_ms: 153.344852
+  type: 'test'
+  ...
+# Subtest: new city warehouse and workshop items satisfy the SAME contract, no named building rule
+ok 27 - new city warehouse and workshop items satisfy the SAME contract, no named building rule
+  ---
+  duration_ms: 52.24326
+  type: 'test'
+  ...
+# Subtest: food task projection represents pickup as an assignment, not invented cargo
+ok 28 - food task projection represents pickup as an assignment, not invented cargo
+  ---
+  duration_ms: 63.921859
+  type: 'test'
+  ...
+# Subtest: one personal inventory distinguishes ownership, cargo, private fittings and outstanding orders
+ok 29 - one personal inventory distinguishes ownership, cargo, private fittings and outstanding orders
+  ---
+  duration_ms: 52.060985
+  type: 'test'
+  ...
+# Subtest: food transfer movement conserves quantity before and after pickup/deposit
+ok 30 - food transfer movement conserves quantity before and after pickup/deposit
+  ---
+  duration_ms: 70.879196
+  type: 'test'
+  ...
+# Subtest: garden harvest is a separate ledger and may wait for a replacement carrier
+ok 31 - garden harvest is a separate ledger and may wait for a replacement carrier
+  ---
+  duration_ms: 86.185397
+  type: 'test'
+  ...
+# Subtest: no made-up success: a prepared command has no receipt
+ok 32 - no made-up success: a prepared command has no receipt
+  ---
+  duration_ms: 154.057833
+  type: 'test'
+  ...
+# Subtest: property store candidate requires actual possession and registered destination
+ok 33 - property store candidate requires actual possession and registered destination
+  ---
+  duration_ms: 56.736272
+  type: 'test'
+  ...
+# Subtest: archived or missing journal event cannot be misreported as a confirmed transfer
+ok 34 - archived or missing journal event cannot be misreported as a confirmed transfer
+  ---
+  duration_ms: 66.723671
+  type: 'test'
+  ...
+# Subtest: invalid quantities, duplicate objects, unknown stores, and phantom stock fail closed
+ok 35 - invalid quantities, duplicate objects, unknown stores, and phantom stock fail closed
+  ---
+  duration_ms: 43.592249
+  type: 'test'
+  ...
+# Subtest: projection and full SQLite world are identical after restart, without secondary inventory state
+ok 36 - projection and full SQLite world are identical after restart, without secondary inventory state
+  ---
+  duration_ms: 181.37597
+  type: 'test'
+  ...
+# Subtest: canonical P07 transfer: walk, take, store, receipt evidence and SQLite replay
+ok 37 - canonical P07 transfer: walk, take, store, receipt evidence and SQLite replay
+  ---
+  duration_ms: 1227.781051
+  type: 'test'
+  ...
+# Subtest: malformed receipt is rejected at the adapter before the canonical domain is contacted
+ok 38 - malformed receipt is rejected at the adapter before the canonical domain is contacted
+  ---
+  duration_ms: 84.287089
+  type: 'test'
+  ...
+# Subtest: A5: paired own, completed meals change food strategy; ablation removes the effect
+ok 39 - A5: paired own, completed meals change food strategy; ablation removes the effect
+  ---
+  duration_ms: 2.953959
+  type: 'test'
+  ...
+# Subtest: A5: contrary meal outcome invalidates earlier experience, later evidence can recover
+ok 40 - A5: contrary meal outcome invalidates earlier experience, later evidence can recover
+  ---
+  duration_ms: 0.216426
+  type: 'test'
+  ...
+# Subtest: A5: the same contract requires a genuine lower purchase price at market
+ok 41 - A5: the same contract requires a genuine lower purchase price at market
+  ---
+  duration_ms: 1.799113
+  type: 'test'
+  ...
+# Subtest: A5: invalid contexts and unoffered strategies fail closed; input remains immutable
+ok 42 - A5: invalid contexts and unoffered strategies fail closed; input remains immutable
+  ---
+  duration_ms: 1.27063
+  type: 'test'
+  ...
+# Subtest: A5 physical chain: genuine consumption leads to a different legal TAKE and correct resource balance
+ok 43 - A5 physical chain: genuine consumption leads to a different legal TAKE and correct resource balance
+  ---
+  duration_ms: 2.946007
+  type: 'test'
+  ...
+# Subtest: A5 physical counterevidence makes a resident revert to conservative pantry food
+ok 44 - A5 physical counterevidence makes a resident revert to conservative pantry food
+  ---
+  duration_ms: 0.906051
+  type: 'test'
+  ...
+# (node:37298) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: A5 host stays fail-closed on invalid learning mode
+ok 45 - A5 host stays fail-closed on invalid learning mode
+  ---
+  duration_ms: 275.19245
+  type: 'test'
+  ...
+# Subtest: DEV68e2 autonomous food projection falls back to raw produce or cold recipes when the stove is down
+ok 46 - DEV68e2 autonomous food projection falls back to raw produce or cold recipes when the stove is down
+  ---
+  duration_ms: 0.834304
+  type: 'test'
+  ...
+# (node:37309) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: urgent needs take precedence over elective work, garden and optional Mind goals
+ok 47 - urgent needs take precedence over elective work, garden and optional Mind goals
+  ---
+  duration_ms: 0.666161
+  type: 'test'
+  ...
+# Subtest: arbiter chooses reachable garden work only for a free resident; Mind cannot override urgent needs
+ok 48 - arbiter chooses reachable garden work only for a free resident; Mind cannot override urgent needs
+  ---
+  duration_ms: 226.044856
+  type: 'test'
+  ...
+# Subtest: financial shortage can outrank planting, without performing a world mutation
+ok 49 - financial shortage can outrank planting, without performing a world mutation
+  ---
+  duration_ms: 168.702842
+  type: 'test'
+  ...
+# Subtest: one live minute assigns a task through the existing verified domain policy
+ok 50 - one live minute assigns a task through the existing verified domain policy
+  ---
+  duration_ms: 379.386634
+  type: 'test'
+  ...
+# Subtest: opt-in completed-work experience changes the EXISTING paid-work arbiter, with an exact ablation
+ok 51 - opt-in completed-work experience changes the EXISTING paid-work arbiter, with an exact ablation
+  ---
+  duration_ms: 521.427153
+  type: 'test'
+  ...
+# Subtest: unsupported learning server flags fail before opening the world
+ok 52 - unsupported learning server flags fail before opening the world
+  ---
+  duration_ms: 0.238699
+  type: 'test'
+  ...
+# (node:37366) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: work registry is a descriptor, not a new authority or job store
+ok 53 - work registry is a descriptor, not a new authority or job store
+  ---
+  duration_ms: 1.862152
+  type: 'test'
+  ...
+# Subtest: all existing recipes and unknown additional workshop/glasshouse recipes use the same schema
+ok 54 - all existing recipes and unknown additional workshop/glasshouse recipes use the same schema
+  ---
+  duration_ms: 1.143861
+  type: 'test'
+  ...
+# Subtest: P06: real garden plots and paid commissions use the shared work view
+ok 55 - P06: real garden plots and paid commissions use the shared work view
+  ---
+  duration_ms: 368.70299
+  type: 'test'
+  ...
+# Subtest: P07: real garden plots and paid commissions use the shared work view
+ok 56 - P07: real garden plots and paid commissions use the shared work view
+  ---
+  duration_ms: 272.864392
+  type: 'test'
+  ...
+# Subtest: garden and livelihood jobs remain distinct; a current assignment is not a successful receipt
+ok 57 - garden and livelihood jobs remain distinct; a current assignment is not a successful receipt
+  ---
+  duration_ms: 138.491539
+  type: 'test'
+  ...
+# Subtest: confirmed workshop stage verifies exact consumed materials, actual outputs, time and unique receipt
+ok 58 - confirmed workshop stage verifies exact consumed materials, actual outputs, time and unique receipt
+  ---
+  duration_ms: 0.973054
+  type: 'test'
+  ...
+# Subtest: growth waiting periods and material transfers use same receipt model without free goods
+ok 59 - growth waiting periods and material transfers use same receipt model without free goods
+  ---
+  duration_ms: 0.267823
+  type: 'test'
+  ...
+# Subtest: new worksite and active workshop order use the generic projection validator
+ok 60 - new worksite and active workshop order use the generic projection validator
+  ---
+  duration_ms: 76.958333
+  type: 'test'
+  ...
+# Subtest: actual confirmed work survives SQLite reopening without adding a second ledger
+ok 61 - actual confirmed work survives SQLite reopening without adding a second ledger
+  ---
+  duration_ms: 217.180255
+  type: 'test'
+  ...
+# Subtest: one built workshop advertises a real work station by service capability, not by building name
+ok 62 - one built workshop advertises a real work station by service capability, not by building name
+  ---
+  duration_ms: 51.073139
+  type: 'test'
+  ...
+# Subtest: work action port proposes only existing domain commands, no free execution rights
+ok 63 - work action port proposes only existing domain commands, no free execution rights
+  ---
+  duration_ms: 116.85314
+  type: 'test'
+  ...
+# Subtest: yard-tool-shed-v1: same work contract describes material-ready construction on a real parcel
+ok 64 - yard-tool-shed-v1: same work contract describes material-ready construction on a real parcel
+  ---
+  duration_ms: 53.885551
+  type: 'test'
+  ...
+# Subtest: neighborhood-workshop-v1: same work contract describes material-ready construction on a real parcel
+ok 65 - neighborhood-workshop-v1: same work contract describes material-ready construction on a real parcel
+  ---
+  duration_ms: 37.306927
+  type: 'test'
+  ...
+# Subtest: courtyard-market-stall-v1: same work contract describes material-ready construction on a real parcel
+ok 66 - courtyard-market-stall-v1: same work contract describes material-ready construction on a real parcel
+  ---
+  duration_ms: 37.695322
+  type: 'test'
+  ...
+# Subtest: neighborhood-seating-v1: same work contract describes material-ready construction on a real parcel
+ok 67 - neighborhood-seating-v1: same work contract describes material-ready construction on a real parcel
+  ---
+  duration_ms: 39.035187
+  type: 'test'
+  ...
+# Subtest: neighborhood-pergola-v1: same work contract describes material-ready construction on a real parcel
+ok 68 - neighborhood-pergola-v1: same work contract describes material-ready construction on a real parcel
+  ---
+  duration_ms: 41.095868
+  type: 'test'
+  ...
+# Subtest: courtyard-cottage-v1: same work contract describes material-ready construction on a real parcel
+ok 69 - courtyard-cottage-v1: same work contract describes material-ready construction on a real parcel
+  ---
+  duration_ms: 38.942019
+  type: 'test'
+  ...
+# Subtest: neighborhood-grocery-v1: same work contract describes material-ready construction on a real parcel
+ok 70 - neighborhood-grocery-v1: same work contract describes material-ready construction on a real parcel
+  ---
+  duration_ms: 36.891343
+  type: 'test'
+  ...
+# Subtest: idle worlds do not create work or even read the expensive work projection
+ok 71 - idle worlds do not create work or even read the expensive work projection
+  ---
+  duration_ms: 3.241266
+  type: 'test'
+  ...
+# Subtest: accepted order completes only six real, separately dated minutes; stock receipt is exact
+ok 72 - accepted order completes only six real, separately dated minutes; stock receipt is exact
+  ---
+  duration_ms: 39.600038
+  type: 'test'
+  ...
+# Subtest: urgent needs, care and other activities pause but never erase canonical work
+ok 73 - urgent needs, care and other activities pause but never erase canonical work
+  ---
+  duration_ms: 14.438582
+  type: 'test'
+  ...
+# Subtest: off-site workers are re-routed only when free and a physical route is available
+ok 74 - off-site workers are re-routed only when free and a physical route is available
+  ---
+  duration_ms: 29.003345
+  type: 'test'
+  ...
+# Subtest: restart-equivalent job state survives and continues from confirmed credited minutes
+ok 75 - restart-equivalent job state survives and continues from confirmed credited minutes
+  ---
+  duration_ms: 7.852374
+  type: 'test'
+  ...
+# Subtest: missing ingredients suspend work without creating stock or repeatedly moving workers
+ok 76 - missing ingredients suspend work without creating stock or repeatedly moving workers
+  ---
+  duration_ms: 1.053204
+  type: 'test'
+  ...
+# Subtest: one inherited workshop job may never be claimed by a second resident
+ok 77 - one inherited workshop job may never be claimed by a second resident
+  ---
+  duration_ms: 3.159713
+  type: 'test'
+  ...
+# Subtest: A/B: only completed exact-recipe practice can change assignment within the bounded route budget
+ok 78 - A/B: only completed exact-recipe practice can change assignment within the bounded route budget
+  ---
+  duration_ms: 4.152948
+  type: 'test'
+  ...
+# Subtest: replay, duplicate evidence, expired, future and far-away routes remain bounded
+ok 79 - replay, duplicate evidence, expired, future and far-away routes remain bounded
+  ---
+  duration_ms: 0.313692
+  type: 'test'
+  ...
+# Subtest: unsupported or cross-actor candidate contexts fail closed
+ok 80 - unsupported or cross-actor candidate contexts fail closed
+  ---
+  duration_ms: 0.465831
+  type: 'test'
+  ...
+# Subtest: recurring paid commissions use the same bounded completion rule, not accepted jobs or rumors
+ok 81 - recurring paid commissions use the same bounded completion rule, not accepted jobs or rumors
+  ---
+  duration_ms: 0.203526
+  type: 'test'
+  ...
+# Subtest: recipe evidence identifies bounded voluntary and regular completions, without counting observation or interruption
+ok 82 - recipe evidence identifies bounded voluntary and regular completions, without counting observation or interruption
+  ---
+  duration_ms: 0.31887
+  type: 'test'
+  ...
+# Subtest: interruption postpones only own exact recipe retry for thirty simulated minutes
+ok 83 - interruption postpones only own exact recipe retry for thirty simulated minutes
+  ---
+  duration_ms: 0.323527
+  type: 'test'
+  ...
+# Subtest: a material need becomes a physical, journalled supply before starting work
+ok 84 - a material need becomes a physical, journalled supply before starting work
+  ---
+  duration_ms: 69.03987
+  type: 'test'
+  ...
+# Subtest: carried material and unfinished work survive simulated cold reopen
+ok 85 - carried material and unfinished work survive simulated cold reopen
+  ---
+  duration_ms: 7.670209
+  type: 'test'
+  ...
+# Subtest: urgent needs block fresh elective supply and never create free stock
+ok 86 - urgent needs block fresh elective supply and never create free stock
+  ---
+  duration_ms: 0.673373
+  type: 'test'
+  ...
+# Subtest: existing output suppresses unnecessary work and no buildings means no work
+ok 87 - existing output suppresses unnecessary work and no buildings means no work
+  ---
+  duration_ms: 1.059504
+  type: 'test'
+  ...
+# Subtest: unrelated carried items are never treated as workshop supply
+ok 88 - unrelated carried items are never treated as workshop supply
+  ---
+  duration_ms: 0.419982
+  type: 'test'
+  ...
+# Subtest: two arbitrary workstations never steal or redirect one another's in-flight cargo
+ok 89 - two arbitrary workstations never steal or redirect one another's in-flight cargo
+  ---
+  duration_ms: 2.954375
+  type: 'test'
+  ...
+# Subtest: generic logistics rejects invalid partial quantities before domain execution
+ok 90 - generic logistics rejects invalid partial quantities before domain execution
+  ---
+  duration_ms: 0.645231
+  type: 'test'
+  ...
+# Subtest: practice mode does not collect material without own study; with evidence the existing logistics and completion run
+ok 91 - practice mode does not collect material without own study; with evidence the existing logistics and completion run
+  ---
+  duration_ms: 4.810817
+  type: 'test'
+  ...
+# Subtest: optional learning delays a voluntary retry but not the baseline or pending cargo delivery
+ok 92 - optional learning delays a voluntary retry but not the baseline or pending cargo delivery
+  ---
+  duration_ms: 2.509486
+  type: 'test'
+  ...
+# Subtest: canonical recipe experience can alter material-source worker selection but never urgent needs
+ok 93 - canonical recipe experience can alter material-source worker selection but never urgent needs
+  ---
+  duration_ms: 3.466876
+  type: 'test'
+  ...
+# Subtest: V2 initiative respects cooldown, completion cap and projects reduced duration through continuation
+ok 94 - V2 initiative respects cooldown, completion cap and projects reduced duration through continuation
+  ---
+  duration_ms: 26.428361
+  type: 'test'
+  ...
+# Subtest: workshop action requires a completed registered building, material and actual attendance
+ok 95 - workshop action requires a completed registered building, material and actual attendance
+  ---
+  duration_ms: 9.00613
+  type: 'test'
+  ...
+# Subtest: work order reserves materials and one workshop; no immediate goods appear
+ok 96 - work order reserves materials and one workshop; no immediate goods appear
+  ---
+  duration_ms: 19.520008
+  type: 'test'
+  ...
+# Subtest: an interrupted worker can release their order away from the station
+ok 97 - an interrupted worker can release their order away from the station
+  ---
+  duration_ms: 0.676768
+  type: 'test'
+  ...
+# Subtest: one actual work minute per minute; interruption and restart projection remain consistent
+ok 98 - one actual work minute per minute; interruption and restart projection remain consistent
+  ---
+  duration_ms: 1.914861
+  type: 'test'
+  ...
+# Subtest: real input consumption, created owned product, receipt and shared work projection
+ok 99 - real input consumption, created owned product, receipt and shared work projection
+  ---
+  duration_ms: 1.810134
+  type: 'test'
+  ...
+# Subtest: the same recipe contract applies to arbitrary production-site IDs
+ok 100 - the same recipe contract applies to arbitrary production-site IDs
+  ---
+  duration_ms: 0.612332
+  type: 'test'
+  ...
+# Subtest: one resident cannot reserve two built workshops at once
+ok 101 - one resident cannot reserve two built workshops at once
+  ---
+  duration_ms: 0.460422
+  type: 'test'
+  ...
+# Subtest: practice requires own confirmed structured study; no V3, report, foreign or expired evidence
+ok 102 - practice requires own confirmed structured study; no V3, report, foreign or expired evidence
+  ---
+  duration_ms: 1.494318
+  type: 'test'
+  ...
+# Subtest: practice is unpaid, uses the normal recipe and records the exact study cause once
+ok 103 - practice is unpaid, uses the normal recipe and records the exact study cause once
+  ---
+  duration_ms: 2.69212
+  type: 'test'
+  ...
+# Subtest: practice is not permission to use a non-built station or private material
+ok 104 - practice is not permission to use a non-built station or private material
+  ---
+  duration_ms: 0.728396
+  type: 'test'
+  ...
+# Subtest: practice cannot continue through urgent hunger; cancelling credits no product or wage
+ok 105 - practice cannot continue through urgent hunger; cancelling credits no product or wage
+  ---
+  duration_ms: 0.513663
+  type: 'test'
+  ...
+# Subtest: verified practice success and cancellation produce private actor-bound memories, legacy production does not
+ok 106 - verified practice success and cancellation produce private actor-bound memories, legacy production does not
+  ---
+  duration_ms: 39.605996
+  type: 'test'
+  ...
+# Subtest: V2 voluntary practice learns from actual completion, freezes duration and caps repetition
+ok 107 - V2 voluntary practice learns from actual completion, freezes duration and caps repetition
+  ---
+  duration_ms: 1.93437
+  type: 'test'
+  ...
+# Subtest: V2 can reuse a historical V1 voluntary completion without modifying it; ordinary work stays six minutes
+ok 108 - V2 can reuse a historical V1 voluntary completion without modifying it; ordinary work stays six minutes
+  ---
+  duration_ms: 0.452391
+  type: 'test'
+  ...
+# Subtest: home workbench requires V2 practice, actual attendance, and an exact owned community batch in actor hands
+ok 109 - home workbench requires V2 practice, actual attendance, and an exact owned community batch in actor hands
+  ---
+  duration_ms: 0.694234
+  type: 'test'
+  ...
+# Subtest: home practice cancellation leaves carried inputs untouched and produces no output
+ok 110 - home practice cancellation leaves carried inputs untouched and produces no output
+  ---
+  duration_ms: 0.162324
+  type: 'test'
+  ...
+# (node:37426) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: world-contract registry is versioned and cannot pretend to grant world authority
+ok 111 - world-contract registry is versioned and cannot pretend to grant world authority
+  ---
+  duration_ms: 1.348769
+  type: 'test'
+  ...
+# Subtest: P06: common place/room/object/door contract
+ok 112 - P06: common place/room/object/door contract
+  ---
+  duration_ms: 0.615526
+  type: 'test'
+  ...
+# Subtest: P07: common place/room/object/door contract
+ok 113 - P07: common place/room/object/door contract
+  ---
+  duration_ms: 0.153131
+  type: 'test'
+  ...
+# Subtest: yard-tool-shed-v1: common blueprint and service contract
+ok 114 - yard-tool-shed-v1: common blueprint and service contract
+  ---
+  duration_ms: 0.234553
+  type: 'test'
+  ...
+# Subtest: yard-tool-shed-v1: generated site footprints across all 9 parcels in P06
+ok 115 - yard-tool-shed-v1: generated site footprints across all 9 parcels in P06
+  ---
+  duration_ms: 0.434804
+  type: 'test'
+  ...
+# Subtest: yard-tool-shed-v1: generated site footprints across all 9 parcels in P07
+ok 116 - yard-tool-shed-v1: generated site footprints across all 9 parcels in P07
+  ---
+  duration_ms: 0.171868
+  type: 'test'
+  ...
+# Subtest: neighborhood-workshop-v1: common blueprint and service contract
+ok 117 - neighborhood-workshop-v1: common blueprint and service contract
+  ---
+  duration_ms: 0.139029
+  type: 'test'
+  ...
+# Subtest: neighborhood-workshop-v1: generated site footprints across all 9 parcels in P06
+ok 118 - neighborhood-workshop-v1: generated site footprints across all 9 parcels in P06
+  ---
+  duration_ms: 0.288895
+  type: 'test'
+  ...
+# Subtest: neighborhood-workshop-v1: generated site footprints across all 9 parcels in P07
+ok 119 - neighborhood-workshop-v1: generated site footprints across all 9 parcels in P07
+  ---
+  duration_ms: 0.328034
+  type: 'test'
+  ...
+# Subtest: courtyard-market-stall-v1: common blueprint and service contract
+ok 120 - courtyard-market-stall-v1: common blueprint and service contract
+  ---
+  duration_ms: 0.328084
+  type: 'test'
+  ...
+# Subtest: courtyard-market-stall-v1: generated site footprints across all 9 parcels in P06
+ok 121 - courtyard-market-stall-v1: generated site footprints across all 9 parcels in P06
+  ---
+  duration_ms: 0.176025
+  type: 'test'
+  ...
+# Subtest: courtyard-market-stall-v1: generated site footprints across all 9 parcels in P07
+ok 122 - courtyard-market-stall-v1: generated site footprints across all 9 parcels in P07
+  ---
+  duration_ms: 0.140712
+  type: 'test'
+  ...
+# Subtest: neighborhood-seating-v1: common blueprint and service contract
+ok 123 - neighborhood-seating-v1: common blueprint and service contract
+  ---
+  duration_ms: 0.133591
+  type: 'test'
+  ...
+# Subtest: neighborhood-seating-v1: generated site footprints across all 9 parcels in P06
+ok 124 - neighborhood-seating-v1: generated site footprints across all 9 parcels in P06
+  ---
+  duration_ms: 0.076495
+  type: 'test'
+  ...
+# Subtest: neighborhood-seating-v1: generated site footprints across all 9 parcels in P07
+ok 125 - neighborhood-seating-v1: generated site footprints across all 9 parcels in P07
+  ---
+  duration_ms: 11.021752
+  type: 'test'
+  ...
+# Subtest: neighborhood-pergola-v1: common blueprint and service contract
+ok 126 - neighborhood-pergola-v1: common blueprint and service contract
+  ---
+  duration_ms: 0.099129
+  type: 'test'
+  ...
+# Subtest: neighborhood-pergola-v1: generated site footprints across all 9 parcels in P06
+ok 127 - neighborhood-pergola-v1: generated site footprints across all 9 parcels in P06
+  ---
+  duration_ms: 0.078989
+  type: 'test'
+  ...
+# Subtest: neighborhood-pergola-v1: generated site footprints across all 9 parcels in P07
+ok 128 - neighborhood-pergola-v1: generated site footprints across all 9 parcels in P07
+  ---
+  duration_ms: 0.06617
+  type: 'test'
+  ...
+# Subtest: courtyard-cottage-v1: common blueprint and service contract
+ok 129 - courtyard-cottage-v1: common blueprint and service contract
+  ---
+  duration_ms: 0.062975
+  type: 'test'
+  ...
+# Subtest: courtyard-cottage-v1: generated site footprints across all 9 parcels in P06
+ok 130 - courtyard-cottage-v1: generated site footprints across all 9 parcels in P06
+  ---
+  duration_ms: 0.124678
+  type: 'test'
+  ...
+# Subtest: courtyard-cottage-v1: generated site footprints across all 9 parcels in P07
+ok 131 - courtyard-cottage-v1: generated site footprints across all 9 parcels in P07
+  ---
+  duration_ms: 0.105739
+  type: 'test'
+  ...
+# Subtest: neighborhood-grocery-v1: common blueprint and service contract
+ok 132 - neighborhood-grocery-v1: common blueprint and service contract
+  ---
+  duration_ms: 0.091357
+  type: 'test'
+  ...
+# Subtest: neighborhood-grocery-v1: generated site footprints across all 9 parcels in P06
+ok 133 - neighborhood-grocery-v1: generated site footprints across all 9 parcels in P06
+  ---
+  duration_ms: 0.121132
+  type: 'test'
+  ...
+# Subtest: neighborhood-grocery-v1: generated site footprints across all 9 parcels in P07
+ok 134 - neighborhood-grocery-v1: generated site footprints across all 9 parcels in P07
+  ---
+  duration_ms: 0.112089
+  type: 'test'
+  ...
+# Subtest: all live productive sites satisfy the same spatial contract without knowing their IDs
+ok 135 - all live productive sites satisfy the same spatial contract without knowing their IDs
+  ---
+  duration_ms: 98.763179
+  type: 'test'
+  ...
+# Subtest: new synthetic blueprints and objects are automatically accepted by shape, not name
+ok 136 - new synthetic blueprints and objects are automatically accepted by shape, not name
+  ---
+  duration_ms: 1.039764
+  type: 'test'
+  ...
+# Subtest: broken geometry, foreign references and invalid services fail closed
+ok 137 - broken geometry, foreign references and invalid services fail closed
+  ---
+  duration_ms: 1.202739
+  type: 'test'
+  ...
+1..137
+# tests 137
+# suites 0
+# pass 137
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 4433.377893

@@ -1,0 +1,13 @@
+"""Real Canvas crop preview and transparency checks, no live world writes."""
+from pathlib import Path
+import base64, sys
+from playwright.sync_api import sync_playwright
+root=Path(__file__).resolve().parent.parent
+url='data:text/javascript;base64,'+base64.b64encode((root/'render/crop-art.mjs').read_bytes()).decode()
+with sync_playwright() as p:
+    b=p.chromium.launch(executable_path='/usr/bin/chromium',args=['--no-sandbox'])
+    page=b.new_page(viewport={'width':1050,'height':1740},device_scale_factor=1)
+    page.set_content('<body style="margin:0;background:#19211f"><canvas width="1050" height="1740"></canvas></body>')
+    checks=page.evaluate('''async url=>{const {drawCrop}=await import(url),c=document.querySelector('canvas').getContext('2d');const rows=[['lettuce','Pflücksalat'],['radish','Radieschen'],['carrot','Karotten'],['potato','Kartoffeln'],['tomato','Tomaten'],['pepper','Paprika'],['spinach','Spinat'],['cucumber','Gurken'],['onion','Zwiebeln'],['zucchini','Zucchini'],['peas','Erbsen'],['strawberry','Erdbeeren']];const stages=[['Keimling',.1],['Jungpflanze',.3],['Wachstum',.8],['Erntereif',1]];c.fillStyle='#19211f';c.fillRect(0,0,1050,1740);c.fillStyle='#e5e9e4';c.font='bold 27px sans-serif';c.fillText('AI LIVING WORLD · DEV60 / Nahrungsanbau',24,40);c.font='16px sans-serif';c.fillStyle='#a9bab1';c.fillText('Renderer-Testzustände · nicht aus einem autonomen Dauerlauf',24,67);let checks=0;let mature=new Set();const t=document.createElement('canvas');t.width=180;t.height=60;const x=t.getContext('2d',{willReadFrequently:true});for(let i=0;i<4;i++){c.fillStyle='#e5e9e4';c.fillText(stages[i][0],194+i*210,108);}for(let r=0;r<rows.length;r++){c.fillStyle='#e5e9e4';c.font='bold 17px sans-serif';c.fillText(rows[r][1],24,174+r*132);const hashes=new Set();for(let i=0;i<4;i++){let xx=190+i*210,yy=130+r*132;const p={cropId:rows[r][0],plantedAt:1,progress:stages[i][1],ripe:i===3};x.clearRect(0,0,180,60);drawCrop(x,p,{x:0,y:0,w:180,h:60});const data=x.getImageData(0,0,180,60).data;let transparent=0,visible=0,h=2166136261;for(let j=0;j<data.length;j+=4){transparent+=data[j+3]===0;visible+=data[j+3]>0;for(let k=0;k<4;k++)h=Math.imul(h^data[j+k],16777619);}if(!transparent||!visible)throw Error('invalid alpha');hashes.add(h);if(i===3)mature.add(h);checks++;c.fillStyle='#4b3b2d';c.fillRect(xx,yy,180,60);c.strokeStyle='#847259';c.strokeRect(xx,yy,180,60);c.drawImage(t,xx,yy);}if(hashes.size!==4)throw Error('identical stage');}if(mature.size!==12)throw Error('identical crops');return checks;}''',url)
+    print(f'{checks} transparent distinct crop-stage images; 12 distinct mature crops')
+    page.screenshot(path=sys.argv[1]);b.close()

@@ -1,0 +1,634 @@
+{
+  "configVersion": "1.4.0-sdk-0.5.4",
+  "sdkCompatibility": "0.5.4",
+  "description": "AI Living World: multi-account provider routing. One GEMINI_API_KEY (or GEMINI_API_KEY_1) is enough; extra account keys optional. Credential environment variables only, no raw secrets.",
+  "globalSettings": {
+    "strictFreeTierOnly": true,
+    "monthlyBudgetCapUSD": 0.0,
+    "fallbackToOfflineRules": true,
+    "defaultRotationStrategy": "least_used_today",
+    "autoFallbackToEntireReservoir": false,
+    "requestTimeoutMs": 20000,
+    "rejectEmptyResponses": true,
+    "minResponseChars": 2,
+    "cooldowns": {
+      "rateLimit429Seconds": 65,
+      "serverError5xxSeconds": 30,
+      "timeoutOrNetworkSeconds": 25,
+      "emptyResponseSeconds": 20,
+      "modelOrPayload4xxSeconds": 1800,
+      "authOrInvalidKey4xxSeconds": 3600
+    }
+  },
+  "costOptimizations": {
+    "enableResponseCache": false,
+    "persistCacheInSqlite": true,
+    "sqliteCachePath": "./data/quota.sqlite",
+    "cacheTtlMinutes": 10080,
+    "requireScopedCacheKeys": true,
+    "minSignificanceForLlmCall": 0.55,
+    "disableThinkingTokensByDefault": true,
+    "bundleMultipleNpcsInOneRequest": false,
+    "maxNpcsPerBundledRequest": 1,
+    "deltaPromptingOnly": false,
+    "maxMemoriesPerPrompt": 4,
+    "maxCharsPerMemorySummary": 220,
+    "stripStopwordsInMemoryContext": false
+  },
+  "universalApiReservoir": [
+    {
+      "id": "reservoir_gemini_backup_1",
+      "enabled": false,
+      "label": "reservoir_gemini_backup_1",
+      "provider": "gemini",
+      "apiFormat": "gemini_native",
+      "apiUrls": [
+        "https://generativelanguage.googleapis.com/v1beta/models",
+        "https://generativelanguage.googleapis.com/v1/models"
+      ],
+      "model": "gemini-3.5-flash-lite",
+      "apiKeyEnv": "GEMINI_API_KEY_4",
+      "tier": "free",
+      "dailyRequestLimitHint": 500,
+      "minuteRequestLimitHint": 15
+    },
+    {
+      "id": "reservoir_groq_backup_1",
+      "enabled": false,
+      "label": "reservoir_groq_backup_1",
+      "provider": "groq",
+      "apiFormat": "openai_compatible",
+      "apiUrls": [
+        "https://api.groq.com/openai/v1/chat/completions"
+      ],
+      "model": "openai/gpt-oss-20b",
+      "apiKeyEnv": "GROQ_API_KEY_3",
+      "tier": "free",
+      "dailyRequestLimitHint": 1000,
+      "minuteRequestLimitHint": 30,
+      "minuteTokenLimitHint": 8000,
+      "dailyTokenLimitHint": 200000
+    },
+    {
+      "id": "reservoir_mistral_backup_1",
+      "enabled": false,
+      "label": "reservoir_mistral_backup_1",
+      "provider": "mistral",
+      "apiFormat": "openai_compatible",
+      "apiUrls": [
+        "https://api.mistral.ai/v1/chat/completions"
+      ],
+      "model": "mistral-small-latest",
+      "apiKeyEnv": "MISTRAL_API_KEY_2",
+      "tier": "free",
+      "dailyRequestLimitHint": 1500,
+      "minuteRequestLimitHint": 30
+    },
+    {
+      "id": "reservoir_openrouter_backup_1",
+      "enabled": false,
+      "label": "reservoir_openrouter_backup_1",
+      "provider": "openrouter",
+      "apiFormat": "openai_compatible",
+      "apiUrls": [
+        "https://openrouter.ai/api/v1/chat/completions"
+      ],
+      "model": "openrouter/free",
+      "apiKeyEnv": "OPENROUTER_API_KEY_3",
+      "tier": "free",
+      "dailyRequestLimitHint": 50,
+      "minuteRequestLimitHint": 20
+    },
+    {
+      "id": "reservoir_local_ollama",
+      "enabled": false,
+      "label": "reservoir_local_ollama",
+      "provider": "ollama_local",
+      "apiFormat": "openai_compatible",
+      "requiresApiKey": false,
+      "apiUrls": [
+        "http://127.0.0.1:11434/v1/chat/completions",
+        "http://localhost:11434/v1/chat/completions"
+      ],
+      "model": "llama3.2:3b",
+      "tier": "free",
+      "dailyRequestLimitHint": 999999,
+      "minuteRequestLimitHint": 9999
+    }
+  ],
+  "taskRouting": {
+    "npc_quick_reply": {
+      "description": "Kurze Alltags-Reaktionen, Begruessungen und spontane NPC-Kommentare in der Host-Praesentationsschicht",
+      "cascade": [
+        {
+          "provider": "gemini",
+          "model": "gemini-3.5-flash-lite",
+          "accountPool": [
+            "gemini_acc_1",
+            "gemini_acc_2",
+            "gemini_acc_3"
+          ]
+        },
+        {
+          "provider": "groq",
+          "model": "openai/gpt-oss-20b",
+          "accountPool": [
+            "groq_acc_1",
+            "groq_acc_2"
+          ]
+        },
+        {
+          "provider": "groq",
+          "model": "qwen/qwen3.8-27b",
+          "accountPool": [
+            "groq_acc_1",
+            "groq_acc_2"
+          ]
+        },
+        {
+          "provider": "openrouter",
+          "model": "openrouter/free",
+          "accountPool": [
+            "openrouter_acc_1",
+            "openrouter_acc_2"
+          ]
+        }
+      ],
+      "maxOutputTokens": 110,
+      "temperature": 0.65
+    },
+    "memory_summary_presentation": {
+      "description": "Read-Only Host-Zusammenfassung von recall()/beliefs() fuer UI/Spieler (schreibt NIEMALS in CONSOLIDATE_MEMORY des SDK-Kerns)",
+      "cascade": [
+        {
+          "provider": "gemini",
+          "model": "gemini-3.5-flash-lite",
+          "accountPool": [
+            "gemini_acc_2",
+            "gemini_acc_3",
+            "gemini_acc_1"
+          ]
+        },
+        {
+          "provider": "mistral",
+          "model": "mistral-small-latest",
+          "accountPool": [
+            "mistral_acc_1"
+          ]
+        },
+        {
+          "provider": "groq",
+          "model": "openai/gpt-oss-20b",
+          "accountPool": [
+            "groq_acc_2",
+            "groq_acc_1"
+          ]
+        }
+      ],
+      "maxOutputTokens": 160,
+      "temperature": 0.2
+    },
+    "memory_consolidation": {
+      "description": "Legacy-Alias fuer memory_summary_presentation (nur Host-Praesentation; npc(id).consolidate() im SDK 0.4.6 bleibt rein deterministisch)",
+      "cascade": [
+        {
+          "provider": "gemini",
+          "model": "gemini-3.5-flash-lite",
+          "accountPool": [
+            "gemini_acc_2",
+            "gemini_acc_3",
+            "gemini_acc_1"
+          ]
+        },
+        {
+          "provider": "mistral",
+          "model": "mistral-small-latest",
+          "accountPool": [
+            "mistral_acc_1"
+          ]
+        },
+        {
+          "provider": "groq",
+          "model": "openai/gpt-oss-20b",
+          "accountPool": [
+            "groq_acc_2",
+            "groq_acc_1"
+          ]
+        }
+      ],
+      "maxOutputTokens": 160,
+      "temperature": 0.2
+    },
+    "deep_social_dialogue": {
+      "description": "Schluesselgespraeche, Konfliktdialoge und sprachliche Ausformulierung bereits im Core beschlossener SHARE_MEMORY-/INTERPRET_MEMORY-Effekte",
+      "cascade": [
+        {
+          "provider": "gemini",
+          "model": "gemini-3.8-flash",
+          "accountPool": [
+            "gemini_acc_1",
+            "gemini_acc_3",
+            "gemini_acc_2"
+          ]
+        },
+        {
+          "provider": "groq",
+          "model": "openai/gpt-oss-120b",
+          "accountPool": [
+            "groq_acc_1",
+            "groq_acc_2"
+          ]
+        },
+        {
+          "provider": "groq",
+          "model": "qwen/qwen3.8-27b",
+          "accountPool": [
+            "groq_acc_1",
+            "groq_acc_2"
+          ]
+        },
+        {
+          "provider": "mistral",
+          "model": "mistral-small-latest",
+          "accountPool": [
+            "mistral_acc_1"
+          ]
+        },
+        {
+          "provider": "openrouter",
+          "model": "openrouter/free",
+          "accountPool": [
+            "openrouter_acc_1",
+            "openrouter_acc_2"
+          ]
+        },
+        {
+          "provider": "gemini",
+          "model": "gemini-3.5-flash-lite",
+          "accountPool": [
+            "gemini_acc_1",
+            "gemini_acc_2",
+            "gemini_acc_3"
+          ]
+        }
+      ],
+      "maxOutputTokens": 280,
+      "temperature": 0.6
+    },
+    "action_selection_helper": {
+      "description": "Nachrangiger Tie-Breaker / Erklaer-Helfer fuer availableActions() nach npc(id).decide() / planGoals() gemaess ALW-010/011/012 & ALW-018",
+      "requireJsonOutput": true,
+      "cascade": [
+        {
+          "provider": "gemini",
+          "model": "gemini-3.5-flash-lite",
+          "accountPool": [
+            "gemini_acc_1",
+            "gemini_acc_2",
+            "gemini_acc_3"
+          ]
+        },
+        {
+          "provider": "groq",
+          "model": "openai/gpt-oss-20b",
+          "accountPool": [
+            "groq_acc_1",
+            "groq_acc_2"
+          ]
+        },
+        {
+          "provider": "mistral",
+          "model": "mistral-small-latest",
+          "accountPool": [
+            "mistral_acc_1"
+          ]
+        }
+      ],
+      "maxOutputTokens": 90,
+      "temperature": 0.15
+    },
+    "resident_intention": {
+      "description": "Bewohner waehlt eine tatsaechlich moegliche Freizeit-/Arbeitsaktion; Entscheidung wird vor Ausfuehrung im kanonischen System geprueft.",
+      "requireJsonOutput": true,
+      "maxOutputTokens": 160,
+      "temperature": 0.55,
+      "cascade": [
+        {
+          "provider": "gemini",
+          "model": "gemini-3.5-flash-lite",
+          "accountPool": [
+            "gemini_acc_1",
+            "gemini_acc_2",
+            "gemini_acc_3"
+          ]
+        }
+      ]
+    }
+  },
+  "providers": {
+    "gemini": {
+      "enabled": true,
+      "apiFormat": "gemini_interactions",
+      "baseUrl": "https://generativelanguage.googleapis.com/v1beta/interactions",
+      "backupBaseUrls": [],
+      "notes": "Quotas gelten pro Google-Cloud-Projekt. Ausschliesslich apiKeyEnv verwenden (keine Klartext-Keys in der Config).",
+      "accounts": [
+        {
+          "id": "gemini_acc_1",
+          "label": "gemini_acc_1",
+          "apiKeyEnv": "GEMINI_API_KEY_1",
+          "customApiUrls": [],
+          "tier": "free",
+          "allowedTasks": [
+            "npc_quick_reply",
+            "deep_social_dialogue",
+            "action_selection_helper",
+            "memory_summary_presentation",
+            "memory_consolidation",
+            "resident_intention"
+          ],
+          "dailyRequestLimitHint": 500,
+          "minuteRequestLimitHint": 15
+        },
+        {
+          "id": "gemini_acc_2",
+          "label": "gemini_acc_2",
+          "apiKeyEnv": "GEMINI_API_KEY_2",
+          "customApiUrls": [],
+          "tier": "free",
+          "allowedTasks": [
+            "npc_quick_reply",
+            "memory_summary_presentation",
+            "memory_consolidation",
+            "action_selection_helper",
+            "deep_social_dialogue",
+            "resident_intention"
+          ],
+          "dailyRequestLimitHint": 500,
+          "minuteRequestLimitHint": 15
+        },
+        {
+          "id": "gemini_acc_3",
+          "label": "gemini_acc_3",
+          "apiKeyEnv": "GEMINI_API_KEY_3",
+          "customApiUrls": [],
+          "tier": "free",
+          "allowedTasks": [
+            "memory_summary_presentation",
+            "memory_consolidation",
+            "deep_social_dialogue",
+            "action_selection_helper",
+            "npc_quick_reply",
+            "resident_intention"
+          ],
+          "dailyRequestLimitHint": 500,
+          "minuteRequestLimitHint": 15
+        }
+      ],
+      "models": {
+        "gemini-3.5-flash-lite": {
+          "enabled": true,
+          "freeTierEligible": true,
+          "freeLimitsInfo": "ca. 15 RPM | 500 RPD pro Projekt | 250.000 TPM",
+          "paidCostInfoPer1MTokens": {
+            "inputUSD": 0.3,
+            "outputUSD": 2.5
+          },
+          "recommendedFor": [
+            "npc_quick_reply",
+            "memory_summary_presentation",
+            "action_selection_helper"
+          ],
+          "supportsThinkingConfig": true
+        },
+        "gemini-3.8-flash": {
+          "enabled": true,
+          "freeTierEligible": true,
+          "freeLimitsInfo": "ca. 5 RPM | 20 RPD pro Projekt | 250.000 TPM",
+          "paidCostInfoPer1MTokens": {
+            "inputUSD": 0.75,
+            "outputUSD": 3.75
+          },
+          "recommendedFor": [
+            "deep_social_dialogue"
+          ],
+          "supportsThinkingConfig": true
+        },
+        "gemini-2.5-flash-lite": {
+          "enabled": false,
+          "deprecatedSince": "2026-Q3",
+          "freeTierEligible": true,
+          "freeLimitsInfo": "Legacy-Modell (fuer Neuprojekte eingeschraenkt; ersetzt durch gemini-3.5-flash-lite)",
+          "paidCostInfoPer1MTokens": {
+            "inputUSD": 0.1,
+            "outputUSD": 0.4
+          },
+          "recommendedFor": [],
+          "supportsThinkingConfig": false
+        },
+        "gemini-3.1-pro-preview": {
+          "enabled": false,
+          "freeTierEligible": false,
+          "freeLimitsInfo": "Kein Free Tier verfuegbar",
+          "paidCostInfoPer1MTokens": {
+            "inputUSD": 2.0,
+            "outputUSD": 12.0
+          },
+          "recommendedFor": [
+            "Deaktiviert im kostenlosen Betrieb"
+          ]
+        },
+        "gemini-3.1-flash-lite": {
+          "enabled": true,
+          "freeTierEligible": true,
+          "freeLimitsInfo": "Projektbezogen; aktuelle Limits in Google AI Studio prüfen",
+          "paidCostInfoPer1MTokens": {
+            "inputUSD": 0.25,
+            "outputUSD": 1.5
+          },
+          "recommendedFor": [
+            "resident_intention"
+          ],
+          "supportsThinkingConfig": true
+        }
+      }
+    },
+    "groq": {
+      "enabled": false,
+      "apiFormat": "openai_compatible",
+      "baseUrl": "https://api.groq.com/openai/v1/chat/completions",
+      "backupBaseUrls": [],
+      "notes": "Stand Nov. 2026: llama-3.1-8b-instant & llama-3.3-70b-versatile wurden am 16.08.2026 abgeschaltet. Free-Limits gelten pro Organisation: 30 RPM, 1.000 RPD, 8.000 TPM, 200.000 TPD.",
+      "accounts": [
+        {
+          "id": "groq_acc_1",
+          "label": "groq_acc_1",
+          "apiKeyEnv": "GROQ_API_KEY_1",
+          "tier": "free",
+          "dailyRequestLimitHint": 1000,
+          "minuteRequestLimitHint": 30,
+          "minuteTokenLimitHint": 8000,
+          "dailyTokenLimitHint": 200000
+        },
+        {
+          "id": "groq_acc_2",
+          "label": "groq_acc_2",
+          "apiKeyEnv": "GROQ_API_KEY_2",
+          "tier": "free",
+          "dailyRequestLimitHint": 1000,
+          "minuteRequestLimitHint": 30,
+          "minuteTokenLimitHint": 8000,
+          "dailyTokenLimitHint": 200000
+        }
+      ],
+      "models": {
+        "openai/gpt-oss-20b": {
+          "enabled": false,
+          "freeTierEligible": true,
+          "freeLimitsInfo": "30 RPM | 1.000 RPD | 8.000 TPM | 200.000 TPD pro Organisation",
+          "paidCostInfoPer1MTokens": {
+            "inputUSD": 0.075,
+            "outputUSD": 0.3
+          },
+          "recommendedFor": [
+            "npc_quick_reply",
+            "memory_summary_presentation",
+            "action_selection_helper"
+          ]
+        },
+        "openai/gpt-oss-120b": {
+          "enabled": false,
+          "freeTierEligible": true,
+          "freeLimitsInfo": "30 RPM | 1.000 RPD | 8.000 TPM | 200.000 TPD pro Organisation",
+          "paidCostInfoPer1MTokens": {
+            "inputUSD": 0.15,
+            "outputUSD": 0.6
+          },
+          "recommendedFor": [
+            "deep_social_dialogue"
+          ]
+        },
+        "qwen/qwen3.8-27b": {
+          "enabled": false,
+          "freeTierEligible": true,
+          "freeLimitsInfo": "30 RPM | 1.000 RPD | 8.000 TPM | 200.000 TPD pro Organisation",
+          "paidCostInfoPer1MTokens": {
+            "inputUSD": 0.1,
+            "outputUSD": 0.35
+          },
+          "recommendedFor": [
+            "npc_quick_reply",
+            "deep_social_dialogue"
+          ]
+        }
+      }
+    },
+    "openrouter": {
+      "enabled": false,
+      "apiFormat": "openai_compatible",
+      "baseUrl": "https://openrouter.ai/api/v1/chat/completions",
+      "backupBaseUrls": [],
+      "notes": "Reine Free-Konten ohne >= $10 gekaufte Credits sind auf 50 RPD und 20 RPM begrenzt. Da spezifische :free-Slugs (wie meta-llama/llama-3.3-70b-instruct:free) regelmaessig rotieren und 404 liefern, ist openrouter/free als dynamischer Free-Router hinterlegt.",
+      "accounts": [
+        {
+          "id": "openrouter_acc_1",
+          "label": "openrouter_acc_1",
+          "apiKeyEnv": "OPENROUTER_API_KEY_1",
+          "tier": "free",
+          "dailyRequestLimitHint": 50,
+          "minuteRequestLimitHint": 20
+        },
+        {
+          "id": "openrouter_acc_2",
+          "label": "openrouter_acc_2",
+          "apiKeyEnv": "OPENROUTER_API_KEY_2",
+          "tier": "free",
+          "dailyRequestLimitHint": 50,
+          "minuteRequestLimitHint": 20
+        }
+      ],
+      "models": {
+        "openrouter/free": {
+          "enabled": false,
+          "freeTierEligible": true,
+          "freeLimitsInfo": "20 RPM | 50 RPD (ohne >=$10 Credits) bzw. 1.000 RPD (mit >=$10 Credits)",
+          "paidCostInfoPer1MTokens": {
+            "inputUSD": 0.0,
+            "outputUSD": 0.0
+          },
+          "recommendedFor": [
+            "npc_quick_reply",
+            "deep_social_dialogue"
+          ]
+        }
+      }
+    },
+    "mistral": {
+      "enabled": false,
+      "apiFormat": "openai_compatible",
+      "baseUrl": "https://api.mistral.ai/v1/chat/completions",
+      "backupBaseUrls": [],
+      "accounts": [
+        {
+          "id": "mistral_acc_1",
+          "label": "mistral_acc_1",
+          "apiKeyEnv": "MISTRAL_API_KEY_1",
+          "tier": "free",
+          "dailyRequestLimitHint": 1500,
+          "minuteRequestLimitHint": 30
+        }
+      ],
+      "models": {
+        "mistral-small-latest": {
+          "enabled": false,
+          "freeTierEligible": true,
+          "freeLimitsInfo": "Experiment Tier: ca. 30 RPM | 1.500 RPD | 500.000 TPM",
+          "paidCostInfoPer1MTokens": {
+            "inputUSD": 0.1,
+            "outputUSD": 0.3
+          },
+          "recommendedFor": [
+            "memory_summary_presentation",
+            "deep_social_dialogue",
+            "action_selection_helper"
+          ]
+        }
+      }
+    },
+    "ollama_local": {
+      "enabled": false,
+      "apiFormat": "openai_compatible",
+      "requiresApiKey": false,
+      "baseUrl": "http://127.0.0.1:11434/v1/chat/completions",
+      "backupBaseUrls": [
+        "http://localhost:11434/v1/chat/completions"
+      ],
+      "accounts": [
+        {
+          "id": "local_default",
+          "label": "local_default",
+          "requiresApiKey": false,
+          "tier": "free",
+          "dailyRequestLimitHint": 999999,
+          "minuteRequestLimitHint": 9999
+        }
+      ],
+      "models": {
+        "llama3.2:3b": {
+          "enabled": false,
+          "freeTierEligible": true,
+          "freeLimitsInfo": "Lokal unbegrenzt (0,00 EUR, kein API-Key erforderlich)",
+          "paidCostInfoPer1MTokens": {
+            "inputUSD": 0.0,
+            "outputUSD": 0.0
+          },
+          "recommendedFor": [
+            "npc_quick_reply",
+            "memory_summary_presentation",
+            "action_selection_helper"
+          ]
+        }
+      }
+    }
+  }
+}

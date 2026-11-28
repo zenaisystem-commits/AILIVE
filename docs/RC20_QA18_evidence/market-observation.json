@@ -1,0 +1,16 @@
+{
+  "scope": "interim read-only journal observation, not full integration",
+  "sequence": 13514,
+  "simMinute": 2365,
+  "receipt": {
+    "buyerId": "sarah",
+    "feeCents": 25,
+    "food": "bread",
+    "id": "market-sale-13514",
+    "minute": 2365,
+    "priceCents": 225,
+    "sellerId": "nora",
+    "stallId": "markt-hofmitte"
+  },
+  "journalVersionAtObservation": 14172
+}

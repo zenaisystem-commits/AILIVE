@@ -1,0 +1,50 @@
+{
+  "status": "PASS",
+  "beforeBudget": 800,
+  "afterPurchaseBudget": 150,
+  "purchase": {
+    "actorId": "lea",
+    "at": 627,
+    "delivered": false,
+    "due": 717,
+    "fund": "EARNED",
+    "id": "tool-order-332",
+    "kind": "trowel",
+    "price": 650
+  },
+  "craft": {
+    "actorId": "lea",
+    "id": "tool-receipt-863",
+    "inputs": [
+      "tool-start-5",
+      "tool-start-6"
+    ],
+    "kind": "CRAFT",
+    "minute": 993,
+    "target": "tool-made-863"
+  },
+  "worn": 21,
+  "diagnosis": {
+    "cap": 24,
+    "code": "CLEAN",
+    "minute": 1271,
+    "remaining": 21
+  },
+  "repaired": 24,
+  "repairMidwayJournal": {
+    "stateHash": "d4c8821535eda8a93b5ba3b9861ed872dc39a66bd9d3a8b56419e5990f4dfe09",
+    "version": 1352,
+    "events": 1352
+  },
+  "halfwayJournal": {
+    "stateHash": "0d40ec8b3e4e589f376c5fe1c25e15d4a79f9b726c0cf5a7f096c7a22596a243",
+    "version": 842,
+    "events": 842
+  },
+  "journal": {
+    "stateHash": "2748d64d642086af1938551f2ee8bfeb20ced5d9f8bdaf88efca173fc5671c4a",
+    "version": 1366,
+    "events": 1366
+  },
+  "simMinute": 1276
+}

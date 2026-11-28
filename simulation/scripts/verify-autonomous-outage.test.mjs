@@ -1,0 +1,10 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {summarizeOutage,runOutageArm} from './verify-autonomous-outage.mjs';
+const row=(minute,condition,job=null,earnedCents=0)=>({minute,condition,job,earnedCents});
+const job=(startedAt,actorId='lea')=>({equipment:'computer',startedAt,actorId});
+test('counts observed outage intervals and restoration, not wages lost',()=>{assert.deepEqual(summarizeOutage([row(1,0),row(2,0,job(2)),row(3,60,null,2400)]),{observedMinutes:2,unavailableAtIntervalStartMinutes:2,firstRepair:{minute:2,actorId:'lea',startedAt:2},firstRestored:3,observedRepairAttempts:1,earnedDeltaCents:2400});});
+test('no repair is a valid observation, not an invented recovery',()=>{const r=summarizeOutage([row(1,0),row(2,0)]);assert.equal(r.firstRestored,null);assert.equal(r.firstRepair,null);assert.equal(r.unavailableAtIntervalStartMinutes,1);});
+test('counts a retry but not repeated snapshots of a job or other equipment',()=>{const r=summarizeOutage([row(1,0,job(1)),row(2,0,job(1)),row(3,0,{equipment:'pump'}),row(4,0,job(4,'jonas'))]);assert.equal(r.observedRepairAttempts,2);});
+test('rejects gaps and invalid condition',()=>{for(const rows of [[],[row(1,-1)],[row(1,121)],[row(1,0),row(3,0)]])assert.throws(()=>summarizeOutage(rows));});
+test('rejects invalid experiment inputs before creating world',async()=>{for(const args of [[1,60,true],[17,0,true],[17,361,true],[17,60,'true']])await assert.rejects(runOutageArm(...args));});

@@ -1,0 +1,42 @@
+{
+  "result": "PASS_RETAINED_FIXTURES",
+  "source": "DEV70d16 retained pre-service 72h fixtures (DEV70d15 runtime baseline; not immutable-tree current release evidence)",
+  "verification": "createLivingCore on isolated copies; world.verify() with default full snapshot and journal verification; stored state hash matched",
+  "newColdStartsOrAdvance": false,
+  "eventsTotal": 90715,
+  "runs": [
+    {
+      "seed": 17,
+      "result": "PASS_CANONICAL_REPLAY",
+      "sourceVersion": 30071,
+      "sourceStoredHash": "06a95e1841b12c40c769be98a84f8f1a65ddbcc919b9291e1ead1471deb63c90",
+      "proof": {
+        "stateHash": "06a95e1841b12c40c769be98a84f8f1a65ddbcc919b9291e1ead1471deb63c90",
+        "version": 30071,
+        "events": 30071
+      }
+    },
+    {
+      "seed": 41,
+      "result": "PASS_CANONICAL_REPLAY",
+      "sourceVersion": 29369,
+      "sourceStoredHash": "fef9ea167b6df779d84fb8dd01074cba019019bc3fe764148d18a0ed0ab0d69e",
+      "proof": {
+        "stateHash": "fef9ea167b6df779d84fb8dd01074cba019019bc3fe764148d18a0ed0ab0d69e",
+        "version": 29369,
+        "events": 29369
+      }
+    },
+    {
+      "seed": 73,
+      "result": "PASS_CANONICAL_REPLAY",
+      "sourceVersion": 31275,
+      "sourceStoredHash": "99cb4b949cc0149b80cdcd1808e88a700b591e586c0e31f449274269d873d13a",
+      "proof": {
+        "stateHash": "99cb4b949cc0149b80cdcd1808e88a700b591e586c0e31f449274269d873d13a",
+        "version": 31275,
+        "events": 31275
+      }
+    }
+  ]
+}

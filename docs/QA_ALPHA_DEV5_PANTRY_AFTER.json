@@ -1,0 +1,849 @@
+{
+  "seed": 17,
+  "minutes": 631,
+  "proof": {
+    "stateHash": "7181f9ab693ffe2f69ed83484c9b30bd4aede27491141c79c608a4330e286802",
+    "version": 4354,
+    "events": 4354
+  },
+  "reopen": {
+    "stateHash": "7181f9ab693ffe2f69ed83484c9b30bd4aede27491141c79c608a4330e286802",
+    "version": 4354,
+    "events": 4354
+  },
+  "trace": [
+    {
+      "intent": {
+        "createdVersion": 20,
+        "evidenceVersion": 446,
+        "food": "bread",
+        "gardenSeenAt": 0,
+        "kind": "PANTRY",
+        "lifeSeenAt": 0,
+        "partnerId": null,
+        "personId": "jonas",
+        "reason": "FOOD_EATEN",
+        "simMinute": 481,
+        "stage": "CONFIRMED",
+        "target": null,
+        "traceId": "goalpilot_jonas_481_20",
+        "updatedAt": 529,
+        "workSeenAt": 0
+      },
+      "stockBefore": {
+        "apple": 4,
+        "bread": 4
+      },
+      "stockAfter": {
+        "apple": 4,
+        "bread": 3
+      },
+      "inventory": {
+        "apple": 0,
+        "bread": 0
+      },
+      "hunger": 44
+    },
+    {
+      "intent": {
+        "createdVersion": 18,
+        "evidenceVersion": 494,
+        "food": "bread",
+        "gardenSeenAt": 0,
+        "kind": "PANTRY",
+        "lifeSeenAt": 0,
+        "partnerId": null,
+        "personId": "sarah",
+        "reason": "FOOD_EATEN",
+        "simMinute": 481,
+        "stage": "CONFIRMED",
+        "target": null,
+        "traceId": "goalpilot_sarah_481_18",
+        "updatedAt": 534,
+        "workSeenAt": 0
+      },
+      "stockBefore": {
+        "apple": 4,
+        "bread": 3
+      },
+      "stockAfter": {
+        "apple": 4,
+        "bread": 2
+      },
+      "inventory": {
+        "apple": 0,
+        "bread": 0
+      },
+      "hunger": 46
+    },
+    {
+      "intent": {
+        "createdVersion": 22,
+        "evidenceVersion": 546,
+        "food": "bread",
+        "gardenSeenAt": 0,
+        "kind": "PANTRY",
+        "lifeSeenAt": 0,
+        "partnerId": null,
+        "personId": "mia",
+        "reason": "FOOD_EATEN",
+        "simMinute": 481,
+        "stage": "CONFIRMED",
+        "target": null,
+        "traceId": "goalpilot_mia_481_22",
+        "updatedAt": 539,
+        "workSeenAt": 0
+      },
+      "stockBefore": {
+        "apple": 4,
+        "bread": 2
+      },
+      "stockAfter": {
+        "apple": 4,
+        "bread": 1
+      },
+      "inventory": {
+        "apple": 0,
+        "bread": 0
+      },
+      "hunger": 42
+    },
+    {
+      "intent": {
+        "createdVersion": 23,
+        "evidenceVersion": 618,
+        "food": "bread",
+        "gardenSeenAt": 0,
+        "kind": "PANTRY",
+        "lifeSeenAt": 0,
+        "partnerId": null,
+        "personId": "nora",
+        "reason": "FOOD_EATEN",
+        "simMinute": 481,
+        "stage": "CONFIRMED",
+        "target": null,
+        "traceId": "goalpilot_nora_481_23",
+        "updatedAt": 548,
+        "workSeenAt": 0
+      },
+      "stockBefore": {
+        "apple": 4,
+        "bread": 1
+      },
+      "stockAfter": {
+        "apple": 4,
+        "bread": 0
+      },
+      "inventory": {
+        "apple": 0,
+        "bread": 0
+      },
+      "hunger": 50
+    },
+    {
+      "intent": {
+        "createdVersion": 21,
+        "evidenceVersion": 728,
+        "food": "bread",
+        "gardenSeenAt": 0,
+        "kind": "PANTRY",
+        "lifeSeenAt": 0,
+        "partnerId": null,
+        "personId": "lea",
+        "reason": "PANTRY_EMPTY",
+        "simMinute": 481,
+        "stage": "INVALIDATED",
+        "target": null,
+        "traceId": "goalpilot_lea_481_21",
+        "updatedAt": 563,
+        "workSeenAt": 0
+      },
+      "stockBefore": {
+        "apple": 4,
+        "bread": 0
+      },
+      "stockAfter": {
+        "apple": 4,
+        "bread": 0
+      },
+      "inventory": {
+        "apple": 0,
+        "bread": 0
+      },
+      "hunger": 71
+    },
+    {
+      "intent": {
+        "createdVersion": 733,
+        "evidenceVersion": 738,
+        "food": "apple",
+        "gardenSeenAt": 0,
+        "kind": "PANTRY",
+        "lifeSeenAt": 8,
+        "partnerId": null,
+        "personId": "lea",
+        "reason": "FOOD_EATEN",
+        "simMinute": 564,
+        "stage": "CONFIRMED",
+        "target": null,
+        "traceId": "goalpilot_lea_564_733",
+        "updatedAt": 564,
+        "workSeenAt": 0
+      },
+      "stockBefore": {
+        "apple": 4,
+        "bread": 0
+      },
+      "stockAfter": {
+        "apple": 3,
+        "bread": 0
+      },
+      "inventory": {
+        "apple": 0,
+        "bread": 0
+      },
+      "hunger": 49
+    },
+    {
+      "intent": {
+        "createdVersion": 19,
+        "evidenceVersion": 762,
+        "food": "bread",
+        "gardenSeenAt": 0,
+        "kind": "PANTRY",
+        "lifeSeenAt": 0,
+        "partnerId": null,
+        "personId": "tim",
+        "reason": "PANTRY_EMPTY",
+        "simMinute": 481,
+        "stage": "INVALIDATED",
+        "target": null,
+        "traceId": "goalpilot_tim_481_19",
+        "updatedAt": 566,
+        "workSeenAt": 0
+      },
+      "stockBefore": {
+        "apple": 3,
+        "bread": 0
+      },
+      "stockAfter": {
+        "apple": 3,
+        "bread": 0
+      },
+      "inventory": {
+        "apple": 0,
+        "bread": 0
+      },
+      "hunger": 75
+    },
+    {
+      "intent": {
+        "createdVersion": 768,
+        "evidenceVersion": 858,
+        "food": "apple",
+        "gardenSeenAt": 0,
+        "kind": "PANTRY",
+        "lifeSeenAt": 10,
+        "partnerId": null,
+        "personId": "tim",
+        "reason": "FOOD_EATEN",
+        "simMinute": 567,
+        "stage": "CONFIRMED",
+        "target": null,
+        "traceId": "goalpilot_tim_567_768",
+        "updatedAt": 580,
+        "workSeenAt": 0
+      },
+      "stockBefore": {
+        "apple": 3,
+        "bread": 0
+      },
+      "stockAfter": {
+        "apple": 2,
+        "bread": 0
+      },
+      "inventory": {
+        "apple": 0,
+        "bread": 0
+      },
+      "hunger": 54
+    },
+    {
+      "intent": {
+        "createdVersion": 3533,
+        "evidenceVersion": 3538,
+        "food": "bread",
+        "gardenSeenAt": 11,
+        "kind": "PANTRY",
+        "lifeSeenAt": 12,
+        "partnerId": null,
+        "personId": "tim",
+        "reason": "FOOD_EATEN",
+        "simMinute": 1001,
+        "stage": "CONFIRMED",
+        "target": null,
+        "traceId": "goalpilot_tim_1001_3533",
+        "updatedAt": 1001,
+        "workSeenAt": 2
+      },
+      "stockBefore": {
+        "apple": 2,
+        "bread": 4
+      },
+      "stockAfter": {
+        "apple": 2,
+        "bread": 3
+      },
+      "inventory": {
+        "apple": 0,
+        "bread": 0
+      },
+      "hunger": 33
+    },
+    {
+      "intent": {
+        "createdVersion": 3266,
+        "evidenceVersion": 3779,
+        "food": "apple",
+        "gardenSeenAt": 11,
+        "kind": "PANTRY",
+        "lifeSeenAt": 12,
+        "partnerId": null,
+        "personId": "sarah",
+        "reason": "FOOD_EATEN",
+        "simMinute": 959,
+        "stage": "CONFIRMED",
+        "target": null,
+        "traceId": "goalpilot_sarah_959_3266",
+        "updatedAt": 1033,
+        "workSeenAt": 2
+      },
+      "stockBefore": {
+        "apple": 2,
+        "bread": 3
+      },
+      "stockAfter": {
+        "apple": 1,
+        "bread": 3
+      },
+      "inventory": {
+        "apple": 0,
+        "bread": 0
+      },
+      "hunger": 40
+    },
+    {
+      "intent": {
+        "createdVersion": 3823,
+        "evidenceVersion": 3894,
+        "food": "bread",
+        "gardenSeenAt": 11,
+        "kind": "PANTRY",
+        "lifeSeenAt": 16,
+        "partnerId": null,
+        "personId": "lea",
+        "reason": "FOOD_EATEN",
+        "simMinute": 1038,
+        "stage": "CONFIRMED",
+        "target": null,
+        "traceId": "goalpilot_lea_1038_3823",
+        "updatedAt": 1047,
+        "workSeenAt": 2
+      },
+      "stockBefore": {
+        "apple": 1,
+        "bread": 3
+      },
+      "stockAfter": {
+        "apple": 1,
+        "bread": 2
+      },
+      "inventory": {
+        "apple": 0,
+        "bread": 0
+      },
+      "hunger": 30
+    }
+  ],
+  "ledger": {
+    "counters": {
+      "cancelled": 0,
+      "confirmed": 20,
+      "expired": 0,
+      "failed": 1,
+      "invalidated": 2,
+      "registered": 25
+    },
+    "pending": {
+      "jonas": {
+        "createdVersion": 4275,
+        "evidenceVersion": null,
+        "food": "bread",
+        "gardenSeenAt": 23,
+        "kind": "PANTRY",
+        "lifeSeenAt": 18,
+        "partnerId": null,
+        "personId": "jonas",
+        "reason": "WALKING_TO_FOOD",
+        "simMinute": 1102,
+        "stage": "ACTIVE",
+        "target": null,
+        "traceId": "goalpilot_jonas_1102_4275",
+        "updatedAt": 1102,
+        "workSeenAt": 2
+      },
+      "nora": {
+        "createdVersion": 4258,
+        "evidenceVersion": null,
+        "food": "bread",
+        "gardenSeenAt": 23,
+        "kind": "PANTRY",
+        "lifeSeenAt": 18,
+        "partnerId": null,
+        "personId": "nora",
+        "reason": "WALKING_TO_FOOD",
+        "simMinute": 1100,
+        "stage": "ACTIVE",
+        "target": null,
+        "traceId": "goalpilot_nora_1100_4258",
+        "updatedAt": 1100,
+        "workSeenAt": 2
+      }
+    },
+    "recent": [
+      {
+        "createdVersion": 20,
+        "evidenceVersion": 446,
+        "food": "bread",
+        "gardenSeenAt": 0,
+        "kind": "PANTRY",
+        "lifeSeenAt": 0,
+        "partnerId": null,
+        "personId": "jonas",
+        "reason": "FOOD_EATEN",
+        "simMinute": 481,
+        "stage": "CONFIRMED",
+        "target": null,
+        "traceId": "goalpilot_jonas_481_20",
+        "updatedAt": 529,
+        "workSeenAt": 0
+      },
+      {
+        "createdVersion": 18,
+        "evidenceVersion": 494,
+        "food": "bread",
+        "gardenSeenAt": 0,
+        "kind": "PANTRY",
+        "lifeSeenAt": 0,
+        "partnerId": null,
+        "personId": "sarah",
+        "reason": "FOOD_EATEN",
+        "simMinute": 481,
+        "stage": "CONFIRMED",
+        "target": null,
+        "traceId": "goalpilot_sarah_481_18",
+        "updatedAt": 534,
+        "workSeenAt": 0
+      },
+      {
+        "createdVersion": 22,
+        "evidenceVersion": 546,
+        "food": "bread",
+        "gardenSeenAt": 0,
+        "kind": "PANTRY",
+        "lifeSeenAt": 0,
+        "partnerId": null,
+        "personId": "mia",
+        "reason": "FOOD_EATEN",
+        "simMinute": 481,
+        "stage": "CONFIRMED",
+        "target": null,
+        "traceId": "goalpilot_mia_481_22",
+        "updatedAt": 539,
+        "workSeenAt": 0
+      },
+      {
+        "createdVersion": 23,
+        "evidenceVersion": 618,
+        "food": "bread",
+        "gardenSeenAt": 0,
+        "kind": "PANTRY",
+        "lifeSeenAt": 0,
+        "partnerId": null,
+        "personId": "nora",
+        "reason": "FOOD_EATEN",
+        "simMinute": 481,
+        "stage": "CONFIRMED",
+        "target": null,
+        "traceId": "goalpilot_nora_481_23",
+        "updatedAt": 548,
+        "workSeenAt": 0
+      },
+      {
+        "createdVersion": 624,
+        "evidenceVersion": 658,
+        "food": null,
+        "gardenSeenAt": 0,
+        "kind": "ROAM",
+        "lifeSeenAt": 8,
+        "partnerId": null,
+        "personId": "nora",
+        "reason": "EXPLORATION_ARRIVAL_V1",
+        "simMinute": 549,
+        "stage": "CONFIRMED",
+        "target": {
+          "x": 42,
+          "y": 5
+        },
+        "traceId": "goalpilot_nora_549_624",
+        "updatedAt": 553,
+        "workSeenAt": 0
+      },
+      {
+        "createdVersion": 21,
+        "evidenceVersion": 728,
+        "food": "bread",
+        "gardenSeenAt": 0,
+        "kind": "PANTRY",
+        "lifeSeenAt": 0,
+        "partnerId": null,
+        "personId": "lea",
+        "reason": "PANTRY_EMPTY",
+        "simMinute": 481,
+        "stage": "INVALIDATED",
+        "target": null,
+        "traceId": "goalpilot_lea_481_21",
+        "updatedAt": 563,
+        "workSeenAt": 0
+      },
+      {
+        "createdVersion": 733,
+        "evidenceVersion": 738,
+        "food": "apple",
+        "gardenSeenAt": 0,
+        "kind": "PANTRY",
+        "lifeSeenAt": 8,
+        "partnerId": null,
+        "personId": "lea",
+        "reason": "FOOD_EATEN",
+        "simMinute": 564,
+        "stage": "CONFIRMED",
+        "target": null,
+        "traceId": "goalpilot_lea_564_733",
+        "updatedAt": 564,
+        "workSeenAt": 0
+      },
+      {
+        "createdVersion": 19,
+        "evidenceVersion": 762,
+        "food": "bread",
+        "gardenSeenAt": 0,
+        "kind": "PANTRY",
+        "lifeSeenAt": 0,
+        "partnerId": null,
+        "personId": "tim",
+        "reason": "PANTRY_EMPTY",
+        "simMinute": 481,
+        "stage": "INVALIDATED",
+        "target": null,
+        "traceId": "goalpilot_tim_481_19",
+        "updatedAt": 566,
+        "workSeenAt": 0
+      },
+      {
+        "createdVersion": 768,
+        "evidenceVersion": 858,
+        "food": "apple",
+        "gardenSeenAt": 0,
+        "kind": "PANTRY",
+        "lifeSeenAt": 10,
+        "partnerId": null,
+        "personId": "tim",
+        "reason": "FOOD_EATEN",
+        "simMinute": 567,
+        "stage": "CONFIRMED",
+        "target": null,
+        "traceId": "goalpilot_tim_567_768",
+        "updatedAt": 580,
+        "workSeenAt": 0
+      },
+      {
+        "createdVersion": 945,
+        "evidenceVersion": 980,
+        "food": null,
+        "gardenSeenAt": 0,
+        "kind": "ROAM",
+        "lifeSeenAt": 12,
+        "partnerId": null,
+        "personId": "tim",
+        "reason": "EXPLORATION_ARRIVAL_V1",
+        "simMinute": 594,
+        "stage": "CONFIRMED",
+        "target": {
+          "x": 45,
+          "y": 8
+        },
+        "traceId": "goalpilot_tim_594_945",
+        "updatedAt": 598,
+        "workSeenAt": 0
+      },
+      {
+        "createdVersion": 1000,
+        "evidenceVersion": 1061,
+        "food": null,
+        "gardenSeenAt": 0,
+        "kind": "STUDY",
+        "lifeSeenAt": 12,
+        "partnerId": null,
+        "personId": "jonas",
+        "reason": "STUDY_COMPLETED_V1",
+        "simMinute": 600,
+        "stage": "CONFIRMED",
+        "studyObjectId": "house-pantry",
+        "target": {
+          "x": 39,
+          "y": 9
+        },
+        "traceId": "goalpilot_jonas_600_1000",
+        "updatedAt": 610,
+        "workSeenAt": 0
+      },
+      {
+        "createdVersion": 1515,
+        "evidenceVersion": 1553,
+        "food": null,
+        "gardenSeenAt": 0,
+        "kind": "STUDY",
+        "lifeSeenAt": 12,
+        "partnerId": null,
+        "personId": "jonas",
+        "reason": "STUDY_COMPLETED_V1",
+        "simMinute": 678,
+        "stage": "CONFIRMED",
+        "studyObjectId": "yard-walk",
+        "target": {
+          "x": 67,
+          "y": 35
+        },
+        "traceId": "goalpilot_jonas_678_1515",
+        "updatedAt": 685,
+        "workSeenAt": 0
+      },
+      {
+        "createdVersion": 1632,
+        "evidenceVersion": 1684,
+        "food": null,
+        "gardenSeenAt": 0,
+        "kind": "ROAM",
+        "lifeSeenAt": 12,
+        "partnerId": null,
+        "personId": "tim",
+        "reason": "EXPLORATION_ARRIVAL_V1",
+        "simMinute": 696,
+        "stage": "CONFIRMED",
+        "target": {
+          "x": 40,
+          "y": 24
+        },
+        "traceId": "goalpilot_tim_696_1632",
+        "updatedAt": 702,
+        "workSeenAt": 0
+      },
+      {
+        "createdVersion": 555,
+        "evidenceVersion": 1764,
+        "food": null,
+        "gardenSeenAt": 0,
+        "kind": "GARDEN",
+        "lifeSeenAt": 6,
+        "partnerId": null,
+        "personId": "mia",
+        "reason": "GARDEN_PLANTED",
+        "simMinute": 540,
+        "stage": "CONFIRMED",
+        "target": null,
+        "traceId": "goalpilot_mia_540_555",
+        "updatedAt": 713,
+        "workSeenAt": 0
+      },
+      {
+        "createdVersion": 1769,
+        "evidenceVersion": 1780,
+        "food": null,
+        "gardenSeenAt": 11,
+        "kind": "ROAM",
+        "lifeSeenAt": 12,
+        "partnerId": null,
+        "personId": "nora",
+        "reason": "EXPLORATION_ARRIVAL_V1",
+        "simMinute": 714,
+        "stage": "CONFIRMED",
+        "target": {
+          "x": 71,
+          "y": 8
+        },
+        "traceId": "goalpilot_nora_714_1769",
+        "updatedAt": 715,
+        "workSeenAt": 1
+      },
+      {
+        "createdVersion": 1900,
+        "evidenceVersion": 1939,
+        "food": null,
+        "gardenSeenAt": 11,
+        "kind": "ROAM",
+        "lifeSeenAt": 12,
+        "partnerId": null,
+        "personId": "jonas",
+        "reason": "EXPLORATION_ARRIVAL_V1",
+        "simMinute": 732,
+        "stage": "CONFIRMED",
+        "target": {
+          "x": 18,
+          "y": 36
+        },
+        "traceId": "goalpilot_jonas_732_1900",
+        "updatedAt": 736,
+        "workSeenAt": 1
+      },
+      {
+        "createdVersion": 2561,
+        "evidenceVersion": 2598,
+        "food": null,
+        "gardenSeenAt": 11,
+        "kind": "ROAM",
+        "lifeSeenAt": 12,
+        "partnerId": null,
+        "personId": "jonas",
+        "reason": "EXPLORATION_ARRIVAL_V1",
+        "simMinute": 826,
+        "stage": "CONFIRMED",
+        "target": {
+          "x": 22,
+          "y": 34
+        },
+        "traceId": "goalpilot_jonas_826_2561",
+        "updatedAt": 830,
+        "workSeenAt": 2
+      },
+      {
+        "createdVersion": 3533,
+        "evidenceVersion": 3538,
+        "food": "bread",
+        "gardenSeenAt": 11,
+        "kind": "PANTRY",
+        "lifeSeenAt": 12,
+        "partnerId": null,
+        "personId": "tim",
+        "reason": "FOOD_EATEN",
+        "simMinute": 1001,
+        "stage": "CONFIRMED",
+        "target": null,
+        "traceId": "goalpilot_tim_1001_3533",
+        "updatedAt": 1001,
+        "workSeenAt": 2
+      },
+      {
+        "createdVersion": 3544,
+        "evidenceVersion": 3575,
+        "food": null,
+        "gardenSeenAt": 11,
+        "kind": "ROAM",
+        "lifeSeenAt": 14,
+        "partnerId": null,
+        "personId": "tim",
+        "reason": "EXPLORATION_ARRIVAL_V1",
+        "simMinute": 1002,
+        "stage": "CONFIRMED",
+        "target": {
+          "x": 43,
+          "y": 5
+        },
+        "traceId": "goalpilot_tim_1002_3544",
+        "updatedAt": 1006,
+        "workSeenAt": 2
+      },
+      {
+        "createdVersion": 3266,
+        "evidenceVersion": 3779,
+        "food": "apple",
+        "gardenSeenAt": 11,
+        "kind": "PANTRY",
+        "lifeSeenAt": 12,
+        "partnerId": null,
+        "personId": "sarah",
+        "reason": "FOOD_EATEN",
+        "simMinute": 959,
+        "stage": "CONFIRMED",
+        "target": null,
+        "traceId": "goalpilot_sarah_959_3266",
+        "updatedAt": 1033,
+        "workSeenAt": 2
+      },
+      {
+        "createdVersion": 3823,
+        "evidenceVersion": 3894,
+        "food": "bread",
+        "gardenSeenAt": 11,
+        "kind": "PANTRY",
+        "lifeSeenAt": 16,
+        "partnerId": null,
+        "personId": "lea",
+        "reason": "FOOD_EATEN",
+        "simMinute": 1038,
+        "stage": "CONFIRMED",
+        "target": null,
+        "traceId": "goalpilot_lea_1038_3823",
+        "updatedAt": 1047,
+        "workSeenAt": 2
+      },
+      {
+        "createdVersion": 3791,
+        "evidenceVersion": null,
+        "food": null,
+        "gardenSeenAt": 11,
+        "kind": "SOCIAL",
+        "lifeSeenAt": 16,
+        "partnerId": "sarah",
+        "personId": "tim",
+        "reason": "LEISURE_CONTACT_INTERRUPTED",
+        "simMinute": 1034,
+        "stage": "FAILED",
+        "target": null,
+        "traceId": "goalpilot_leisure_social_tim_1034_3791",
+        "updatedAt": 1060,
+        "workSeenAt": 2
+      },
+      {
+        "createdVersion": 3972,
+        "evidenceVersion": 4151,
+        "food": null,
+        "gardenSeenAt": 11,
+        "kind": "SOCIAL",
+        "lifeSeenAt": 18,
+        "partnerId": "sarah",
+        "personId": "lea",
+        "reason": "LEISURE_CONTACT_COMPLETED_V1",
+        "simMinute": 1060,
+        "stage": "CONFIRMED",
+        "target": null,
+        "traceId": "goalpilot_leisure_social_lea_1060_3972",
+        "updatedAt": 1086,
+        "workSeenAt": 2
+      }
+    ]
+  },
+  "pantry": {
+    "apple": 5,
+    "bread": 2
+  },
+  "hunger": {
+    "jonas": 63,
+    "lea": 32,
+    "mia": 61,
+    "nora": 68,
+    "sarah": 42,
+    "tim": 36
+  },
+  "minute": 1111
+}

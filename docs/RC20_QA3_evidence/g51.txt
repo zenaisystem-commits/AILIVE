@@ -1,0 +1,90 @@
+(node:37916) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+TAP version 13
+# Subtest: bounded own reflection, no conclusion from one episode, new counterevidence neutralizes
+ok 1 - bounded own reflection, no conclusion from one episode, new counterevidence neutralizes
+  ---
+  duration_ms: 2.284186
+  type: 'test'
+  ...
+# Subtest: foreign, stale, wrong recipe/context and ambiguous recall have no influence
+ok 2 - foreign, stale, wrong recipe/context and ambiguous recall have no influence
+  ---
+  duration_ms: 0.608395
+  type: 'test'
+  ...
+# Subtest: one-point adjustment preserves baseline ties and does not override larger feasibility gap
+ok 3 - one-point adjustment preserves baseline ties and does not override larger feasibility gap
+  ---
+  duration_ms: 0.679211
+  type: 'test'
+  ...
+# Subtest: actual house dispatcher selects different eligible volunteer from controlled private evidence
+ok 4 - actual house dispatcher selects different eligible volunteer from controlled private evidence
+  ---
+  duration_ms: 10.4501
+  type: 'test'
+  ...
+# Subtest: existing need/intent and practice cap still veto a new reflective choice
+ok 5 - existing need/intent and practice cap still veto a new reflective choice
+  ---
+  duration_ms: 1.197972
+  type: 'test'
+  ...
+# Subtest: single and counterevidence keep baseline; wrong owner cannot favor a volunteer
+ok 6 - single and counterevidence keep baseline; wrong owner cannot favor a volunteer
+  ---
+  duration_ms: 1.98053
+  type: 'test'
+  ...
+# Subtest: REFLECTION profile is offline and distinct; actual ticks and cold reopen
+ok 7 - REFLECTION profile is offline and distinct; actual ticks and cold reopen
+  ---
+  duration_ms: 1081.044713
+  type: 'test'
+  ...
+# Subtest: identical negative evidence permits different willingness without changing hypothesis or traits
+ok 8 - identical negative evidence permits different willingness without changing hypothesis or traits
+  ---
+  duration_ms: 0.6251
+  type: 'test'
+  ...
+# Subtest: positive experience does not necessarily imply extra motivation; both thresholds required
+ok 9 - positive experience does not necessarily imply extra motivation; both thresholds required
+  ---
+  duration_ms: 0.433993
+  type: 'test'
+  ...
+# Subtest: invalid or foreign personality and incomplete or stale recall cannot create preference
+ok 10 - invalid or foreign personality and incomplete or stale recall cannot create preference
+  ---
+  duration_ms: 0.707645
+  type: 'test'
+  ...
+# Subtest: personality pilot changes actual volunteer ranking without increasing influence or bypassing eligibility
+ok 11 - personality pilot changes actual volunteer ranking without increasing influence or bypassing eligibility
+  ---
+  duration_ms: 1.890976
+  type: 'test'
+  ...
+# Subtest: PERSONALITY offline profile reads canonical own traits and survives cold reopen
+ok 12 - PERSONALITY offline profile reads canonical own traits and survives cold reopen
+  ---
+  duration_ms: 804.656921
+  type: 'test'
+  ...
+# Subtest: current own effective development is used; stale/foreign views are not substituted
+ok 13 - current own effective development is used; stale/foreign views are not substituted
+  ---
+  duration_ms: 0.255635
+  type: 'test'
+  ...
+1..13
+# tests 13
+# suites 0
+# pass 13
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1916.930297

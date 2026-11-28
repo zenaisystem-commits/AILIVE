@@ -1,0 +1,78 @@
+{
+  "profile": "ALPHA_HOME_V1",
+  "seed": 17,
+  "verifiedThroughMinutes": 720,
+  "days": [
+    {
+      "day": 1,
+      "elapsedMinutes": 720,
+      "fullDay": false,
+      "withinVerifiedPrefix": true,
+      "foodEnd": 6,
+      "waterEnd": 64,
+      "cashEndCents": 66760,
+      "earnedDeltaCents": 7200,
+      "minSampledFood": 3,
+      "minSampledWater": 49,
+      "maxSampledHunger": 85
+    }
+  ],
+  "technicalStatus": "NOT_FULLY_VERIFIED",
+  "requestedMinutes": 10080,
+  "elapsedMinutes": 720,
+  "events": 5324,
+  "coldReopens": 3,
+  "samples": 49,
+  "food": {
+    "start": 8,
+    "end": 6,
+    "minSampled": 3,
+    "emptySamples": 0
+  },
+  "water": {
+    "start": 80,
+    "end": 64,
+    "minSampled": 49,
+    "emptySamples": 0
+  },
+  "finance": {
+    "startCents": 60000,
+    "endCents": 66760,
+    "earnedDeltaCents": 7200
+  },
+  "maxSampledHunger": 85,
+  "highHungerSamples": 0,
+  "residents": {
+    "jonas": {
+      "maxHunger": 79,
+      "highHungerSamples": 0,
+      "minEnergy": 43
+    },
+    "lea": {
+      "maxHunger": 79,
+      "highHungerSamples": 0,
+      "minEnergy": 51
+    },
+    "mia": {
+      "maxHunger": 77,
+      "highHungerSamples": 0,
+      "minEnergy": 58
+    },
+    "nora": {
+      "maxHunger": 85,
+      "highHungerSamples": 0,
+      "minEnergy": 59
+    },
+    "sarah": {
+      "maxHunger": 81,
+      "highHungerSamples": 0,
+      "minEnergy": 55
+    },
+    "tim": {
+      "maxHunger": 76,
+      "highHungerSamples": 0,
+      "minEnergy": 56
+    }
+  },
+  "scope": "Derived from recorded samples and reported cold-reopen proofs, not an independent replay. Sampled minima are not continuous minima. No welfare pass implied."
+}

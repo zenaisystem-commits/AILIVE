@@ -1,0 +1,322 @@
+TAP version 13
+# Subtest: two branches receive detached, frozen, non-overlapping capabilities
+ok 1 - two branches receive detached, frozen, non-overlapping capabilities
+  ---
+  duration_ms: 2.780885
+  type: 'test'
+  ...
+# Subtest: procurement dispatcher can order only stocked food via its bounded port
+ok 2 - procurement dispatcher can order only stocked food via its bounded port
+  ---
+  duration_ms: 8.95106
+  type: 'test'
+  ...
+# Subtest: household port rejects illicit categories, spoofed identities and malformed commands
+ok 3 - household port rejects illicit categories, spoofed identities and malformed commands
+  ---
+  duration_ms: 1.499786
+  type: 'test'
+  ...
+# Subtest: procurement control allows only four exactly-shaped canonical commands
+ok 4 - procurement control allows only four exactly-shaped canonical commands
+  ---
+  duration_ms: 0.588816
+  type: 'test'
+  ...
+# Subtest: settlement port rejects arbitrary proposals, external categories, and cross-branch authority
+ok 5 - settlement port rejects arbitrary proposals, external categories, and cross-branch authority
+  ---
+  duration_ms: 1.226426
+  type: 'test'
+  ...
+# Subtest: runtime policy cannot grant new reads, commands or jurisdictions
+ok 6 - runtime policy cannot grant new reads, commands or jurisdictions
+  ---
+  duration_ms: 0.361373
+  type: 'test'
+  ...
+# Subtest: read-only decision ports reject arguments outside their explicit query contracts
+ok 7 - read-only decision ports reject arguments outside their explicit query contracts
+  ---
+  duration_ms: 0.771451
+  type: 'test'
+  ...
+# Subtest: design scope allows own private purchase only with live founder mandate; spots are detached
+ok 8 - design scope allows own private purchase only with live founder mandate; spots are detached
+  ---
+  duration_ms: 4.832322
+  type: 'test'
+  ...
+# Subtest: production furnishing dispatcher reaches scoped purchase with unchanged action
+ok 9 - production furnishing dispatcher reaches scoped purchase with unchanged action
+  ---
+  duration_ms: 4.294152
+  type: 'test'
+  ...
+# Subtest: delivery, placement and use controls are separated and tied to current order
+ok 10 - delivery, placement and use controls are separated and tied to current order
+  ---
+  duration_ms: 1.321199
+  type: 'test'
+  ...
+# Subtest: discussion requires own met visitor, cannot approve admission
+ok 11 - discussion requires own met visitor, cannot approve admission
+  ---
+  duration_ms: 1.05641
+  type: 'test'
+  ...
+# Subtest: admission votes, sponsorship and mandates stay separate from unrelated powers
+ok 12 - admission votes, sponsorship and mandates stay separate from unrelated powers
+  ---
+  duration_ms: 2.205329
+  type: 'test'
+  ...
+# Subtest: meal and market rights are separate from transport, employment and aid
+ok 13 - meal and market rights are separate from transport, employment and aid
+  ---
+  duration_ms: 3.266656
+  type: 'test'
+  ...
+# Subtest: cooking may progress only for the active cook; dispatcher retains original idempotency
+ok 14 - cooking may progress only for the active cook; dispatcher retains original idempotency
+  ---
+  duration_ms: 1.098563
+  type: 'test'
+  ...
+# Subtest: social callback cannot bypass scopes or forge actors; relationship observations are detached
+ok 15 - social callback cannot bypass scopes or forge actors; relationship observations are detached
+  ---
+  duration_ms: 1.725566
+  type: 'test'
+  ...
+# Subtest: local voluntary requests and delayed-delivery aid have different scopes and role binding
+ok 16 - local voluntary requests and delayed-delivery aid have different scopes and role binding
+  ---
+  duration_ms: 0.798311
+  type: 'test'
+  ...
+# Subtest: canonical expected soft rejection is unchanged, unexpected errors propagate
+ok 17 - canonical expected soft rejection is unchanged, unexpected errors propagate
+  ---
+  duration_ms: 1.721861
+  type: 'test'
+  ...
+# Subtest: resident meal movement is limited to the resident’s own pantry approach
+ok 18 - resident meal movement is limited to the resident’s own pantry approach
+  ---
+  duration_ms: 0.528976
+  type: 'test'
+  ...
+# Subtest: three operational leaves have only their own frozen, detached capabilities
+ok 19 - three operational leaves have only their own frozen, detached capabilities
+  ---
+  duration_ms: 3.737845
+  type: 'test'
+  ...
+# Subtest: market command scope prevents off-catalog sale, actor spoofing and hidden flags
+ok 20 - market command scope prevents off-catalog sale, actor spoofing and hidden flags
+  ---
+  duration_ms: 0.981426
+  type: 'test'
+  ...
+# Subtest: construction controls accept only canonical project operations and valid assigned-worker routes
+ok 21 - construction controls accept only canonical project operations and valid assigned-worker routes
+  ---
+  duration_ms: 0.753984
+  type: 'test'
+  ...
+# Subtest: supplier responder may answer only searched, registered trade contacts with exact request
+ok 22 - supplier responder may answer only searched, registered trade contacts with exact request
+  ---
+  duration_ms: 0.412301
+  type: 'test'
+  ...
+# Subtest: JSON settings cannot expand operational read methods or commands
+ok 23 - JSON settings cannot expand operational read methods or commands
+  ---
+  duration_ms: 1.111964
+  type: 'test'
+  ...
+# Subtest: operational and decision reads share bounded argument shapes without broadening access
+ok 24 - operational and decision reads share bounded argument shapes without broadening access
+  ---
+  duration_ms: 0.228213
+  type: 'test'
+  ...
+# Subtest: retail employment command is narrowly scoped to actor, site and proposal
+ok 25 - retail employment command is narrowly scoped to actor, site and proposal
+  ---
+  duration_ms: 0.407644
+  type: 'test'
+  ...
+# Subtest: construction founder commands are bound to existing commitments, actor and short procurement scope
+ok 26 - construction founder commands are bound to existing commitments, actor and short procurement scope
+  ---
+  duration_ms: 0.503778
+  type: 'test'
+  ...
+# Subtest: green port cannot move non-workers, write cottage state or forge another actor
+ok 27 - green port cannot move non-workers, write cottage state or forge another actor
+  ---
+  duration_ms: 1.017251
+  type: 'test'
+  ...
+# Subtest: cottage port restricts founder mandate, request ownership and system operations
+ok 28 - cottage port restricts founder mandate, request ownership and system operations
+  ---
+  duration_ms: 0.665201
+  type: 'test'
+  ...
+# Subtest: visitor port limits contact, mandate, movement and meeting operations
+ok 29 - visitor port limits contact, mandate, movement and meeting operations
+  ---
+  duration_ms: 0.702297
+  type: 'test'
+  ...
+# Subtest: mutating a caller-owned policy after port creation cannot expand command permissions
+ok 30 - mutating a caller-owned policy after port creation cannot expand command permissions
+  ---
+  duration_ms: 0.284168
+  type: 'test'
+  ...
+# Subtest: a governance leaf receives detached reads and no raw WorldStore operations
+ok 31 - a governance leaf receives detached reads and no raw WorldStore operations
+  ---
+  duration_ms: 2.806323
+  type: 'test'
+  ...
+# Subtest: only a voter in the current election may submit a matching ballot action
+ok 32 - only a voter in the current election may submit a matching ballot action
+  ---
+  duration_ms: 1.40858
+  type: 'test'
+  ...
+# Subtest: a cached voting handle loses rights when the active electorate changes
+ok 33 - a cached voting handle loses rights when the active electorate changes
+  ---
+  duration_ms: 0.407894
+  type: 'test'
+  ...
+# Subtest: only election lifecycle commands reach the canonical WorldStore
+ok 34 - only election lifecycle commands reach the canonical WorldStore
+  ---
+  duration_ms: 0.42494
+  type: 'test'
+  ...
+# Subtest: governance policy can complete a normal decision using ONLY its narrow port
+ok 35 - governance policy can complete a normal decision using ONLY its narrow port
+  ---
+  duration_ms: 1.259576
+  type: 'test'
+  ...
+# Subtest: jurisdiction and product categories are strict, like police districts and merchant licenses
+ok 36 - jurisdiction and product categories are strict, like police districts and merchant licenses
+  ---
+  duration_ms: 1.254177
+  type: 'test'
+  ...
+# Subtest: changed policy cannot silently expand governance permissions
+ok 37 - changed policy cannot silently expand governance permissions
+  ---
+  duration_ms: 0.934777
+  type: 'test'
+  ...
+# Subtest: water, household loans and food transport cannot borrow each other’s objects
+ok 38 - water, household loans and food transport cannot borrow each other’s objects
+  ---
+  duration_ms: 5.034717
+  type: 'test'
+  ...
+# Subtest: water assignment, relay and control are isolated from catchment project authority
+ok 39 - water assignment, relay and control are isolated from catchment project authority
+  ---
+  duration_ms: 1.639147
+  type: 'test'
+  ...
+# Subtest: food transport is bound to the task actor and reads detached limited snapshots
+ok 40 - food transport is bound to the task actor and reads detached limited snapshots
+  ---
+  duration_ms: 1.029169
+  type: 'test'
+  ...
+# Subtest: verification adviser cannot obtain a writable port or mutate its input and snapshots
+ok 41 - verification adviser cannot obtain a writable port or mutate its input and snapshots
+  ---
+  duration_ms: 0.515506
+  type: 'test'
+  ...
+# Subtest: water source, tank, relay and catchment movement cannot target unrelated stations
+ok 42 - water source, tank, relay and catchment movement cannot target unrelated stations
+  ---
+  duration_ms: 0.746694
+  type: 'test'
+  ...
+# Subtest: cabinet journeys are bound to the current storage, including the historical P06 approach
+ok 43 - cabinet journeys are bound to the current storage, including the historical P06 approach
+  ---
+  duration_ms: 1.1029
+  type: 'test'
+  ...
+# Subtest: paid commission and renewal authority are separate, control receipts tied to current job
+ok 44 - paid commission and renewal authority are separate, control receipts tied to current job
+  ---
+  duration_ms: 3.693819
+  type: 'test'
+  ...
+# Subtest: garden workers may only collect a tool for their current garden phase; export is separate
+ok 45 - garden workers may only collect a tool for their current garden phase; export is separate
+  ---
+  duration_ms: 1.351824
+  type: 'test'
+  ...
+# Subtest: maintenance cannot complete another resident job or trigger general control or proposal
+ok 46 - maintenance cannot complete another resident job or trigger general control or proposal
+  ---
+  duration_ms: 1.106976
+  type: 'test'
+  ...
+# Subtest: workshop continuation is actor-owned and cannot start or acquire materials
+ok 47 - workshop continuation is actor-owned and cannot start or acquire materials
+  ---
+  duration_ms: 0.639022
+  type: 'test'
+  ...
+# Subtest: workshop input receipts bind actor, actual station, material and version; read snapshots detached
+ok 48 - workshop input receipts bind actor, actual station, material and version; read snapshots detached
+  ---
+  duration_ms: 1.891736
+  type: 'test'
+  ...
+# Subtest: paid work and garden moves are restricted to actual work, kitchen or tool stations
+ok 49 - paid work and garden moves are restricted to actual work, kitchen or tool stations
+  ---
+  duration_ms: 1.296581
+  type: 'test'
+  ...
+# Subtest: house workshop finished output returns only with its canonical actor-owned completion receipt
+ok 50 - house workshop finished output returns only with its canonical actor-owned completion receipt
+  ---
+  duration_ms: 1.102158
+  type: 'test'
+  ...
+# Subtest: maintenance dispatcher can make a voluntary repair-material vote using the resident personality
+ok 51 - maintenance dispatcher can make a voluntary repair-material vote using the resident personality
+  ---
+  duration_ms: 3.067366
+  type: 'test'
+  ...
+# Subtest: maintenance pickup is bound to the delivered order, not personal ownership of a communal repair kit
+ok 52 - maintenance pickup is bound to the delivered order, not personal ownership of a communal repair kit
+  ---
+  duration_ms: 1.106465
+  type: 'test'
+  ...
+1..52
+# tests 52
+# suites 0
+# pass 52
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 477.368807

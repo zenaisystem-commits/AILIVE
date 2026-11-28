@@ -1,0 +1,48 @@
+(node:37982) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+TAP version 13
+# Subtest: disabled, empty and saturated bounded views are distinct
+ok 1 - disabled, empty and saturated bounded views are distinct
+  ---
+  duration_ms: 2.515997
+  type: 'test'
+  ...
+# Subtest: new utterances and relays from same original speaker never establish corroboration
+ok 2 - new utterances and relays from same original speaker never establish corroboration
+  ---
+  duration_ms: 0.330046
+  type: 'test'
+  ...
+# Subtest: different original speakers still do not prove independent evidence or shared incident
+ok 3 - different original speakers still do not prove independent evidence or shared incident
+  ---
+  duration_ms: 0.273581
+  type: 'test'
+  ...
+# Subtest: subject and topic remain separate; projection detached and deterministic
+ok 4 - subject and topic remain separate; projection detached and deterministic
+  ---
+  duration_ms: 0.579792
+  type: 'test'
+  ...
+# Subtest: invalid provenance, duplicate origin, future event and false verification fail closed
+ok 5 - invalid provenance, duplicate origin, future event and false verification fail closed
+  ---
+  duration_ms: 1.144833
+  type: 'test'
+  ...
+# Subtest: real private utterances and relay paths, duplicate origin rejection, cold SQLite reopen
+ok 6 - real private utterances and relay paths, duplicate origin rejection, cold SQLite reopen
+  ---
+  duration_ms: 70.503629
+  type: 'test'
+  ...
+1..6
+# tests 6
+# suites 0
+# pass 6
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 82.943248

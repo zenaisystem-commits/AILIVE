@@ -1,0 +1,156 @@
+
+> @ai-living-world/simulation@2.0.0 test:multi-goal:compare
+> node scripts/verify-multi-goal-pilot.mjs
+
+(node:61528) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+{
+  "status": "PASS",
+  "model": "P7_MULTI_RESIDENT_GOAL_PILOT",
+  "people": [
+    "lea",
+    "mia"
+  ],
+  "goal": "NOURISH",
+  "caveat": "Measures actual verified events, not proof of improved population-level autonomy. Default simulation is unchanged.",
+  "comparisons": [
+    {
+      "offline": {
+        "seed": 17,
+        "mode": "OFFLINE",
+        "minutes": 120,
+        "stateHash": "bf80f654d5685dbd9bbc19e4dccd6ed893bba0cbe5a0f80a95f95889ba12fadc",
+        "verified": true,
+        "maxGardenClaims": 0,
+        "verifiedMeals": {
+          "lea": 0,
+          "mia": 1
+        },
+        "confirmedGoalIntents": {
+          "lea": [],
+          "mia": []
+        },
+        "pendingGoalIntents": []
+      },
+      "pilot": {
+        "seed": 17,
+        "mode": "MULTI_GOAL_PILOT",
+        "minutes": 120,
+        "stateHash": "73a41f5bca4eed8bb84022d77cd0d8cbd466fb6527a753fdbfa735b9b20cf24f",
+        "verified": true,
+        "maxGardenClaims": 0,
+        "verifiedMeals": {
+          "lea": 1,
+          "mia": 1
+        },
+        "confirmedGoalIntents": {
+          "lea": [
+            {
+              "kind": "PANTRY",
+              "reason": "FOOD_EATEN"
+            }
+          ],
+          "mia": [
+            {
+              "kind": "PANTRY",
+              "reason": "FOOD_EATEN"
+            }
+          ]
+        },
+        "pendingGoalIntents": []
+      }
+    },
+    {
+      "offline": {
+        "seed": 41,
+        "mode": "OFFLINE",
+        "minutes": 120,
+        "stateHash": "b4f3e08f064b3b3add55efac742db662bb9ef51e43e151af1392186ca91c5b61",
+        "verified": true,
+        "maxGardenClaims": 0,
+        "verifiedMeals": {
+          "lea": 0,
+          "mia": 1
+        },
+        "confirmedGoalIntents": {
+          "lea": [],
+          "mia": []
+        },
+        "pendingGoalIntents": []
+      },
+      "pilot": {
+        "seed": 41,
+        "mode": "MULTI_GOAL_PILOT",
+        "minutes": 120,
+        "stateHash": "c246d8de12f999b347c32b60bc860197a4a2b35f99af97db78d2b0632cfa2f2e",
+        "verified": true,
+        "maxGardenClaims": 0,
+        "verifiedMeals": {
+          "lea": 1,
+          "mia": 1
+        },
+        "confirmedGoalIntents": {
+          "lea": [
+            {
+              "kind": "PANTRY",
+              "reason": "FOOD_EATEN"
+            }
+          ],
+          "mia": [
+            {
+              "kind": "PANTRY",
+              "reason": "FOOD_EATEN"
+            }
+          ]
+        },
+        "pendingGoalIntents": []
+      }
+    },
+    {
+      "offline": {
+        "seed": 73,
+        "mode": "OFFLINE",
+        "minutes": 120,
+        "stateHash": "e8aa76709098cdd0886458ac604f7419d30cd4e7250fd01dbdb8e5206c1a9274",
+        "verified": true,
+        "maxGardenClaims": 0,
+        "verifiedMeals": {
+          "lea": 0,
+          "mia": 1
+        },
+        "confirmedGoalIntents": {
+          "lea": [],
+          "mia": []
+        },
+        "pendingGoalIntents": []
+      },
+      "pilot": {
+        "seed": 73,
+        "mode": "MULTI_GOAL_PILOT",
+        "minutes": 120,
+        "stateHash": "5772761141ca73e877f6476d609ff43c7e06d88e6e29e45e602ba41530a4d61d",
+        "verified": true,
+        "maxGardenClaims": 0,
+        "verifiedMeals": {
+          "lea": 1,
+          "mia": 1
+        },
+        "confirmedGoalIntents": {
+          "lea": [
+            {
+              "kind": "PANTRY",
+              "reason": "FOOD_EATEN"
+            }
+          ],
+          "mia": [
+            {
+              "kind": "PANTRY",
+              "reason": "FOOD_EATEN"
+            }
+          ]
+        },
+        "pendingGoalIntents": []
+      }
+    }
+  ]
+}

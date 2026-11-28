@@ -1,0 +1,71 @@
+{
+  "release": "RC20 QA20",
+  "runtimeFingerprint": "8658cb2abac3d5cf237a7d13ebdea37ebc69e08dcfaad286af987216c4605ab2",
+  "baselineRuntimeFingerprint": "7403cb82d0b7965d14963547f5b19fbbf4b6f3986192d51cfb886d8947c38ec4",
+  "priorRuntimeFingerprint": "cd816b19130d5af5608860380be71f6325055ecda660b15f8cab17a40c18eadb",
+  "baselineRegression": "QA16: 127/127, 1712 executions; not a current full regression",
+  "baselineOffline": "QA16: 2880/2880 min, 12 cold reopens",
+  "priorOfflineMinutes": 960,
+  "currentFocusedRegression": 170,
+  "fullRegressionCompletedGroups": 126,
+  "fullRegressionPlannedGroups": 127,
+  "fullRegressionPassedExecutions": 1727,
+  "fullRegressionStatus": "PARTIAL",
+  "changedSupplyGroupRetest": "18/18 after adding actual-world maintenance regression",
+  "currentOfflineMinutes": 1920,
+  "currentOfflineEvents": 13755,
+  "currentOfflineSamples": 129,
+  "currentOfflineCheckpoints": 8,
+  "activePhaseFixtureRegressions": 8,
+  "actualMaintenanceWorldProbe": {
+    "scope": "actual P07 in-memory WorldStore; maintenance activated via canonical control; no projected overrides; separate worlds",
+    "results": [
+      {
+        "positive": true,
+        "actor": "jonas",
+        "target": {
+          "x": 42,
+          "y": 5
+        },
+        "outcome": {
+          "status": "COMMITTED"
+        },
+        "versionDelta": 1
+      },
+      {
+        "positive": false,
+        "actor": "jonas",
+        "target": {
+          "x": 13,
+          "y": 22
+        },
+        "outcome": {
+          "status": "REJECTED",
+          "code": "OPERATIONAL_COMMAND_INVALID"
+        },
+        "versionDelta": 0
+      }
+    ]
+  },
+  "visitorAndFurnishingIntegration": "PASS 4/4",
+  "constructionIntegration": "PASS",
+  "externalWorkshopIntegration": "PASS",
+  "marketIntegration": "PASS",
+  "marketExit": 0,
+  "admissionBaselineRuntime": "QA16",
+  "freeze": "OPEN",
+  "remainingAuthority": "Maintenance preparation uses destination families, not proof of exact elective decision; visitor social interruption and other phase/ownership/door combinations not exhaustive; trusted internal boundary, not JS sandbox",
+  "compiler": "TypeScript 5.8.3 separate fresh emit byte-identical to shipped dist; 5.9.3 unverified",
+  "previousRelease": "RC20 QA19",
+  "remainingGroups": [
+    {
+      "number": 112,
+      "id": "civic-freerun",
+      "status": "TIMEOUT"
+    }
+  ],
+  "runtimeUnchanged": true,
+  "testsUnchanged": true,
+  "referenceSamplesIdentical": true,
+  "referenceCheckpointHashesIdentical": true
+}

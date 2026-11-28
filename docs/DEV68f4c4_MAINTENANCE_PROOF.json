@@ -1,0 +1,62 @@
+{
+  "status": "PASS_INVARIANTS",
+  "seed": 17,
+  "minutes": 15,
+  "scope": "healthy equipment smoke; no prevention benefit asserted",
+  "arms": [
+    {
+      "mode": "INCOME",
+      "samples": [
+        {
+          "stateHash": "9c92dda40bf6cbc90c1e37d6ef76512beb7da2a0afa6701769cf45616ff4cd6b",
+          "version": 22,
+          "events": 22
+        },
+        {
+          "stateHash": "cc973a8bab055797f94003f167516e6dedd12d7e2c7efc1355aaeb1d50323e2c",
+          "version": 88,
+          "events": 88
+        },
+        {
+          "stateHash": "f5870e63cd3497b31f7f1facb650cc953947bea1816bb2a6d30a199d6200d065",
+          "version": 135,
+          "events": 135
+        },
+        {
+          "stateHash": "377e811db5562e3b8457a0241daf53e59e4121be13632fccc2024e94207b4d81",
+          "version": 181,
+          "events": 181
+        }
+      ],
+      "condition": 120,
+      "coldReopen": true
+    },
+    {
+      "mode": "MAINTENANCE",
+      "samples": [
+        {
+          "stateHash": "9c92dda40bf6cbc90c1e37d6ef76512beb7da2a0afa6701769cf45616ff4cd6b",
+          "version": 22,
+          "events": 22
+        },
+        {
+          "stateHash": "cc973a8bab055797f94003f167516e6dedd12d7e2c7efc1355aaeb1d50323e2c",
+          "version": 88,
+          "events": 88
+        },
+        {
+          "stateHash": "f5870e63cd3497b31f7f1facb650cc953947bea1816bb2a6d30a199d6200d065",
+          "version": 135,
+          "events": 135
+        },
+        {
+          "stateHash": "377e811db5562e3b8457a0241daf53e59e4121be13632fccc2024e94207b4d81",
+          "version": 181,
+          "events": 181
+        }
+      ],
+      "condition": 120,
+      "coldReopen": true
+    }
+  ]
+}

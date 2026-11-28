@@ -1,0 +1,1036 @@
+TAP version 13
+# Subtest: adaptive supply chooses verified nearby interaction tile when depot center is occupied
+ok 1 - adaptive supply chooses verified nearby interaction tile when depot center is occupied
+  ---
+  duration_ms: 6.338628
+  type: 'test'
+  ...
+# Subtest: adaptive route can approach and open a permitted closed door, not a private one
+ok 2 - adaptive route can approach and open a permitted closed door, not a private one
+  ---
+  duration_ms: 1.534549
+  type: 'test'
+  ...
+# Subtest: adaptive assignment respects meal claims and maintenance and immediately starts a real route
+ok 3 - adaptive assignment respects meal claims and maintenance and immediately starts a real route
+  ---
+  duration_ms: 5.382679
+  type: 'test'
+  ...
+# Subtest: recent failed collection prefers a different viable worker without permanent exclusion
+ok 4 - recent failed collection prefers a different viable worker without permanent exclusion
+  ---
+  duration_ms: 0.818452
+  type: 'test'
+  ...
+# Subtest: carried food is never released by collection timeout, and delivery can resume
+ok 5 - carried food is never released by collection timeout, and delivery can resume
+  ---
+  duration_ms: 0.295565
+  type: 'test'
+  ...
+# Subtest: expired uncollected reservation releases without claiming cargo or manufacturing food
+ok 6 - expired uncollected reservation releases without claiming cargo or manufacturing food
+  ---
+  duration_ms: 0.229435
+  type: 'test'
+  ...
+# Subtest: an adjacent depot goal is recognized as a supply journey and can yield to a reachable meal
+ok 7 - an adjacent depot goal is recognized as a supply journey and can yield to a reachable meal
+  ---
+  duration_ms: 0.906103
+  type: 'test'
+  ...
+# Subtest: reachable detour loses to a cheaper authorized door including operation cost
+ok 8 - reachable detour loses to a cheaper authorized door including operation cost
+  ---
+  duration_ms: 0.569588
+  type: 'test'
+  ...
+# Subtest: distant shortcut first walks to the door without teleporting or opening remotely
+ok 9 - distant shortcut first walks to the door without teleporting or opening remotely
+  ---
+  duration_ms: 5.433476
+  type: 'test'
+  ...
+# Subtest: private door exclusion preserves the reachable detour
+ok 10 - private door exclusion preserves the reachable detour
+  ---
+  duration_ms: 0.526392
+  type: 'test'
+  ...
+# Subtest: occupied care room is never opened to shorten a supply route
+ok 11 - occupied care room is never opened to shorten a supply route
+  ---
+  duration_ms: 0.427393
+  type: 'test'
+  ...
+# Subtest: equal effective cost retains the existing route with hysteresis
+ok 12 - equal effective cost retains the existing route with hysteresis
+  ---
+  duration_ms: 0.177407
+  type: 'test'
+  ...
+# Subtest: no door leaves normal routing unchanged
+ok 13 - no door leaves normal routing unchanged
+  ---
+  duration_ms: 0.120081
+  type: 'test'
+  ...
+# Subtest: CONTINUITY frees only an expired empty household collection during a confirmed care journey
+ok 14 - CONTINUITY frees only an expired empty household collection during a confirmed care journey
+  ---
+  duration_ms: 1.506116
+  type: 'test'
+  ...
+# Subtest: stored basket compares two physical trips, acquisition and return; does not mutate state
+ok 15 - stored basket compares two physical trips, acquisition and return; does not mutate state
+  ---
+  duration_ms: 14.89321
+  type: 'test'
+  ...
+# Subtest: held basket is preferred at the depot, with an exact authorized pickup proposal
+ok 16 - held basket is preferred at the depot, with an exact authorized pickup proposal
+  ---
+  duration_ms: 5.653016
+  type: 'test'
+  ...
+# Subtest: normal fallback: too little stock
+ok 17 - normal fallback: too little stock
+  ---
+  duration_ms: 0.197737
+  type: 'test'
+  ...
+# Subtest: normal fallback: target too full
+ok 18 - normal fallback: target too full
+  ---
+  duration_ms: 0.221473
+  type: 'test'
+  ...
+# Subtest: normal fallback: foreign ownership
+ok 19 - normal fallback: foreign ownership
+  ---
+  duration_ms: 0.546983
+  type: 'test'
+  ...
+# Subtest: normal fallback: another carrier
+ok 20 - normal fallback: another carrier
+  ---
+  duration_ms: 0.608536
+  type: 'test'
+  ...
+# Subtest: normal fallback: broken
+ok 21 - normal fallback: broken
+  ---
+  duration_ms: 0.493232
+  type: 'test'
+  ...
+# Subtest: normal fallback: reserved
+ok 22 - normal fallback: reserved
+  ---
+  duration_ms: 0.778652
+  type: 'test'
+  ...
+# Subtest: normal fallback: full hands
+ok 23 - normal fallback: full hands
+  ---
+  duration_ms: 8.349904
+  type: 'test'
+  ...
+# Subtest: normal fallback: care
+ok 24 - normal fallback: care
+  ---
+  duration_ms: 0.727995
+  type: 'test'
+  ...
+# Subtest: normal fallback: hunger
+ok 25 - normal fallback: hunger
+  ---
+  duration_ms: 0.261523
+  type: 'test'
+  ...
+# Subtest: normal fallback: recovery
+ok 26 - normal fallback: recovery
+  ---
+  duration_ms: 0.149755
+  type: 'test'
+  ...
+# Subtest: normal fallback: harvest demand
+ok 27 - normal fallback: harvest demand
+  ---
+  duration_ms: 0.148734
+  type: 'test'
+  ...
+# Subtest: normal fallback: ripe plot
+ok 28 - normal fallback: ripe plot
+  ---
+  duration_ms: 0.257147
+  type: 'test'
+  ...
+# Subtest: normal fallback: market
+ok 29 - normal fallback: market
+  ---
+  duration_ms: 0.122504
+  type: 'test'
+  ...
+# Subtest: normal fallback: cottage
+ok 30 - normal fallback: cottage
+  ---
+  duration_ms: 0.124066
+  type: 'test'
+  ...
+# Subtest: normal fallback: task conflict
+ok 31 - normal fallback: task conflict
+  ---
+  duration_ms: 0.077848
+  type: 'test'
+  ...
+# Subtest: normal fallback: late collection
+ok 32 - normal fallback: late collection
+  ---
+  duration_ms: 1.071042
+  type: 'test'
+  ...
+# Subtest: normal fallback: unreachable route
+ok 33 - normal fallback: unreachable route
+  ---
+  duration_ms: 0.34546
+  type: 'test'
+  ...
+# Subtest: normal fallback: urgent detour
+ok 34 - normal fallback: urgent detour
+  ---
+  duration_ms: 1.695741
+  type: 'test'
+  ...
+# Subtest: normal fallback: unprofitable detour
+ok 35 - normal fallback: unprofitable detour
+  ---
+  duration_ms: 0.699953
+  type: 'test'
+  ...
+# Subtest: borrowed held basket requires enough remaining loan time
+ok 36 - borrowed held basket requires enough remaining loan time
+  ---
+  duration_ms: 1.067086
+  type: 'test'
+  ...
+# Subtest: explicit dispatch and seed gates both required; rejection retains ordinary pickup
+ok 37 - explicit dispatch and seed gates both required; rejection retains ordinary pickup
+  ---
+  duration_ms: 3.27624
+  type: 'test'
+  ...
+# Subtest: active service and offered basket cannot be proposed
+ok 38 - active service and offered basket cannot be proposed
+  ---
+  duration_ms: 0.872723
+  type: 'test'
+  ...
+# Subtest: explicit preview is still read-only when stored basket is unavailable to the dispatcher
+ok 39 - explicit preview is still read-only when stored basket is unavailable to the dispatcher
+  ---
+  duration_ms: 1.019384
+  type: 'test'
+  ...
+# Subtest: return provenance recognizes only current successful shared-cabinet acquisition
+ok 40 - return provenance recognizes only current successful shared-cabinet acquisition
+  ---
+  duration_ms: 0.891431
+  type: 'test'
+  ...
+# Subtest: acquisition requires third explicit gate; timeout releases before retrying and return respects needs
+ok 41 - acquisition requires third explicit gate; timeout releases before retrying and return respects needs
+  ---
+  duration_ms: 2.54511
+  type: 'test'
+  ...
+# Subtest: custody pilot opens a short independent return window, with hard fallbacks
+ok 42 - custody pilot opens a short independent return window, with hard fallbacks
+  ---
+  duration_ms: 22.31226
+  type: 'test'
+  ...
+# (node:78951) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: explicit basket cargo wears once, conserves food, locks custody and can be deposited even when worn out
+ok 43 - explicit basket cargo wears once, conserves food, locks custody and can be deposited even when worn out
+  ---
+  duration_ms: 35.923726
+  type: 'test'
+  ...
+# Subtest: historical profile rejects explicit basket and old pickup receipt is unchanged
+ok 44 - historical profile rejects explicit basket and old pickup receipt is unchanged
+  ---
+  duration_ms: 10.79199
+  type: 'test'
+  ...
+# Subtest: rejects not carried basket without mutation
+ok 45 - rejects not carried basket without mutation
+  ---
+  duration_ms: 5.839617
+  type: 'test'
+  ...
+# Subtest: rejects carried by another basket without mutation
+ok 46 - rejects carried by another basket without mutation
+  ---
+  duration_ms: 6.299369
+  type: 'test'
+  ...
+# Subtest: rejects defective basket without mutation
+ok 47 - rejects defective basket without mutation
+  ---
+  duration_ms: 6.261963
+  type: 'test'
+  ...
+# Subtest: rejects private without permission basket without mutation
+ok 48 - rejects private without permission basket without mutation
+  ---
+  duration_ms: 6.96489
+  type: 'test'
+  ...
+# Subtest: no gain: finite stock prevents wear or implicit fallback
+ok 49 - no gain: finite stock prevents wear or implicit fallback
+  ---
+  duration_ms: 30.839997
+  type: 'test'
+  ...
+# Subtest: valid loan can be used, expired loan cannot start a new load
+ok 50 - valid loan can be used, expired loan cannot start a new load
+  ---
+  duration_ms: 18.573959
+  type: 'test'
+  ...
+# Subtest: invalid pilot flag cannot open a new world
+ok 51 - invalid pilot flag cannot open a new world
+  ---
+  duration_ms: 8.647122
+  type: 'test'
+  ...
+# Subtest: reserved basket is denied without mutation
+ok 52 - reserved basket is denied without mutation
+  ---
+  duration_ms: 6.16028
+  type: 'test'
+  ...
+# Subtest: SQLite controlled pilot (explicit pickup): physical pickup, cold restart with loaded basket, delivery and second restart
+ok 53 - SQLite controlled pilot (explicit pickup): physical pickup, cold restart with loaded basket, delivery and second restart
+  ---
+  duration_ms: 7360.001567
+  type: 'test'
+  ...
+# Subtest: SQLite controlled pilot (host choice): physical pickup, cold restart with loaded basket, delivery and second restart
+ok 54 - SQLite controlled pilot (host choice): physical pickup, cold restart with loaded basket, delivery and second restart
+  ---
+  duration_ms: 5905.194391
+  type: 'test'
+  ...
+# Subtest: full destination never consumes basket wear or loses carried cargo
+ok 55 - full destination never consumes basket wear or loses carried cargo
+  ---
+  duration_ms: 10.235159
+  type: 'test'
+  ...
+# Subtest: SQLite shared basket acquisition, delivery, return with cold restarts
+ok 56 - SQLite shared basket acquisition, delivery, return with cold restarts
+  ---
+  duration_ms: 15651.597354
+  type: 'test'
+  ...
+# Subtest: canonical work rates
+ok 57 - canonical work rates
+  ---
+  duration_ms: 21.314353
+  type: 'test'
+  ...
+# Subtest: fractional phase is enumerated
+ok 58 - fractional phase is enumerated
+  ---
+  duration_ms: 0.243847
+  type: 'test'
+  ...
+# Subtest: phase carries across activity boundaries
+ok 59 - phase carries across activity boundaries
+  ---
+  duration_ms: 0.247222
+  type: 'test'
+  ...
+# Subtest: mixed activity rest uses canonical reducer but not home recovery
+ok 60 - mixed activity rest uses canonical reducer but not home recovery
+  ---
+  duration_ms: 0.412762
+  type: 'test'
+  ...
+# Subtest: clamps without underflow or overflow
+ok 61 - clamps without underflow or overflow
+  ---
+  duration_ms: 6.482254
+  type: 'test'
+  ...
+# Subtest: threshold signals retain uncertainty
+ok 62 - threshold signals retain uncertainty
+  ---
+  duration_ms: 0.531139
+  type: 'test'
+  ...
+# Subtest: threshold equality and zero duration
+ok 63 - threshold equality and zero duration
+  ---
+  duration_ms: 0.541816
+  type: 'test'
+  ...
+# Subtest: does not mutate caller inputs
+ok 64 - does not mutate caller inputs
+  ---
+  duration_ms: 0.211338
+  type: 'test'
+  ...
+# Subtest: different activities provide comparable itinerary scenarios
+ok 65 - different activities provide comparable itinerary scenarios
+  ---
+  duration_ms: 0.495265
+  type: 'test'
+  ...
+# Subtest: invalid input: {"energy":null}
+ok 66 - invalid input: {"energy":null}
+  ---
+  duration_ms: 1.199395
+  type: 'test'
+  ...
+# Subtest: invalid input: {"stress":101}
+ok 67 - invalid input: {"stress":101}
+  ---
+  duration_ms: 0.156515
+  type: 'test'
+  ...
+# Subtest: invalid input: {"phase":30}
+ok 68 - invalid input: {"phase":30}
+  ---
+  duration_ms: 0.055364
+  type: 'test'
+  ...
+# Subtest: invalid input: {"segments":[]}
+ok 69 - invalid input: {"segments":[]}
+  ---
+  duration_ms: 0.036575
+  type: 'test'
+  ...
+# Subtest: invalid input: {"segments":[{"activity":"WAIT","minutes":60}]}
+ok 70 - invalid input: {"segments":[{"activity":"WAIT","minutes":60}]}
+  ---
+  duration_ms: 0.029635
+  type: 'test'
+  ...
+# Subtest: invalid input: {"segments":[{"activity":"WORK","minutes":-1}]}
+ok 71 - invalid input: {"segments":[{"activity":"WORK","minutes":-1}]}
+  ---
+  duration_ms: 0.027812
+  type: 'test'
+  ...
+# Subtest: invalid input: {"segments":[{"activity":"WORK","minutes":43200},{"activity":"WORK","minutes":1}
+ok 72 - invalid input: {"segments":[{"activity":"WORK","minutes":43200},{"activity":"WORK","minutes":1}
+  ---
+  duration_ms: 0.027221
+  type: 'test'
+  ...
+# Subtest: invalid input: {"segments":[{"activity":"WORK","minutes":1},{"activity":"WORK","minutes":1},{"a
+ok 73 - invalid input: {"segments":[{"activity":"WORK","minutes":1},{"activity":"WORK","minutes":1},{"a
+  ---
+  duration_ms: 0.02624
+  type: 'test'
+  ...
+# Subtest: missing route stays unknown
+ok 74 - missing route stays unknown
+  ---
+  duration_ms: 0.064016
+  type: 'test'
+  ...
+# Subtest: sparse itinerary cannot bypass validation
+ok 75 - sparse itinerary cannot bypass validation
+  ---
+  duration_ms: 0.055613
+  type: 'test'
+  ...
+# (node:78997) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: only the shared depot seed coordinates differ; all resources and layout geometry unchanged
+ok 76 - only the shared depot seed coordinates differ; all resources and layout geometry unchanged
+  ---
+  duration_ms: 9.973829
+  type: 'test'
+  ...
+# Subtest: research anchor incompatible with ordinary or scarcity seeds
+ok 77 - research anchor incompatible with ordinary or scarcity seeds
+  ---
+  duration_ms: 0.510408
+  type: 'test'
+  ...
+# Subtest: isolated profile recognized and legacy launcher rejected
+ok 78 - isolated profile recognized and legacy launcher rejected
+  ---
+  duration_ms: 6.296795
+  type: 'test'
+  ...
+# Subtest: canonical depot survives real steps and cold reopen; cross-profile copied databases rejected
+ok 79 - canonical depot survives real steps and cold reopen; cross-profile copied databases rejected
+  ---
+  duration_ms: 2554.151989
+  type: 'test'
+  ...
+# Subtest: GOODLIFE is isolated and uses the same canonical depot and initial resources as INFRASTRUCTURE
+ok 80 - GOODLIFE is isolated and uses the same canonical depot and initial resources as INFRASTRUCTURE
+  ---
+  duration_ms: 2302.268852
+  type: 'test'
+  ...
+# Subtest: CUSTODY has its own profile with GOODLIFE initial state and restart
+ok 81 - CUSTODY has its own profile with GOODLIFE initial state and restart
+  ---
+  duration_ms: 3321.815609
+  type: 'test'
+  ...
+# Subtest: CONTINUITY is separate from CUSTODY and preserves the canonical initial world on restart
+ok 82 - CONTINUITY is separate from CUSTODY and preserves the canonical initial world on restart
+  ---
+  duration_ms: 2993.504028
+  type: 'test'
+  ...
+# Subtest: known feasible candidate preferred without excluding any volunteer
+ok 83 - known feasible candidate preferred without excluding any volunteer
+  ---
+  duration_ms: 1.512396
+  type: 'test'
+  ...
+# Subtest: emergency preserves previous ranking
+ok 84 - emergency preserves previous ranking
+  ---
+  duration_ms: 0.120942
+  type: 'test'
+  ...
+# Subtest: unknown evidence retains existing order instead of claiming safety
+ok 85 - unknown evidence retains existing order instead of claiming safety
+  ---
+  duration_ms: 0.210787
+  type: 'test'
+  ...
+# Subtest: ties preserve deterministic baseline ranking
+ok 86 - ties preserve deterministic baseline ranking
+  ---
+  duration_ms: 0.135625
+  type: 'test'
+  ...
+# Subtest: all risky volunteers remain available
+ok 87 - all risky volunteers remain available
+  ---
+  duration_ms: 0.117176
+  type: 'test'
+  ...
+# Subtest: detour cannot increase known risk, unknown uses direct route
+ok 88 - detour cannot increase known risk, unknown uses direct route
+  ---
+  duration_ms: 0.284609
+  type: 'test'
+  ...
+# Subtest: return horizon is included
+ok 89 - return horizon is included
+  ---
+  duration_ms: 0.243587
+  type: 'test'
+  ...
+# Subtest: dispatcher old pilot
+ok 90 - dispatcher old pilot
+  ---
+  duration_ms: 4.609076
+  type: 'test'
+  ...
+# Subtest: dispatcher new pilot
+ok 91 - dispatcher new pilot
+  ---
+  duration_ms: 6.201863
+  type: 'test'
+  ...
+# Subtest: dispatcher emergency
+ok 92 - dispatcher emergency
+  ---
+  duration_ms: 8.137865
+  type: 'test'
+  ...
+# Subtest: dispatcher unknown
+ok 93 - dispatcher unknown
+  ---
+  duration_ms: 4.074481
+  type: 'test'
+  ...
+# Subtest: prediction flag alone is not an activation gate
+ok 94 - prediction flag alone is not an activation gate
+  ---
+  duration_ms: 0.467664
+  type: 'test'
+  ...
+# Subtest: world route projections remain read only
+ok 95 - world route projections remain read only
+  ---
+  duration_ms: 0.530839
+  type: 'test'
+  ...
+# Subtest: predictive profile isolated and legacy launcher rejected
+ok 96 - predictive profile isolated and legacy launcher rejected
+  ---
+  duration_ms: 4.877379
+  type: 'test'
+  ...
+# Subtest: selection evidence reports original eligibility and actual chosen order without changing commands
+ok 97 - selection evidence reports original eligibility and actual chosen order without changing commands
+  ---
+  duration_ms: 1.457233
+  type: 'test'
+  ...
+# Subtest: selection evidence records no eligible actor
+ok 98 - selection evidence records no eligible actor
+  ---
+  duration_ms: 0.186791
+  type: 'test'
+  ...
+# Subtest: care-window deferral needs a known nominal care crossing for every volunteer
+ok 99 - care-window deferral needs a known nominal care crossing for every volunteer
+  ---
+  duration_ms: 0.200311
+  type: 'test'
+  ...
+# Subtest: care-window deferral protects last kitchen units and allows fixed fallback boundary
+ok 100 - care-window deferral protects last kitchen units and allows fixed fallback boundary
+  ---
+  duration_ms: 0.090806
+  type: 'test'
+  ...
+# Subtest: care-window dispatcher defers conflicted collection only in pilot and emits honest evidence
+ok 101 - care-window dispatcher defers conflicted collection only in pilot and emits honest evidence
+  ---
+  duration_ms: 1.504835
+  type: 'test'
+  ...
+# Subtest: care-window dispatcher never defers emergency or last kitchen unit
+ok 102 - care-window dispatcher never defers emergency or last kitchen unit
+  ---
+  duration_ms: 0.480804
+  type: 'test'
+  ...
+# Subtest: safe scenario is not a guarantee and inputs are unchanged
+ok 103 - safe scenario is not a guarantee and inputs are unchanged
+  ---
+  duration_ms: 9.686776
+  type: 'test'
+  ...
+# Subtest: current hunger and care triggers use existing thresholds
+ok 104 - current hunger and care triggers use existing thresholds
+  ---
+  duration_ms: 0.463277
+  type: 'test'
+  ...
+# Subtest: unknown fractional phase is represented as interval
+ok 105 - unknown fractional phase is represented as interval
+  ---
+  duration_ms: 0.370427
+  type: 'test'
+  ...
+# Subtest: lease equality cannot be counted as safe
+ok 106 - lease equality cannot be counted as safe
+  ---
+  duration_ms: 0.291689
+  type: 'test'
+  ...
+# Subtest: nominally reachable depot can exceed lease with delay
+ok 107 - nominally reachable depot can exceed lease with delay
+  ---
+  duration_ms: 0.335055
+  type: 'test'
+  ...
+# Subtest: possible threshold crossing in delayed but not nominal route
+ok 108 - possible threshold crossing in delayed but not nominal route
+  ---
+  duration_ms: 0.203316
+  type: 'test'
+  ...
+# Subtest: return leg has its own need horizon
+ok 109 - return leg has its own need horizon
+  ---
+  duration_ms: 0.280251
+  type: 'test'
+  ...
+# Subtest: meal shortage is recorded, not treated as a reason to prohibit emergency work
+ok 110 - meal shortage is recorded, not treated as a reason to prohibit emergency work
+  ---
+  duration_ms: 0.201974
+  type: 'test'
+  ...
+# Subtest: energy/stress and existing recovery are reported as current observations
+ok 111 - energy/stress and existing recovery are reported as current observations
+  ---
+  duration_ms: 0.494564
+  type: 'test'
+  ...
+# Subtest: missing/invalid evidence stays unknown: {"collection":null}
+ok 112 - missing/invalid evidence stays unknown: {"collection":null}
+  ---
+  duration_ms: 0.554014
+  type: 'test'
+  ...
+# Subtest: missing/invalid evidence stays unknown: {"leaseRemaining":-1}
+ok 113 - missing/invalid evidence stays unknown: {"leaseRemaining":-1}
+  ---
+  duration_ms: 0.176986
+  type: 'test'
+  ...
+# Subtest: missing/invalid evidence stays unknown: {"delivery":null}
+ok 114 - missing/invalid evidence stays unknown: {"delivery":null}
+  ---
+  duration_ms: 0.123817
+  type: 'test'
+  ...
+# Subtest: missing/invalid evidence stays unknown: {}
+ok 115 - missing/invalid evidence stays unknown: {}
+  ---
+  duration_ms: 0.096525
+  type: 'test'
+  ...
+# Subtest: missing/invalid evidence stays unknown: {"bladder":101}
+ok 116 - missing/invalid evidence stays unknown: {"bladder":101}
+  ---
+  duration_ms: 0.084136
+  type: 'test'
+  ...
+# Subtest: missing/invalid evidence stays unknown: {"energy":null}
+ok 117 - missing/invalid evidence stays unknown: {"energy":null}
+  ---
+  duration_ms: 0.078808
+  type: 'test'
+  ...
+# Subtest: missing/invalid evidence stays unknown: {}
+ok 118 - missing/invalid evidence stays unknown: {}
+  ---
+  duration_ms: 0.094863
+  type: 'test'
+  ...
+# Subtest: missing/invalid evidence stays unknown: {}
+ok 119 - missing/invalid evidence stays unknown: {}
+  ---
+  duration_ms: 0.084477
+  type: 'test'
+  ...
+# Subtest: partial work lease expires only after 720 minutes without observation; delivery protected
+ok 120 - partial work lease expires only after 720 minutes without observation; delivery protected
+  ---
+  duration_ms: 0.688556
+  type: 'test'
+  ...
+# Subtest: advanced stale lease is released through canonical action despite hunger, not by changing state
+ok 121 - advanced stale lease is released through canonical action despite hunger, not by changing state
+  ---
+  duration_ms: 0.954386
+  type: 'test'
+  ...
+# Subtest: normal need interruption retains partially completed job before expiration
+ok 122 - normal need interruption retains partially completed job before expiration
+  ---
+  duration_ms: 0.229836
+  type: 'test'
+  ...
+# Subtest: observer reports canonical age, partial work and concurrent hunger without mutation
+ok 123 - observer reports canonical age, partial work and concurrent hunger without mutation
+  ---
+  duration_ms: 0.359902
+  type: 'test'
+  ...
+# Subtest: physical recovery requirement pauses advanced plot work without losing its credited minutes
+ok 124 - physical recovery requirement pauses advanced plot work without losing its credited minutes
+  ---
+  duration_ms: 0.335465
+  type: 'test'
+  ...
+# Subtest: supply projection reports phase, cargo and exact milestone ages without mutation
+ok 125 - supply projection reports phase, cargo and exact milestone ages without mutation
+  ---
+  duration_ms: 0.320121
+  type: 'test'
+  ...
+# Subtest: absent supply task yields null without fabricating a task
+ok 126 - absent supply task yields null without fabricating a task
+  ---
+  duration_ms: 0.118649
+  type: 'test'
+  ...
+# (node:79068) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: journalled movement interruption only clears current route, preserves tile/task and survives reopen
+ok 127 - journalled movement interruption only clears current route, preserves tile/task and survives reopen
+  ---
+  duration_ms: 808.1822
+  type: 'test'
+  ...
+# Subtest: P07 host interrupts a real work walk for reachable food then starts a real kitchen route
+ok 128 - P07 host interrupts a real work walk for reachable food then starts a real kitchen route
+  ---
+  duration_ms: 25558.448652
+  type: 'test'
+  ...
+# Subtest: a last-food delivery or non-task journey is not stopped for an impossible meal
+ok 129 - a last-food delivery or non-task journey is not stopped for an impossible meal
+  ---
+  duration_ms: 55.760546
+  type: 'test'
+  ...
+# Subtest: construction assignment interrupts its own approach, not the subsequent kitchen detour
+ok 130 - construction assignment interrupts its own approach, not the subsequent kitchen detour
+  ---
+  duration_ms: 83.321964
+  type: 'test'
+  ...
+# Subtest: a retained historical paused construction assignment can yield on its actual approach
+ok 131 - a retained historical paused construction assignment can yield on its actual approach
+  ---
+  duration_ms: 79.134795
+  type: 'test'
+  ...
+# Subtest: closed-door construction waypoint is recognized, but unrelated movement is not stopped for rest
+ok 132 - closed-door construction waypoint is recognized, but unrelated movement is not stopped for rest
+  ---
+  duration_ms: 0.699432
+  type: 'test'
+  ...
+# Subtest: welfare counts exact end-minute threshold crossings, union not sum
+ok 133 - welfare counts exact end-minute threshold crossings, union not sum
+  ---
+  duration_ms: 6.113989
+  type: 'test'
+  ...
+# Subtest: custody proxy detects absence and zero durability; streak breaks
+ok 134 - custody proxy detects absence and zero durability; streak breaks
+  ---
+  duration_ms: 0.366862
+  type: 'test'
+  ...
+# Subtest: rejects missing samples, duplicate minutes and invalid data without advancing
+ok 135 - rejects missing samples, duplicate minutes and invalid data without advancing
+  ---
+  duration_ms: 1.164412
+  type: 'test'
+  ...
+# Subtest: report and input remain detached
+ok 136 - report and input remain detached
+  ---
+  duration_ms: 0.407102
+  type: 'test'
+  ...
+# Subtest: canonical steps across context changes, blocked retries, doors and other actors
+ok 137 - canonical steps across context changes, blocked retries, doors and other actors
+  ---
+  duration_ms: 2.156304
+  type: 'test'
+  ...
+# Subtest: unexplained jump and snapshot disagreement never count as steps
+ok 138 - unexplained jump and snapshot disagreement never count as steps
+  ---
+  duration_ms: 0.526382
+  type: 'test'
+  ...
+# Subtest: reject nonconsecutive minutes and duplicate sequence
+ok 139 - reject nonconsecutive minutes and duplicate sequence
+  ---
+  duration_ms: 0.779212
+  type: 'test'
+  ...
+# Subtest: feed cursor pages include sparse events and reject incomplete cursor
+ok 140 - feed cursor pages include sparse events and reject incomplete cursor
+  ---
+  duration_ms: 1.070901
+  type: 'test'
+  ...
+# Subtest: route preview uses actual geometry and respects private room; market omitted
+ok 141 - route preview uses actual geometry and respects private room; market omitted
+  ---
+  duration_ms: 7.175295
+  type: 'test'
+  ...
+# Subtest: assignment and pickup sequence isolate same-minute movement, missing boundary excluded
+ok 142 - assignment and pickup sequence isolate same-minute movement, missing boundary excluded
+  ---
+  duration_ms: 0.471589
+  type: 'test'
+  ...
+# Subtest: PREDICTIVE_CHANGED_FIRST
+ok 143 - PREDICTIVE_CHANGED_FIRST
+  ---
+  duration_ms: 10.938097
+  type: 'test'
+  ...
+# Subtest: SOLE_REACHABLE_VOLUNTEER
+ok 144 - SOLE_REACHABLE_VOLUNTEER
+  ---
+  duration_ms: 0.161493
+  type: 'test'
+  ...
+# Subtest: NO_REACHABLE_VOLUNTEER
+ok 145 - NO_REACHABLE_VOLUNTEER
+  ---
+  duration_ms: 0.065738
+  type: 'test'
+  ...
+# Subtest: ALL_ASSIGNMENTS_REJECTED
+ok 146 - ALL_ASSIGNMENTS_REJECTED
+  ---
+  duration_ms: 0.062955
+  type: 'test'
+  ...
+# Subtest: FIRST_ASSIGNMENT_REJECTED
+ok 147 - FIRST_ASSIGNMENT_REJECTED
+  ---
+  duration_ms: 0.069094
+  type: 'test'
+  ...
+# Subtest: EMERGENCY_BASELINE
+ok 148 - EMERGENCY_BASELINE
+  ---
+  duration_ms: 0.064457
+  type: 'test'
+  ...
+# Subtest: BASELINE_POLICY
+ok 149 - BASELINE_POLICY
+  ---
+  duration_ms: 0.088102
+  type: 'test'
+  ...
+# Subtest: UNKNOWN_FORECAST_BASELINE
+ok 150 - UNKNOWN_FORECAST_BASELINE
+  ---
+  duration_ms: 0.056725
+  type: 'test'
+  ...
+# Subtest: TOP_PRIORITY_TIE_BASELINE
+ok 151 - TOP_PRIORITY_TIE_BASELINE
+  ---
+  duration_ms: 7.86316
+  type: 'test'
+  ...
+# Subtest: PREDICTIVE_AGREES_WITH_BASELINE
+ok 152 - PREDICTIVE_AGREES_WITH_BASELINE
+  ---
+  duration_ms: 0.384729
+  type: 'test'
+  ...
+# Subtest: bounded independent samples and counts remain accurate
+ok 153 - bounded independent samples and counts remain accurate
+  ---
+  duration_ms: 0.507744
+  type: 'test'
+  ...
+# Subtest: invalid limits rejected
+ok 154 - invalid limits rejected
+  ---
+  duration_ms: 0.367372
+  type: 'test'
+  ...
+# Subtest: intentional deferral is not a rejected assignment
+ok 155 - intentional deferral is not a rejected assignment
+  ---
+  duration_ms: 0.084758
+  type: 'test'
+  ...
+# Subtest: shorter public route, exact steps and no mutation
+ok 156 - shorter public route, exact steps and no mutation
+  ---
+  duration_ms: 43.365664
+  type: 'test'
+  ...
+# Subtest: reject occupied geometry, protected anchor and wrong context
+ok 157 - reject occupied geometry, protected anchor and wrong context
+  ---
+  duration_ms: 31.81114
+  type: 'test'
+  ...
+# Subtest: private and care rooms cannot become public shortcuts
+ok 158 - private and care rooms cannot become public shortcuts
+  ---
+  duration_ms: 12.196139
+  type: 'test'
+  ...
+# Subtest: real P07 layout offers shorter hypothetical anchors, without authorizing placement
+ok 159 - real P07 layout offers shorter hypothetical anchors, without authorizing placement
+  ---
+  duration_ms: 143.530862
+  type: 'test'
+  ...
+# Subtest: invalid or excessive survey inputs fail closed
+ok 160 - invalid or excessive survey inputs fail closed
+  ---
+  duration_ms: 30.557073
+  type: 'test'
+  ...
+# Subtest: receipt closes transport; intervals partition duration; signals overlap
+ok 161 - receipt closes transport; intervals partition duration; signals overlap
+  ---
+  duration_ms: 1.318093
+  type: 'test'
+  ...
+# Subtest: missing actor/context transition are unknown; no receipt means unresolved; report detached
+ok 162 - missing actor/context transition are unknown; no receipt means unresolved; report detached
+  ---
+  duration_ms: 0.301534
+  type: 'test'
+  ...
+# Subtest: reject skipped minutes, preserve incomplete task
+ok 163 - reject skipped minutes, preserve incomplete task
+  ---
+  duration_ms: 0.766443
+  type: 'test'
+  ...
+# Subtest: carrier switch uses separate ending and starting actor; no double counting
+ok 164 - carrier switch uses separate ending and starting actor; no double counting
+  ---
+  duration_ms: 0.323827
+  type: 'test'
+  ...
+# Subtest: real route previews are read-only and alternatives are distinctly labelled
+ok 165 - real route previews are read-only and alternatives are distinctly labelled
+  ---
+  duration_ms: 16.801288
+  type: 'test'
+  ...
+# Subtest: receipt correlation is exact and repeat observations are deduplicated
+ok 166 - receipt correlation is exact and repeat observations are deduplicated
+  ---
+  duration_ms: 33.064165
+  type: 'test'
+  ...
+# Subtest: without assignment receipt no fabricated outcome; reports detached
+ok 167 - without assignment receipt no fabricated outcome; reports detached
+  ---
+  duration_ms: 7.108476
+  type: 'test'
+  ...
+# Subtest: market deliveries are outside research scope
+ok 168 - market deliveries are outside research scope
+  ---
+  duration_ms: 0.203756
+  type: 'test'
+  ...
+# Subtest: research observation attaches detached reserve scenarios without changing old forecast
+ok 169 - research observation attaches detached reserve scenarios without changing old forecast
+  ---
+  duration_ms: 17.91568
+  type: 'test'
+  ...
+# Subtest: daily timing opt-in is detached, preserves baseline and does not activate actions
+ok 170 - daily timing opt-in is detached, preserves baseline and does not activate actions
+  ---
+  duration_ms: 12.305478
+  type: 'test'
+  ...
+1..170
+# tests 170
+# suites 0
+# pass 170
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 29495.840018

@@ -1,0 +1,782 @@
+TAP version 13
+# (node:75002) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: adapter RADIUM: fixed host, auth, request limit and response parsing
+ok 1 - adapter RADIUM: fixed host, auth, request limit and response parsing
+  ---
+  duration_ms: 3.723613
+  type: 'test'
+  ...
+# Subtest: adapter GEMINI: fixed host, auth, request limit and response parsing
+ok 2 - adapter GEMINI: fixed host, auth, request limit and response parsing
+  ---
+  duration_ms: 0.443968
+  type: 'test'
+  ...
+# Subtest: adapter OPENAI: fixed host, auth, request limit and response parsing
+ok 3 - adapter OPENAI: fixed host, auth, request limit and response parsing
+  ---
+  duration_ms: 0.436486
+  type: 'test'
+  ...
+# Subtest: adapter ANTHROPIC: fixed host, auth, request limit and response parsing
+ok 4 - adapter ANTHROPIC: fixed host, auth, request limit and response parsing
+  ---
+  duration_ms: 0.40551
+  type: 'test'
+  ...
+# Subtest: adapter OPENROUTER: fixed host, auth, request limit and response parsing
+ok 5 - adapter OPENROUTER: fixed host, auth, request limit and response parsing
+  ---
+  duration_ms: 0.369646
+  type: 'test'
+  ...
+# Subtest: adaptive investigation adds indexed source, records rounds, proposes inert patch, persists and reuses
+ok 6 - adaptive investigation adds indexed source, records rounds, proposes inert patch, persists and reuses
+  ---
+  duration_ms: 243.436193
+  type: 'test'
+  ...
+# Subtest: adaptive prior hypothesis reused only if same provider and source hashes remain
+ok 7 - adaptive prior hypothesis reused only if same provider and source hashes remain
+  ---
+  duration_ms: 104.493767
+  type: 'test'
+  ...
+# Subtest: invalid source request stops without second call, no arbitrary path read
+ok 8 - invalid source request stops without second call, no arbitrary path read
+  ---
+  duration_ms: 47.036369
+  type: 'test'
+  ...
+# Subtest: zero budget, stale profile, secret from other provider and blocked live start
+ok 9 - zero budget, stale profile, secret from other provider and blocked live start
+  ---
+  duration_ms: 76.933429
+  type: 'test'
+  ...
+# Subtest: profile rejects URL, missing prices, model secret and unknown provider
+ok 10 - profile rejects URL, missing prices, model secret and unknown provider
+  ---
+  duration_ms: 0.63847
+  type: 'test'
+  ...
+# Subtest: provider credential API never returns secrets and checks only fixed metadata endpoint
+ok 11 - provider credential API never returns secrets and checks only fixed metadata endpoint
+  ---
+  duration_ms: 121.658128
+  type: 'test'
+  ...
+# Subtest: ambiguous legacy and adaptive proposals fail closed at patch gate
+ok 12 - ambiguous legacy and adaptive proposals fail closed at patch gate
+  ---
+  duration_ms: 131.371812
+  type: 'test'
+  ...
+# Subtest: third round is bounded and a related task is never included in prompts
+ok 13 - third round is bounded and a related task is never included in prompts
+  ---
+  duration_ms: 81.261931
+  type: 'test'
+  ...
+# Subtest: budget exhaustion between rounds is persisted; no retry or fallback
+ok 14 - budget exhaustion between rounds is persisted; no retry or fallback
+  ---
+  duration_ms: 31.949919
+  type: 'test'
+  ...
+# Subtest: source changes during provider round prevent proposal generation
+ok 15 - source changes during provider round prevent proposal generation
+  ---
+  duration_ms: 52.63577
+  type: 'test'
+  ...
+# Subtest: role workflow routes four calls and shares evidence; only reviewed patch reaches workshop
+ok 16 - role workflow routes four calls and shares evidence; only reviewed patch reaches workshop
+  ---
+  duration_ms: 164.066411
+  type: 'test'
+  ...
+# Subtest: review reject cannot reach patch workshop
+ok 17 - review reject cannot reach patch workshop
+  ---
+  duration_ms: 70.559649
+  type: 'test'
+  ...
+# Subtest: review invalid cannot reach patch workshop
+ok 18 - review invalid cannot reach patch workshop
+  ---
+  duration_ms: 173.566065
+  type: 'test'
+  ...
+# Subtest: review network cannot reach patch workshop
+ok 19 - review network cannot reach patch workshop
+  ---
+  duration_ms: 145.841464
+  type: 'test'
+  ...
+# Subtest: role config rejects unknown roles, stale consent and missing role credential before any call
+ok 20 - role config rejects unknown roles, stale consent and missing role credential before any call
+  ---
+  duration_ms: 44.409793
+  type: 'test'
+  ...
+# Subtest: role budget exhaustion before review withholds proposal and retains completed steps
+ok 21 - role budget exhaustion before review withholds proposal and retains completed steps
+  ---
+  duration_ms: 123.158935
+  type: 'test'
+  ...
+# Subtest: switching role routing never automatically sends prior hypotheses from another routing
+ok 22 - switching role routing never automatically sends prior hypotheses from another routing
+  ---
+  duration_ms: 79.31957
+  type: 'test'
+  ...
+# Subtest: role workflow receives only bounded linked laboratory summaries, not raw reports or unrelated tasks
+ok 23 - role workflow receives only bounded linked laboratory summaries, not raw reports or unrelated tasks
+  ---
+  duration_ms: 126.881301
+  type: 'test'
+  ...
+# (node:75003) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: automatic backups opt in, persist, respect interval, storage, failure backoff and generation limit
+ok 24 - automatic backups opt in, persist, respect interval, storage, failure backoff and generation limit
+  ---
+  duration_ms: 11.988951
+  type: 'test'
+  ...
+# Subtest: restore guard fails closed on missing old world or dangling marker
+ok 25 - restore guard fails closed on missing old world or dangling marker
+  ---
+  duration_ms: 1.066245
+  type: 'test'
+  ...
+# Subtest: idle worker starts existing backup command, records completion and avoids duplicate runs
+ok 26 - idle worker starts existing backup command, records completion and avoids duplicate runs
+  ---
+  duration_ms: 435.699953
+  type: 'test'
+  ...
+# Subtest: pending restore visible and blocks ordinary starts through Studio
+ok 27 - pending restore visible and blocks ordinary starts through Studio
+  ---
+  duration_ms: 19.510539
+  type: 'test'
+  ...
+# Subtest: catalog has unique fixed presets and conservative recommendations
+ok 28 - catalog has unique fixed presets and conservative recommendations
+  ---
+  duration_ms: 9.556549
+  type: 'test'
+  ...
+# (node:75096) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: bounded canonical projection, action links, failed action, pagination, no raw payload or mutation
+ok 29 - bounded canonical projection, action links, failed action, pagination, no raw payload or mutation
+  ---
+  duration_ms: 27.319646
+  type: 'test'
+  ...
+# Subtest: reject arbitrary SQL, path, invalid bounds, missing rows and oversized event
+ok 30 - reject arbitrary SQL, path, invalid bounds, missing rows and oversized event
+  ---
+  duration_ms: 44.504685
+  type: 'test'
+  ...
+# Subtest: refuse live lock, nonempty WAL, symlink, preserve empty WAL and SHM bytes
+ok 31 - refuse live lock, nonempty WAL, symlink, preserve empty WAL and SHM bytes
+  ---
+  duration_ms: 16.147498
+  type: 'test'
+  ...
+# Subtest: authenticated local endpoint, rejects cross origin and active operation
+ok 32 - authenticated local endpoint, rejects cross origin and active operation
+  ---
+  duration_ms: 104.16666
+  type: 'test'
+  ...
+# Subtest: intent trace preserves explicit evidence reference, not inferred cause
+ok 33 - intent trace preserves explicit evidence reference, not inferred cause
+  ---
+  duration_ms: 19.331726
+  type: 'test'
+  ...
+# Subtest: automatic selection compares same actor and action, preserves exact reference hashes, does not assert causes
+ok 34 - automatic selection compares same actor and action, preserves exact reference hashes, does not assert causes
+  ---
+  duration_ms: 21.536241
+  type: 'test'
+  ...
+# Subtest: automatic selection is bounded to the current tail and cannot silently use old journal anchors
+ok 35 - automatic selection is bounded to the current tail and cannot silently use old journal anchors
+  ---
+  duration_ms: 270.063318
+  type: 'test'
+  ...
+# Subtest: authorized journal job waits for idle, persists evidence by revision, leaves world bytes unchanged
+ok 36 - authorized journal job waits for idle, persists evidence by revision, leaves world bytes unchanged
+  ---
+  duration_ms: 56.686751
+  type: 'test'
+  ...
+# Subtest: legacy jobs do not acquire journal permission, missing journal blocks explicitly
+ok 37 - legacy jobs do not acquire journal permission, missing journal blocks explicitly
+  ---
+  duration_ms: 28.963417
+  type: 'test'
+  ...
+# (node:75166) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: incremental partial line, rotation, deduplication, restart reconstruction, no raw fields
+ok 38 - incremental partial line, rotation, deduplication, restart reconstruction, no raw fields
+  ---
+  duration_ms: 63.432905
+  type: 'test'
+  ...
+# Subtest: bounded sample window, null data, distinct sequence and repeated intent deduplication
+ok 39 - bounded sample window, null data, distinct sequence and repeated intent deduplication
+  ---
+  duration_ms: 14.358779
+  type: 'test'
+  ...
+# Subtest: malformed, repeated, skipped or regressing records are never clean evidence
+ok 40 - malformed, repeated, skipped or regressing records are never clean evidence
+  ---
+  duration_ms: 23.780956
+  type: 'test'
+  ...
+# Subtest: completed status without observation end, incomplete tail, and oversized record are explicit
+ok 41 - completed status without observation end, incomplete tail, and oversized record are explicit
+  ---
+  duration_ms: 21.364352
+  type: 'test'
+  ...
+# Subtest: source replacement and symlink are refused
+ok 42 - source replacement and symlink are refused
+  ---
+  duration_ms: 42.572541
+  type: 'test'
+  ...
+# Subtest: authenticated endpoint only, rejects outside observation directory, never invokes a provider or starts world
+ok 43 - authenticated endpoint only, rejects outside observation directory, never invokes a provider or starts world
+  ---
+  duration_ms: 93.364208
+  type: 'test'
+  ...
+# Externer Beobachtungswächter: /tmp/alw-live-evidence-rUz8kU/logs/alpha-watchdog/run-watch
+# Subtest: studio tracks its own watchdog in the background without a browser request
+ok 44 - studio tracks its own watchdog in the background without a browser request
+  ---
+  duration_ms: 6551.770581
+  type: 'test'
+  ...
+# (node:75220) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: Studio displays the current project release and rejects malformed version markup
+ok 45 - Studio displays the current project release and rejects malformed version markup
+  ---
+  duration_ms: 90.124186
+  type: 'test'
+  ...
+# Subtest: local menu: authentication, origin and host checks, fixed commands, settings and operating lock
+ok 46 - local menu: authentication, origin and host checks, fixed commands, settings and operating lock
+  ---
+  duration_ms: 116.005159
+  type: 'test'
+  ...
+# Subtest: real starter: idle, offline Alpha, safe stop, isolated sandbox, diagnosis, backup, report, exit
+ok 47 - real starter: idle, offline Alpha, safe stop, isolated sandbox, diagnosis, backup, report, exit
+  ---
+  duration_ms: 23581.997495
+  type: 'test'
+  ...
+# Subtest: project credentials persist across menu restarts, migration is explicit, project isolation and no disclosure
+ok 48 - project credentials persist across menu restarts, migration is explicit, project isolation and no disclosure
+  ---
+  duration_ms: 39.72417
+  type: 'test'
+  ...
+# Subtest: provider probe is a visible busy operation and cannot be interrupted by menu exit
+ok 49 - provider probe is a visible busy operation and cannot be interrupted by menu exit
+  ---
+  duration_ms: 31.171614
+  type: 'test'
+  ...
+# (node:75744) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: canonical diff reconstructs exact candidate and rejects malformed context, targets or additional hunks
+ok 50 - canonical diff reconstructs exact candidate and rejects malformed context, targets or additional hunks
+  ---
+  duration_ms: 1.366506
+  type: 'test'
+  ...
+# Subtest: authenticated manual QA persists comparable evidence, explicit approval and rollback share existing journal
+ok 51 - authenticated manual QA persists comparable evidence, explicit approval and rollback share existing journal
+  ---
+  duration_ms: 192.958188
+  type: 'test'
+  ...
+# Subtest: missing Docker or failed candidate blocks release; no host fallback
+ok 52 - missing Docker or failed candidate blocks release; no host fallback
+  ---
+  duration_ms: 53.789843
+  type: 'test'
+  ...
+# Subtest: unsupported target, invalid image, lock and stale revisions reject before Docker
+ok 53 - unsupported target, invalid image, lock and stale revisions reject before Docker
+  ---
+  duration_ms: 22.690105
+  type: 'test'
+  ...
+# Subtest: stale source or changed project snapshot cannot pass release gate
+ok 54 - stale source or changed project snapshot cannot pass release gate
+  ---
+  duration_ms: 34.893043
+  type: 'test'
+  ...
+# Subtest: tampered report and symlink QA file fail closed
+ok 55 - tampered report and symlink QA file fail closed
+  ---
+  duration_ms: 15.557009
+  type: 'test'
+  ...
+# Subtest: adaptive provider proposal uses same isolated gate, explicit release and rollback
+ok 56 - adaptive provider proposal uses same isolated gate, explicit release and rollback
+  ---
+  duration_ms: 43.527142
+  type: 'test'
+  ...
+# (node:75779) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: profile schema, persistence, exact money units, and live realtime
+ok 57 - profile schema, persistence, exact money units, and live realtime
+  ---
+  duration_ms: 8.877336
+  type: 'test'
+  ...
+# Subtest: metadata probes fixed endpoints, no redirect or body, no response secrets
+ok 58 - metadata probes fixed endpoints, no redirect or body, no response secrets
+  ---
+  duration_ms: 7.84418
+  type: 'test'
+  ...
+# Subtest: inventory only structured metadata; symlinks and bad reports ignored
+ok 59 - inventory only structured metadata; symlinks and bad reports ignored
+  ---
+  duration_ms: 3.321192
+  type: 'test'
+  ...
+# Subtest: authenticated API persistence, lock, probe cooldown, child env, safe restore
+ok 60 - authenticated API persistence, lock, probe cooldown, child env, safe restore
+  ---
+  duration_ms: 98.661047
+  type: 'test'
+  ...
+# (node:75810) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: operation records survive a restart and never claim an unconfirmed operation completed
+ok 61 - operation records survive a restart and never claim an unconfirmed operation completed
+  ---
+  duration_ms: 7.303568
+  type: 'test'
+  ...
+# Subtest: unsafe store refuses writes and is not repaired or traversed
+ok 62 - unsafe store refuses writes and is not repaired or traversed
+  ---
+  duration_ms: 1.460727
+  type: 'test'
+  ...
+# Subtest: damaged record, incomplete world and operation lock are distinguished
+ok 63 - damaged record, incomplete world and operation lock are distinguished
+  ---
+  duration_ms: 3.419885
+  type: 'test'
+  ...
+# fixture-private-output
+# Subtest: real subprocess failure recorded through authenticated Studio API; no raw output in incident record
+ok 64 - real subprocess failure recorded through authenticated Studio API; no raw output in incident record
+  ---
+  duration_ms: 130.345082
+  type: 'test'
+  ...
+# Subtest: synchronous spawn failure remains documented
+ok 65 - synchronous spawn failure remains documented
+  ---
+  duration_ms: 24.398745
+  type: 'test'
+  ...
+# Externer Beobachtungswächter: /tmp/alw-recovery-6UxvJU/logs/alpha-watchdog/run-fixture
+# Oberflaeche: http://127.0.0.1:12345
+# Subtest: stopped world is detected while diagnostic process is still alive
+ok 66 - stopped world is detected while diagnostic process is still alive
+  ---
+  duration_ms: 103.80795
+  type: 'test'
+  ...
+# (node:75893) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: snapshot and restore authentic native stores; no keys, budget or QA approvals copied
+ok 67 - snapshot and restore authentic native stores; no keys, budget or QA approvals copied
+  ---
+  duration_ms: 41.843419
+  type: 'test'
+  ...
+# Subtest: conflicts and additional current reports refuse before any missing file publication
+ok 68 - conflicts and additional current reports refuse before any missing file publication
+  ---
+  duration_ms: 10.254527
+  type: 'test'
+  ...
+# Subtest: corruption and forged path/schema rejected before active writes
+ok 69 - corruption and forged path/schema rejected before active writes
+  ---
+  duration_ms: 23.688657
+  type: 'test'
+  ...
+# Subtest: symlink, hardlink, corrupt files and concurrent writer are refused
+ok 70 - symlink, hardlink, corrupt files and concurrent writer are refused
+  ---
+  duration_ms: 8.30857
+  type: 'test'
+  ...
+# Subtest: same-session running job cannot be revived from backup
+ok 71 - same-session running job cannot be revived from backup
+  ---
+  duration_ms: 19.470482
+  type: 'test'
+  ...
+# Subtest: authenticated local Studio API saves, lists, restores and refuses conflicting operation
+ok 72 - authenticated local Studio API saves, lists, restores and refuses conflicting operation
+  ---
+  duration_ms: 196.024991
+  type: 'test'
+  ...
+# Subtest: actual local investigation survives transfer without source changes or network calls
+ok 73 - actual local investigation survives transfer without source changes or network calls
+  ---
+  duration_ms: 48.041309
+  type: 'test'
+  ...
+# (node:75970) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: local source selection is durable, revision-bound, read only and needs no provider
+ok 74 - local source selection is durable, revision-bound, read only and needs no provider
+  ---
+  duration_ms: 133.981313
+  type: 'test'
+  ...
+# Subtest: Radium uses shared budget, explicit saved credentials, inert diff; repeated request is cached
+ok 75 - Radium uses shared budget, explicit saved credentials, inert diff; repeated request is cached
+  ---
+  duration_ms: 150.222471
+  type: 'test'
+  ...
+# Subtest: rejects world lock, stale revision, observation, known secret and zero budget before request
+ok 76 - rejects world lock, stale revision, observation, known secret and zero budget before request
+  ---
+  duration_ms: 23.701466
+  type: 'test'
+  ...
+# Subtest: remote result is rejected on research revision change and reserves only once
+ok 77 - remote result is rejected on research revision change and reserves only once
+  ---
+  duration_ms: 26.247688
+  type: 'test'
+  ...
+# Subtest: symlink report fails closed; no arbitrary file read
+ok 78 - symlink report fails closed; no arbitrary file read
+  ---
+  duration_ms: 12.569018
+  type: 'test'
+  ...
+# (node:75988) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: explicit start, four bounded steps, no mutation or provider calls, persistent results
+ok 79 - explicit start, four bounded steps, no mutation or provider calls, persistent results
+  ---
+  duration_ms: 13.994182
+  type: 'test'
+  ...
+# Subtest: pause, session takeover, stale controls, cancel preserve history
+ok 80 - pause, session takeover, stale controls, cancel preserve history
+  ---
+  duration_ms: 12.546204
+  type: 'test'
+  ...
+# Subtest: changed research revision blocks instead of executing old work
+ok 81 - changed research revision blocks instead of executing old work
+  ---
+  duration_ms: 6.34816
+  type: 'test'
+  ...
+# Subtest: local code investigation waits for idle, later jobs can progress, original source unchanged
+ok 82 - local code investigation waits for idle, later jobs can progress, original source unchanged
+  ---
+  duration_ms: 29.26751
+  type: 'test'
+  ...
+# Subtest: unsafe store and existing writer lock fail closed
+ok 83 - unsafe store and existing writer lock fail closed
+  ---
+  duration_ms: 2.436455
+  type: 'test'
+  ...
+# Subtest: authenticated menu worker runs without polling browser and resumes only on consent
+ok 84 - authenticated menu worker runs without polling browser and resumes only on consent
+  ---
+  duration_ms: 6881.62238
+  type: 'test'
+  ...
+# Subtest: linked lab history reused as advisory evidence without changing research or running an experiment
+ok 85 - linked lab history reused as advisory evidence without changing research or running an experiment
+  ---
+  duration_ms: 60.746188
+  type: 'test'
+  ...
+# (node:76686) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# LAB_RESULT {"repeat":{"intervention":null,"experimentApplied":true,"firstDifferentMinute":null,"sampledStatesMatch":true,"interpretation":"Ein einzelner Vergleich von Stichproben ist kein Kausalitätsbeweis. Der Zustands-Hash enthält auch die Journalversion; Unterschiede sind Untersuchungsanlässe, keine Fehlerdiagnosen."},"restart":{"intervention":null,"experimentApplied":true,"firstDifferentMinute":null,"sampledStatesMatch":true,"interpretation":"Ein einzelner Vergleich von Stichproben ist kein Kausalitätsbeweis. Der Zustands-Hash enthält auch die Journalversion; Unterschiede sind Untersuchungsanlässe, keine Fehlerdiagnosen."},"initial":{"minute":482,"version":61,"food":8,"water":140,"actors":{"jonas":{"energy":67,"hunger":78,"social":52,"activity":"WAIT","task":null},"lea":{"energy":75,"hunger":69,"social":73,"activity":"WAIT","task":null},"mia":{"energy":85,"hunger":76,"social":71,"activity":"WAIT","task":null},"nora":{"energy":86,"hunger":83,"social":43,"activity":"WAIT","task":null},"sarah":{"energy":76,"hunger":80,"social":79,"activity":"WAIT","task":null},"tim":{"energy":80,"hunger":73,"social":81,"activity":"WAIT","task":null}},"procurement":{"pending":null,"delay":null,"delivered":{"apple":0,"bread":0}},"stateHash":"98f02fb419460b0f0611b303e4098e950c19c0c5ce578a5e13bba0c48327d333"},"endA":{"minute":486,"version":99,"food":8,"water":140,"actors":{"jonas":{"energy":67,"hunger":78,"social":52,"activity":"WAIT","task":null},"lea":{"energy":75,"hunger":69,"social":73,"activity":"WAIT","task":null},"mia":{"energy":85,"hunger":76,"social":71,"activity":"WAIT","task":null},"nora":{"energy":86,"hunger":83,"social":43,"activity":"WAIT","task":null},"sarah":{"energy":76,"hunger":80,"social":79,"activity":"WAIT","task":null},"tim":{"energy":80,"hunger":73,"social":81,"activity":"WAIT","task":null}},"procurement":{"pending":null,"delay":null,"delivered":{"apple":0,"bread":0}},"stateHash":"3c30ecb5de328a620684faab244762bb35b72c616a6ce44e8697bc662b877a18"},"endB":{"minute":486,"version":99,"food":8,"water":140,"actors":{"jonas":{"energy":67,"hunger":78,"social":52,"activity":"WAIT","task":null},"lea":{"energy":75,"hunger":69,"social":73,"activity":"WAIT","task":null},"mia":{"energy":85,"hunger":76,"social":71,"activity":"WAIT","task":null},"nora":{"energy":86,"hunger":83,"social":43,"activity":"WAIT","task":null},"sarah":{"energy":76,"hunger":80,"social":79,"activity":"WAIT","task":null},"tim":{"energy":80,"hunger":73,"social":81,"activity":"WAIT","task":null}},"procurement":{"pending":null,"delay":null,"delivered":{"apple":0,"bread":0}},"stateHash":"3c30ecb5de328a620684faab244762bb35b72c616a6ce44e8697bc662b877a18"}}
+# Subtest: actual repeat and restart trials, linked revision and unchanged original files
+ok 86 - actual repeat and restart trials, linked revision and unchanged original files
+  ---
+  duration_ms: 6451.712558
+  type: 'test'
+  ...
+# Subtest: validation, absent world, stale revision and lock fail closed
+ok 87 - validation, absent world, stale revision and lock fail closed
+  ---
+  duration_ms: 6.476276
+  type: 'test'
+  ...
+# Subtest: nonempty WAL, linked files and unsafe report directory fail closed
+ok 88 - nonempty WAL, linked files and unsafe report directory fail closed
+  ---
+  duration_ms: 8.92648
+  type: 'test'
+  ...
+# DELIVERY_RESULT {"intervention":{"status":"applied","minute":482,"orderId":"household-order-62","food":"bread","quantity":4,"originalDue":572,"delayedDue":632},"finalA":{"minute":486,"version":100,"food":8,"water":140,"actors":{"jonas":{"energy":67,"hunger":78,"social":52,"activity":"WAIT","task":null},"lea":{"energy":75,"hunger":69,"social":73,"activity":"WAIT","task":null},"mia":{"energy":85,"hunger":76,"social":71,"activity":"WAIT","task":null},"nora":{"energy":86,"hunger":83,"social":43,"activity":"WAIT","task":null},"sarah":{"energy":76,"hunger":80,"social":79,"activity":"WAIT","task":null},"tim":{"energy":80,"hunger":73,"social":81,"activity":"WAIT","task":null}},"procurement":{"pending":{"amountCents":900,"deliverAt":572,"food":"bread","id":"household-order-62","orderedAt":482,"orderedBy":"jonas","quantity":4},"delay":null,"delivered":{"apple":0,"bread":0}},"stateHash":"55193126d4a487ac6b736ca02ca72f62ae85a8d37da046b78b15dd3f58be2833"},"finalB":{"minute":486,"version":101,"food":8,"water":140,"actors":{"jonas":{"energy":67,"hunger":78,"social":52,"activity":"WAIT","task":null},"lea":{"energy":75,"hunger":69,"social":73,"activity":"WAIT","task":null},"mia":{"energy":85,"hunger":76,"social":71,"activity":"WAIT","task":null},"nora":{"energy":86,"hunger":83,"social":43,"activity":"WAIT","task":null},"sarah":{"energy":76,"hunger":80,"social":79,"activity":"WAIT","task":null},"tim":{"energy":80,"hunger":73,"social":81,"activity":"WAIT","task":null}},"procurement":{"pending":{"amountCents":900,"deliverAt":572,"food":"bread","id":"household-order-62","orderedAt":482,"orderedBy":"jonas","quantity":4},"delay":{"deliverAfter":632,"noticedAt":482,"orderId":"household-order-62"},"delivered":{"apple":0,"bread":0}},"stateHash":"dbc3dd6169f593fffb285bc9854e7e49b1419aa24d85fd6c0713b29fe3b096d0"}}
+# Subtest: delivery delay is applied only to the copy, with real order and canonical verification
+ok 89 - delivery delay is applied only to the copy, with real order and canonical verification
+  ---
+  duration_ms: 3726.511793
+  type: 'test'
+  ...
+# Subtest: already delayed order is explicitly not applicable, never double delayed
+ok 90 - already delayed order is explicitly not applicable, never double delayed
+  ---
+  duration_ms: 2579.580846
+  type: 'test'
+  ...
+# (node:77494) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: technical reports grouped across runs, prioritized and bounded with stable ID
+ok 91 - technical reports grouped across runs, prioritized and bounded with stable ID
+  ---
+  duration_ms: 4.514356
+  type: 'test'
+  ...
+# Subtest: same-minute or partial live evidence waits; no conversion of life signals into bugs
+ok 92 - same-minute or partial live evidence waits; no conversion of life signals into bugs
+  ---
+  duration_ms: 1.07744
+  type: 'test'
+  ...
+# Subtest: distinct failed intent traces with multiple observed minutes, cancellation not treated as failure
+ok 93 - distinct failed intent traces with multiple observed minutes, cancellation not treated as failure
+  ---
+  duration_ms: 0.569245
+  type: 'test'
+  ...
+# Subtest: accepted draft linked, manual priority preserved, completed old run does not close new evidence
+ok 94 - accepted draft linked, manual priority preserved, completed old run does not close new evidence
+  ---
+  duration_ms: 0.678741
+  type: 'test'
+  ...
+# Subtest: no data produces no fabricated findings and incomplete coverage remains watch
+ok 95 - no data produces no fabricated findings and incomplete coverage remains watch
+  ---
+  duration_ms: 0.265489
+  type: 'test'
+  ...
+# Subtest: authenticated local plan, no automatic research mutation, manual adoption and link after restart
+ok 96 - authenticated local plan, no automatic research mutation, manual adoption and link after restart
+  ---
+  duration_ms: 110.20066
+  type: 'test'
+  ...
+# (node:77505) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: durable private notes, project isolation, revision conflicts, explicit outcome and archive
+ok 97 - durable private notes, project isolation, revision conflicts, explicit outcome and archive
+  ---
+  duration_ms: 15.611911
+  type: 'test'
+  ...
+# Subtest: source links require real projected evidence; immutable even if report disappears
+ok 98 - source links require real projected evidence; immutable even if report disappears
+  ---
+  duration_ms: 31.031458
+  type: 'test'
+  ...
+# Subtest: unsafe or corrupted store is never overwritten; stale writer lock fails closed
+ok 99 - unsafe or corrupted store is never overwritten; stale writer lock fails closed
+  ---
+  duration_ms: 4.647607
+  type: 'test'
+  ...
+# Subtest: validation rejects unexpected fields, oversize text and unknown status
+ok 100 - validation rejects unexpected fields, oversize text and unknown status
+  ---
+  duration_ms: 5.94654
+  type: 'test'
+  ...
+# Subtest: local API requires token and origin, allows independent notes under world lock, survives menu restart
+ok 101 - local API requires token and origin, allows independent notes under world lock, survives menu restart
+  ---
+  duration_ms: 72.059639
+  type: 'test'
+  ...
+# Subtest: handoff preview is not a write; confirmed draft reuses private store and existing run source verification
+ok 102 - handoff preview is not a write; confirmed draft reuses private store and existing run source verification
+  ---
+  duration_ms: 17.18785
+  type: 'test'
+  ...
+# (node:77516) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: incomplete PASS cannot be displayed as successful safety check
+ok 103 - incomplete PASS cannot be displayed as successful safety check
+  ---
+  duration_ms: 10.864093
+  type: 'test'
+  ...
+# Subtest: safety action is authenticated, fixed, exclusive and persisted
+ok 104 - safety action is authenticated, fixed, exclusive and persisted
+  ---
+  duration_ms: 96.711139
+  type: 'test'
+  ...
+# (node:77546) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: short pressure spike does not pause; sustained pressure pauses; hysteresis resumes
+ok 105 - short pressure spike does not pause; sustained pressure pauses; hysteresis resumes
+  ---
+  duration_ms: 0.963118
+  type: 'test'
+  ...
+# Subtest: CPU is measured against one core; long suspension is not counted as lag
+ok 106 - CPU is measured against one core; long suspension is not counted as lag
+  ---
+  duration_ms: 0.128023
+  type: 'test'
+  ...
+# Subtest: missing telemetry is unknown and cannot clear an existing pause
+ok 107 - missing telemetry is unknown and cannot clear an existing pause
+  ---
+  duration_ms: 0.125669
+  type: 'test'
+  ...
+# Subtest: resource status exposed only via authenticated Studio API; snapshots are isolated
+ok 108 - resource status exposed only via authenticated Studio API; snapshots are isolated
+  ---
+  duration_ms: 53.200241
+  type: 'test'
+  ...
+# Subtest: background worker waits under pressure and resumes without user interaction
+ok 109 - background worker waits under pressure and resumes without user interaction
+  ---
+  duration_ms: 4019.154113
+  type: 'test'
+  ...
+# (node:77635) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: historical report verifies only matching final state, projects sampled metrics and review-only metadata
+ok 110 - historical report verifies only matching final state, projects sampled metrics and review-only metadata
+  ---
+  duration_ms: 5.050898
+  type: 'test'
+  ...
+# Subtest: unsafe directories, links, invalid reports and oversized files are not read
+ok 111 - unsafe directories, links, invalid reports and oversized files are not read
+  ---
+  duration_ms: 5.494796
+  type: 'test'
+  ...
+# Subtest: authenticated run inventory and bounded session history exclude previous credentials and logs
+ok 112 - authenticated run inventory and bounded session history exclude previous credentials and logs
+  ---
+  duration_ms: 141.913096
+  type: 'test'
+  ...
+# Subtest: scoped support and counterexample derived from measured hashes, not summary
+ok 113 - scoped support and counterexample derived from measured hashes, not summary
+  ---
+  duration_ms: 2.683758
+  type: 'test'
+  ...
+# Subtest: historical revisions, changed runtime and old unversioned reports remain distinguishable
+ok 114 - historical revisions, changed runtime and old unversioned reports remain distinguishable
+  ---
+  duration_ms: 0.848967
+  type: 'test'
+  ...
+# Subtest: failed reports, unverified endpoints and missing restart cannot support claims
+ok 115 - failed reports, unverified endpoints and missing restart cannot support claims
+  ---
+  duration_ms: 0.622947
+  type: 'test'
+  ...
+# Subtest: delivery intervention is not a behavioral conclusion, especially before delivery
+ok 116 - delivery intervention is not a behavioral conclusion, especially before delivery
+  ---
+  duration_ms: 1.24932
+  type: 'test'
+  ...
+# Subtest: stable fingerprint for actual runtime and bound report digest
+ok 117 - stable fingerprint for actual runtime and bound report digest
+  ---
+  duration_ms: 98.608328
+  type: 'test'
+  ...
+# Subtest: no inference from missing data or empty warning list
+ok 118 - no inference from missing data or empty warning list
+  ---
+  duration_ms: 2.310776
+  type: 'test'
+  ...
+# Subtest: life signals are observations; technical signals are hypotheses; duplicates are bounded
+ok 119 - life signals are observations; technical signals are hypotheses; duplicates are bounded
+  ---
+  duration_ms: 0.516067
+  type: 'test'
+  ...
+# Subtest: repeated minima are sampled windows, not continuous duration or separate incidents
+ok 120 - repeated minima are sampled windows, not continuous duration or separate incidents
+  ---
+  duration_ms: 0.367122
+  type: 'test'
+  ...
+# Subtest: unverified and truncated reports expose limitations, not claims of loss
+ok 121 - unverified and truncated reports expose limitations, not claims of loss
+  ---
+  duration_ms: 0.169275
+  type: 'test'
+  ...
+# Subtest: actual projection and explicitly saved draft use existing validated source links
+ok 122 - actual projection and explicitly saved draft use existing validated source links
+  ---
+  duration_ms: 8.008338
+  type: 'test'
+  ...
+1..122
+# tests 122
+# suites 0
+# pass 122
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 31537.554985

@@ -1,0 +1,17 @@
+# Alpha 0.1 RC7 — First Home · Usability & Decision Records
+
+## User experience
+
+- World view: permanent, labelled **Karte / Bewohner & Welt / Details / Auswertung** navigation with pressed state and existing responsive dock logic. Karte closes all docks without modifying the world; reset restores the default layout. Compact navigation buttons have a minimum 44px height. Existing tools and shortcuts remain available; the help dialog explains the main workflows. Active bottom tabs scroll into view. The autonomous-mode message is outside the map instead of covering it. The public/private access policy is unchanged.
+- Studio: Auswertung and Forschung are now top-level destinations, alongside Simulation and Entwicklungsagent. Spielstände, Tests and Protokolle remain grouped in a secondary menu. On compact screens the primary navigation is a grid, not a horizontal strip with hidden destinations. The secondary menu collapses on navigation and identifies the current secondary page. Existing actions, security prompts and routes remain intact.
+- Resident details: the protected dossier's second group is now **Entscheidungen & Ergebnisse**. It shows at most 12 independent records from the existing endpoint, newest first, with recorded intent kind, stage, simulated time and known status reason. Known codes have plain German explanations; unknown codes are available as technical details, not interpreted. No fictitious motivations, pairing by time or kind, journal sequence lookup, or newly invented values. The existing endpoint omits intent trace IDs and does not provide complete perception, alternative choices or causal proof. Missing data stays missing. The existing private access and stale-response guards apply; public users do not receive the dossier. No new request or storage endpoint.
+
+## Validation
+
+- 34 targeted Node tests (semantics, clock, research store and investigation); 5 Studio server integration tests including the actual startup/stop, isolated sandbox, report, backup and recovery path. Seven architecture/build gates passed. Three release-packer tests.
+- Public Chromium fixture: captured real Alpha API snapshot, four viewport sizes (1440, 1024, 768, 390), labelled navigation, map-only/reset/help, responsive docks and analysis, no writes. Protected fixture: real captured resident dossiers, decision group present, resident switching and public downgrade remove private DOM; no writes. Studio browser fixture: real HTML/modules with simulated transport, draft form, explicit save, primary and secondary navigation (1440, 768, 390). The browser does not connect to the live local server in this environment; the Studio server is tested separately. Decision projection tests include synthetic stages and missing/unknown reasons; live decision record chains are not proven by these fixtures.
+- All files under simulation/mind/memory/render are byte-identical to RC6. The 48-hour run is inherited from RC1, not re-run. No new runtime dependency, world reset, schema or external provider calls. No macOS/Safari verification, no complete live browser E2E; the seven-day test is still open. RC7 remains a release candidate.
+
+## Next
+
+Practical First Home acceptance before additional feature expansion. Later, expose trace IDs and confirmed event references through a scoped read model if needed for real causal investigation; keep observer tools separate from authoritative world decisions.

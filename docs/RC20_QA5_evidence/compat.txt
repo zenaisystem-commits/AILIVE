@@ -1,0 +1,3 @@
+(node:42855) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+QA4 historical journal reopens and verifies identically in QA5 {"stateHash":"84e4ec1f1733812ea8456905f3adc555d7df3e0645b2b728cea53f8c2b5b9502","version":1737,"events":1737}

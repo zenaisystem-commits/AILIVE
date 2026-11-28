@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "purpose": "Least-privilege authority attenuator. Only the canonical host can construct the governance port; WorldStore remains the final validator.",
+  "ports": {
+    "governance": {
+      "jurisdictionId": "community-governance",
+      "readMethods": ["frame", "governanceState", "livelihoodState", "constructionState"],
+      "actorReadMethods": ["personality"],
+      "actorCommands": ["GOVERNANCE_VOTE"],
+      "controlCommands": ["GOVERNANCE_OPEN_ELECTION", "GOVERNANCE_CLOSE_ELECTION"],
+      "actorScope": "CURRENT_ELECTORATE"
+    }
+  },
+  "security": {
+    "unknownMethods": "DENY",
+    "unknownCommands": "DENY",
+    "crossJurisdiction": "DENY",
+    "actorSpoofing": "DENY",
+    "legacyWorldEvents": "UNCHANGED",
+    "canonicalValidation": "REQUIRED"
+  }
+}

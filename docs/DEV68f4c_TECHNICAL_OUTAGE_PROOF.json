@@ -1,0 +1,39 @@
+{
+  "status": "PASS",
+  "initial": 120,
+  "interruptedWorkMinutes": 120,
+  "beforeMaintenance": 0,
+  "afterMaintenance": 60,
+  "afterCommission": 35,
+  "afterOrder": 34,
+  "driverRemaining": 34,
+  "earnedCents": 2400,
+  "orderPrice": 650,
+  "midwayJournal": {
+    "stateHash": "376494dd5b12c849ac50b763f6fbfe801b6e0eb61af4fdeb913ebfa8440db292",
+    "version": 1031,
+    "events": 1031
+  },
+  "journal": {
+    "stateHash": "af347551e46aedd404bbcec0e3bd637464eb2e10c7e39010e48d81d90a32bc5f",
+    "version": 1129,
+    "events": 1129
+  },
+  "simMinute": 936,
+  "outage": {
+    "outageMinute": 724,
+    "failedProof": {
+      "stateHash": "6b8048f7c8261a1a620a328d2e31067bd0954b62759147f722d1415e5837f0ed",
+      "version": 702,
+      "events": 702
+    },
+    "blockedWork": true,
+    "blockedOrder": true,
+    "noAlternativeDesk": true,
+    "unpaidCents": 0,
+    "repairStarted": 905,
+    "repairFinished": 911,
+    "repairMinutes": 6,
+    "unavailableMinutes": 187
+  }
+}

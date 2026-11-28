@@ -1,0 +1,64 @@
+TAP version 13
+# Subtest: active project has exactly one permitted producer for its dispatchers
+ok 1 - active project has exactly one permitted producer for its dispatchers
+  ---
+  duration_ms: 75.376789
+  type: 'test'
+  ...
+# Subtest: one orchestrator and one provider is allowed
+ok 2 - one orchestrator and one provider is allowed
+  ---
+  duration_ms: 1.47527
+  type: 'test'
+  ...
+# Subtest: a second caller cannot import world-changing dispatcher
+ok 3 - a second caller cannot import world-changing dispatcher
+  ---
+  duration_ms: 0.734966
+  type: 'test'
+  ...
+# Subtest: namespace and dynamic provider loading cannot bypass ownership
+ok 4 - namespace and dynamic provider loading cannot bypass ownership
+  ---
+  duration_ms: 1.03663
+  type: 'test'
+  ...
+# Subtest: a missing authoritative import fails even if provider exists
+ok 5 - a missing authoritative import fails even if provider exists
+  ---
+  duration_ms: 0.669578
+  type: 'test'
+  ...
+# Subtest: duplicate capability declaration and nonexisting implementation fail
+ok 6 - duplicate capability declaration and nonexisting implementation fail
+  ---
+  duration_ms: 0.915277
+  type: 'test'
+  ...
+# Subtest: removing a registration cannot hide a real dispatch import
+ok 7 - removing a registration cannot hide a real dispatch import
+  ---
+  duration_ms: 0.69148
+  type: 'test'
+  ...
+# Subtest: verification exemptions apply to named scripts and exact symbols only
+ok 8 - verification exemptions apply to named scripts and exact symbols only
+  ---
+  duration_ms: 1.032784
+  type: 'test'
+  ...
+# Subtest: registered decision functions cannot be re-exported by an alternate entry
+ok 9 - registered decision functions cannot be re-exported by an alternate entry
+  ---
+  duration_ms: 1.624424
+  type: 'test'
+  ...
+1..9
+# tests 9
+# suites 0
+# pass 9
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 94.897191

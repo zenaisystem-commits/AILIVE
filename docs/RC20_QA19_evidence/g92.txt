@@ -1,0 +1,94 @@
+TAP version 13
+# Subtest: OPEN chooses an existing exploration offer, legacy AUTO does not
+ok 1 - OPEN chooses an existing exploration offer, legacy AUTO does not
+  ---
+  duration_ms: 3.771221
+  type: 'test'
+  ...
+# Subtest: verified personal arrival changes later destination; foreign or unproved arrival does not
+ok 2 - verified personal arrival changes later destination; foreign or unproved arrival does not
+  ---
+  duration_ms: 1.373482
+  type: 'test'
+  ...
+# Subtest: arrival cooldown, failed target, urgent needs, low curiosity and pending intentions prevent inappropriate roaming
+ok 3 - arrival cooldown, failed target, urgent needs, low curiosity and pending intentions prevent inappropriate roaming
+  ---
+  duration_ms: 0.56593
+  type: 'test'
+  ...
+# Subtest: invalid, unavailable or already visited targets cannot be fabricated by the planner
+ok 4 - invalid, unavailable or already visited targets cannot be fabricated by the planner
+  ---
+  duration_ms: 0.163285
+  type: 'test'
+  ...
+# Subtest: private remembered location changes a later choice even after the recent intent ring is empty
+ok 5 - private remembered location changes a later choice even after the recent intent ring is empty
+  ---
+  duration_ms: 0.353631
+  type: 'test'
+  ...
+# Subtest: landmark episode uses sight, context and ownership, not the global map; legacy arrivals stay unchanged
+ok 6 - landmark episode uses sight, context and ownership, not the global map; legacy arrivals stay unchanged
+  ---
+  duration_ms: 0.702335
+  type: 'test'
+  ...
+# Subtest: workshop discovery must be an owned, confirmed canonical exploration in the actual workshop
+ok 7 - workshop discovery must be an owned, confirmed canonical exploration in the actual workshop
+  ---
+  duration_ms: 90.843751
+  type: 'test'
+  ...
+# Subtest: OPEN only tries offered work after a personal discovery; curiosity changes selection, not rights
+ok 8 - OPEN only tries offered work after a personal discovery; curiosity changes selection, not rights
+  ---
+  duration_ms: 0.709074
+  type: 'test'
+  ...
+# Subtest: unpaid study is an independent OPEN motive, not a commission or an invented skill
+ok 9 - unpaid study is an independent OPEN motive, not a commission or an invented skill
+  ---
+  duration_ms: 0.775134
+  type: 'test'
+  ...
+# Subtest: structured landmark references, not localized text, control remembered discovery
+ok 10 - structured landmark references, not localized text, control remembered discovery
+  ---
+  duration_ms: 1.022536
+  type: 'test'
+  ...
+# Subtest: shared study catalogue handles distinct landmarks and rejects unrelated or repeated experience
+ok 11 - shared study catalogue handles distinct landmarks and rejects unrelated or repeated experience
+  ---
+  duration_ms: 2.003898
+  type: 'test'
+  ...
+# Subtest: curiosity V2 ranks a short visible novel-object approach; legacy keeps its ordinary distance floor
+ok 12 - curiosity V2 ranks a short visible novel-object approach; legacy keeps its ordinary distance floor
+  ---
+  duration_ms: 0.216325
+  type: 'test'
+  ...
+# Subtest: novel approaches are generic, sight-bound and based only on own structured discoveries
+ok 13 - novel approaches are generic, sight-bound and based only on own structured discoveries
+  ---
+  duration_ms: 2.359372
+  type: 'test'
+  ...
+# Subtest: curiosity V2 keeps alternative genuine observation places for a single object
+ok 14 - curiosity V2 keeps alternative genuine observation places for a single object
+  ---
+  duration_ms: 0.301623
+  type: 'test'
+  ...
+1..14
+# tests 14
+# suites 0
+# pass 14
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 114.11008

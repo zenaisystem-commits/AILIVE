@@ -1,0 +1,17 @@
+# DEV68f3b3c4 – Predictive Task Feasibility (shadow)
+
+## Contract / architecture
+- Host leaf `task-feasibility.mjs`: pure per-actor projection over existing scores, route costs and remaining collection lease. Verification leaf `task-feasibility-evidence.mjs`: optional `--feasibility-trace` in isolated research profile, observes first COLLECT state and correlates exact assignment receipt with subsequent pickup/release. No commands, permissions, save schema, biological rates, laws or dispatcher selection changed. No extra world store. All 13 blocks retained.
+- Hunger uses canonical exported drift/threshold; bladder and hygiene rates (15/25 minutes per point) mirror `domain-house-care.ts`, thresholds imported. Current integer scores alone cannot reveal fractional drift phase; model deliberately uses earliest/latest threshold crossings (assuming no relief). At current threshold, both are zero. Physical route cost plus one minute for pickup/deposit, and independent illustrative 25% delay scenario. This is not a probability, guaranteed arrival or calibrated congestion model. Energy/stress and recovery are current observations only; no universal future rate invented. A missing route, score or lease yields UNKNOWN, never a safe result.
+- The optional trace estimates a direct depot/fridge trip from the first observed assigned state, not a pre-assignment quote or actual planned basket itinerary. Acquisition/return costs omitted in this observer; reusable preview accepts an explicit return cost. Alternative idle actors are physical comparisons only, not authorized or eligible volunteers. An open/missing receipt stays unresolved. Risk of crossing a threshold does not prove a specific interruption caused an eventual release. No dispatch gating, emergency veto or forced recovery.
+
+## Next step / proposed activation gates
+1. Pre-assignment actor-scoped preview using actual candidate filter, compare normal vs basket route including acquisition and return. Include already held tool, competing harvest and return access. Use existing basket-supply and property receipt contracts rather than a new ledger.
+2. Predictive voluntary preference only; never make a needy resident work or force a return. Do not veto all emergency options. Recheck after route change, task interruption or meaningful state change. No global ranking based on unavailable resident knowledge. Existing WorldStore validates each action.
+3. Compare matched CONTROL/PILOT horizon 6/24/72 h across 17/41/73; audit per-resident welfare, supply, garden, custody, rights and replay. UNKNOWN must remain explicit; record both completed and unresolved cases. Calibrate timing against real receipts, not a fixed 25% assumption. Only after prior welfare gate, private loan lifecycle, QUICK/FULL and GUI/Mac pass consider default activation.
+4. Generalize to work, repair, maintenance, gardening and later financial planning through the existing branches; keep technical policies separate from social norms and laws.
+
+## Reproduction
+`node simulation/scripts/verify-alpha-maintenance-freerun.mjs --minutes 240 --max-seconds 120 --seed 73 --basket-research PILOT --feasibility-trace --report /tmp/forecast.json`
+
+`node --test simulation/sandbox-web/task-feasibility.test.mjs simulation/scripts/task-feasibility-evidence.test.mjs simulation/sandbox-web/basket-supply-policy.test.mjs simulation/scripts/basket-welfare-evidence.test.mjs`

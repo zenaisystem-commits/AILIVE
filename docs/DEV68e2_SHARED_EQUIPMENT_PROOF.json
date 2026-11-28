@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "initial": 120,
+  "interruptedWorkMinutes": 60,
+  "beforeMaintenance": 60,
+  "afterMaintenance": 120,
+  "afterCraft": 108,
+  "hammerRemaining": 34,
+  "completedJobs": 1,
+  "midwayJournal": {
+    "stateHash": "de5478c67c806f08f5015d49c033e0a4e94991b40b77a98e27c34b4a06bccf52",
+    "version": 492,
+    "events": 492
+  },
+  "journal": {
+    "stateHash": "2966368728b97ca33eff4bed6ea2889c6f1dabfbdfe141de434639902584172b",
+    "version": 543,
+    "events": 543
+  },
+  "simMinute": 685
+}

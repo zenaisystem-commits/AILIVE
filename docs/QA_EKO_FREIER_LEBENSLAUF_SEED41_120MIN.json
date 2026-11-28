@@ -1,0 +1,814 @@
+{
+  "status": "OBSERVED",
+  "seed": 41,
+  "mode": "open",
+  "minutes": 120,
+  "configuration": {
+    "goalPilotGoalId": "OPEN",
+    "goalPilotPersonIds": [
+      "jonas",
+      "lea",
+      "mia",
+      "nora",
+      "sarah",
+      "tim"
+    ],
+    "memoryRuleVersion": 4,
+    "workshopPilotPurpose": "PRACTICE",
+    "workshopPracticeVersion": 2,
+    "enableWorkLearning": true,
+    "autoDevelopment": false,
+    "enableGovernance": false
+  },
+  "initial": {
+    "minute": 480,
+    "version": 10,
+    "actors": {
+      "jonas": {
+        "activity": "WAIT",
+        "tile": {
+          "x": 19,
+          "y": 28
+        },
+        "hunger": 78,
+        "bladder": 70,
+        "hygiene": 60
+      },
+      "lea": {
+        "activity": "WAIT",
+        "tile": {
+          "x": 8,
+          "y": 9
+        },
+        "hunger": 69,
+        "bladder": 67,
+        "hygiene": 48
+      },
+      "mia": {
+        "activity": "WAIT",
+        "tile": {
+          "x": 19,
+          "y": 9
+        },
+        "hunger": 76,
+        "bladder": 72,
+        "hygiene": 53
+      },
+      "nora": {
+        "activity": "WAIT",
+        "tile": {
+          "x": 73,
+          "y": 29
+        },
+        "hunger": 83,
+        "bladder": 78,
+        "hygiene": 55
+      },
+      "sarah": {
+        "activity": "WAIT",
+        "tile": {
+          "x": 65,
+          "y": 29
+        },
+        "hunger": 80,
+        "bladder": 81,
+        "hygiene": 48
+      },
+      "tim": {
+        "activity": "WAIT",
+        "tile": {
+          "x": 8,
+          "y": 28
+        },
+        "hunger": 73,
+        "bladder": 68,
+        "hygiene": 55
+      }
+    },
+    "structures": [],
+    "project": null,
+    "receipts": [],
+    "pantry": {
+      "apple": 4,
+      "bread": 4
+    },
+    "pending": [],
+    "governance": false
+  },
+  "final": {
+    "minute": 600,
+    "version": 985,
+    "actors": {
+      "jonas": {
+        "activity": "WAIT",
+        "tile": {
+          "x": 43,
+          "y": 13
+        },
+        "hunger": 46,
+        "bladder": 1,
+        "hygiene": 56
+      },
+      "lea": {
+        "activity": "WAIT",
+        "tile": {
+          "x": 40,
+          "y": 12
+        },
+        "hunger": 73,
+        "bladder": 75,
+        "hygiene": 44
+      },
+      "mia": {
+        "activity": "WAIT",
+        "tile": {
+          "x": 42,
+          "y": 15
+        },
+        "hunger": 44,
+        "bladder": 80,
+        "hygiene": 49
+      },
+      "nora": {
+        "activity": "WAIT",
+        "tile": {
+          "x": 43,
+          "y": 16
+        },
+        "hunger": 51,
+        "bladder": 86,
+        "hygiene": 51
+      },
+      "sarah": {
+        "activity": "WAIT",
+        "tile": {
+          "x": 42,
+          "y": 24
+        },
+        "hunger": 48,
+        "bladder": 1,
+        "hygiene": 44
+      },
+      "tim": {
+        "activity": "WAIT",
+        "tile": {
+          "x": 42,
+          "y": 22
+        },
+        "hunger": 77,
+        "bladder": 76,
+        "hygiene": 51
+      }
+    },
+    "structures": [],
+    "project": null,
+    "receipts": [],
+    "pantry": {
+      "apple": 4,
+      "bread": 0
+    },
+    "pending": [
+      {
+        "personId": "lea",
+        "kind": "PANTRY",
+        "reason": "WALKING_TO_FOOD",
+        "stage": "ACTIVE"
+      },
+      {
+        "personId": "mia",
+        "kind": "GARDEN",
+        "reason": "GARDEN_ASSIGN",
+        "stage": "ACTIVE"
+      }
+    ],
+    "governance": false
+  },
+  "samples": [
+    {
+      "minute": 480,
+      "version": 10,
+      "actors": {
+        "jonas": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 19,
+            "y": 28
+          },
+          "hunger": 78,
+          "bladder": 70,
+          "hygiene": 60
+        },
+        "lea": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 8,
+            "y": 9
+          },
+          "hunger": 69,
+          "bladder": 67,
+          "hygiene": 48
+        },
+        "mia": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 19,
+            "y": 9
+          },
+          "hunger": 76,
+          "bladder": 72,
+          "hygiene": 53
+        },
+        "nora": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 73,
+            "y": 29
+          },
+          "hunger": 83,
+          "bladder": 78,
+          "hygiene": 55
+        },
+        "sarah": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 65,
+            "y": 29
+          },
+          "hunger": 80,
+          "bladder": 81,
+          "hygiene": 48
+        },
+        "tim": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 8,
+            "y": 28
+          },
+          "hunger": 73,
+          "bladder": 68,
+          "hygiene": 55
+        }
+      },
+      "structures": [],
+      "project": null,
+      "receipts": [],
+      "pantry": {
+        "apple": 4,
+        "bread": 4
+      },
+      "pending": [],
+      "governance": false
+    },
+    {
+      "minute": 540,
+      "version": 550,
+      "actors": {
+        "jonas": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 39,
+            "y": 9
+          },
+          "hunger": 44,
+          "bladder": 74,
+          "hygiene": 58
+        },
+        "lea": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 41,
+            "y": 20
+          },
+          "hunger": 71,
+          "bladder": 71,
+          "hygiene": 46
+        },
+        "mia": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 38,
+            "y": 6
+          },
+          "hunger": 42,
+          "bladder": 76,
+          "hygiene": 51
+        },
+        "nora": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 39,
+            "y": 10
+          },
+          "hunger": 85,
+          "bladder": 82,
+          "hygiene": 53
+        },
+        "sarah": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 42,
+            "y": 6
+          },
+          "hunger": 46,
+          "bladder": 85,
+          "hygiene": 46
+        },
+        "tim": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 37,
+            "y": 16
+          },
+          "hunger": 75,
+          "bladder": 72,
+          "hygiene": 53
+        }
+      },
+      "structures": [],
+      "project": null,
+      "receipts": [],
+      "pantry": {
+        "apple": 4,
+        "bread": 1
+      },
+      "pending": [
+        {
+          "personId": "lea",
+          "kind": "PANTRY",
+          "reason": "WALKING_TO_FOOD",
+          "stage": "ACTIVE"
+        },
+        {
+          "personId": "mia",
+          "kind": "GARDEN",
+          "reason": "GARDEN_ASSIGN",
+          "stage": "ACTIVE"
+        },
+        {
+          "personId": "nora",
+          "kind": "PANTRY",
+          "reason": "WALKING_TO_FOOD",
+          "stage": "ACTIVE"
+        },
+        {
+          "personId": "tim",
+          "kind": "PANTRY",
+          "reason": "WALKING_TO_FOOD",
+          "stage": "ACTIVE"
+        }
+      ],
+      "governance": false
+    },
+    {
+      "minute": 600,
+      "version": 985,
+      "actors": {
+        "jonas": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 43,
+            "y": 13
+          },
+          "hunger": 46,
+          "bladder": 1,
+          "hygiene": 56
+        },
+        "lea": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 40,
+            "y": 12
+          },
+          "hunger": 73,
+          "bladder": 75,
+          "hygiene": 44
+        },
+        "mia": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 42,
+            "y": 15
+          },
+          "hunger": 44,
+          "bladder": 80,
+          "hygiene": 49
+        },
+        "nora": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 43,
+            "y": 16
+          },
+          "hunger": 51,
+          "bladder": 86,
+          "hygiene": 51
+        },
+        "sarah": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 42,
+            "y": 24
+          },
+          "hunger": 48,
+          "bladder": 1,
+          "hygiene": 44
+        },
+        "tim": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 42,
+            "y": 22
+          },
+          "hunger": 77,
+          "bladder": 76,
+          "hygiene": 51
+        }
+      },
+      "structures": [],
+      "project": null,
+      "receipts": [],
+      "pantry": {
+        "apple": 4,
+        "bread": 0
+      },
+      "pending": [
+        {
+          "personId": "lea",
+          "kind": "PANTRY",
+          "reason": "WALKING_TO_FOOD",
+          "stage": "ACTIVE"
+        },
+        {
+          "personId": "mia",
+          "kind": "GARDEN",
+          "reason": "GARDEN_ASSIGN",
+          "stage": "ACTIVE"
+        }
+      ],
+      "governance": false
+    }
+  ],
+  "outcomes": [
+    {
+      "personId": "jonas",
+      "kind": "PANTRY",
+      "stage": "CONFIRMED",
+      "reason": "FOOD_EATEN",
+      "minute": 529,
+      "objectId": null,
+      "target": null
+    },
+    {
+      "personId": "sarah",
+      "kind": "PANTRY",
+      "stage": "CONFIRMED",
+      "reason": "FOOD_EATEN",
+      "minute": 534,
+      "objectId": null,
+      "target": null
+    },
+    {
+      "personId": "mia",
+      "kind": "PANTRY",
+      "stage": "CONFIRMED",
+      "reason": "FOOD_EATEN",
+      "minute": 539,
+      "objectId": null,
+      "target": null
+    },
+    {
+      "personId": "nora",
+      "kind": "PANTRY",
+      "stage": "CONFIRMED",
+      "reason": "FOOD_EATEN",
+      "minute": 548,
+      "objectId": null,
+      "target": null
+    },
+    {
+      "personId": "tim",
+      "kind": "PANTRY",
+      "stage": "INVALIDATED",
+      "reason": "PANTRY_EMPTY",
+      "minute": 552,
+      "objectId": null,
+      "target": null
+    },
+    {
+      "personId": "nora",
+      "kind": "ROAM",
+      "stage": "CONFIRMED",
+      "reason": "EXPLORATION_ARRIVAL_V1",
+      "minute": 553,
+      "objectId": null,
+      "target": {
+        "x": 42,
+        "y": 5
+      }
+    },
+    {
+      "personId": "tim",
+      "kind": "ROAM",
+      "stage": "CONFIRMED",
+      "reason": "EXPLORATION_ARRIVAL_V1",
+      "minute": 560,
+      "objectId": null,
+      "target": {
+        "x": 41,
+        "y": 8
+      }
+    },
+    {
+      "personId": "lea",
+      "kind": "PANTRY",
+      "stage": "INVALIDATED",
+      "reason": "PANTRY_EMPTY",
+      "minute": 561,
+      "objectId": null,
+      "target": null
+    },
+    {
+      "personId": "tim",
+      "kind": "STUDY",
+      "stage": "CANCELLED",
+      "reason": "STUDY_EVIDENCE_UNAVAILABLE",
+      "minute": 561,
+      "objectId": "house-pantry",
+      "target": {
+        "x": 41,
+        "y": 8
+      }
+    }
+  ],
+  "memories": {
+    "jonas": [],
+    "lea": [],
+    "mia": [],
+    "nora": [
+      {
+        "topic": "alltag:erkundung:42:5",
+        "at": 553,
+        "sourceEventId": "ai-living-world-main:656",
+        "entities": [
+          "nora",
+          "cafe",
+          "landmark-evidence:v1",
+          "landmark:house-pantry"
+        ]
+      }
+    ],
+    "sarah": [],
+    "tim": [
+      {
+        "topic": "alltag:erkundung:41:8",
+        "at": 560,
+        "sourceEventId": "ai-living-world-main:718",
+        "entities": [
+          "tim",
+          "cafe",
+          "landmark-evidence:v1",
+          "landmark:house-pantry"
+        ]
+      }
+    ]
+  },
+  "elapsedMs": 5154,
+  "diagnostics": {
+    "advanceCalls": 120,
+    "requestedMinutes": 120,
+    "optionalTaskSelections": {
+      "NONE": 118,
+      "GARDEN": 1,
+      "WORK": 1
+    },
+    "goalPilotDecisions": {
+      "sarah:NOURISH:PROPOSED": 1,
+      "sarah:NOURISH:REGISTERED": 1,
+      "tim:NOURISH:PROPOSED": 1,
+      "tim:NOURISH:REGISTERED": 1,
+      "jonas:NOURISH:PROPOSED": 1,
+      "jonas:NOURISH:REGISTERED": 1,
+      "lea:NOURISH:PROPOSED": 2,
+      "lea:NOURISH:REGISTERED": 2,
+      "mia:NOURISH:PROPOSED": 1,
+      "mia:NOURISH:REGISTERED": 1,
+      "nora:NOURISH:PROPOSED": 1,
+      "nora:NOURISH:REGISTERED": 1,
+      "jonas:NOURISH:NO_FOOD_NEED": 71,
+      "jonas:CULTIVATE:NO_FEASIBLE_GARDEN_ACTION": 11,
+      "jonas:EXPLORE:NO_FEASIBLE_EXPLORATION": 71,
+      "jonas:EARN:NO_DISCOVERED_WORK_OPPORTUNITY": 71,
+      "jonas:STUDY:NO_STUDY_OPPORTUNITY": 71,
+      "sarah:NOURISH:NO_FOOD_NEED": 25,
+      "sarah:CULTIVATE:NO_FEASIBLE_GARDEN_ACTION": 5,
+      "sarah:EXPLORE:NO_FEASIBLE_EXPLORATION": 25,
+      "sarah:EARN:NO_DISCOVERED_WORK_OPPORTUNITY": 25,
+      "sarah:STUDY:NO_STUDY_OPPORTUNITY": 25,
+      "sarah:NOURISH:CARE_HAS_PRIORITY": 41,
+      "sarah:CULTIVATE:CARE_HAS_PRIORITY": 41,
+      "sarah:EXPLORE:CARE_HAS_PRIORITY": 41,
+      "sarah:EARN:CARE_HAS_PRIORITY": 41,
+      "sarah:STUDY:CARE_HAS_PRIORITY": 41,
+      "mia:EARN:NO_DISCOVERED_WORK_OPPORTUNITY": 1,
+      "mia:CULTIVATE:PROPOSED": 1,
+      "mia:CULTIVATE:REGISTERED": 1,
+      "jonas:CULTIVATE:SHARED_GARDEN_RESERVED": 60,
+      "nora:EXPLORE:PROPOSED": 1,
+      "nora:EXPLORE:REGISTERED": 1,
+      "tim:NOURISH:NO_FEASIBLE_FOOD_ACTION": 27,
+      "tim:CULTIVATE:SHARED_GARDEN_RESERVED": 42,
+      "tim:EXPLORE:NO_FEASIBLE_EXPLORATION": 27,
+      "tim:EARN:NO_DISCOVERED_WORK_OPPORTUNITY": 42,
+      "tim:STUDY:NO_STUDY_OPPORTUNITY": 27,
+      "nora:NOURISH:NO_FOOD_NEED": 31,
+      "nora:CULTIVATE:SHARED_GARDEN_RESERVED": 31,
+      "nora:EXPLORE:NO_FEASIBLE_EXPLORATION": 31,
+      "nora:EARN:NO_DISCOVERED_WORK_OPPORTUNITY": 31,
+      "nora:STUDY:NO_STUDY_OPPORTUNITY": 31,
+      "tim:NOURISH:RECENT_FOOD_FAILURE": 17,
+      "tim:EXPLORE:PROPOSED": 1,
+      "tim:EXPLORE:REGISTERED": 1,
+      "tim:STUDY:PROPOSED": 1,
+      "tim:STUDY:REGISTERED": 1,
+      "tim:STUDY:RECENT_STUDY": 15,
+      "tim:EXPLORE:RECENT_EXPLORATION": 15,
+      "lea:NOURISH:NO_FEASIBLE_FOOD_ACTION": 18,
+      "lea:CULTIVATE:SHARED_GARDEN_RESERVED": 33,
+      "lea:EXPLORE:NO_FEASIBLE_EXPLORATION": 18,
+      "lea:EARN:NO_DISCOVERED_WORK_OPPORTUNITY": 33,
+      "lea:STUDY:NO_STUDY_OPPORTUNITY": 33,
+      "lea:NOURISH:RECENT_FOOD_FAILURE": 15,
+      "lea:EXPLORE:LOW_EXPLORATION_MOTIVE": 15,
+      "sarah:CULTIVATE:SHARED_GARDEN_RESERVED": 20,
+      "nora:NOURISH:CARE_HAS_PRIORITY": 16,
+      "nora:CULTIVATE:CARE_HAS_PRIORITY": 16,
+      "nora:EXPLORE:CARE_HAS_PRIORITY": 16,
+      "nora:EARN:CARE_HAS_PRIORITY": 16,
+      "nora:STUDY:CARE_HAS_PRIORITY": 16
+    },
+    "workshopPilotDecisions": {
+      "NO_WORKSHOP_PLAN": 120
+    },
+    "totalMs": 5130,
+    "phases": [
+      {
+        "name": "goalPilot",
+        "calls": 120,
+        "totalMs": 1209,
+        "avgMs": 10.07
+      },
+      {
+        "name": "intentions",
+        "calls": 120,
+        "totalMs": 412,
+        "avgMs": 3.43
+      },
+      {
+        "name": "care",
+        "calls": 120,
+        "totalMs": 98,
+        "avgMs": 0.81
+      },
+      {
+        "name": "travelInterruptions",
+        "calls": 120,
+        "totalMs": 71,
+        "avgMs": 0.59
+      },
+      {
+        "name": "waterProperty",
+        "calls": 120,
+        "totalMs": 51,
+        "avgMs": 0.42
+      },
+      {
+        "name": "careObserve",
+        "calls": 120,
+        "totalMs": 33,
+        "avgMs": 0.27
+      },
+      {
+        "name": "procurement",
+        "calls": 120,
+        "totalMs": 31,
+        "avgMs": 0.26
+      },
+      {
+        "name": "food",
+        "calls": 120,
+        "totalMs": 19,
+        "avgMs": 0.15
+      },
+      {
+        "name": "water",
+        "calls": 120,
+        "totalMs": 19,
+        "avgMs": 0.16
+      },
+      {
+        "name": "foodSupply",
+        "calls": 120,
+        "totalMs": 18,
+        "avgMs": 0.15
+      },
+      {
+        "name": "foodSocial",
+        "calls": 120,
+        "totalMs": 17,
+        "avgMs": 0.14
+      },
+      {
+        "name": "intentReconcile",
+        "calls": 120,
+        "totalMs": 16,
+        "avgMs": 0.13
+      },
+      {
+        "name": "workshopInitiative",
+        "calls": 120,
+        "totalMs": 12,
+        "avgMs": 0.1
+      },
+      {
+        "name": "workContinuation",
+        "calls": 120,
+        "totalMs": 11,
+        "avgMs": 0.09
+      },
+      {
+        "name": "construction",
+        "calls": 120,
+        "totalMs": 10,
+        "avgMs": 0.09
+      },
+      {
+        "name": "archive",
+        "calls": 120,
+        "totalMs": 8,
+        "avgMs": 0.07
+      },
+      {
+        "name": "prospectiveResidents",
+        "calls": 120,
+        "totalMs": 8,
+        "avgMs": 0.07
+      },
+      {
+        "name": "visitorApproach",
+        "calls": 120,
+        "totalMs": 8,
+        "avgMs": 0.07
+      },
+      {
+        "name": "furnishings",
+        "calls": 120,
+        "totalMs": 6,
+        "avgMs": 0.05
+      },
+      {
+        "name": "externalVisitor",
+        "calls": 120,
+        "totalMs": 5,
+        "avgMs": 0.04
+      },
+      {
+        "name": "livelihoodOffers",
+        "calls": 120,
+        "totalMs": 5,
+        "avgMs": 0.04
+      },
+      {
+        "name": "market",
+        "calls": 120,
+        "totalMs": 2,
+        "avgMs": 0.01
+      },
+      {
+        "name": "supplier",
+        "calls": 120,
+        "totalMs": 1,
+        "avgMs": 0.01
+      },
+      {
+        "name": "cottageSupply",
+        "calls": 120,
+        "totalMs": 0,
+        "avgMs": 0
+      },
+      {
+        "name": "visitorInvitation",
+        "calls": 120,
+        "totalMs": 0,
+        "avgMs": 0
+      }
+    ],
+    "otherMs": 3061
+  },
+  "restarted": true,
+  "proof": {
+    "stateHash": "3262ce925942e287ce70c7ae0d24b4c56e95873ac4a9d8137843f94fd632ece8",
+    "version": 985,
+    "events": 985
+  },
+  "limitations": "Bounded pilot; no guaranteed practice or spontaneous construction. Recent ledger and recall projections are not an exhaustive event export."
+}

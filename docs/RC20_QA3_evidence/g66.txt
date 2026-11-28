@@ -1,0 +1,46 @@
+TAP version 13
+# Subtest: own confirmed episode retains provenance, deduplicates across queries, strips prose
+ok 1 - own confirmed episode retains provenance, deduplicates across queries, strips prose
+  ---
+  duration_ms: 1.744074
+  type: 'test'
+  ...
+# Subtest: foreign, indirect, incomplete, and unrelated records do not become direct experiences
+ok 2 - foreign, indirect, incomplete, and unrelated records do not become direct experiences
+  ---
+  duration_ms: 1.808982
+  type: 'test'
+  ...
+# Subtest: chronology, world boundary, evidence and expiry fail closed
+ok 3 - chronology, world boundary, evidence and expiry fail closed
+  ---
+  duration_ms: 0.41821
+  type: 'test'
+  ...
+# Subtest: confirmed practice interruption is evidence of failure not success
+ok 4 - confirmed practice interruption is evidence of failure not success
+  ---
+  duration_ms: 1.0431
+  type: 'test'
+  ...
+# Subtest: conflicting duplicate source is excluded, order stable and result bounded
+ok 5 - conflicting duplicate source is excluded, order stable and result bounded
+  ---
+  duration_ms: 2.203666
+  type: 'test'
+  ...
+# Subtest: empty bounded recall is not proof of no history; malformed input denied
+ok 6 - empty bounded recall is not proof of no history; malformed input denied
+  ---
+  duration_ms: 0.501715
+  type: 'test'
+  ...
+1..6
+# tests 6
+# suites 0
+# pass 6
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 17.148866

@@ -1,0 +1,11 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {surveySupplySites} from './supply-site-survey.mjs';
+import {makeHouseLocalSpaceConfig,HOUSE_LAYOUT} from '../sandbox-web/settlement-layout.mjs';
+const cfg=()=>({width:12,height:7,blocked:[],zones:[{contextId:'park',x:0,y:0,w:12,h:3},{contextId:'cafe',x:0,y:3,w:12,h:4}],privateRooms:[],houseProfile:{foodDepot:{x:1,y:1,contextId:'park'},careRooms:[]}});
+const fridge={x:10,y:5,contextId:'cafe'};
+test('shorter public route, exact steps and no mutation',()=>{const config=cfg(),old=structuredClone(config);const r=surveySupplySites({config,fridge,candidates:[{x:9,y:1}]});assert.equal(r.baseline.steps,9);assert.equal(r.alternatives[0].steps,2);assert.equal(r.alternatives[0].savedSteps,7);assert.deepEqual(config,old);});
+test('reject occupied geometry, protected anchor and wrong context',()=>{const config=cfg();config.blocked=[{x:4,y:1}];const r=surveySupplySites({config,fridge,candidates:[{x:4,y:1},{x:5,y:1},{x:5,y:5}],protectedTiles:[{x:5,y:1}]});assert.deepEqual(r.alternatives.map(a=>a.status),['INVALID_ANCHOR','PROTECTED_ANCHOR','INVALID_ANCHOR']);});
+test('private and care rooms cannot become public shortcuts',()=>{const config=cfg();config.privateRooms=[{x:0,y:3,w:6,h:1}];config.houseProfile.careRooms=[{x:6,y:3,w:6,h:1}];const r=surveySupplySites({config,fridge,candidates:[{x:9,y:1}]});assert.equal(r.baseline.status,'NO_PUBLIC_ROUTE');assert.equal(r.alternatives[0].savedSteps,null);});
+test('real P07 layout offers shorter hypothetical anchors, without authorizing placement',()=>{const config=makeHouseLocalSpaceConfig();const r=surveySupplySites({config,fridge:{...config.houseProfile.pantry,contextId:'cafe'},candidates:[{x:46,y:37},{x:53,y:37}],protectedTiles:HOUSE_LAYOUT.points});assert.equal(r.baseline.status,'REACHABLE');assert.ok(r.alternatives.every(a=>a.savedSteps>0));assert.match(r.limitations,/No building footprint/);});
+test('invalid or excessive survey inputs fail closed',()=>{assert.throws(()=>surveySupplySites({config:cfg(),fridge,candidates:Array(33).fill({x:1,y:1})}),/INVALID_SUPPLY_SURVEY/);});

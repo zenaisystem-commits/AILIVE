@@ -1,0 +1,367 @@
+{
+  "project": "AI Living World",
+  "packageType": "offline asset generator; no simulation changes",
+  "source": "user-supplied P10 PBR Studio HTML, with seam correction",
+  "pixelsPerTile": 96,
+  "validatedCount": 37,
+  "assets": [
+    {
+      "file": "oak-floor.png",
+      "category": "material",
+      "width": 1024,
+      "height": 1024,
+      "mode": "RGB/Opaque",
+      "hasTransparentPixels": false,
+      "sha256": "baabf3ba45ffe15908a11e1ff8368699e42385ea23539b8242a52aa7f3d32830",
+      "borderSeamsRGB": {
+        "leftRightMean": 0.0,
+        "topBottomMean": 0.0
+      }
+    },
+    {
+      "file": "kitchen-limestone.png",
+      "category": "material",
+      "width": 1024,
+      "height": 1024,
+      "mode": "RGB/Opaque",
+      "hasTransparentPixels": false,
+      "sha256": "b8008f3f89a0091215dce05b84c7cd05cadacb1631bdb78ddbfb90671a387143",
+      "borderSeamsRGB": {
+        "leftRightMean": 0.0,
+        "topBottomMean": 0.0
+      }
+    },
+    {
+      "file": "wall-plaster-light.png",
+      "category": "material",
+      "width": 1024,
+      "height": 1024,
+      "mode": "RGB/Opaque",
+      "hasTransparentPixels": false,
+      "sha256": "92fde4372499a959159d0b884cd908d2bc26bde607c60bb4f78921ded49326f4",
+      "borderSeamsRGB": {
+        "leftRightMean": 0.028,
+        "topBottomMean": 0.027
+      }
+    },
+    {
+      "file": "wall-plaster-patina.png",
+      "category": "material",
+      "width": 1024,
+      "height": 1024,
+      "mode": "RGB/Opaque",
+      "hasTransparentPixels": false,
+      "sha256": "47b008014aa35f4338e082c18b8f9569fc5db75b1cd1dd046f163f57c6831647",
+      "borderSeamsRGB": {
+        "leftRightMean": 0.028,
+        "topBottomMean": 0.028
+      }
+    },
+    {
+      "file": "wall-outside.png",
+      "category": "material",
+      "width": 1024,
+      "height": 1024,
+      "mode": "RGB/Opaque",
+      "hasTransparentPixels": false,
+      "sha256": "1b00490ff597c9aec3d0e51babd4551ac0b0c6623e4c0262b909de849ec8ac2c",
+      "borderSeamsRGB": {
+        "leftRightMean": 0.003,
+        "topBottomMean": 0.002
+      }
+    },
+    {
+      "file": "wall-cap-h.png",
+      "category": "architecture",
+      "width": 96,
+      "height": 96,
+      "mode": "RGBA",
+      "hasTransparentPixels": true,
+      "sha256": "6a2944a21d38ccb5c19a040a9468825f77dd89f95a89157531bab5645e93611a"
+    },
+    {
+      "file": "wall-cap-v.png",
+      "category": "architecture",
+      "width": 96,
+      "height": 96,
+      "mode": "RGBA",
+      "hasTransparentPixels": true,
+      "sha256": "2781822018e19cd2909d772971245f2f6d9196498ca06393b818c70d7cf5a77f"
+    },
+    {
+      "file": "wall-cap-end.png",
+      "category": "architecture",
+      "width": 96,
+      "height": 96,
+      "mode": "RGBA",
+      "hasTransparentPixels": true,
+      "sha256": "50942d020de0885a68d106bd2d257e0a0f867ef3bc647da67c1acf965c45aeb1"
+    },
+    {
+      "file": "wall-corner-ne.png",
+      "category": "architecture",
+      "width": 96,
+      "height": 96,
+      "mode": "RGBA",
+      "hasTransparentPixels": true,
+      "sha256": "69b0a35046b4f546cca0ec920df6aa0160b9596e509da9105804c6d50bddda2a"
+    },
+    {
+      "file": "wall-corner-se.png",
+      "category": "architecture",
+      "width": 96,
+      "height": 96,
+      "mode": "RGBA",
+      "hasTransparentPixels": true,
+      "sha256": "5ebf8504676c9e4cce0175aec6d76144b615aee34a0b96e40f6e3302d9030d79"
+    },
+    {
+      "file": "wall-corner-sw.png",
+      "category": "architecture",
+      "width": 96,
+      "height": 96,
+      "mode": "RGBA",
+      "hasTransparentPixels": true,
+      "sha256": "a0ec015120902143850703ae1e471b068849d715818873cfd6e6c7cece3b930c"
+    },
+    {
+      "file": "wall-corner-nw.png",
+      "category": "architecture",
+      "width": 96,
+      "height": 96,
+      "mode": "RGBA",
+      "hasTransparentPixels": true,
+      "sha256": "a4cad838225e05a8b6fc04501eef586299d642b69cb857a41ccafb806629abf8"
+    },
+    {
+      "file": "wall-tee-n.png",
+      "category": "architecture",
+      "width": 96,
+      "height": 96,
+      "mode": "RGBA",
+      "hasTransparentPixels": true,
+      "sha256": "d6fa19557986bb88c55ebad327675bb9731b641195ca2fe762f62bc81ed775c2"
+    },
+    {
+      "file": "wall-tee-e.png",
+      "category": "architecture",
+      "width": 96,
+      "height": 96,
+      "mode": "RGBA",
+      "hasTransparentPixels": true,
+      "sha256": "f42560d77fc9370d5cd9afeefd92a3d0b5105c4c93104d4cf53c006ced4a726b"
+    },
+    {
+      "file": "wall-tee-s.png",
+      "category": "architecture",
+      "width": 96,
+      "height": 96,
+      "mode": "RGBA",
+      "hasTransparentPixels": true,
+      "sha256": "9c369539f045c6f7cf1e4400a1cc573c45d2ac08465f071a8ffb7a14edf2ebcf"
+    },
+    {
+      "file": "wall-tee-w.png",
+      "category": "architecture",
+      "width": 96,
+      "height": 96,
+      "mode": "RGBA",
+      "hasTransparentPixels": true,
+      "sha256": "8268be046c0f012babc8a741cff86304a41ead5d8ab34ea53d807d0977f72631"
+    },
+    {
+      "file": "wall-cross.png",
+      "category": "architecture",
+      "width": 96,
+      "height": 96,
+      "mode": "RGBA",
+      "hasTransparentPixels": true,
+      "sha256": "574af32e2f800da07e7f6d26c28602c7d3d7bf17337010c1dd37b77e02d57678"
+    },
+    {
+      "file": "door-wood-h-closed.png",
+      "category": "architecture",
+      "width": 96,
+      "height": 96,
+      "mode": "RGBA",
+      "hasTransparentPixels": true,
+      "sha256": "86be8027ecf5e4045f878a3ee50c1daedde382bfbf77760f26971a89b064b603"
+    },
+    {
+      "file": "door-wood-h-open.png",
+      "category": "architecture",
+      "width": 96,
+      "height": 96,
+      "mode": "RGBA",
+      "hasTransparentPixels": true,
+      "sha256": "aa610676f6a24ddf7b7525ac3cc53b1ce55ff8561233bfa0dda5e179509b3bf7"
+    },
+    {
+      "file": "door-wood-v-closed.png",
+      "category": "architecture",
+      "width": 96,
+      "height": 96,
+      "mode": "RGBA",
+      "hasTransparentPixels": true,
+      "sha256": "3bd0fd7273f736271ceebe778278083fb69e951ff09dcef7ce28127614f0fea6"
+    },
+    {
+      "file": "door-wood-v-open.png",
+      "category": "architecture",
+      "width": 96,
+      "height": 96,
+      "mode": "RGBA",
+      "hasTransparentPixels": true,
+      "sha256": "46a69be56e6c6af273a7e3c13003179be88e89837b906d95b5589bb542d97b92"
+    },
+    {
+      "file": "door-entry-closed.png",
+      "category": "architecture",
+      "width": 96,
+      "height": 96,
+      "mode": "RGBA",
+      "hasTransparentPixels": true,
+      "sha256": "cb04438c2a12815249e9a859f502ceec8af18350929dfa459ee8a39e9f777cf8"
+    },
+    {
+      "file": "door-entry-open.png",
+      "category": "architecture",
+      "width": 96,
+      "height": 96,
+      "mode": "RGBA",
+      "hasTransparentPixels": true,
+      "sha256": "b085b800e5112dea8b92ca6e3be259e536aeab1b49acb08fa576db1d4359b125"
+    },
+    {
+      "file": "door-threshold-h.png",
+      "category": "architecture",
+      "width": 96,
+      "height": 96,
+      "mode": "RGBA",
+      "hasTransparentPixels": true,
+      "sha256": "5cff6a4c95ca2075ccfa5adecbe3b47f723f93c1dc679f6e2b168a90cd36432e"
+    },
+    {
+      "file": "door-threshold-v.png",
+      "category": "architecture",
+      "width": 96,
+      "height": 96,
+      "mode": "RGBA",
+      "hasTransparentPixels": true,
+      "sha256": "2de7c0087e41c63f662592fdfa52e636d86ccf3f83c6e1ae36a4748768498618"
+    },
+    {
+      "file": "door-threshold-open.png",
+      "category": "architecture",
+      "width": 96,
+      "height": 96,
+      "mode": "RGBA",
+      "hasTransparentPixels": true,
+      "sha256": "d05f874d9fa3fb92b9fc8c0ebfaa4253dd95fde3b48dfc0ba737a27cf624d457"
+    },
+    {
+      "file": "window-frame-north.png",
+      "category": "architecture",
+      "width": 96,
+      "height": 96,
+      "mode": "RGBA",
+      "hasTransparentPixels": true,
+      "sha256": "0b631ce458826f042d2cec4da58f4a75744d955acad5c1d3ecb326711777aa62"
+    },
+    {
+      "file": "window-frame-south.png",
+      "category": "architecture",
+      "width": 96,
+      "height": 96,
+      "mode": "RGBA",
+      "hasTransparentPixels": true,
+      "sha256": "6f477cdf825f7a181546b317ebbe41850530925cd17bbdc144cdddc1d58cb686"
+    },
+    {
+      "file": "window-frame-east.png",
+      "category": "architecture",
+      "width": 96,
+      "height": 96,
+      "mode": "RGBA",
+      "hasTransparentPixels": true,
+      "sha256": "9158efff5406c0e8a3c3229648dca4fae50db3b08dbef56022112952d8f78fce"
+    },
+    {
+      "file": "p-seven-counter-wide.png",
+      "category": "furniture",
+      "width": 960,
+      "height": 192,
+      "mode": "RGBA",
+      "hasTransparentPixels": true,
+      "sha256": "a9969d5cdc7c7c417605a523090c67a64ad3e04353b9bd0293c7489674d134f5"
+    },
+    {
+      "file": "p-seven-dining.png",
+      "category": "furniture",
+      "width": 768,
+      "height": 384,
+      "mode": "RGBA",
+      "hasTransparentPixels": true,
+      "sha256": "83d87a6e4949bd543df490cfd48e694a3a38f484fd8497a9707650ffa4842d42"
+    },
+    {
+      "file": "p08-kitchen-stool.png",
+      "category": "furniture",
+      "width": 96,
+      "height": 96,
+      "mode": "RGBA",
+      "hasTransparentPixels": true,
+      "sha256": "88d0923edb0d6035b2769abfff08c05416902ecb8dbef0a8f9dcfc9d4655ffe9"
+    },
+    {
+      "file": "p-seven-fridge-wide.png",
+      "category": "furniture",
+      "width": 192,
+      "height": 96,
+      "mode": "RGBA",
+      "hasTransparentPixels": true,
+      "sha256": "cdd6e79bf4f57457d902ae28d0054fe583229285a1f7d6886b58048f41a0c54f"
+    },
+    {
+      "file": "p-seven-cabinet-wide.png",
+      "category": "furniture",
+      "width": 288,
+      "height": 96,
+      "mode": "RGBA",
+      "hasTransparentPixels": true,
+      "sha256": "3ae38e8319de66f5639f1abb562a9b822a8ff7b26f7183a491ae996147d09da7"
+    },
+    {
+      "file": "p-seven-sofa.png",
+      "category": "furniture",
+      "width": 576,
+      "height": 192,
+      "mode": "RGBA",
+      "hasTransparentPixels": true,
+      "sha256": "4dec675722e4ea8f7946849dd640df8d57fe929d3ff95978331eae8c36cbb8ac"
+    },
+    {
+      "file": "p08-living-coffee.png",
+      "category": "furniture",
+      "width": 288,
+      "height": 96,
+      "mode": "RGBA",
+      "hasTransparentPixels": true,
+      "sha256": "b07cf2e8251d9e6f7bf912c59e8925207f4aa07c9facc8805afa99d9d195c7ea"
+    },
+    {
+      "file": "p08-living-armchair.png",
+      "category": "furniture",
+      "width": 96,
+      "height": 96,
+      "mode": "RGBA",
+      "hasTransparentPixels": true,
+      "sha256": "abd68dde6f5ba5ee987589ec1241699153602b6126aaea428a29ca56dc90f835"
+    }
+  ],
+  "warnings": [
+    "No live world or SQLite state included.",
+    "Material seam correction applied to oak and limestone; test visual tiling on target renderer before replacing production assets.",
+    "This is not a production city generator."
+  ]
+}

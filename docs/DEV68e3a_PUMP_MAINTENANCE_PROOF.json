@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "initial": 120,
+  "interruptedPumpMinutes": 60,
+  "beforeMaintenance": 60,
+  "afterMaintenance": 120,
+  "afterExtraction": 117,
+  "driverRemaining": 34,
+  "extracted": 10,
+  "deposited": 6,
+  "tank": 80,
+  "canister": 4,
+  "well": 50,
+  "midwayJournal": {
+    "stateHash": "71bd735bb946a8e59bcf0bbd4399b7ee572e1947b3edc566237c5d19cff3adbe",
+    "version": 807,
+    "events": 807
+  },
+  "journal": {
+    "stateHash": "ab7ad00d1b7f2339613f8f2270388e85b49448dbf8cfc8472587407e2811af6e",
+    "version": 937,
+    "events": 937
+  },
+  "simMinute": 866
+}

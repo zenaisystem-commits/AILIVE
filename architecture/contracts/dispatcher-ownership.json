@@ -1,0 +1,219 @@
+{
+  "schemaVersion": 1,
+  "purpose": "Single production orchestrator for all named dispatch imports in the current host, including offer renewal and goal planning. Static ownership, not new runtime permissions.",
+  "orchestrator": "simulation/sandbox-web/server.mjs",
+  "dispatchers": [
+    {
+      "id": "governance",
+      "owner": "simulation/sandbox-web/governance-policy.mjs",
+      "symbol": "dispatchGovernance",
+      "activation": "PERSISTED_GOVERNANCE"
+    },
+    {
+      "id": "settlement",
+      "owner": "simulation/sandbox-web/settlement-decisions.mjs",
+      "symbol": "dispatchSettlementDecisions",
+      "activation": "AUTO_DEVELOPMENT_WITH_ARBITRATION"
+    },
+    {
+      "id": "goal-pilot",
+      "owner": "simulation/sandbox-web/resident-goal-pilot.mjs",
+      "symbol": "planResidentGoalPilot",
+      "activation": "OPT_IN_GOAL_PILOT"
+    },
+    {
+      "id": "construction",
+      "owner": "simulation/sandbox-web/construction-policy.mjs",
+      "symbol": "dispatchConstruction",
+      "activation": "CORE_CONSTRUCTION"
+    },
+    {
+      "id": "public-green",
+      "owner": "simulation/sandbox-web/civic-green-policy.mjs",
+      "symbol": "dispatchCivicGreen",
+      "activation": "BUILT_PUBLIC_SPACE"
+    },
+    {
+      "id": "food",
+      "owner": "simulation/sandbox-web/resident-food-policy.mjs",
+      "symbol": "dispatchResidentFood",
+      "activation": "LIFE_NEEDS"
+    },
+    {
+      "id": "garden-export",
+      "owner": "simulation/sandbox-web/garden-policy.mjs",
+      "symbol": "dispatchGardenExport",
+      "activation": "OPT_IN_FOUNDER_AUTHORITY"
+    },
+    {
+      "id": "outside-purchases",
+      "owner": "simulation/sandbox-web/household-procurement-policy.mjs",
+      "symbol": "dispatchHouseholdProcurement",
+      "activation": "VALID_PURCHASE_ORDER"
+    },
+    {
+      "id": "visitor-invitations",
+      "owner": "simulation/sandbox-web/external-visitor-policy.mjs",
+      "symbol": "dispatchExternalInvitation",
+      "activation": "VISITOR_CONTACT"
+    },
+    {
+      "id": "resident-admission",
+      "owner": "simulation/sandbox-web/residency-prospect-policy.mjs",
+      "symbol": "dispatchResidencyDecisions",
+      "activation": "AUTO_DEVELOPMENT_ACTIVE_LAYOUT"
+    },
+    {
+      "id": "social-food",
+      "owner": "simulation/sandbox-web/social-food-dispatch.mjs",
+      "symbol": "dispatchSocialFood",
+      "activation": "HOST_ORDER_AND_EXISTING_DOMAIN_GUARDS"
+    },
+    {
+      "id": "food-aid",
+      "owner": "simulation/sandbox-web/food-aid-policy.mjs",
+      "symbol": "dispatchFoodAid",
+      "activation": "HOST_ORDER_AND_EXISTING_DOMAIN_GUARDS"
+    },
+    {
+      "id": "water",
+      "owner": "simulation/sandbox-web/house-supply-policy.mjs",
+      "symbol": "dispatchWater",
+      "activation": "HOST_ORDER_AND_EXISTING_DOMAIN_GUARDS"
+    },
+    {
+      "id": "catchment-decision",
+      "owner": "simulation/sandbox-web/house-supply-policy.mjs",
+      "symbol": "dispatchCatchmentDecision",
+      "activation": "HOST_ORDER_AND_EXISTING_DOMAIN_GUARDS"
+    },
+    {
+      "id": "water-catchment",
+      "owner": "simulation/sandbox-web/house-supply-policy.mjs",
+      "symbol": "dispatchWaterCatchment",
+      "activation": "HOST_ORDER_AND_EXISTING_DOMAIN_GUARDS"
+    },
+    {
+      "id": "property",
+      "owner": "simulation/sandbox-web/house-supply-policy.mjs",
+      "symbol": "dispatchProperty",
+      "activation": "HOST_ORDER_AND_EXISTING_DOMAIN_GUARDS"
+    },
+    {
+      "id": "food-supply",
+      "owner": "simulation/sandbox-web/food-supply-policy.mjs",
+      "symbol": "dispatchFoodSupply",
+      "activation": "HOST_ORDER_AND_EXISTING_DOMAIN_GUARDS"
+    },
+    {
+      "id": "cooking-progress",
+      "owner": "simulation/sandbox-web/resident-food-policy.mjs",
+      "symbol": "dispatchCookingProgress",
+      "activation": "HOST_ORDER_AND_EXISTING_DOMAIN_GUARDS"
+    },
+    {
+      "id": "food-needs",
+      "owner": "simulation/sandbox-web/need-decisions.mjs",
+      "symbol": "dispatchFoodNeeds",
+      "activation": "HOST_ORDER_AND_EXISTING_DOMAIN_GUARDS"
+    },
+    {
+      "id": "livelihood",
+      "owner": "simulation/sandbox-web/livelihood-policy.mjs",
+      "symbol": "dispatchLivelihood",
+      "activation": "HOST_ORDER_AND_EXISTING_DOMAIN_GUARDS"
+    },
+    {
+      "id": "refresh-livelihood-offers",
+      "owner": "simulation/sandbox-web/livelihood-policy.mjs",
+      "symbol": "refreshLivelihoodOffers",
+      "activation": "HOST_ORDER_AND_EXISTING_DOMAIN_GUARDS"
+    },
+    {
+      "id": "garden",
+      "owner": "simulation/sandbox-web/garden-policy.mjs",
+      "symbol": "dispatchGarden",
+      "activation": "HOST_ORDER_AND_EXISTING_DOMAIN_GUARDS"
+    },
+    {
+      "id": "work-continuations",
+      "owner": "simulation/sandbox-web/work-continuation-policy.mjs",
+      "symbol": "dispatchWorkContinuations",
+      "activation": "HOST_ORDER_AND_EXISTING_DOMAIN_GUARDS"
+    },
+    {
+      "id": "maintenance",
+      "owner": "simulation/sandbox-web/maintenance-policy.mjs",
+      "symbol": "dispatchMaintenance",
+      "activation": "HOST_ORDER_AND_EXISTING_DOMAIN_GUARDS"
+    },
+    {
+      "id": "workshop-initiatives",
+      "owner": "simulation/sandbox-web/workshop-initiative-policy.mjs",
+      "symbol": "dispatchWorkshopInitiatives",
+      "activation": "HOST_ORDER_AND_EXISTING_DOMAIN_GUARDS"
+    },
+    {
+      "id": "supplier-responses",
+      "owner": "simulation/sandbox-web/settlement-development.mjs",
+      "symbol": "dispatchSupplierResponses",
+      "activation": "HOST_ORDER_AND_EXISTING_DOMAIN_GUARDS"
+    },
+    {
+      "id": "local-market",
+      "owner": "simulation/sandbox-web/local-market-policy.mjs",
+      "symbol": "dispatchLocalMarket",
+      "activation": "HOST_ORDER_AND_EXISTING_DOMAIN_GUARDS"
+    },
+    {
+      "id": "visitor-host-approach",
+      "owner": "simulation/sandbox-web/external-visitor-policy.mjs",
+      "symbol": "dispatchVisitorHostApproach",
+      "activation": "HOST_ORDER_AND_EXISTING_DOMAIN_GUARDS"
+    },
+    {
+      "id": "visitor-peer-contact",
+      "owner": "simulation/sandbox-web/external-visitor-policy.mjs",
+      "symbol": "dispatchVisitorPeerContact",
+      "activation": "HOST_ORDER_AND_EXISTING_DOMAIN_GUARDS"
+    },
+    {
+      "id": "residency-discussion",
+      "owner": "simulation/sandbox-web/residency-prospect-policy.mjs",
+      "symbol": "dispatchResidencyDiscussion",
+      "activation": "HOST_ORDER_AND_EXISTING_DOMAIN_GUARDS"
+    },
+    {
+      "id": "furnishings",
+      "owner": "simulation/sandbox-web/furnishing-policy.mjs",
+      "symbol": "dispatchFurnishings",
+      "activation": "HOST_ORDER_AND_EXISTING_DOMAIN_GUARDS"
+    },
+    {
+      "id": "furnishing-uses",
+      "owner": "simulation/sandbox-web/furnishing-policy.mjs",
+      "symbol": "dispatchFurnishingUses",
+      "activation": "HOST_ORDER_AND_EXISTING_DOMAIN_GUARDS"
+    },
+    {
+      "id": "cottage-supply",
+      "owner": "simulation/sandbox-web/cottage-policy.mjs",
+      "symbol": "dispatchCottageSupply",
+      "activation": "HOST_ORDER_AND_EXISTING_DOMAIN_GUARDS"
+    },
+    {
+      "id": "social-exchange",
+      "owner": "simulation/sandbox-web/social-exchange-policy.mjs",
+      "symbol": "dispatchSocialExchange",
+      "activation": "COORDINATED_LOCAL_SPACE"
+    }
+  ],
+  "guarantees": [
+    "One designated production orchestrator per registered dispatcher",
+    "NPC commands are still validated by the authoritative domain",
+    "Read-only projections and independent human-approved APIs remain possible",
+    "No source import or config file grants a building or inventory right",
+    "Direct policy exercises in three existing verification scripts are individually allowlisted in tools/check-dispatcher-contract.mjs; no general verification bypass.",
+    "Unregistered named dispatch imports in the orchestrator fail the gate."
+  ]
+}

@@ -1,0 +1,25 @@
+(node:39109) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+TIMED_OFFER_PROOF {"expired":{"createdAt":620,"expiresAt":635,"from":"lea","id":"offer-auto-lea-620-261","kind":"bread","resolvedAt":635,"status":"EXPIRED","to":"nora"},"refused":{"createdAt":635,"expiresAt":650,"from":"lea","id":"offer-timed-refusal","kind":"bread","resolvedAt":635,"status":"DECLINED","to":"nora"},"accepted":{"createdAt":635,"expiresAt":650,"from":"lea","id":"offer-timed-success","kind":"bread","resolvedAt":635,"status":"ACCEPTED","to":"nora"},"aid":[{"domain":"FOOD_AID","partnerId":"lea","recordId":null,"outcome":"RECEIVED","role":"RECIPIENT","minute":635,"sourceEventId":"ai-living-world-main:277","perceptionEventId":"ai-living-world-main:278","memoryEventId":"ai-living-world-main:279"}],"proof":{"stateHash":"6d76e9a46ad848c9998c4a5744ec7abc55017e018e12f885e5a59414521f2eb1","version":279,"events":279}}
+TAP version 13
+# Subtest: timed offers: real household, owner-only expiry, neutral lapse, consent and private memory, replay
+ok 1 - timed offers: real household, owner-only expiry, neutral lapse, consent and private memory, replay
+  ---
+  duration_ms: 4550.395059
+  type: 'test'
+  ...
+# Subtest: COOPERATIONTIMED: separate profile, same initial world, cold reopen
+ok 2 - COOPERATIONTIMED: separate profile, same initial world, cold reopen
+  ---
+  duration_ms: 2092.217406
+  type: 'test'
+  ...
+1..2
+# tests 2
+# suites 0
+# pass 2
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 6663.229283

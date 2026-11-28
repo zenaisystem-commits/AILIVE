@@ -1,0 +1,46 @@
+TAP version 13
+# Subtest: existing regular launch retains the same decision owners
+ok 1 - existing regular launch retains the same decision owners
+  ---
+  duration_ms: 2.223035
+  type: 'test'
+  ...
+# Subtest: mind handoff blocks competing automatic settlement, not canonical governance
+ok 2 - mind handoff blocks competing automatic settlement, not canonical governance
+  ---
+  duration_ms: 0.364108
+  type: 'test'
+  ...
+# Subtest: no government or settlement dispatcher is manufactured in opt-out
+ok 3 - no government or settlement dispatcher is manufactured in opt-out
+  ---
+  duration_ms: 0.124968
+  type: 'test'
+  ...
+# Subtest: need pilot is actor- and layout-gated, not a world permission
+ok 4 - need pilot is actor- and layout-gated, not a world permission
+  ---
+  duration_ms: 0.154092
+  type: 'test'
+  ...
+# Subtest: unknown policies and invalid contexts fail closed
+ok 5 - unknown policies and invalid contexts fail closed
+  ---
+  duration_ms: 0.499261
+  type: 'test'
+  ...
+# Subtest: the decision policy is immutable read-only projection
+ok 6 - the decision policy is immutable read-only projection
+  ---
+  duration_ms: 0.151648
+  type: 'test'
+  ...
+1..6
+# tests 6
+# suites 0
+# pass 6
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 14.872709

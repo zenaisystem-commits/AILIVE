@@ -1,0 +1,23 @@
+# DEV65 – Object Interaction / QA
+
+Basis: geliefertes DEV64-Archiv. Bestehender modularer Monolith und kanonisches Journal, keine separate Objekt-Datenbank. 18 der 186 Katalogartikel (sechs Designs je Sofa, Doppelbett, Trainingsbank) erhalten denselben Nutzungsvertrag je Produktform. Nur bereits installierte physische Objekte; DEV64-Physikwelten können ihn nutzen, ältere Welten ohne Flag bleiben geometrisch unverändert.
+
+## Mechanik
+- Eigentümer, Zielkachel, freie und erreichbare Zugänge, eine Reservierung je Objekt, Bewohner und Zielkachel. Keine Doppelreservierung, keine Umstellung eines benutzten Objekts, keine Überbauung reservierter Zugänge.
+- Reservierung höchstens 45 Modellminuten bis Start. Start nur stationär am bestätigten Zugang. Je Minute verifiziert der vertrauenswürdige Host Anwesenheit, konkurrierende Tätigkeiten und dringende Bedürfnisse. Fehlende Beobachtungsminute, Verlassen, Bedarfskonflikt oder Abbruch gibt die Reservierung frei. Abschluss atomar; erst danach Effekte auf Energie/Stress. 90 Minuten Objekt-Cooldown ab Abschluss/Abbruch. Keine rückwirkenden Phantomminuten.
+- Sofa: 12 Minuten, Energie +3/Stress -8; Bett: 25 Minuten, +12/-4; Trainingsbank: 15 Minuten, -8/-6. Werte sind Modellparameter, keine realmedizinischen Werte. Normale zeitliche Bedürfnisentwicklung kann den Nettoeffekt verändern; Grenzen 0–100.
+- Bedarfsgesteuerter Host-Dispatcher sucht erreichbare Alternativen und reserviert, bewegt und startet durch die bestehenden NPC-Kommandos. Autonome neue Auswahl nur im Alpha-Home-Profil, Fortsetzung bestehender Sessions auch sonst im aktiven P07-Dispatcher. Lokale optionale Autonomie und gemeinsame Elective-Gate respektieren die Reservierung; dringende Bedürfnisse können sie unterbrechen. Keine komplette globale Aufgabensperre für alle anderen Dispatcher.
+- Dashboard: nutzbare Katalogprodukte, aktive/letzte Nutzung und Chronik; Animation aus frischer tatsächlicher Präsenz. Noch keine physische Sitz-/Liegeanker-Animation auf dem Sprite; Erholung bzw. Training am angrenzenden Interaktionspunkt.
+
+## Nachweise
+- Gezielter SQLite-Lauf `node simulation/scripts/verify-furnishing-use.mjs`: zwei echte bezahlte Aufträge, 1600 Cent verdient, Loft-Sofa bestellt, geliefert, transportiert, installiert; Reservierung gezielt ausgelöst, Start und 12 Minuten vom Host bestätigt. Kaltes Wiederöffnen bei 5 Minuten (914 Ereignisse), danach Abschluss, erneutes Öffnen und identischer Proof (940 Ereignisse). Netto-Energie 57→58, Stress 6→0. Kontrollierter Lauf ohne konkurrierende Sozialtermine oder reguläre Ruheplanung, kein autonomer Mehrtagelauf. Beleg: `DEV65_OBJECT_USE_PROOF.json`.
+- Grenzdiagnose `node simulation/scripts/probe-world-limits.mjs`: 5 CONFIRMED, 3 LIMIT (parallele Gartenarbeit, sortenbezogener Saatgutbestand, zeitliches Kochen). Beleg: `DEV65_WORLD_LIMITS.json`.
+- TypeScript-Build und Fingerprint (127 Module), Architektur, Dispatcher-Zuständigkeit, Scoped Authority, Decision/Operational Ports: bestanden. Gezielte Tests siehe abschließenden Testvermerk.
+
+## Bewusste Grenzen / nächste Schritte
+Nur private physische Möbel und ein exklusiver Slot pro Objekt; echte gemeinsame Sitzplätze, Gästezugang, Wissens-/Wahrnehmungsintegration, Regal-/Schranklager, Küchen-/Werkzeugressourcen und vollständige Schlafverlagerung noch offen. Auswahl nutzt aktuelle eigene Bedürfnisse, nicht erlernte objektbezogene Erinnerung. Der kanonische Reservierungscheck akzeptiert aktuell nur eine sofort begehbare Route (keine erst zu öffnende Tür). Bei Abbruch während der Anreise wird das Lease freigegeben; ein vorhandenes Bewegungsziel kann bis zur bestehenden Unterbrechungslogik fortlaufen. Feste Dauer/Effekte und 45/90-Minuten-Grenzen sind vorläufige Entwicklungswerte. Keine neuen Assets. Kein Mac-/Live-Browser-Test, kein echter KI-Provider, kein vollständiges QUICK/FULL, keine Multi-Seed- oder Skalierungsfreigabe. Für DEV66 die vorhandenen Garden-/Life-/Property-Ledger nutzen, Kochphasen und Zutatenreservierung entwickeln; keine doppelte Buchführung. Stauraum und andere Ressourcenstationen anschließend auf denselben Prinzipien aufbauen.
+
+## Abschließender Testvermerk
+- 44/44 gezielte Regressionstests (Einrichtung, Kollision, Objektbenutzung, Navigation/Weltidentität, Aufgaben-Arbiter, Animation und Dashboard-Semantik).
+- Nach zusätzlichem Auswahltest und Trainingspose: 21/21 gezielte Tests (Objektnutzung, Animation und Figurenrenderer; teilweise dieselben Tests).
+- Alpha-Launcher-Suite: 3/3, inklusive Linux-Start, echter Taktfortschritt, Wiederanlauf, kontrollierter Releasewechsel/Rollback und Offline-Routing. Docker-Transport im Patch-Fixture gemockt; kein echter Docker- oder Mac-Nachweis.

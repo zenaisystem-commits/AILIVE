@@ -1,0 +1,48 @@
+(node:38004) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+TAP version 13
+# Subtest: positive own repeated contact changes the existing goal choice by at most one position
+ok 1 - positive own repeated contact changes the existing goal choice by at most one position
+  ---
+  duration_ms: 4.458068
+  type: 'test'
+  ...
+# Subtest: refusals and interrupted meetings are not penalties, other domains and roles do not transfer
+ok 2 - refusals and interrupted meetings are not penalties, other domains and roles do not transfer
+  ---
+  duration_ms: 0.812303
+  type: 'test'
+  ...
+# Subtest: bounded/ambiguous recall and same-minute episodes cannot increase the preference
+ok 3 - bounded/ambiguous recall and same-minute episodes cannot increase the preference
+  ---
+  duration_ms: 0.876399
+  type: 'test'
+  ...
+# Subtest: existing needs, contact eligibility, cooldown and pending intention precede private recall
+ok 4 - existing needs, contact eligibility, cooldown and pending intention precede private recall
+  ---
+  duration_ms: 0.503107
+  type: 'test'
+  ...
+# Subtest: research directories use the canonical mode list, including PERSONALITY and SOCIAL
+ok 5 - research directories use the canonical mode list, including PERSONALITY and SOCIAL
+  ---
+  duration_ms: 7.723492
+  type: 'test'
+  ...
+# Subtest: two real completed meetings inform own goal selection, remain private and survive cold reopen
+ok 6 - two real completed meetings inform own goal selection, remain private and survive cold reopen
+  ---
+  duration_ms: 139.838018
+  type: 'test'
+  ...
+1..6
+# tests 6
+# suites 0
+# pass 6
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 164.942196

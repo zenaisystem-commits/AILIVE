@@ -1,0 +1,12 @@
+
+> @ai-living-world/simulation@2.0.0 test:city-construction:integration
+> node --test sandbox-web/city-construction.integration.test.mjs
+
+TAP version 13
+# (node:79780) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# CITY-BUILD: material ready at minute 662
+# CITY-BUILD progress 0 MATERIALS_READY 0 662
+# CITY-BUILD progress 100 WORKING 0 762
+# CITY-BUILD progress 200 ASSIGNED 27 862
+# CITY-BUILD progress 300 WORKING 87 962

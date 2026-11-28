@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "profile": "full",
+  "startedAt": "2026-11-26T18:57:28.982Z",
+  "nodeVersion": "v22.16.0",
+  "project": "AILIVEA",
+  "status": "INTERRUPTED",
+  "steps": [
+    {
+      "id": "goal-shadow",
+      "label": "Zielvergleich ohne KI-Steuerung",
+      "status": "PASS",
+      "exitCode": 0,
+      "durationMs": 10817,
+      "tests": 1,
+      "passed": 1,
+      "failed": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "id": "goal-pilot",
+      "label": "Zielsteuerung: echte Mahlzeit gegen Offline-Basis",
+      "status": "PASS",
+      "exitCode": 0,
+      "durationMs": 13210,
+      "tests": null,
+      "passed": null,
+      "failed": null,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "id": "garden-goal-pilot",
+      "label": "Gartenziel mit echter Beetarbeit gegen Offline-Basis",
+      "status": "PASS",
+      "exitCode": 0,
+      "durationMs": 33773,
+      "tests": null,
+      "passed": null,
+      "failed": null,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "id": "multi-goal-pilot",
+      "label": "Mehrpersonen-Ziele: belegte Handlungen gegen Offline-Basis",
+      "status": "PASS",
+      "exitCode": 0,
+      "durationMs": 42027,
+      "tests": null,
+      "passed": null,
+      "failed": null,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "id": "garden-cycle-resume",
+      "label": "Gartenzyklus: Resume, Partial und unveraenderter Weltstand",
+      "status": "PASS",
+      "exitCode": 0,
+      "durationMs": 2833,
+      "tests": 2,
+      "passed": 2,
+      "failed": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "id": "market",
+      "label": "Markt und freiwillige Aufgaben",
+      "status": "PASS",
+      "exitCode": 0,
+      "durationMs": 503,
+      "tests": 22,
+      "passed": 22,
+      "failed": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "id": "market-integration",
+      "label": "Echter lokaler Marktverkauf: Bau, Waren, Geld, Essen und SQLite-Kaltstart",
+      "status": "INTERRUPTED",
+      "exitCode": 130,
+      "durationMs": 151111,
+      "tests": null,
+      "passed": null,
+      "failed": null,
+      "timedOut": false,
+      "interrupted": true
+    }
+  ],
+  "warning": "PASS covers only the named profile. Full duration longruns are never implied by a quick or full run.",
+  "elapsedMs": 254274,
+  "summary": {
+    "executedSteps": 7,
+    "plannedSteps": 12,
+    "reportedTests": 25,
+    "reportedPassed": 25,
+    "reportedFailed": 0
+  },
+  "logfile": "/mnt/data/rc20_work/AI_Living_World/test-reports/rc21-tail/2026-11-26T18-57-28-983Z-30874-full.log",
+  "finishedAt": "2026-11-26T19:01:43.283Z"
+}

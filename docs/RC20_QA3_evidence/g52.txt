@@ -1,0 +1,40 @@
+TAP version 13
+# Subtest: archived seed 17 time conservation and separate transport measurements
+ok 1 - archived seed 17 time conservation and separate transport measurements
+  ---
+  duration_ms: 2.959562
+  type: 'test'
+  ...
+# Subtest: seed 73 failed collection and concentrated welfare change remain visible
+ok 2 - seed 73 failed collection and concentrated welfare change remain visible
+  ---
+  duration_ms: 1.715731
+  type: 'test'
+  ...
+# Subtest: mismatched seed, interval, mode and unfinished run rejected
+ok 3 - mismatched seed, interval, mode and unfinished run rejected
+  ---
+  duration_ms: 3.287095
+  type: 'test'
+  ...
+# Subtest: missing final cold reopen and corrupted time or welfare totals rejected
+ok 4 - missing final cold reopen and corrupted time or welfare totals rejected
+  ---
+  duration_ms: 19.586995
+  type: 'test'
+  ...
+# Subtest: transport overlaps and missing receipts rejected, no mutation of source
+ok 5 - transport overlaps and missing receipts rejected, no mutation of source
+  ---
+  duration_ms: 7.131683
+  type: 'test'
+  ...
+1..5
+# tests 5
+# suites 0
+# pass 5
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 44.058953

@@ -1,0 +1,92 @@
+AI LIVING WORLD · ALPHA 0.1 DEV71 · FIRST HOME
+LOKALER SPIELMODUS
+
+Sechs autonome Bewohner, ein gemeinsamer Haushalt und ein Garten.
+Start über das Studio. Der lokale Betrieb braucht keinen API-Schlüssel.
+Entwicklungsstand und Prüfungen: docs/DEV71_LOKALER_SPIELMODUS.md
+
+1. ZIP vollständig entpacken. Vorhandenen Spielstand niemals überschreiben.
+2. Node.js 22.16 oder neuer installieren, falls noch nicht vorhanden.
+3. Starten.command doppelklicken (macOS). Linux: bash Starten.command.
+   Falls macOS den Doppelklick verweigert: im Terminal in den entpackten
+   Projektordner wechseln und bash Starten.command ausführen.
+   Falls kein Browser erscheint, die private Studio-Adresse aus dem
+   Terminal im Browser desselben Rechners öffnen. Nicht weitergeben.
+   Das lokale Studio läuft nicht nativ auf iPhone/iPad.
+4. Simulation → Ohne externe KI starten → Welt öffnen. Die Welt startet
+   pausiert. Fortsetzen oder Leertaste lässt die Zeit laufen. Bei Pause
+   springt + 1 Min (Taste N) genau eine Simulationsminute weiter.
+   1×, 2× und 4× gelten relativ zum Grundtempo aus den Einstellungen.
+5. Weltansicht und Hauptmenü im selben Browser-Tab wechseln.
+   Karte = freie Sicht. Bewohner & Welt = Auswahl. Details = Inspektor.
+   Auswertung = Haushalt, Chronik, Analyse und Verlauf.
+   Auf kleinen Fenstern jeweils eine Leiste öffnen.
+   Das Symbol „Ansicht zurücksetzen“ stellt die Leisten wieder her.
+6. Welt geordnet beenden und den bestätigten Abschluss abwarten.
+7. Sicherung, Auswertung, Forschung oder Schnellprüfung im Menü öffnen.
+8. Studio schließen. Startterminal bis dahin offen lassen. Ein geschlossener
+   Browser-Tab beendet die Welt nicht. Kein automatischer Neustart.
+
+WO FINDE ICH WAS?
+  Simulation: Offline, Live-KI, getrennte Experimentierwelt.
+  Entwicklungsagent: Aufgaben, Untersuchungen und Experimente.
+  Einstellungen: Schlüssel, Modelle, Budgets und Tempo.
+  Hilfe & Sicherheit: Fehlerstatus, Systemprüfung und Wiederherstellung.
+  Auswertung und Forschung sind direkt erreichbar.
+  Spielstände & Werkzeuge: Spielstände, Tests & Werkzeuge, Protokolle.
+  Bei beschädigter Welt: eine Sicherung laden und die alte Welt erhalten.
+  Nichts wird automatisch gelöscht oder neu gestartet.
+
+WICHTIG
+  Schlüssel liegen unverschlüsselt im privaten Projektordner .ai-living-world/.
+  Diesen Ordner nicht weitergeben. Bei Versionswechsel private Daten und
+  Weltstände separat sichern. Live-KI kann Kosten verursachen.
+  Keine automatische Codeübernahme; echte Docker-QA und manuelle Freigabe
+  sind nötig. Labor und Journalanalyse erfordern eine beendete Originalwelt.
+
+  Vollständige Anleitung: README_ALPHA.md
+  Aktueller Projektstatus: docs/AKTUELLER_STAND.md
+  Aktuelle Prüfgrenzen: docs/FIRST_HOME_TEST.md
+
+  Hilfe & Sicherheit: Automatische Sicherung einschalten (einmal täglich bei
+  beendetem Betrieb). Offene Wiederherstellung zuerst fortsetzen.
+
+  Wissen des Agenten: Hilfe & Sicherheit → Wissen sichern. Fehlende Daten
+  können aus einer geprüften Sicherung ergänzt werden, ohne vorhandenes
+  Wissen zu überschreiben. Separaten Sicherungsordner privat kopieren.
+
+TESTBERICHT ZUM TEILEN (nach bestätigtem Stoppen)
+  Studio → Spielstände & Werkzeuge → Tests & Werkzeuge →
+  Berichte → Testbericht zum Teilen erstellen.
+  Speicherort steht im Protokoll. Alternativ im Terminal im Projektordner:
+  bash Starten.command --testbericht
+  Nur die ausgegebene ALPHA_TESTBERICHT.json nach Prüfung teilen.
+  PARTIAL_OR_ERROR bedeutet unvollständige Beobachtung, kein Replay-Nachweis.
+  Keine Rohprotokolle, Schlüssel, privaten Ordner oder Spielstände teilen.
+
+In der Weltansicht: Analyse = beobachtete Hinweise und öffentliche Journalbelege.
+Verlauf = sitzungsbezogene Messreihen. Langfristige Daten: Studio > Auswertung.
+Roadmap und Grenzen: docs/RC3_OBSERVATION_STUDIO.md
+
+RC4: Bewohner auswählen, persönliche Chronik oder Hunger im Zeitverlauf öffnen.
+Geschützte persönliche Entwicklung im lokalen Bedienmodus gezielt laden.
+Details und Grenzen: docs/RC4_RESIDENT_DOSSIER.md
+
+RC5: Soziales > Beziehungsnetz > Bewohner wählen > Beziehungsnetz öffnen (lokaler Operator).
+Details: docs/RC5_SOCIAL_NETWORK.md
+
+RC6: Weltansicht > Analyse > Beobachtung festhalten oder Als Forschungsnotiz.
+Entwurf im Hauptmenü prüfen, bewusst speichern; bei Bedarf als Fehlerverdacht oder Entwicklungsauftrag kennzeichnen und nach beendetem Weltlauf separat untersuchen.
+Details: docs/RC6_RESEARCH_HANDOFF.md
+
+RC7: Karte / Bewohner & Welt / Details / Auswertung sind direkt beschriftet erreichbar.
+Lokales Dossier: Entscheidungen & Ergebnisse zeigt protokollierte Statusgründe, keine Ursachenkette.
+Details: docs/RC7_USABILITY_DECISION_RECORDS.md
+
+RC17: Start > Dein erster Alpha-Test führt zu Prüfung, Welt und Sicherung.
+Keine automatischen Aktionen. Praktische Mac-/Safari-Abnahme bleibt offen.
+
+RC18: Zentralisierte HTTP-Berechtigungen; weiterhin nur Starten.command.
+Details: docs/RC18_SYSTEM_API_AUTHORITY.md
+
+Die eingefrorene Basis und ihre Prüfgrenzen stehen in docs/FIRST_HOME_FREEZE.md.

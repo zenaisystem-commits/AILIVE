@@ -1,0 +1,1 @@
+PASS: real captured Alpha snapshot, household metrics, six residents, public read-only, navigation, responsive docks 1440/1024/768/390, analysis filters, synthetic water warning, trends, stale state, no JS errors

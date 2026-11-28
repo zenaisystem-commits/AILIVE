@@ -1,0 +1,88 @@
+{
+  "profile": "ALPHA_HOME_V1",
+  "seed": 17,
+  "requestedMinutes": 360,
+  "elapsedMinutes": 360,
+  "status": "PASS_INVARIANTS",
+  "wallSeconds": 77.95,
+  "verifiedCheckpoints": [
+    {
+      "elapsedMinutes": 240,
+      "proof": {
+        "stateHash": "84e4ec1f1733812ea8456905f3adc555d7df3e0645b2b728cea53f8c2b5b9502",
+        "version": 1737,
+        "events": 1737
+      },
+      "coldReopen": true
+    },
+    {
+      "elapsedMinutes": 360,
+      "proof": {
+        "stateHash": "67edbe3aa0b19cee6dc046989fc7ad233e5f26f49dffe39442a0b7d11f4aeccb",
+        "version": 2635,
+        "events": 2635
+      },
+      "coldReopen": true
+    }
+  ],
+  "reference": "DEV68f3b3c1_CONTROL_PROOF.json",
+  "referenceCheckpointsIdentical": true,
+  "sampleCount": 25,
+  "finalFood": {
+    "apple": 3,
+    "bread": 3
+  },
+  "finalSupply": {
+    "task": {
+      "actorId": "jonas",
+      "food": "apple",
+      "phase": "COLLECT",
+      "pickedAt": null,
+      "quantity": 0,
+      "startedAt": 769
+    },
+    "history": [
+      {
+        "actorId": "jonas",
+        "food": "bread",
+        "id": "food-supply-976",
+        "kind": "ASSIGNED",
+        "minute": 600,
+        "quantity": 0
+      },
+      {
+        "actorId": "jonas",
+        "food": "bread",
+        "id": "food-supply-1462",
+        "kind": "PICKED_UP",
+        "minute": 677,
+        "quantity": 4
+      },
+      {
+        "actorId": "jonas",
+        "food": "bread",
+        "id": "food-supply-2101",
+        "kind": "DELIVERED",
+        "minute": 766,
+        "quantity": 4
+      },
+      {
+        "actorId": "jonas",
+        "food": "apple",
+        "id": "food-supply-2123",
+        "kind": "ASSIGNED",
+        "minute": 769,
+        "quantity": 0
+      }
+    ],
+    "remaining": {
+      "apple": 48,
+      "bread": 44
+    },
+    "delivered": {
+      "apple": 0,
+      "bread": 4
+    }
+  },
+  "scope": "Production default; both basket gates inactive. No claim of full journal equality or enabled pilot throughput. Run started before final narrowing of basket-only soft error handling; inactive branch unchanged."
+}

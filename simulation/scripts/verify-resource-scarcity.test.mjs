@@ -1,0 +1,16 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {mkdtempSync,rmSync,copyFileSync} from 'node:fs';
+import {tmpdir} from 'node:os';
+import {join,dirname} from 'node:path';
+import {selectHouseRuntime} from '../sandbox-web/house-seed-compat.mjs';
+import {createSandboxServer} from '../sandbox-web/server.mjs';
+import {alphaHomeOptions,BASKET_RESEARCH_ID} from '../sandbox-web/alpha-home-profile.mjs';
+import {prepareBasketResearchSave,isBasketResearchDir,rejectAlphaSaveInLegacyLauncher} from '../sandbox-web/alpha-home-save.mjs';
+import {runScarcityArm} from './verify-resource-scarcity.mjs';
+const runtime=(scarcity=false)=>selectHouseRuntime(':memory:',73,'everyday','P07',4,3,true,true,true,scarcity);
+test('scarcity changes only opening stock in the canonical seed',()=>{const a=runtime().seed,b=runtime(true).seed;assert.deepEqual(b.localSpace.houseProfile.foodDepot.opening,{bread:2,apple:2});assert.deepEqual(a.localSpace.houseProfile.foodDepot.opening,{bread:48,apple:48});a.localSpace.houseProfile.foodDepot.opening={bread:2,apple:2};assert.deepEqual(a,b);});
+test('scarcity cannot apply to legacy or non-basket seed',()=>{assert.throws(()=>selectHouseRuntime(':memory:',73,'everyday','P07',4,3,true,true,false,true),/INVALID_SCARCITY_SEED/);assert.throws(()=>runtime('true'),/INVALID_SCARCITY_SEED/);});
+test('profile is offline only and rejects copied normal database',async()=>{const root=mkdtempSync(join(tmpdir(),'scarcity-contract-'));let app;try{const a=prepareBasketResearchSave(root,73,'INCOME'),b=prepareBasketResearchSave(root,73,'SCARCITY');assert.ok(isBasketResearchDir(dirname(b.db)));assert.throws(()=>rejectAlphaSaveInLegacyLauncher(b.db),/ALPHA_SAVE_REQUIRES/);const open=(db,mode)=>createSandboxServer({databaseFile:db,port:0,seed:73,alphaHomeProfile:BASKET_RESEARCH_ID,basketResearchMode:mode,...alphaHomeOptions()});app=open(a.db,'INCOME');await app.stop();app=null;copyFileSync(a.db,b.db);assert.throws(()=>open(b.db,'SCARCITY'),/WORLD_SEED_MISMATCH/);}finally{await app?.stop();rmSync(root,{recursive:true,force:true});}});
+test('experiment rejects invalid input before opening a world',async()=>{for(const args of [[1,'SCARCITY',1],[73,'PILOT',1],[73,'SCARCITY',0],[73,'SCARCITY',361]])await assert.rejects(runScarcityArm(...args));});
+test('coordinated profile has independent marker and rejects legacy or cross-mode opening',async()=>{const root=mkdtempSync(join(tmpdir(),'coordinated-contract-'));let app;try{const a=prepareBasketResearchSave(root,73,'COORDINATED');assert.ok(isBasketResearchDir(dirname(a.db)));assert.throws(()=>rejectAlphaSaveInLegacyLauncher(a.db),/ALPHA_SAVE_REQUIRES/);const open=(mode,port=0)=>createSandboxServer({databaseFile:a.db,port,seed:73,alphaHomeProfile:BASKET_RESEARCH_ID,basketResearchMode:mode,...alphaHomeOptions()});assert.throws(()=>open('COORDINATED',1234),/INVALID_BASKET_RESEARCH_PROFILE/);assert.throws(()=>open('SCARCITY'),/ALPHA_SAVE_REQUIRES|ALPHA_PROFILE_MISMATCH/);app=open('COORDINATED');assert.deepEqual(app.world.lifeState().supply.opening,{bread:2,apple:2});}finally{await app?.stop();rmSync(root,{recursive:true,force:true});}});

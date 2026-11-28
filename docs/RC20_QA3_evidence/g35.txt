@@ -1,0 +1,44 @@
+
+> @ai-living-world/simulation@2.0.0 test:city-civic:design
+> node --test sandbox-web/city-civic-design.test.mjs
+
+TAP version 13
+# Subtest: two authored civic designs share the real public-land construction rules and differ in collision geometry
+ok 1 - two authored civic designs share the real public-land construction rules and differ in collision geometry
+  ---
+  duration_ms: 2.559939
+  type: 'test'
+  ...
+# Subtest: residents have distinct stable preferences, without reordering essential needs
+ok 2 - residents have distinct stable preferences, without reordering essential needs
+  ---
+  duration_ms: 10.003513
+  type: 'test'
+  ...
+# Subtest: once any public amenity is completed, the common need is satisfied in that district
+ok 3 - once any public amenity is completed, the common need is satisfied in that district
+  ---
+  duration_ms: 0.491079
+  type: 'test'
+  ...
+# Subtest: a completed park does not block development of a second surveyed public lot
+ok 4 - a completed park does not block development of a second surveyed public lot
+  ---
+  duration_ms: 1.473206
+  type: 'test'
+  ...
+# Subtest: open civic spaces never fabricate a building door and cannot use legacy lots
+ok 5 - open civic spaces never fabricate a building door and cannot use legacy lots
+  ---
+  duration_ms: 0.314954
+  type: 'test'
+  ...
+1..5
+# tests 5
+# suites 0
+# pass 5
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 149.229037

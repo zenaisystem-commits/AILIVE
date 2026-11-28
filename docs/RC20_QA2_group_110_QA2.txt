@@ -1,0 +1,40 @@
+
+> @ai-living-world/simulation@2.0.0 test:city-civic:freerun
+> node --test --test-name-pattern='offline residents autonomously' sandbox-web/city-civic-autonomy.integration.test.mjs
+
+TAP version 13
+# (node:34772) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# civic-progress 0 {"built":false}
+# civic-progress 180 {"built":false}
+# civic-progress 360 {"built":false,"active":"yard-tool-shed-v1","status":"MATERIALS_READY","work":0}
+# civic-progress 540 {"built":false,"active":"yard-tool-shed-v1","status":"WORKING","work":75}
+# civic-progress 720 {"built":true,"active":"yard-tool-shed-v1","status":"COMPLETED","work":180}
+# civic-progress 900 {"built":true,"active":"neighborhood-workshop-v1","status":"MATERIALS_READY","work":0}
+# civic-progress 1080 {"built":true,"active":"neighborhood-workshop-v1","status":"MATERIALS_READY","work":0}
+# civic-progress 1260 {"built":true,"active":"neighborhood-workshop-v1","status":"MATERIALS_READY","work":0}
+# civic-progress 1440 {"built":true,"active":"neighborhood-workshop-v1","status":"ASSIGNED","work":0}
+# civic-progress 1620 {"built":true,"active":"neighborhood-workshop-v1","status":"WORKING","work":140}
+# civic-progress 1800 {"built":true,"active":"courtyard-market-stall-v1","status":"ORDERED","work":0}
+# civic-progress 1980 {"built":true,"active":"courtyard-market-stall-v1","status":"PAUSED","work":48}
+# civic-progress 2160 {"built":true,"active":"courtyard-market-stall-v1","status":"ASSIGNED","work":123}
+# civic-progress 2340 {"built":true,"active":"neighborhood-seating-v1","status":"ORDERED","work":0}
+# civic-progress 2520 {"built":true,"active":"neighborhood-seating-v1","status":"MATERIALS_READY","work":0}
+# civic-progress 2700 {"built":true,"active":"neighborhood-seating-v1","status":"MATERIALS_READY","work":0}
+# civic-progress 2880 {"built":true,"active":"neighborhood-seating-v1","status":"WORKING","work":28}
+# civic-complete {"district":"extension-south-80-45","proposal":"build-f57166902b23f6bf61533ac6","worker":"jonas","at":3453,"blueprintId":"neighborhood-seating-v1","work":120,"spent":51040}
+# Subtest: offline residents autonomously create a civic public space after a city structure; cold resume preserves consent, costs, work, and geometry
+ok 1 - offline residents autonomously create a civic public space after a city structure; cold resume preserves consent, costs, work, and geometry
+  ---
+  duration_ms: 418780.538655
+  type: 'test'
+  ...
+1..1
+# tests 1
+# suites 0
+# pass 1
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 419175.395696

@@ -1,0 +1,380 @@
+TAP version 13
+# (node:6164) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: urgent needs take precedence over elective work, garden and optional Mind goals
+ok 1 - urgent needs take precedence over elective work, garden and optional Mind goals
+  ---
+  duration_ms: 1.138225
+  type: 'test'
+  ...
+# Subtest: arbiter chooses reachable garden work only for a free resident; Mind cannot override urgent needs
+ok 2 - arbiter chooses reachable garden work only for a free resident; Mind cannot override urgent needs
+  ---
+  duration_ms: 230.643991
+  type: 'test'
+  ...
+# Subtest: financial shortage can outrank planting, without performing a world mutation
+ok 3 - financial shortage can outrank planting, without performing a world mutation
+  ---
+  duration_ms: 186.151633
+  type: 'test'
+  ...
+# Subtest: one live minute assigns a task through the existing verified domain policy
+ok 4 - one live minute assigns a task through the existing verified domain policy
+  ---
+  duration_ms: 222.25857
+  type: 'test'
+  ...
+# Subtest: opt-in completed-work experience changes the EXISTING paid-work arbiter, with an exact ablation
+ok 5 - opt-in completed-work experience changes the EXISTING paid-work arbiter, with an exact ablation
+  ---
+  duration_ms: 307.284053
+  type: 'test'
+  ...
+# Subtest: unsupported learning server flags fail before opening the world
+ok 6 - unsupported learning server flags fail before opening the world
+  ---
+  duration_ms: 0.351581
+  type: 'test'
+  ...
+# (node:6165) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: work registry is a descriptor, not a new authority or job store
+ok 7 - work registry is a descriptor, not a new authority or job store
+  ---
+  duration_ms: 2.472564
+  type: 'test'
+  ...
+# Subtest: all existing recipes and unknown additional workshop/glasshouse recipes use the same schema
+ok 8 - all existing recipes and unknown additional workshop/glasshouse recipes use the same schema
+  ---
+  duration_ms: 1.53527
+  type: 'test'
+  ...
+# Subtest: P06: real garden plots and paid commissions use the shared work view
+ok 9 - P06: real garden plots and paid commissions use the shared work view
+  ---
+  duration_ms: 302.5066
+  type: 'test'
+  ...
+# Subtest: P07: real garden plots and paid commissions use the shared work view
+ok 10 - P07: real garden plots and paid commissions use the shared work view
+  ---
+  duration_ms: 199.827923
+  type: 'test'
+  ...
+# Subtest: garden and livelihood jobs remain distinct; a current assignment is not a successful receipt
+ok 11 - garden and livelihood jobs remain distinct; a current assignment is not a successful receipt
+  ---
+  duration_ms: 79.716669
+  type: 'test'
+  ...
+# Subtest: confirmed workshop stage verifies exact consumed materials, actual outputs, time and unique receipt
+ok 12 - confirmed workshop stage verifies exact consumed materials, actual outputs, time and unique receipt
+  ---
+  duration_ms: 0.786297
+  type: 'test'
+  ...
+# Subtest: growth waiting periods and material transfers use same receipt model without free goods
+ok 13 - growth waiting periods and material transfers use same receipt model without free goods
+  ---
+  duration_ms: 0.312742
+  type: 'test'
+  ...
+# Subtest: new worksite and active workshop order use the generic projection validator
+ok 14 - new worksite and active workshop order use the generic projection validator
+  ---
+  duration_ms: 45.385954
+  type: 'test'
+  ...
+# Subtest: actual confirmed work survives SQLite reopening without adding a second ledger
+ok 15 - actual confirmed work survives SQLite reopening without adding a second ledger
+  ---
+  duration_ms: 210.722494
+  type: 'test'
+  ...
+# Subtest: one built workshop advertises a real work station by service capability, not by building name
+ok 16 - one built workshop advertises a real work station by service capability, not by building name
+  ---
+  duration_ms: 46.04287
+  type: 'test'
+  ...
+# Subtest: work action port proposes only existing domain commands, no free execution rights
+ok 17 - work action port proposes only existing domain commands, no free execution rights
+  ---
+  duration_ms: 93.29047
+  type: 'test'
+  ...
+# Subtest: yard-tool-shed-v1: same work contract describes material-ready construction on a real parcel
+ok 18 - yard-tool-shed-v1: same work contract describes material-ready construction on a real parcel
+  ---
+  duration_ms: 51.379285
+  type: 'test'
+  ...
+# Subtest: neighborhood-workshop-v1: same work contract describes material-ready construction on a real parcel
+ok 19 - neighborhood-workshop-v1: same work contract describes material-ready construction on a real parcel
+  ---
+  duration_ms: 41.53677
+  type: 'test'
+  ...
+# Subtest: courtyard-market-stall-v1: same work contract describes material-ready construction on a real parcel
+ok 20 - courtyard-market-stall-v1: same work contract describes material-ready construction on a real parcel
+  ---
+  duration_ms: 39.439953
+  type: 'test'
+  ...
+# Subtest: neighborhood-seating-v1: same work contract describes material-ready construction on a real parcel
+ok 21 - neighborhood-seating-v1: same work contract describes material-ready construction on a real parcel
+  ---
+  duration_ms: 39.20606
+  type: 'test'
+  ...
+# Subtest: neighborhood-pergola-v1: same work contract describes material-ready construction on a real parcel
+ok 22 - neighborhood-pergola-v1: same work contract describes material-ready construction on a real parcel
+  ---
+  duration_ms: 59.249627
+  type: 'test'
+  ...
+# Subtest: courtyard-cottage-v1: same work contract describes material-ready construction on a real parcel
+ok 23 - courtyard-cottage-v1: same work contract describes material-ready construction on a real parcel
+  ---
+  duration_ms: 37.889301
+  type: 'test'
+  ...
+# Subtest: idle worlds do not create work or even read the expensive work projection
+ok 24 - idle worlds do not create work or even read the expensive work projection
+  ---
+  duration_ms: 1.48201
+  type: 'test'
+  ...
+# Subtest: accepted order completes only six real, separately dated minutes; stock receipt is exact
+ok 25 - accepted order completes only six real, separately dated minutes; stock receipt is exact
+  ---
+  duration_ms: 12.695737
+  type: 'test'
+  ...
+# Subtest: urgent needs, care and other activities pause but never erase canonical work
+ok 26 - urgent needs, care and other activities pause but never erase canonical work
+  ---
+  duration_ms: 0.932336
+  type: 'test'
+  ...
+# Subtest: off-site workers are re-routed only when free and a physical route is available
+ok 27 - off-site workers are re-routed only when free and a physical route is available
+  ---
+  duration_ms: 1.726396
+  type: 'test'
+  ...
+# Subtest: restart-equivalent job state survives and continues from confirmed credited minutes
+ok 28 - restart-equivalent job state survives and continues from confirmed credited minutes
+  ---
+  duration_ms: 1.265706
+  type: 'test'
+  ...
+# Subtest: missing ingredients suspend work without creating stock or repeatedly moving workers
+ok 29 - missing ingredients suspend work without creating stock or repeatedly moving workers
+  ---
+  duration_ms: 1.459907
+  type: 'test'
+  ...
+# Subtest: one inherited workshop job may never be claimed by a second resident
+ok 30 - one inherited workshop job may never be claimed by a second resident
+  ---
+  duration_ms: 0.542362
+  type: 'test'
+  ...
+# Subtest: A/B: only completed exact-recipe practice can change assignment within the bounded route budget
+ok 31 - A/B: only completed exact-recipe practice can change assignment within the bounded route budget
+  ---
+  duration_ms: 13.567332
+  type: 'test'
+  ...
+# Subtest: replay, duplicate evidence, expired, future and far-away routes remain bounded
+ok 32 - replay, duplicate evidence, expired, future and far-away routes remain bounded
+  ---
+  duration_ms: 0.702392
+  type: 'test'
+  ...
+# Subtest: unsupported or cross-actor candidate contexts fail closed
+ok 33 - unsupported or cross-actor candidate contexts fail closed
+  ---
+  duration_ms: 0.807199
+  type: 'test'
+  ...
+# Subtest: recurring paid commissions use the same bounded completion rule, not accepted jobs or rumors
+ok 34 - recurring paid commissions use the same bounded completion rule, not accepted jobs or rumors
+  ---
+  duration_ms: 0.44753
+  type: 'test'
+  ...
+# Subtest: recipe evidence identifies bounded voluntary and regular completions, without counting observation or interruption
+ok 35 - recipe evidence identifies bounded voluntary and regular completions, without counting observation or interruption
+  ---
+  duration_ms: 0.623824
+  type: 'test'
+  ...
+# Subtest: interruption postpones only own exact recipe retry for thirty simulated minutes
+ok 36 - interruption postpones only own exact recipe retry for thirty simulated minutes
+  ---
+  duration_ms: 0.671856
+  type: 'test'
+  ...
+# Subtest: a material need becomes a physical, journalled supply before starting work
+ok 37 - a material need becomes a physical, journalled supply before starting work
+  ---
+  duration_ms: 63.387232
+  type: 'test'
+  ...
+# Subtest: carried material and unfinished work survive simulated cold reopen
+ok 38 - carried material and unfinished work survive simulated cold reopen
+  ---
+  duration_ms: 10.746368
+  type: 'test'
+  ...
+# Subtest: urgent needs block fresh elective supply and never create free stock
+ok 39 - urgent needs block fresh elective supply and never create free stock
+  ---
+  duration_ms: 0.505788
+  type: 'test'
+  ...
+# Subtest: existing output suppresses unnecessary work and no buildings means no work
+ok 40 - existing output suppresses unnecessary work and no buildings means no work
+  ---
+  duration_ms: 1.071795
+  type: 'test'
+  ...
+# Subtest: unrelated carried items are never treated as workshop supply
+ok 41 - unrelated carried items are never treated as workshop supply
+  ---
+  duration_ms: 0.40094
+  type: 'test'
+  ...
+# Subtest: two arbitrary workstations never steal or redirect one another's in-flight cargo
+ok 42 - two arbitrary workstations never steal or redirect one another's in-flight cargo
+  ---
+  duration_ms: 2.256871
+  type: 'test'
+  ...
+# Subtest: generic logistics rejects invalid partial quantities before domain execution
+ok 43 - generic logistics rejects invalid partial quantities before domain execution
+  ---
+  duration_ms: 0.703143
+  type: 'test'
+  ...
+# Subtest: practice mode does not collect material without own study; with evidence the existing logistics and completion run
+ok 44 - practice mode does not collect material without own study; with evidence the existing logistics and completion run
+  ---
+  duration_ms: 3.554965
+  type: 'test'
+  ...
+# Subtest: optional learning delays a voluntary retry but not the baseline or pending cargo delivery
+ok 45 - optional learning delays a voluntary retry but not the baseline or pending cargo delivery
+  ---
+  duration_ms: 2.259795
+  type: 'test'
+  ...
+# Subtest: canonical recipe experience can alter material-source worker selection but never urgent needs
+ok 46 - canonical recipe experience can alter material-source worker selection but never urgent needs
+  ---
+  duration_ms: 2.157833
+  type: 'test'
+  ...
+# Subtest: V2 initiative respects cooldown, completion cap and projects reduced duration through continuation
+ok 47 - V2 initiative respects cooldown, completion cap and projects reduced duration through continuation
+  ---
+  duration_ms: 42.703406
+  type: 'test'
+  ...
+# Subtest: workshop action requires a completed registered building, material and actual attendance
+ok 48 - workshop action requires a completed registered building, material and actual attendance
+  ---
+  duration_ms: 2.825787
+  type: 'test'
+  ...
+# Subtest: work order reserves materials and one workshop; no immediate goods appear
+ok 49 - work order reserves materials and one workshop; no immediate goods appear
+  ---
+  duration_ms: 12.340536
+  type: 'test'
+  ...
+# Subtest: an interrupted worker can release their order away from the station
+ok 50 - an interrupted worker can release their order away from the station
+  ---
+  duration_ms: 1.037016
+  type: 'test'
+  ...
+# Subtest: one actual work minute per minute; interruption and restart projection remain consistent
+ok 51 - one actual work minute per minute; interruption and restart projection remain consistent
+  ---
+  duration_ms: 1.36428
+  type: 'test'
+  ...
+# Subtest: real input consumption, created owned product, receipt and shared work projection
+ok 52 - real input consumption, created owned product, receipt and shared work projection
+  ---
+  duration_ms: 1.525684
+  type: 'test'
+  ...
+# Subtest: the same recipe contract applies to arbitrary production-site IDs
+ok 53 - the same recipe contract applies to arbitrary production-site IDs
+  ---
+  duration_ms: 0.760588
+  type: 'test'
+  ...
+# Subtest: one resident cannot reserve two built workshops at once
+ok 54 - one resident cannot reserve two built workshops at once
+  ---
+  duration_ms: 0.468998
+  type: 'test'
+  ...
+# Subtest: practice requires own confirmed structured study; no V3, report, foreign or expired evidence
+ok 55 - practice requires own confirmed structured study; no V3, report, foreign or expired evidence
+  ---
+  duration_ms: 1.191991
+  type: 'test'
+  ...
+# Subtest: practice is unpaid, uses the normal recipe and records the exact study cause once
+ok 56 - practice is unpaid, uses the normal recipe and records the exact study cause once
+  ---
+  duration_ms: 1.089175
+  type: 'test'
+  ...
+# Subtest: practice is not permission to use a non-built station or private material
+ok 57 - practice is not permission to use a non-built station or private material
+  ---
+  duration_ms: 0.620077
+  type: 'test'
+  ...
+# Subtest: practice cannot continue through urgent hunger; cancelling credits no product or wage
+ok 58 - practice cannot continue through urgent hunger; cancelling credits no product or wage
+  ---
+  duration_ms: 0.33763
+  type: 'test'
+  ...
+# Subtest: verified practice success and cancellation produce private actor-bound memories, legacy production does not
+ok 59 - verified practice success and cancellation produce private actor-bound memories, legacy production does not
+  ---
+  duration_ms: 1.405743
+  type: 'test'
+  ...
+# Subtest: V2 voluntary practice learns from actual completion, freezes duration and caps repetition
+ok 60 - V2 voluntary practice learns from actual completion, freezes duration and caps repetition
+  ---
+  duration_ms: 3.315678
+  type: 'test'
+  ...
+# Subtest: V2 can reuse a historical V1 voluntary completion without modifying it; ordinary work stays six minutes
+ok 61 - V2 can reuse a historical V1 voluntary completion without modifying it; ordinary work stays six minutes
+  ---
+  duration_ms: 0.439163
+  type: 'test'
+  ...
+1..61
+# tests 61
+# suites 0
+# pass 61
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1540.180647

@@ -1,0 +1,20 @@
+// Run from the project root: node --input-type=module < docs/RC20_QA15_evidence/movement-probe-source.txt
+import {createSandboxServer} from './simulation/sandbox-web/server.mjs';
+import * as ports from './simulation/sandbox-web/operational-world-ports.mjs';
+const list=['Market','Construction','Visitor','FoodSupply','FoodNeeds','Maintenance','WorkContinuation','Workshop','Furnishing','FurnishingUse'];
+const rows=[];
+for(const name of list){
+ const app=createSandboxServer({layoutRevision:'P07',autoTickMs:0,port:0});
+ try{
+  const w=app.world,frame=w.frame(),actor=frame.residents.find(r=>r.id==='mia'),p=ports[`create${name}Port`](w);
+  const target={x:20,y:9},before=w.frame().worldVersion;
+  let outcome;
+  try{
+   const result=p.npc(actor.id).submit({expectedVersion:before,idempotencyKey:'qa15-purpose-probe-'+name,action:{type:'MOVE_LOCAL',actorId:actor.id,...target}});
+   outcome={status:result.status,version:result.version};
+  }catch(e){outcome={status:'REJECTED',code:e.code??null,message:e.message};}
+  const property=w.propertyState(),design=w.furnishingState({includeSpots:false});
+  rows.push({port:name,actor:actor.id,origin:actor.localTile,target,outcome,before,after:w.frame().worldVersion,goal:w.localSpaceState().positions[actor.id].goal,context:{market:!!w.localMarketState(),project:!!w.constructionState()?.project,visitors:frame.externalVisitors?.length??0,supply:!!w.lifeState()?.supply?.task,maintenanceJob:!!property?.maintenance?.job,workshopJobs:Object.keys(property?.workshop?.jobs??{}).length,furnishingOrders:design?.orders?.length??0,furnishingLeases:w.furnishingUseState()?.filter(r=>!!r.use).length??0}});
+ }finally{await app.stop();}
+}
+console.log(JSON.stringify({profile:'P07 isolated in-memory, initial state',scope:'probe of valid local movement without existing domain commitment; not a public API attack or normal dispatcher action',rows},null,2));

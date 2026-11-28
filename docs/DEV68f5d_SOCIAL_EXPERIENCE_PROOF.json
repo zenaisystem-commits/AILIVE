@@ -1,0 +1,529 @@
+{
+  "schemaVersion": 1,
+  "targetedTests": 44,
+  "newTests": 7,
+  "controlledContact": {
+    "outcomes": [
+      "DECLINED",
+      "COMPLETED"
+    ],
+    "rolesPreserved": true,
+    "bystanderExcluded": true,
+    "readOnlyVerified": true
+  },
+  "controlledCommitment": {
+    "outcomes": [
+      "FULFILLED",
+      "MISSED",
+      "DECLINED"
+    ],
+    "fulfilledActionProof": true,
+    "rolesPreserved": true,
+    "bystanderExcluded": true,
+    "coldReopen": true
+  },
+  "preparedDeliveryDelay": {
+    "actualTransferAndMeal": true,
+    "recipientEvidence": true,
+    "giverDoesNotInherit": true,
+    "coldReopen": true
+  },
+  "run": {
+    "seed": 73,
+    "researchMode": "PERSONALITY",
+    "requestedMinutes": 60,
+    "elapsedMinutes": 60,
+    "status": "PASS_INVARIANTS",
+    "verifiedCheckpoints": [
+      {
+        "elapsedMinutes": 60,
+        "proof": {
+          "stateHash": "3081e6862e083923017c80f65c45a725705d4c16c98d27f5a1393d76feeb8fd7",
+          "version": 569,
+          "events": 569
+        },
+        "coldReopen": true
+      }
+    ],
+    "socialExperienceSamples": [
+      {
+        "minute": 480,
+        "residents": [
+          {
+            "schemaVersion": 1,
+            "authority": "READ_ONLY_OWN_SOCIAL_EVIDENCE",
+            "personId": "jonas",
+            "at": 480,
+            "worldVersion": 22,
+            "coverage": "BOUNDED_OWN_RECALL_AND_RETAINED_RECORDS_NOT_REPUTATION",
+            "modules": {
+              "contacts": true,
+              "commitments": false
+            },
+            "saturatedQueries": 0,
+            "conflictingSources": 0,
+            "episodes": []
+          },
+          {
+            "schemaVersion": 1,
+            "authority": "READ_ONLY_OWN_SOCIAL_EVIDENCE",
+            "personId": "lea",
+            "at": 480,
+            "worldVersion": 22,
+            "coverage": "BOUNDED_OWN_RECALL_AND_RETAINED_RECORDS_NOT_REPUTATION",
+            "modules": {
+              "contacts": true,
+              "commitments": false
+            },
+            "saturatedQueries": 0,
+            "conflictingSources": 0,
+            "episodes": []
+          },
+          {
+            "schemaVersion": 1,
+            "authority": "READ_ONLY_OWN_SOCIAL_EVIDENCE",
+            "personId": "mia",
+            "at": 480,
+            "worldVersion": 22,
+            "coverage": "BOUNDED_OWN_RECALL_AND_RETAINED_RECORDS_NOT_REPUTATION",
+            "modules": {
+              "contacts": true,
+              "commitments": false
+            },
+            "saturatedQueries": 0,
+            "conflictingSources": 0,
+            "episodes": []
+          },
+          {
+            "schemaVersion": 1,
+            "authority": "READ_ONLY_OWN_SOCIAL_EVIDENCE",
+            "personId": "nora",
+            "at": 480,
+            "worldVersion": 22,
+            "coverage": "BOUNDED_OWN_RECALL_AND_RETAINED_RECORDS_NOT_REPUTATION",
+            "modules": {
+              "contacts": true,
+              "commitments": false
+            },
+            "saturatedQueries": 0,
+            "conflictingSources": 0,
+            "episodes": []
+          },
+          {
+            "schemaVersion": 1,
+            "authority": "READ_ONLY_OWN_SOCIAL_EVIDENCE",
+            "personId": "sarah",
+            "at": 480,
+            "worldVersion": 22,
+            "coverage": "BOUNDED_OWN_RECALL_AND_RETAINED_RECORDS_NOT_REPUTATION",
+            "modules": {
+              "contacts": true,
+              "commitments": false
+            },
+            "saturatedQueries": 0,
+            "conflictingSources": 0,
+            "episodes": []
+          },
+          {
+            "schemaVersion": 1,
+            "authority": "READ_ONLY_OWN_SOCIAL_EVIDENCE",
+            "personId": "tim",
+            "at": 480,
+            "worldVersion": 22,
+            "coverage": "BOUNDED_OWN_RECALL_AND_RETAINED_RECORDS_NOT_REPUTATION",
+            "modules": {
+              "contacts": true,
+              "commitments": false
+            },
+            "saturatedQueries": 0,
+            "conflictingSources": 0,
+            "episodes": []
+          }
+        ]
+      },
+      {
+        "minute": 495,
+        "residents": [
+          {
+            "schemaVersion": 1,
+            "authority": "READ_ONLY_OWN_SOCIAL_EVIDENCE",
+            "personId": "jonas",
+            "at": 495,
+            "worldVersion": 181,
+            "coverage": "BOUNDED_OWN_RECALL_AND_RETAINED_RECORDS_NOT_REPUTATION",
+            "modules": {
+              "contacts": true,
+              "commitments": false
+            },
+            "saturatedQueries": 0,
+            "conflictingSources": 0,
+            "episodes": []
+          },
+          {
+            "schemaVersion": 1,
+            "authority": "READ_ONLY_OWN_SOCIAL_EVIDENCE",
+            "personId": "lea",
+            "at": 495,
+            "worldVersion": 181,
+            "coverage": "BOUNDED_OWN_RECALL_AND_RETAINED_RECORDS_NOT_REPUTATION",
+            "modules": {
+              "contacts": true,
+              "commitments": false
+            },
+            "saturatedQueries": 0,
+            "conflictingSources": 0,
+            "episodes": []
+          },
+          {
+            "schemaVersion": 1,
+            "authority": "READ_ONLY_OWN_SOCIAL_EVIDENCE",
+            "personId": "mia",
+            "at": 495,
+            "worldVersion": 181,
+            "coverage": "BOUNDED_OWN_RECALL_AND_RETAINED_RECORDS_NOT_REPUTATION",
+            "modules": {
+              "contacts": true,
+              "commitments": false
+            },
+            "saturatedQueries": 0,
+            "conflictingSources": 0,
+            "episodes": []
+          },
+          {
+            "schemaVersion": 1,
+            "authority": "READ_ONLY_OWN_SOCIAL_EVIDENCE",
+            "personId": "nora",
+            "at": 495,
+            "worldVersion": 181,
+            "coverage": "BOUNDED_OWN_RECALL_AND_RETAINED_RECORDS_NOT_REPUTATION",
+            "modules": {
+              "contacts": true,
+              "commitments": false
+            },
+            "saturatedQueries": 0,
+            "conflictingSources": 0,
+            "episodes": []
+          },
+          {
+            "schemaVersion": 1,
+            "authority": "READ_ONLY_OWN_SOCIAL_EVIDENCE",
+            "personId": "sarah",
+            "at": 495,
+            "worldVersion": 181,
+            "coverage": "BOUNDED_OWN_RECALL_AND_RETAINED_RECORDS_NOT_REPUTATION",
+            "modules": {
+              "contacts": true,
+              "commitments": false
+            },
+            "saturatedQueries": 0,
+            "conflictingSources": 0,
+            "episodes": []
+          },
+          {
+            "schemaVersion": 1,
+            "authority": "READ_ONLY_OWN_SOCIAL_EVIDENCE",
+            "personId": "tim",
+            "at": 495,
+            "worldVersion": 181,
+            "coverage": "BOUNDED_OWN_RECALL_AND_RETAINED_RECORDS_NOT_REPUTATION",
+            "modules": {
+              "contacts": true,
+              "commitments": false
+            },
+            "saturatedQueries": 0,
+            "conflictingSources": 0,
+            "episodes": []
+          }
+        ]
+      },
+      {
+        "minute": 510,
+        "residents": [
+          {
+            "schemaVersion": 1,
+            "authority": "READ_ONLY_OWN_SOCIAL_EVIDENCE",
+            "personId": "jonas",
+            "at": 510,
+            "worldVersion": 297,
+            "coverage": "BOUNDED_OWN_RECALL_AND_RETAINED_RECORDS_NOT_REPUTATION",
+            "modules": {
+              "contacts": true,
+              "commitments": false
+            },
+            "saturatedQueries": 0,
+            "conflictingSources": 0,
+            "episodes": []
+          },
+          {
+            "schemaVersion": 1,
+            "authority": "READ_ONLY_OWN_SOCIAL_EVIDENCE",
+            "personId": "lea",
+            "at": 510,
+            "worldVersion": 297,
+            "coverage": "BOUNDED_OWN_RECALL_AND_RETAINED_RECORDS_NOT_REPUTATION",
+            "modules": {
+              "contacts": true,
+              "commitments": false
+            },
+            "saturatedQueries": 0,
+            "conflictingSources": 0,
+            "episodes": []
+          },
+          {
+            "schemaVersion": 1,
+            "authority": "READ_ONLY_OWN_SOCIAL_EVIDENCE",
+            "personId": "mia",
+            "at": 510,
+            "worldVersion": 297,
+            "coverage": "BOUNDED_OWN_RECALL_AND_RETAINED_RECORDS_NOT_REPUTATION",
+            "modules": {
+              "contacts": true,
+              "commitments": false
+            },
+            "saturatedQueries": 0,
+            "conflictingSources": 0,
+            "episodes": []
+          },
+          {
+            "schemaVersion": 1,
+            "authority": "READ_ONLY_OWN_SOCIAL_EVIDENCE",
+            "personId": "nora",
+            "at": 510,
+            "worldVersion": 297,
+            "coverage": "BOUNDED_OWN_RECALL_AND_RETAINED_RECORDS_NOT_REPUTATION",
+            "modules": {
+              "contacts": true,
+              "commitments": false
+            },
+            "saturatedQueries": 0,
+            "conflictingSources": 0,
+            "episodes": []
+          },
+          {
+            "schemaVersion": 1,
+            "authority": "READ_ONLY_OWN_SOCIAL_EVIDENCE",
+            "personId": "sarah",
+            "at": 510,
+            "worldVersion": 297,
+            "coverage": "BOUNDED_OWN_RECALL_AND_RETAINED_RECORDS_NOT_REPUTATION",
+            "modules": {
+              "contacts": true,
+              "commitments": false
+            },
+            "saturatedQueries": 0,
+            "conflictingSources": 0,
+            "episodes": []
+          },
+          {
+            "schemaVersion": 1,
+            "authority": "READ_ONLY_OWN_SOCIAL_EVIDENCE",
+            "personId": "tim",
+            "at": 510,
+            "worldVersion": 297,
+            "coverage": "BOUNDED_OWN_RECALL_AND_RETAINED_RECORDS_NOT_REPUTATION",
+            "modules": {
+              "contacts": true,
+              "commitments": false
+            },
+            "saturatedQueries": 0,
+            "conflictingSources": 0,
+            "episodes": []
+          }
+        ]
+      },
+      {
+        "minute": 525,
+        "residents": [
+          {
+            "schemaVersion": 1,
+            "authority": "READ_ONLY_OWN_SOCIAL_EVIDENCE",
+            "personId": "jonas",
+            "at": 525,
+            "worldVersion": 421,
+            "coverage": "BOUNDED_OWN_RECALL_AND_RETAINED_RECORDS_NOT_REPUTATION",
+            "modules": {
+              "contacts": true,
+              "commitments": false
+            },
+            "saturatedQueries": 0,
+            "conflictingSources": 0,
+            "episodes": []
+          },
+          {
+            "schemaVersion": 1,
+            "authority": "READ_ONLY_OWN_SOCIAL_EVIDENCE",
+            "personId": "lea",
+            "at": 525,
+            "worldVersion": 421,
+            "coverage": "BOUNDED_OWN_RECALL_AND_RETAINED_RECORDS_NOT_REPUTATION",
+            "modules": {
+              "contacts": true,
+              "commitments": false
+            },
+            "saturatedQueries": 0,
+            "conflictingSources": 0,
+            "episodes": []
+          },
+          {
+            "schemaVersion": 1,
+            "authority": "READ_ONLY_OWN_SOCIAL_EVIDENCE",
+            "personId": "mia",
+            "at": 525,
+            "worldVersion": 421,
+            "coverage": "BOUNDED_OWN_RECALL_AND_RETAINED_RECORDS_NOT_REPUTATION",
+            "modules": {
+              "contacts": true,
+              "commitments": false
+            },
+            "saturatedQueries": 0,
+            "conflictingSources": 0,
+            "episodes": []
+          },
+          {
+            "schemaVersion": 1,
+            "authority": "READ_ONLY_OWN_SOCIAL_EVIDENCE",
+            "personId": "nora",
+            "at": 525,
+            "worldVersion": 421,
+            "coverage": "BOUNDED_OWN_RECALL_AND_RETAINED_RECORDS_NOT_REPUTATION",
+            "modules": {
+              "contacts": true,
+              "commitments": false
+            },
+            "saturatedQueries": 0,
+            "conflictingSources": 0,
+            "episodes": []
+          },
+          {
+            "schemaVersion": 1,
+            "authority": "READ_ONLY_OWN_SOCIAL_EVIDENCE",
+            "personId": "sarah",
+            "at": 525,
+            "worldVersion": 421,
+            "coverage": "BOUNDED_OWN_RECALL_AND_RETAINED_RECORDS_NOT_REPUTATION",
+            "modules": {
+              "contacts": true,
+              "commitments": false
+            },
+            "saturatedQueries": 0,
+            "conflictingSources": 0,
+            "episodes": []
+          },
+          {
+            "schemaVersion": 1,
+            "authority": "READ_ONLY_OWN_SOCIAL_EVIDENCE",
+            "personId": "tim",
+            "at": 525,
+            "worldVersion": 421,
+            "coverage": "BOUNDED_OWN_RECALL_AND_RETAINED_RECORDS_NOT_REPUTATION",
+            "modules": {
+              "contacts": true,
+              "commitments": false
+            },
+            "saturatedQueries": 0,
+            "conflictingSources": 0,
+            "episodes": []
+          }
+        ]
+      },
+      {
+        "minute": 540,
+        "residents": [
+          {
+            "schemaVersion": 1,
+            "authority": "READ_ONLY_OWN_SOCIAL_EVIDENCE",
+            "personId": "jonas",
+            "at": 540,
+            "worldVersion": 569,
+            "coverage": "BOUNDED_OWN_RECALL_AND_RETAINED_RECORDS_NOT_REPUTATION",
+            "modules": {
+              "contacts": true,
+              "commitments": false
+            },
+            "saturatedQueries": 0,
+            "conflictingSources": 0,
+            "episodes": []
+          },
+          {
+            "schemaVersion": 1,
+            "authority": "READ_ONLY_OWN_SOCIAL_EVIDENCE",
+            "personId": "lea",
+            "at": 540,
+            "worldVersion": 569,
+            "coverage": "BOUNDED_OWN_RECALL_AND_RETAINED_RECORDS_NOT_REPUTATION",
+            "modules": {
+              "contacts": true,
+              "commitments": false
+            },
+            "saturatedQueries": 0,
+            "conflictingSources": 0,
+            "episodes": []
+          },
+          {
+            "schemaVersion": 1,
+            "authority": "READ_ONLY_OWN_SOCIAL_EVIDENCE",
+            "personId": "mia",
+            "at": 540,
+            "worldVersion": 569,
+            "coverage": "BOUNDED_OWN_RECALL_AND_RETAINED_RECORDS_NOT_REPUTATION",
+            "modules": {
+              "contacts": true,
+              "commitments": false
+            },
+            "saturatedQueries": 0,
+            "conflictingSources": 0,
+            "episodes": []
+          },
+          {
+            "schemaVersion": 1,
+            "authority": "READ_ONLY_OWN_SOCIAL_EVIDENCE",
+            "personId": "nora",
+            "at": 540,
+            "worldVersion": 569,
+            "coverage": "BOUNDED_OWN_RECALL_AND_RETAINED_RECORDS_NOT_REPUTATION",
+            "modules": {
+              "contacts": true,
+              "commitments": false
+            },
+            "saturatedQueries": 0,
+            "conflictingSources": 0,
+            "episodes": []
+          },
+          {
+            "schemaVersion": 1,
+            "authority": "READ_ONLY_OWN_SOCIAL_EVIDENCE",
+            "personId": "sarah",
+            "at": 540,
+            "worldVersion": 569,
+            "coverage": "BOUNDED_OWN_RECALL_AND_RETAINED_RECORDS_NOT_REPUTATION",
+            "modules": {
+              "contacts": true,
+              "commitments": false
+            },
+            "saturatedQueries": 0,
+            "conflictingSources": 0,
+            "episodes": []
+          },
+          {
+            "schemaVersion": 1,
+            "authority": "READ_ONLY_OWN_SOCIAL_EVIDENCE",
+            "personId": "tim",
+            "at": 540,
+            "worldVersion": 569,
+            "coverage": "BOUNDED_OWN_RECALL_AND_RETAINED_RECORDS_NOT_REPUTATION",
+            "modules": {
+              "contacts": true,
+              "commitments": false
+            },
+            "saturatedQueries": 0,
+            "conflictingSources": 0,
+            "episodes": []
+          }
+        ]
+      }
+    ]
+  },
+  "priorPrefixEqual": true,
+  "sampleCount": 5,
+  "limits": "No natural social episodes sampled in the 60-minute run; commitments disabled in alpha. No behavior or personality changes."
+}

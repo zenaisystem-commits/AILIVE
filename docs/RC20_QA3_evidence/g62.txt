@@ -1,0 +1,48 @@
+(node:37993) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+TAP version 13
+# Subtest: autonomous ACCEPT: no work before consent, own evidence, SQLite replay
+ok 1 - autonomous ACCEPT: no work before consent, own evidence, SQLite replay
+  ---
+  duration_ms: 117.907861
+  type: 'test'
+  ...
+# Subtest: autonomous DECLINE: no work before consent, own evidence, SQLite replay
+ok 2 - autonomous DECLINE: no work before consent, own evidence, SQLite replay
+  ---
+  duration_ms: 43.714835
+  type: 'test'
+  ...
+# Subtest: autonomous UNANSWERED: no work before consent, own evidence, SQLite replay
+ok 3 - autonomous UNANSWERED: no work before consent, own evidence, SQLite replay
+  ---
+  duration_ms: 43.829102
+  type: 'test'
+  ...
+# Subtest: offer reverses respondent, not beneficiary or helper; pending is not consent
+ok 4 - offer reverses respondent, not beneficiary or helper; pending is not consent
+  ---
+  duration_ms: 0.260191
+  type: 'test'
+  ...
+# Subtest: overdue does not manufacture expiry or release; invalid consent and foreign rows rejected
+ok 5 - overdue does not manufacture expiry or release; invalid consent and foreign rows rejected
+  ---
+  duration_ms: 0.545861
+  type: 'test'
+  ...
+# Subtest: disabled differs from empty; refusal and expiry never imply missed accepted work
+ok 6 - disabled differs from empty; refusal and expiry never imply missed accepted work
+  ---
+  duration_ms: 0.628356
+  type: 'test'
+  ...
+1..6
+# tests 6
+# suites 0
+# pass 6
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 214.519422

@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "purpose": "Read-only work and production contract for every production site and service job; independent of building names. Not a new work queue, policy authority or inventory ledger.",
+  "sources": {
+    "garden": {
+      "authority": "domain-garden",
+      "site": "GardenState.plots",
+      "order": "GardenState.job",
+      "evidence": "GardenState.records",
+      "stages": [
+        "PLANT",
+        "TEND",
+        "HARVEST",
+        "DELIVER"
+      ]
+    },
+    "livelihood": {
+      "authority": "domain-livelihood",
+      "site": "domain-validated physical workstation",
+      "order": "LivelihoodState.active",
+      "evidence": "LivelihoodState.completed",
+      "stages": [
+        "COMMISSION"
+      ]
+    },
+    "construction": {
+      "authority": "domain-construction",
+      "site": "ConstructionProjectV1.site",
+      "order": "ConstructionStateV1.project + previousProjects",
+      "evidence": "ConstructionProjectV1.completedAt + built structure",
+      "stages": [
+        "BUILD"
+      ]
+    },
+    "workshop": {
+      "authority": "domain-workshop",
+      "site": "BuiltStructureV1 + ConstructionBlueprint.production; optional canonical house-workbench landmark (V4/V2 practice only)",
+      "order": "PropertyStateV1.workshop.jobs",
+      "evidence": "PropertyStateV1.workshop.receipts + PropertyStateV1.items",
+      "stages": [
+        "ASSEMBLE"
+      ]
+    }
+  },
+  "invariants": [
+    "UNIQUE_IDENTITIES",
+    "DOMAIN_AUTHORITATIVE_RECEIPTS",
+    "NONNEGATIVE_RESOURCES",
+    "VERIFIED_WORK_TIME",
+    "NO_FAKE_OUTPUT",
+    "CANONICAL_REVALIDATION",
+    "REPLAY_COMPATIBILITY"
+  ],
+  "extension": "Production sites use the same read-only work projection. Only the canonical WORKSHOP_* NPC commands may mutate real property stock, under WorldStore authorization.",
+  "migration": "READ_ONLY_SHADOW_WITH_EXISTING_DOMAIN_EVENTS",
+  "workshopPilot": {
+    "productionAuthority": "domain-workshop",
+    "inventoryAuthority": "domain-property",
+    "recipeAuthority": "workshop-recipes",
+    "scope": "OPT_IN_EXISTING_DISPATCH; ORDINARY_STOCK_TARGET_OR_PRACTICE_WITH_V4_OWN_STUDY",
+    "practice": {
+      "recipeEligibility": "workshop-recipes.practiceStudyObjectId",
+      "maxCompletedPerActorRecipe": 1,
+      "purpose": "PRACTICE",
+      "studyEvidence": "canonical own confirmed structured episode within 2880 minutes",
+      "ownership": "community materials and product only",
+      "pay": "none",
+      "authority": "same WORKSHOP_* commands; no additional inventory or intent queue",
+      "version2": {
+        "maxCompletedPerActorRecipe": 3,
+        "minimumIntervalMinutes": 180,
+        "maximumSavedWorkMinutes": 1,
+        "authority": "canonical own completed practice receipts; historical V1 remains default"
+      },
+      "houseStation": {
+        "automaticMode": "enableHousePractice (default false)",
+        "identity": "canonical local-space landmark house-workbench in work context, Memory V4",
+        "recipe": "assembly:candle-set only; V2 voluntary practice",
+        "input": "one exact two-candle COMMUNITY batch physically carried by actor",
+        "output": "one COMMUNITY set carried by actor, physically returned to house-cabinet via existing PROPERTY_STORE",
+        "authority": "domain-workshop + domain-property; no construction register or extra storage required"
+      }
+    }
+  }
+}

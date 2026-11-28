@@ -1,0 +1,22 @@
+# RC20 QA11 — Garden intent recovery and learning evidence (Freeze OPEN)
+
+## Reproduced defects
+- A GARDEN intention remained REGISTERED if the real garden assignment was committed before the independent Mind activation event. Reconciliation now recognizes a current job for the same actor assigned at or after intent registration, before expiry. Assignment is progress, never completion.
+- A GARDEN intention remained REGISTERED even after real planting and consumption of one seed if activation was missing. The existing receipt-count watermark and actor/time checks now apply to REGISTERED and ACTIVE; confirmed receipts include PLANTED, TENDED, STORED and SEED_SAVED, within the original 720-minute deadline. New decisions reconcile already completed gardening before replacing the pending intent. No seed or other resource is changed by the confirmation itself.
+- This is a generic garden intention, not a binding plot-specific reservation. The fix does not claim exact plot identity beyond existing generic intent semantics. The isolated policy test rejects previous, foreign, partial and late receipts and verifies seed-saving recognition; the two SQLite regressions specifically exercise assignment and planting. Actual cold close/reopen reproduces the gap between commits, not a literal process kill. Existing canonical garden, learning and replay rules are unchanged.
+
+## Learning review
+- In the existing structured-memory V4 kitchen observation integration, the exact object identity is protected, three consecutive observation minutes are required, one private memory and one interest evidence entry are produced, and cold reopen preserves both. A different object cannot be substituted; the already-studied object is no longer offered in this scenario. No code change to learning was required for this verified scenario. Other learning and stale goals remain separate gates.
+
+## Validation
+- QA10 archive: 2079/2079 input SHA-256 manifest entries verified before extraction.
+- Both new SQLite regression cases failed on QA10 and passed after the host fix; final targeted suite 3/3 including the isolated policy negative control. Bundled garden, work, cognition, intent and decision suite 54/54 (overlaps targeted cases). Existing autonomous P07 garden goal integration 3/3, including physical planting and cold reopen. Targeted structured learning V4 integration 1/1.
+- TypeScript build with available 5.8.3, unchanged 155/155 source/runtime build fingerprint. Architecture 441 production sources, 32 permitted dependency edges, zero violations/cycles. Packer unit tests 3/3. No new dependencies, no new public launcher or schema change.
+
+## Bundled lifecycle review and open delivery-timing case
+- Additional lifecycle suite: 77/78 passed, one failed: `delivery-delay.test.mjs` expected a real aid meal by minute 600. QA10 reproduces the identical assertion failure. Diagnostic free run on QA11 showed no request through minute 630; order delivered at minute 631, 12 apples. The recorded positions, needs and actual stock at sampled times did not establish the originally expected encounter. Do not equate absence of a voluntary encounter with a confirmed port bug. The original autonomous test is intentionally retained unchanged as an open acceptance issue; no forced contact, need change or early delivery.
+- Added separate controlled real encounter test using canonical P07 movement, order, delay, food, aid dispatcher and scoped port, with extended optional roaming interval in the test fixture only. It passes (1/1): Mia receives an apple from Lea, consumes it, retains a personal memory after SQLite reopen, and repeated dispatch does not change the journal. This is a mechanism test, not autonomous encounter evidence. No production delivery or social policy changed.
+- Current fresh QA11 offline ALPHA_HOME_V1 run, seed 17: 480 minutes, 3590 events, 33 samples, two cold reopens. All 32 available QA10 samples match, and all 33 samples plus both checkpoint proofs match QA9. Partial 8/48h, no live-world database included. See comparison.json and report.
+
+## Remaining gates
+Full current suite and current 48h offline run, pinned TypeScript 5.9.3, native device and live-provider acceptance, remaining complex movement permissions, stale lease and procurement domains, competing construction/civic/market jobs and dedicated green-space/workshop/admission long runs. No freeze. Consolidate follow-up work into a fixed acceptance matrix rather than creating further architecture abstractions.

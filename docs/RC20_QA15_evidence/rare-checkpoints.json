@@ -1,0 +1,18 @@
+{
+  "admission": {
+    "status": "INTERRUPTED_SQLITE_BACKUP_ONLY",
+    "sourceFixture": "/tmp/alw-admission-verification-x3rnCK/world.sqlite",
+    "resumeFixture": "/tmp/qa15/admission-resume.sqlite",
+    "sqliteQuickCheck": "ok",
+    "lastJournalSequence": 27820,
+    "lastJournalMinute": 4298,
+    "admissionEvents": [
+      [
+        3395,
+        20332
+      ]
+    ],
+    "sha256": "98d688b96a6933215c3ec98b0daf62acdb5be7e0b448487e379f23d9f9dde09e",
+    "scope": "Transactional copy after deliberate termination; full semantic replay and remaining two-day checks not performed. Can attempt continuation with existing verifyResidentAdmission(export) after checking fixture."
+  }
+}

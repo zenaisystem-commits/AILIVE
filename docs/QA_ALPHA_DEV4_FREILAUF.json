@@ -1,0 +1,102 @@
+{
+  "status": "CLOSED",
+  "scope": "sampled observations only; not a canonical replay or exhaustive failure count",
+  "parts": 1,
+  "records": 16,
+  "samples": 14,
+  "invalid": 0,
+  "sequenceGaps": 0,
+  "startMinute": 480,
+  "endMinute": 1111,
+  "startVersion": 10,
+  "endVersion": 4419,
+  "stopReason": "operator_stop",
+  "peakSampledRssBytes": 129277952,
+  "intentCountersAtStart": null,
+  "intentCountersAtEnd": {
+    "cancelled": 0,
+    "confirmed": 21,
+    "expired": 0,
+    "failed": 0,
+    "invalidated": 2,
+    "registered": 27
+  },
+  "warnings": {},
+  "residents": {
+    "jonas": {
+      "samples": 14,
+      "minEnergy": 43,
+      "maxHunger": 79,
+      "restSamples": 0,
+      "taskSamples": 7
+    },
+    "lea": {
+      "samples": 14,
+      "minEnergy": 55,
+      "maxHunger": 77,
+      "restSamples": 0,
+      "taskSamples": 4
+    },
+    "mia": {
+      "samples": 14,
+      "minEnergy": 65,
+      "maxHunger": 77,
+      "restSamples": 0,
+      "taskSamples": 11
+    },
+    "nora": {
+      "samples": 14,
+      "minEnergy": 63,
+      "maxHunger": 84,
+      "restSamples": 0,
+      "taskSamples": 7
+    },
+    "sarah": {
+      "samples": 14,
+      "minEnergy": 55,
+      "maxHunger": 81,
+      "restSamples": 0,
+      "taskSamples": 1
+    },
+    "tim": {
+      "samples": 14,
+      "minEnergy": 59,
+      "maxHunger": 76,
+      "restSamples": 0,
+      "taskSamples": 8
+    }
+  },
+  "resources": {
+    "pantry": {
+      "samples": 14,
+      "emptySamples": 0,
+      "minTotal": 2,
+      "maxTotal": 8,
+      "byFood": {
+        "apple": {
+          "samples": 14,
+          "zeroSamples": 0,
+          "min": 2,
+          "max": 4
+        },
+        "bread": {
+          "samples": 14,
+          "zeroSamples": 5,
+          "min": 0,
+          "max": 4
+        }
+      }
+    },
+    "water": {
+      "samples": 14,
+      "minCurrent": 104,
+      "maxCurrent": 140
+    }
+  },
+  "observedFailureReasons": {
+    "PANTRY_EMPTY": 2
+  },
+  "observedPantryFailuresByFood": {
+    "bread": 2
+  }
+}

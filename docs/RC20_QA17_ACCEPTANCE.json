@@ -1,0 +1,170 @@
+{
+  "release": "RC20 QA17",
+  "runtimeFingerprint": "cd816b19130d5af5608860380be71f6325055ecda660b15f8cab17a40c18eadb",
+  "baselineRuntimeFingerprint": "7403cb82d0b7965d14963547f5b19fbbf4b6f3986192d51cfb886d8947c38ec4",
+  "baselineRegression": "QA16: 127/127, 1712 executions; not a current full regression",
+  "baselineOffline": "QA16: 2880/2880 min, 12 cold reopens",
+  "currentFocusedRegression": 145,
+  "currentFullRegression": "OPEN",
+  "currentOfflineMinutes": 720,
+  "currentOfflineEvents": 5491,
+  "currentOfflineSamples": 49,
+  "currentOfflineCheckpoints": 3,
+  "initialOffPurposeDenials": 10,
+  "activeFoodProbe": {
+    "scope": "Real P07 in-memory WorldStore; controlled legal commands; no injected domain state; separate world per probe; unrelated destinations deliberately outside all three household food stations",
+    "rows": [
+      {
+        "label": "COLLECT:canonical",
+        "task": {
+          "actorId": "lea",
+          "food": "bread",
+          "phase": "COLLECT",
+          "pickedAt": null,
+          "quantity": 0,
+          "startedAt": 550
+        },
+        "action": {
+          "type": "MOVE_LOCAL",
+          "x": 11,
+          "y": 36
+        },
+        "result": {
+          "status": "COMMITTED"
+        },
+        "versionDelta": 1
+      },
+      {
+        "label": "COLLECT:unrelated",
+        "task": {
+          "actorId": "lea",
+          "food": "bread",
+          "phase": "COLLECT",
+          "pickedAt": null,
+          "quantity": 0,
+          "startedAt": 550
+        },
+        "action": {
+          "type": "MOVE_LOCAL",
+          "x": 33,
+          "y": 1
+        },
+        "result": {
+          "status": "REJECTED",
+          "code": "OPERATIONAL_COMMAND_INVALID",
+          "message": "OPERATIONAL_COMMAND_INVALID"
+        },
+        "versionDelta": 0
+      },
+      {
+        "label": "DELIVER:canonical",
+        "task": {
+          "actorId": "lea",
+          "food": "bread",
+          "phase": "DELIVER",
+          "pickedAt": 630,
+          "quantity": 4,
+          "startedAt": 550
+        },
+        "action": {
+          "type": "MOVE_LOCAL",
+          "x": 39,
+          "y": 6
+        },
+        "result": {
+          "status": "COMMITTED"
+        },
+        "versionDelta": 1
+      },
+      {
+        "label": "DELIVER:unrelated",
+        "task": {
+          "actorId": "lea",
+          "food": "bread",
+          "phase": "DELIVER",
+          "pickedAt": 630,
+          "quantity": 4,
+          "startedAt": 550
+        },
+        "action": {
+          "type": "MOVE_LOCAL",
+          "x": 5,
+          "y": 34
+        },
+        "result": {
+          "status": "REJECTED",
+          "code": "OPERATIONAL_COMMAND_INVALID",
+          "message": "OPERATIONAL_COMMAND_INVALID"
+        },
+        "versionDelta": 0
+      },
+      {
+        "label": "FOOD_NEED:canonical",
+        "task": null,
+        "action": {
+          "type": "MOVE_LOCAL",
+          "x": 39,
+          "y": 6
+        },
+        "result": {
+          "status": "COMMITTED"
+        },
+        "versionDelta": 1
+      },
+      {
+        "label": "FOOD_NEED:unrelated",
+        "task": null,
+        "action": {
+          "type": "MOVE_LOCAL",
+          "x": 2,
+          "y": 3
+        },
+        "result": {
+          "status": "REJECTED",
+          "code": "OPERATIONAL_COMMAND_INVALID",
+          "message": "OPERATIONAL_COMMAND_INVALID"
+        },
+        "versionDelta": 0
+      }
+    ]
+  },
+  "housePractice": "PASS",
+  "externalWorkshop": "PASS",
+  "marketIntegration": "INCOMPLETE",
+  "admissionBaselineRuntime": "QA16",
+  "admissionTwoDayDailyEvidence": {
+    "stage": "daily-evidence",
+    "personId": "emil",
+    "days": [
+      {
+        "meals": 1,
+        "toilet": 2,
+        "rest": 13
+      },
+      {
+        "meals": 2,
+        "toilet": 1,
+        "rest": 22
+      }
+    ],
+    "showers": 2,
+    "completedContacts": 1,
+    "relationships": 3,
+    "hunger": 52,
+    "worldVersion": 41603
+  },
+  "admissionStrictReplay": "PASS",
+  "admissionExit": 0,
+  "admissionVerified": [
+    {
+      "stage": "verified",
+      "personId": "emil",
+      "coldSeconds": 176.7,
+      "strictReplayThroughVersion": 41603,
+      "continuedThrough": 6335
+    }
+  ],
+  "freeze": "OPEN",
+  "remainingAuthority": "6 other ports still need active-phase destination tests; four corrected ports are destination-purpose checks, not a fully isolated JS sandbox",
+  "compiler": "TypeScript 5.8.3 noEmit and 155 artifact fingerprints pass; pinned 5.9.3 not verified; native/live remain open"
+}

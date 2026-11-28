@@ -1,0 +1,6 @@
+TAP version 13
+# (node:62031) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# study confirmed 640 ai-living-world-main:1092
+# built 1144
+# practice complete 1330 craft-auto-6d2a3162c412342a9f809b0d

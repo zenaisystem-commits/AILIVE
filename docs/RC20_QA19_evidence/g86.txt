@@ -1,0 +1,156 @@
+TAP version 13
+# Subtest: splits exact intervals at day boundary, separates outcome and sample conventions
+ok 1 - splits exact intervals at day boundary, separates outcome and sample conventions
+  ---
+  duration_ms: 4.805105
+  type: 'test'
+  ...
+# Subtest: rejects incomplete or inconsistent reports
+ok 2 - rejects incomplete or inconsistent reports
+  ---
+  duration_ms: 11.041011
+  type: 'test'
+  ...
+# Subtest: opt-in credentials persist with restrictive permissions, blank is a stored choice, reset works
+ok 3 - opt-in credentials persist with restrictive permissions, blank is a stored choice, reset works
+  ---
+  duration_ms: 5.109692
+  type: 'test'
+  ...
+# Subtest: unsafe permissions, symlinks, unexpected names and multiline values rejected
+ok 4 - unsafe permissions, symlinks, unexpected names and multiline values rejected
+  ---
+  duration_ms: 2.050443
+  type: 'test'
+  ...
+# Subtest: Docker detection local only, no pulls, no credentials or remote override
+ok 5 - Docker detection local only, no pulls, no credentials or remote override
+  ---
+  duration_ms: 0.693402
+  type: 'test'
+  ...
+# Subtest: projects only the current run and safe typed fields; real budget totals and warnings
+ok 6 - projects only the current run and safe typed fields; real budget totals and warnings
+  ---
+  duration_ms: 5.145918
+  type: 'test'
+  ...
+# Subtest: missing, stale, malformed and outside-run data fail closed
+ok 7 - missing, stale, malformed and outside-run data fail closed
+  ---
+  duration_ms: 2.457134
+  type: 'test'
+  ...
+# Subtest: symlink and oversized payload are ignored
+ok 8 - symlink and oversized payload are ignored
+  ---
+  duration_ms: 1.520886
+  type: 'test'
+  ...
+# Subtest: adaptive inventory and source path projected without raw index or traversal
+ok 9 - adaptive inventory and source path projected without raw index or traversal
+  ---
+  duration_ms: 1.258813
+  type: 'test'
+  ...
+# Subtest: project memory exposes only bounded status fields, not findings or raw text
+ok 10 - project memory exposes only bounded status fields, not findings or raw text
+  ---
+  duration_ms: 1.39618
+  type: 'test'
+  ...
+# Subtest: ended run projects confirmed checkpoint separately from last heartbeat
+ok 11 - ended run projects confirmed checkpoint separately from last heartbeat
+  ---
+  duration_ms: 0.948816
+  type: 'test'
+  ...
+# Betriebssperre nicht entfernt: LOCK_OWNER_CHANGED; manuelle Prozessprüfung erforderlich.
+# Betriebssperre nicht entfernt: ENOTEMPTY; manuelle Prozessprüfung erforderlich.
+# Subtest: reviewed exact candidate switches one source and rollback restores original; world untouched
+ok 12 - reviewed exact candidate switches one source and rollback restores original; world untouched
+  ---
+  duration_ms: 25.866647
+  type: 'test'
+  ...
+# Subtest: unverified or failed QA is rejected
+ok 13 - unverified or failed QA is rejected
+  ---
+  duration_ms: 3.160182
+  type: 'test'
+  ...
+# Subtest: different source snapshot and direct source changes invalidate QA
+ok 14 - different source snapshot and direct source changes invalidate QA
+  ---
+  duration_ms: 10.818837
+  type: 'test'
+  ...
+# Subtest: tampered candidate, patch and unsafe paths are rejected
+ok 15 - tampered candidate, patch and unsafe paths are rejected
+  ---
+  duration_ms: 3.593563
+  type: 'test'
+  ...
+# Subtest: rollback refuses unrelated edits or corrupt original backup
+ok 16 - rollback refuses unrelated edits or corrupt original backup
+  ---
+  duration_ms: 10.232956
+  type: 'test'
+  ...
+# Subtest: operation lock excludes second launch and release, does not auto-break stale lock
+ok 17 - operation lock excludes second launch and release, does not auto-break stale lock
+  ---
+  duration_ms: 8.491277
+  type: 'test'
+  ...
+# Subtest: incomplete green metadata cannot qualify for review
+ok 18 - incomplete green metadata cannot qualify for review
+  ---
+  duration_ms: 4.997585
+  type: 'test'
+  ...
+# Subtest: old operation owner cannot remove a replacement lock or unrelated files
+ok 19 - old operation owner cannot remove a replacement lock or unrelated files
+  ---
+  duration_ms: 5.356734
+  type: 'test'
+  ...
+# Subtest: one public launcher; help and invalid options
+ok 20 - one public launcher; help and invalid options
+  ---
+  duration_ms: 283.158902
+  type: 'test'
+  ...
+# Subtest: public launcher starts and resumes supervised Alpha with local developer sidecar
+ok 21 - public launcher starts and resumes supervised Alpha with local developer sidecar
+  ---
+  duration_ms: 7875.849527
+  type: 'test'
+  ...
+# Subtest: default routing uses saved choices, environment keys override, explicit offline bypasses all; no remote calls
+ok 22 - default routing uses saved choices, environment keys override, explicit offline bypasses all; no remote calls
+  ---
+  duration_ms: 3347.460276
+  type: 'test'
+  ...
+# Subtest: world checkpoint key is created once, privately, outside SQLite and can be reused
+ok 23 - world checkpoint key is created once, privately, outside SQLite and can be reused
+  ---
+  duration_ms: 2.027488
+  type: 'test'
+  ...
+# Subtest: checkpoint key refuses symbolic links and truncated secrets
+ok 24 - checkpoint key refuses symbolic links and truncated secrets
+  ---
+  duration_ms: 1.105802
+  type: 'test'
+  ...
+1..24
+# tests 24
+# suites 0
+# pass 24
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 11811.030307

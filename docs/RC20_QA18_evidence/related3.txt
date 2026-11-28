@@ -1,0 +1,222 @@
+TAP version 13
+# (node:70937) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: construction: active phase only permits the canonical destination
+ok 1 - construction: active phase only permits the canonical destination
+  ---
+  duration_ms: 59.681851
+  type: 'test'
+  ...
+# Subtest: visitor: active phase only permits the canonical destination
+ok 2 - visitor: active phase only permits the canonical destination
+  ---
+  duration_ms: 75.326736
+  type: 'test'
+  ...
+# Subtest: work continuation: active phase only permits the canonical destination
+ok 3 - work continuation: active phase only permits the canonical destination
+  ---
+  duration_ms: 17.834421
+  type: 'test'
+  ...
+# Subtest: furnishing collection: active phase only permits the canonical destination
+ok 4 - furnishing collection: active phase only permits the canonical destination
+  ---
+  duration_ms: 18.209625
+  type: 'test'
+  ...
+# Subtest: furnishing placement: active phase only permits the canonical destination
+ok 5 - furnishing placement: active phase only permits the canonical destination
+  ---
+  duration_ms: 16.728777
+  type: 'test'
+  ...
+# Subtest: furnishing use: active phase only permits the canonical destination
+ok 6 - furnishing use: active phase only permits the canonical destination
+  ---
+  duration_ms: 16.959815
+  type: 'test'
+  ...
+# Subtest: maintenance active repair or equipment job does not authorize travel
+ok 7 - maintenance active repair or equipment job does not authorize travel
+  ---
+  duration_ms: 19.444423
+  type: 'test'
+  ...
+# Subtest: maintenance preparation restricts unrelated moves while retaining storage and equipment approach
+ok 8 - maintenance preparation restricts unrelated moves while retaining storage and equipment approach
+  ---
+  duration_ms: 41.529402
+  type: 'test'
+  ...
+# Subtest: design scope allows own private purchase only with live founder mandate; spots are detached
+ok 9 - design scope allows own private purchase only with live founder mandate; spots are detached
+  ---
+  duration_ms: 2.897951
+  type: 'test'
+  ...
+# Subtest: production furnishing dispatcher reaches scoped purchase with unchanged action
+ok 10 - production furnishing dispatcher reaches scoped purchase with unchanged action
+  ---
+  duration_ms: 3.265515
+  type: 'test'
+  ...
+# Subtest: delivery, placement and use controls are separated and tied to current order
+ok 11 - delivery, placement and use controls are separated and tied to current order
+  ---
+  duration_ms: 1.024692
+  type: 'test'
+  ...
+# Subtest: discussion requires own met visitor, cannot approve admission
+ok 12 - discussion requires own met visitor, cannot approve admission
+  ---
+  duration_ms: 0.825623
+  type: 'test'
+  ...
+# Subtest: admission votes, sponsorship and mandates stay separate from unrelated powers
+ok 13 - admission votes, sponsorship and mandates stay separate from unrelated powers
+  ---
+  duration_ms: 2.602437
+  type: 'test'
+  ...
+# Subtest: three operational leaves have only their own frozen, detached capabilities
+ok 14 - three operational leaves have only their own frozen, detached capabilities
+  ---
+  duration_ms: 2.539452
+  type: 'test'
+  ...
+# Subtest: market command scope prevents off-catalog sale, actor spoofing and hidden flags
+ok 15 - market command scope prevents off-catalog sale, actor spoofing and hidden flags
+  ---
+  duration_ms: 1.044182
+  type: 'test'
+  ...
+# Subtest: construction controls accept only canonical project operations and valid assigned-worker routes
+ok 16 - construction controls accept only canonical project operations and valid assigned-worker routes
+  ---
+  duration_ms: 0.963009
+  type: 'test'
+  ...
+# Subtest: supplier responder may answer only searched, registered trade contacts with exact request
+ok 17 - supplier responder may answer only searched, registered trade contacts with exact request
+  ---
+  duration_ms: 0.556628
+  type: 'test'
+  ...
+# Subtest: JSON settings cannot expand operational read methods or commands
+ok 18 - JSON settings cannot expand operational read methods or commands
+  ---
+  duration_ms: 0.386903
+  type: 'test'
+  ...
+# Subtest: operational and decision reads share bounded argument shapes without broadening access
+ok 19 - operational and decision reads share bounded argument shapes without broadening access
+  ---
+  duration_ms: 0.36532
+  type: 'test'
+  ...
+# Subtest: retail employment command is narrowly scoped to actor, site and proposal
+ok 20 - retail employment command is narrowly scoped to actor, site and proposal
+  ---
+  duration_ms: 0.3191
+  type: 'test'
+  ...
+# Subtest: construction founder commands are bound to existing commitments, actor and short procurement scope
+ok 21 - construction founder commands are bound to existing commitments, actor and short procurement scope
+  ---
+  duration_ms: 0.484018
+  type: 'test'
+  ...
+# Subtest: green port cannot move non-workers, write cottage state or forge another actor
+ok 22 - green port cannot move non-workers, write cottage state or forge another actor
+  ---
+  duration_ms: 0.782318
+  type: 'test'
+  ...
+# Subtest: cottage port restricts founder mandate, request ownership and system operations
+ok 23 - cottage port restricts founder mandate, request ownership and system operations
+  ---
+  duration_ms: 0.669188
+  type: 'test'
+  ...
+# Subtest: visitor port limits contact, mandate, movement and meeting operations
+ok 24 - visitor port limits contact, mandate, movement and meeting operations
+  ---
+  duration_ms: 0.958833
+  type: 'test'
+  ...
+# Subtest: mutating a caller-owned policy after port creation cannot expand command permissions
+ok 25 - mutating a caller-owned policy after port creation cannot expand command permissions
+  ---
+  duration_ms: 0.304749
+  type: 'test'
+  ...
+# Subtest: paid commission and renewal authority are separate, control receipts tied to current job
+ok 26 - paid commission and renewal authority are separate, control receipts tied to current job
+  ---
+  duration_ms: 2.366702
+  type: 'test'
+  ...
+# Subtest: garden workers may only collect a tool for their current garden phase; export is separate
+ok 27 - garden workers may only collect a tool for their current garden phase; export is separate
+  ---
+  duration_ms: 0.904641
+  type: 'test'
+  ...
+# Subtest: maintenance cannot complete another resident job or trigger general control or proposal
+ok 28 - maintenance cannot complete another resident job or trigger general control or proposal
+  ---
+  duration_ms: 0.846034
+  type: 'test'
+  ...
+# Subtest: workshop continuation is actor-owned and cannot start or acquire materials
+ok 29 - workshop continuation is actor-owned and cannot start or acquire materials
+  ---
+  duration_ms: 0.395496
+  type: 'test'
+  ...
+# Subtest: workshop input receipts bind actor, actual station, material and version; read snapshots detached
+ok 30 - workshop input receipts bind actor, actual station, material and version; read snapshots detached
+  ---
+  duration_ms: 1.368089
+  type: 'test'
+  ...
+# Subtest: paid work and garden moves are restricted to actual work, kitchen or tool stations
+ok 31 - paid work and garden moves are restricted to actual work, kitchen or tool stations
+  ---
+  duration_ms: 0.928978
+  type: 'test'
+  ...
+# Subtest: house workshop finished output returns only with its canonical actor-owned completion receipt
+ok 32 - house workshop finished output returns only with its canonical actor-owned completion receipt
+  ---
+  duration_ms: 0.738771
+  type: 'test'
+  ...
+# Subtest: maintenance dispatcher can make a voluntary repair-material vote using the resident personality
+ok 33 - maintenance dispatcher can make a voluntary repair-material vote using the resident personality
+  ---
+  duration_ms: 2.171247
+  type: 'test'
+  ...
+# Subtest: maintenance pickup is bound to the delivered order, not personal ownership of a communal repair kit
+ok 34 - maintenance pickup is bound to the delivered order, not personal ownership of a communal repair kit
+  ---
+  duration_ms: 0.669839
+  type: 'test'
+  ...
+# Subtest: workshop return cannot reclaim a delivered product or input after a new unrelated loan
+ok 35 - workshop return cannot reclaim a delivered product or input after a new unrelated loan
+  ---
+  duration_ms: 0.696959
+  type: 'test'
+  ...
+1..35
+# tests 35
+# suites 0
+# pass 35
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 485.286554

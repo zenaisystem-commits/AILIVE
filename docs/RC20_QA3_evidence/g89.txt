@@ -1,0 +1,18 @@
+(node:39505) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+TAP version 13
+# Subtest: existing decision-gate ablation is isolated, offline and survives a cold SQLite restart
+ok 1 - existing decision-gate ablation is isolated, offline and survives a cold SQLite restart
+  ---
+  duration_ms: 2705.625857
+  type: 'test'
+  ...
+1..1
+# tests 1
+# suites 0
+# pass 1
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 2713.461578

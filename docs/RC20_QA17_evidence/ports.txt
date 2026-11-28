@@ -1,0 +1,334 @@
+TAP version 13
+# Subtest: early voluntary shopping requires real wallet, stock, proximity and a capable seller
+ok 1 - early voluntary shopping requires real wallet, stock, proximity and a capable seller
+  ---
+  duration_ms: 12.916997
+  type: 'test'
+  ...
+# Subtest: P16 chooses one provisioning action from own stock, kitchen and market
+ok 2 - P16 chooses one provisioning action from own stock, kitchen and market
+  ---
+  duration_ms: 12.315952
+  type: 'test'
+  ...
+# Subtest: the same early purchase changes with the buyer’s own meal evidence and revises after a contrary outcome
+ok 3 - the same early purchase changes with the buyer’s own meal evidence and revises after a contrary outcome
+  ---
+  duration_ms: 38.397858
+  type: 'test'
+  ...
+# Subtest: in the real P07 topology, a funded customer must travel to the counter before a buy action
+ok 4 - in the real P07 topology, a funded customer must travel to the counter before a buy action
+  ---
+  duration_ms: 1.266878
+  type: 'test'
+  ...
+# Subtest: market read model exposes only actual shift and receipt times
+ok 5 - market read model exposes only actual shift and receipt times
+  ---
+  duration_ms: 0.430288
+  type: 'test'
+  ...
+# Subtest: read-only market demand explains the absence or presence of an actual possible buyer
+ok 6 - read-only market demand explains the absence or presence of an actual possible buyer
+  ---
+  duration_ms: 19.070721
+  type: 'test'
+  ...
+# Subtest: a funded buyer travels to the counter while the confirmed seller is still approaching
+ok 7 - a funded buyer travels to the counter while the confirmed seller is still approaching
+  ---
+  duration_ms: 0.986225
+  type: 'test'
+  ...
+# Subtest: an imminent basic need prevents accepting an optional sales shift
+ok 8 - an imminent basic need prevents accepting an optional sales shift
+  ---
+  duration_ms: 2.093792
+  type: 'test'
+  ...
+# Subtest: market diagnostics distinguish a reserved customer route from a blocked counter
+ok 9 - market diagnostics distinguish a reserved customer route from a blocked counter
+  ---
+  duration_ms: 1.615032
+  type: 'test'
+  ...
+# Subtest: an unfunded customer does not trigger route searches, and an apple-only balance still enables buying
+ok 10 - an unfunded customer does not trigger route searches, and an apple-only balance still enables buying
+  ---
+  duration_ms: 1.815384
+  type: 'test'
+  ...
+# Subtest: market diagnostics do not mistake busy, traveling customers for blocked physical paths
+ok 11 - market diagnostics do not mistake busy, traveling customers for blocked physical paths
+  ---
+  duration_ms: 0.241634
+  type: 'test'
+  ...
+# Subtest: a short free walk can inform staffing without advancing or redirecting its buyer
+ok 12 - a short free walk can inform staffing without advancing or redirecting its buyer
+  ---
+  duration_ms: 3.089301
+  type: 'test'
+  ...
+# Subtest: a normal autonomous tick volunteers an eligible seller and sends a funded buyer toward the counter
+ok 13 - a normal autonomous tick volunteers an eligible seller and sends a funded buyer toward the counter
+  ---
+  duration_ms: 0.84335
+  type: 'test'
+  ...
+# Subtest: a single voluntary-task arbiter considers a real market opportunity before assigning garden or paid work
+ok 14 - a single voluntary-task arbiter considers a real market opportunity before assigning garden or paid work
+  ---
+  duration_ms: 3.632339
+  type: 'test'
+  ...
+# Subtest: a live policy dispatch executes only the seller picked by the shared arbiter
+ok 15 - a live policy dispatch executes only the seller picked by the shared arbiter
+  ---
+  duration_ms: 1.210062
+  type: 'test'
+  ...
+# Subtest: an ongoing sales shift ends through a domain action when hunger becomes urgent
+ok 16 - an ongoing sales shift ends through a domain action when hunger becomes urgent
+  ---
+  duration_ms: 0.30585
+  type: 'test'
+  ...
+# Subtest: short encounters still respect forecast toilet and hygiene needs
+ok 17 - short encounters still respect forecast toilet and hygiene needs
+  ---
+  duration_ms: 0.817001
+  type: 'test'
+  ...
+# Subtest: market staffing diagnosis separates missing buyers, protected rest, and voluntary staff
+ok 18 - market staffing diagnosis separates missing buyers, protected rest, and voluntary staff
+  ---
+  duration_ms: 3.704608
+  type: 'test'
+  ...
+# Subtest: market dispatch uses the same opt-in learning gate, only at the counter
+ok 19 - market dispatch uses the same opt-in learning gate, only at the counter
+  ---
+  duration_ms: 1.42794
+  type: 'test'
+  ...
+# Subtest: meal and market rights are separate from transport, employment and aid
+ok 20 - meal and market rights are separate from transport, employment and aid
+  ---
+  duration_ms: 2.393313
+  type: 'test'
+  ...
+# Subtest: cooking may progress only for the active cook; dispatcher retains original idempotency
+ok 21 - cooking may progress only for the active cook; dispatcher retains original idempotency
+  ---
+  duration_ms: 1.067177
+  type: 'test'
+  ...
+# Subtest: social callback cannot bypass scopes or forge actors; relationship observations are detached
+ok 22 - social callback cannot bypass scopes or forge actors; relationship observations are detached
+  ---
+  duration_ms: 0.771562
+  type: 'test'
+  ...
+# Subtest: local voluntary requests and delayed-delivery aid have different scopes and role binding
+ok 23 - local voluntary requests and delayed-delivery aid have different scopes and role binding
+  ---
+  duration_ms: 0.574164
+  type: 'test'
+  ...
+# Subtest: canonical expected soft rejection is unchanged, unexpected errors propagate
+ok 24 - canonical expected soft rejection is unchanged, unexpected errors propagate
+  ---
+  duration_ms: 0.436718
+  type: 'test'
+  ...
+# Subtest: resident meal movement is limited to the resident’s own pantry approach
+ok 25 - resident meal movement is limited to the resident’s own pantry approach
+  ---
+  duration_ms: 0.393312
+  type: 'test'
+  ...
+# Subtest: three operational leaves have only their own frozen, detached capabilities
+ok 26 - three operational leaves have only their own frozen, detached capabilities
+  ---
+  duration_ms: 2.522588
+  type: 'test'
+  ...
+# Subtest: market command scope prevents off-catalog sale, actor spoofing and hidden flags
+ok 27 - market command scope prevents off-catalog sale, actor spoofing and hidden flags
+  ---
+  duration_ms: 1.002209
+  type: 'test'
+  ...
+# Subtest: construction controls accept only canonical project operations and valid assigned-worker routes
+ok 28 - construction controls accept only canonical project operations and valid assigned-worker routes
+  ---
+  duration_ms: 0.682328
+  type: 'test'
+  ...
+# Subtest: supplier responder may answer only searched, registered trade contacts with exact request
+ok 29 - supplier responder may answer only searched, registered trade contacts with exact request
+  ---
+  duration_ms: 0.422796
+  type: 'test'
+  ...
+# Subtest: JSON settings cannot expand operational read methods or commands
+ok 30 - JSON settings cannot expand operational read methods or commands
+  ---
+  duration_ms: 0.350308
+  type: 'test'
+  ...
+# Subtest: operational and decision reads share bounded argument shapes without broadening access
+ok 31 - operational and decision reads share bounded argument shapes without broadening access
+  ---
+  duration_ms: 0.271999
+  type: 'test'
+  ...
+# Subtest: retail employment command is narrowly scoped to actor, site and proposal
+ok 32 - retail employment command is narrowly scoped to actor, site and proposal
+  ---
+  duration_ms: 0.335265
+  type: 'test'
+  ...
+# Subtest: construction founder commands are bound to existing commitments, actor and short procurement scope
+ok 33 - construction founder commands are bound to existing commitments, actor and short procurement scope
+  ---
+  duration_ms: 0.634746
+  type: 'test'
+  ...
+# Subtest: green port cannot move non-workers, write cottage state or forge another actor
+ok 34 - green port cannot move non-workers, write cottage state or forge another actor
+  ---
+  duration_ms: 0.994878
+  type: 'test'
+  ...
+# Subtest: cottage port restricts founder mandate, request ownership and system operations
+ok 35 - cottage port restricts founder mandate, request ownership and system operations
+  ---
+  duration_ms: 0.867556
+  type: 'test'
+  ...
+# Subtest: visitor port limits contact, mandate, movement and meeting operations
+ok 36 - visitor port limits contact, mandate, movement and meeting operations
+  ---
+  duration_ms: 0.477599
+  type: 'test'
+  ...
+# Subtest: mutating a caller-owned policy after port creation cannot expand command permissions
+ok 37 - mutating a caller-owned policy after port creation cannot expand command permissions
+  ---
+  duration_ms: 0.293121
+  type: 'test'
+  ...
+# Subtest: water, household loans and food transport cannot borrow each other’s objects
+ok 38 - water, household loans and food transport cannot borrow each other’s objects
+  ---
+  duration_ms: 3.48059
+  type: 'test'
+  ...
+# Subtest: water assignment, relay and control are isolated from catchment project authority
+ok 39 - water assignment, relay and control are isolated from catchment project authority
+  ---
+  duration_ms: 0.848678
+  type: 'test'
+  ...
+# Subtest: food transport is bound to the task actor and reads detached limited snapshots
+ok 40 - food transport is bound to the task actor and reads detached limited snapshots
+  ---
+  duration_ms: 0.880576
+  type: 'test'
+  ...
+# Subtest: verification adviser cannot obtain a writable port or mutate its input and snapshots
+ok 41 - verification adviser cannot obtain a writable port or mutate its input and snapshots
+  ---
+  duration_ms: 0.600194
+  type: 'test'
+  ...
+# Subtest: water source, tank, relay and catchment movement cannot target unrelated stations
+ok 42 - water source, tank, relay and catchment movement cannot target unrelated stations
+  ---
+  duration_ms: 0.918563
+  type: 'test'
+  ...
+# Subtest: cabinet journeys are bound to the current storage, including the historical P06 approach
+ok 43 - cabinet journeys are bound to the current storage, including the historical P06 approach
+  ---
+  duration_ms: 0.521695
+  type: 'test'
+  ...
+# Subtest: household return authority follows the current successful custody record
+ok 44 - household return authority follows the current successful custody record
+  ---
+  duration_ms: 0.355345
+  type: 'test'
+  ...
+# Subtest: paid commission and renewal authority are separate, control receipts tied to current job
+ok 45 - paid commission and renewal authority are separate, control receipts tied to current job
+  ---
+  duration_ms: 4.299773
+  type: 'test'
+  ...
+# Subtest: garden workers may only collect a tool for their current garden phase; export is separate
+ok 46 - garden workers may only collect a tool for their current garden phase; export is separate
+  ---
+  duration_ms: 1.004472
+  type: 'test'
+  ...
+# Subtest: maintenance cannot complete another resident job or trigger general control or proposal
+ok 47 - maintenance cannot complete another resident job or trigger general control or proposal
+  ---
+  duration_ms: 0.808788
+  type: 'test'
+  ...
+# Subtest: workshop continuation is actor-owned and cannot start or acquire materials
+ok 48 - workshop continuation is actor-owned and cannot start or acquire materials
+  ---
+  duration_ms: 0.390709
+  type: 'test'
+  ...
+# Subtest: workshop input receipts bind actor, actual station, material and version; read snapshots detached
+ok 49 - workshop input receipts bind actor, actual station, material and version; read snapshots detached
+  ---
+  duration_ms: 1.44793
+  type: 'test'
+  ...
+# Subtest: paid work and garden moves are restricted to actual work, kitchen or tool stations
+ok 50 - paid work and garden moves are restricted to actual work, kitchen or tool stations
+  ---
+  duration_ms: 0.867016
+  type: 'test'
+  ...
+# Subtest: house workshop finished output returns only with its canonical actor-owned completion receipt
+ok 51 - house workshop finished output returns only with its canonical actor-owned completion receipt
+  ---
+  duration_ms: 0.809709
+  type: 'test'
+  ...
+# Subtest: maintenance dispatcher can make a voluntary repair-material vote using the resident personality
+ok 52 - maintenance dispatcher can make a voluntary repair-material vote using the resident personality
+  ---
+  duration_ms: 2.366002
+  type: 'test'
+  ...
+# Subtest: maintenance pickup is bound to the delivered order, not personal ownership of a communal repair kit
+ok 53 - maintenance pickup is bound to the delivered order, not personal ownership of a communal repair kit
+  ---
+  duration_ms: 0.799244
+  type: 'test'
+  ...
+# Subtest: workshop return cannot reclaim a delivered product or input after a new unrelated loan
+ok 54 - workshop return cannot reclaim a delivered product or input after a new unrelated loan
+  ---
+  duration_ms: 0.906284
+  type: 'test'
+  ...
+1..54
+# tests 54
+# suites 0
+# pass 54
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 296.434529

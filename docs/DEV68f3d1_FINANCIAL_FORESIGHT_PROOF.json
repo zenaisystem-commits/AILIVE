@@ -1,0 +1,3470 @@
+{
+  "schemaVersion": 1,
+  "targetedTests": {
+    "passed": 60,
+    "failed": 0,
+    "new": 11
+  },
+  "equalArchivedC3Samples": true,
+  "broaderIntegrationRun": "TIMEOUT_NOT_ACCEPTED",
+  "run": {
+    "profile": "BASKET_RESEARCH_V1",
+    "seed": 73,
+    "researchMode": "PREDICTIVE",
+    "requestedMinutes": 120,
+    "status": "PASS_INVARIANTS",
+    "samples": [
+      {
+        "minute": 480,
+        "events": 22,
+        "actors": [
+          {
+            "id": "jonas",
+            "hunger": 78,
+            "tile": {
+              "x": 19,
+              "y": 28
+            },
+            "goal": null,
+            "energy": 67,
+            "stress": 26,
+            "recoveryRequired": false,
+            "rest": null,
+            "activity": "WAIT",
+            "bladder": 70,
+            "hygiene": 60
+          },
+          {
+            "id": "lea",
+            "hunger": 69,
+            "tile": {
+              "x": 8,
+              "y": 9
+            },
+            "goal": null,
+            "energy": 75,
+            "stress": 24,
+            "recoveryRequired": false,
+            "rest": null,
+            "activity": "WAIT",
+            "bladder": 67,
+            "hygiene": 48
+          },
+          {
+            "id": "mia",
+            "hunger": 76,
+            "tile": {
+              "x": 19,
+              "y": 9
+            },
+            "goal": null,
+            "energy": 85,
+            "stress": 28,
+            "recoveryRequired": false,
+            "rest": null,
+            "activity": "WAIT",
+            "bladder": 72,
+            "hygiene": 53
+          },
+          {
+            "id": "nora",
+            "hunger": 83,
+            "tile": {
+              "x": 73,
+              "y": 29
+            },
+            "goal": null,
+            "energy": 86,
+            "stress": 35,
+            "recoveryRequired": false,
+            "rest": null,
+            "activity": "WAIT",
+            "bladder": 78,
+            "hygiene": 55
+          },
+          {
+            "id": "sarah",
+            "hunger": 80,
+            "tile": {
+              "x": 65,
+              "y": 29
+            },
+            "goal": null,
+            "energy": 76,
+            "stress": 30,
+            "recoveryRequired": false,
+            "rest": null,
+            "activity": "WAIT",
+            "bladder": 81,
+            "hygiene": 48
+          },
+          {
+            "id": "tim",
+            "hunger": 73,
+            "tile": {
+              "x": 8,
+              "y": 28
+            },
+            "goal": null,
+            "energy": 80,
+            "stress": 29,
+            "recoveryRequired": false,
+            "rest": null,
+            "activity": "WAIT",
+            "bladder": 68,
+            "hygiene": 55
+          }
+        ],
+        "food": {
+          "apple": 4,
+          "bread": 4
+        },
+        "foodSupply": {
+          "task": null,
+          "history": [],
+          "remaining": {
+            "apple": 48,
+            "bread": 48
+          },
+          "delivered": {
+            "apple": 0,
+            "bread": 0
+          }
+        },
+        "consumed": {
+          "apple": 0,
+          "bread": 0
+        },
+        "produce": {},
+        "water": {
+          "source": 60,
+          "canister": 0,
+          "tank": 80,
+          "task": null
+        },
+        "cashCents": 60000,
+        "resourceAwareness": {
+          "kind": "NOMINAL_SHARED_FOOD_V1",
+          "residentCount": 6,
+          "dailyPoints": 288,
+          "ready": {
+            "bread": 4,
+            "apple": 4
+          },
+          "depot": {
+            "bread": 48,
+            "apple": 48
+          },
+          "cargo": {
+            "bread": 0,
+            "apple": 0
+          },
+          "pending": {
+            "bread": 0,
+            "apple": 0
+          },
+          "readyDays": 0.7916666666666666,
+          "stockDays": 10.291666666666666,
+          "includingPendingDays": 10.291666666666666,
+          "pendingDueInMinutes": null,
+          "financial": {
+            "balanceCents": 60000,
+            "basketCents": 1650,
+            "discretionaryCents": 58350,
+            "daysOfBasket": 36.36363636363637
+          },
+          "targetDays": 3,
+          "targetPoints": 864,
+          "gapPoints": 0,
+          "logisticsNeeded": false,
+          "financialPressure": "NORMAL",
+          "horizons": [
+            {
+              "days": 1,
+              "uncoveredPoints": 0,
+              "foodCostLowerBoundCents": 0,
+              "cashAfterFoodLowerBoundCents": 60000
+            },
+            {
+              "days": 3,
+              "uncoveredPoints": 0,
+              "foodCostLowerBoundCents": 0,
+              "cashAfterFoodLowerBoundCents": 60000
+            },
+            {
+              "days": 7,
+              "uncoveredPoints": 0,
+              "foodCostLowerBoundCents": 0,
+              "cashAfterFoodLowerBoundCents": 60000
+            }
+          ],
+          "marketDailyCapacityPoints": 684,
+          "expectedIncomeCents": null
+        },
+        "financialPressure": {
+          "balanceCents": 60000,
+          "basketCents": 1650,
+          "discretionaryCents": 58350,
+          "daysOfBasket": 36.36363636363637
+        },
+        "earnedCents": 0,
+        "condition": {
+          "computer": 120,
+          "door:entrance-hall-door": 120,
+          "door:front-door": 120,
+          "door:living-workshop-threshold": 120,
+          "door:room-door-jonas": 120,
+          "door:room-door-lea": 120,
+          "door:room-door-mia": 120,
+          "door:room-door-nora": 120,
+          "door:room-door-sarah": 120,
+          "door:room-door-tim": 120,
+          "door:shared-bath-door": 120,
+          "door:shared-living-door": 120,
+          "door:shared-pantry-door": 120,
+          "door:shared-utility-door": 120,
+          "door:shared-wc-door": 120,
+          "door:shared-workshop-door": 120,
+          "door:vacant-door": 120,
+          "door:vacant-kitchen-threshold": 120,
+          "pump": 120,
+          "stove": 120,
+          "workbench": 120
+        },
+        "toolDurability": {
+          "tool-start-0": 24,
+          "tool-start-1": 30,
+          "tool-start-2": 36,
+          "tool-start-3": 40,
+          "tool-start-4": 40
+        },
+        "basketCustody": [
+          {
+            "id": "tool-start-2",
+            "location": {
+              "id": "house-cabinet",
+              "kind": "STORAGE"
+            },
+            "condition": "GOOD"
+          }
+        ],
+        "basketReceipts": [],
+        "basketLoads": [],
+        "equipmentJob": null,
+        "toolJob": null,
+        "orders": 0,
+        "services": 0,
+        "trade": 0,
+        "proposals": 0,
+        "gardenJobs": [],
+        "gardenLiveness": [],
+        "plots": [
+          {
+            "id": "y-garden-1",
+            "plantedAt": null,
+            "tendedAt": null
+          },
+          {
+            "id": "y-garden-2",
+            "plantedAt": null,
+            "tendedAt": null
+          }
+        ]
+      },
+      {
+        "minute": 495,
+        "events": 181,
+        "actors": [
+          {
+            "id": "jonas",
+            "hunger": 78,
+            "tile": {
+              "x": 27,
+              "y": 22
+            },
+            "goal": {
+              "blockedSteps": 0,
+              "x": 39,
+              "y": 6
+            },
+            "energy": 67,
+            "stress": 26,
+            "recoveryRequired": false,
+            "rest": null,
+            "activity": "WAIT",
+            "bladder": 71,
+            "hygiene": 60
+          },
+          {
+            "id": "lea",
+            "hunger": 69,
+            "tile": {
+              "x": 12,
+              "y": 16
+            },
+            "goal": {
+              "blockedSteps": 0,
+              "x": 39,
+              "y": 5
+            },
+            "energy": 75,
+            "stress": 24,
+            "recoveryRequired": false,
+            "rest": null,
+            "activity": "WAIT",
+            "bladder": 68,
+            "hygiene": 48
+          },
+          {
+            "id": "mia",
+            "hunger": 76,
+            "tile": {
+              "x": 24,
+              "y": 17
+            },
+            "goal": {
+              "blockedSteps": 0,
+              "x": 38,
+              "y": 6
+            },
+            "energy": 85,
+            "stress": 28,
+            "recoveryRequired": false,
+            "rest": null,
+            "activity": "WAIT",
+            "bladder": 73,
+            "hygiene": 53
+          },
+          {
+            "id": "nora",
+            "hunger": 83,
+            "tile": {
+              "x": 64,
+              "y": 24
+            },
+            "goal": {
+              "blockedSteps": 0,
+              "x": 38,
+              "y": 5
+            },
+            "energy": 86,
+            "stress": 35,
+            "recoveryRequired": false,
+            "rest": null,
+            "activity": "WAIT",
+            "bladder": 79,
+            "hygiene": 55
+          },
+          {
+            "id": "sarah",
+            "hunger": 80,
+            "tile": {
+              "x": 56,
+              "y": 24
+            },
+            "goal": {
+              "blockedSteps": 0,
+              "x": 37,
+              "y": 6
+            },
+            "energy": 76,
+            "stress": 30,
+            "recoveryRequired": false,
+            "rest": null,
+            "activity": "WAIT",
+            "bladder": 82,
+            "hygiene": 48
+          },
+          {
+            "id": "tim",
+            "hunger": 73,
+            "tile": {
+              "x": 14,
+              "y": 21
+            },
+            "goal": {
+              "blockedSteps": 0,
+              "x": 37,
+              "y": 5
+            },
+            "energy": 80,
+            "stress": 29,
+            "recoveryRequired": false,
+            "rest": null,
+            "activity": "WAIT",
+            "bladder": 69,
+            "hygiene": 55
+          }
+        ],
+        "food": {
+          "apple": 4,
+          "bread": 4
+        },
+        "foodSupply": {
+          "task": null,
+          "history": [],
+          "remaining": {
+            "apple": 48,
+            "bread": 48
+          },
+          "delivered": {
+            "apple": 0,
+            "bread": 0
+          }
+        },
+        "consumed": {
+          "apple": 0,
+          "bread": 0
+        },
+        "produce": {},
+        "water": {
+          "source": 60,
+          "canister": 0,
+          "tank": 80,
+          "task": null
+        },
+        "cashCents": 60000,
+        "resourceAwareness": {
+          "kind": "NOMINAL_SHARED_FOOD_V1",
+          "residentCount": 6,
+          "dailyPoints": 288,
+          "ready": {
+            "bread": 4,
+            "apple": 4
+          },
+          "depot": {
+            "bread": 48,
+            "apple": 48
+          },
+          "cargo": {
+            "bread": 0,
+            "apple": 0
+          },
+          "pending": {
+            "bread": 0,
+            "apple": 0
+          },
+          "readyDays": 0.7916666666666666,
+          "stockDays": 10.291666666666666,
+          "includingPendingDays": 10.291666666666666,
+          "pendingDueInMinutes": null,
+          "financial": {
+            "balanceCents": 60000,
+            "basketCents": 1650,
+            "discretionaryCents": 58350,
+            "daysOfBasket": 36.36363636363637
+          },
+          "targetDays": 3,
+          "targetPoints": 864,
+          "gapPoints": 0,
+          "logisticsNeeded": false,
+          "financialPressure": "NORMAL",
+          "horizons": [
+            {
+              "days": 1,
+              "uncoveredPoints": 0,
+              "foodCostLowerBoundCents": 0,
+              "cashAfterFoodLowerBoundCents": 60000
+            },
+            {
+              "days": 3,
+              "uncoveredPoints": 0,
+              "foodCostLowerBoundCents": 0,
+              "cashAfterFoodLowerBoundCents": 60000
+            },
+            {
+              "days": 7,
+              "uncoveredPoints": 0,
+              "foodCostLowerBoundCents": 0,
+              "cashAfterFoodLowerBoundCents": 60000
+            }
+          ],
+          "marketDailyCapacityPoints": 684,
+          "expectedIncomeCents": null
+        },
+        "financialPressure": {
+          "balanceCents": 60000,
+          "basketCents": 1650,
+          "discretionaryCents": 58350,
+          "daysOfBasket": 36.36363636363637
+        },
+        "earnedCents": 0,
+        "condition": {
+          "computer": 120,
+          "door:entrance-hall-door": 120,
+          "door:front-door": 120,
+          "door:living-workshop-threshold": 120,
+          "door:room-door-jonas": 120,
+          "door:room-door-lea": 120,
+          "door:room-door-mia": 120,
+          "door:room-door-nora": 120,
+          "door:room-door-sarah": 120,
+          "door:room-door-tim": 120,
+          "door:shared-bath-door": 120,
+          "door:shared-living-door": 120,
+          "door:shared-pantry-door": 120,
+          "door:shared-utility-door": 120,
+          "door:shared-wc-door": 120,
+          "door:shared-workshop-door": 120,
+          "door:vacant-door": 120,
+          "door:vacant-kitchen-threshold": 120,
+          "pump": 120,
+          "stove": 120,
+          "workbench": 120
+        },
+        "toolDurability": {
+          "tool-start-0": 24,
+          "tool-start-1": 30,
+          "tool-start-2": 36,
+          "tool-start-3": 40,
+          "tool-start-4": 40
+        },
+        "basketCustody": [
+          {
+            "id": "tool-start-2",
+            "location": {
+              "id": "house-cabinet",
+              "kind": "STORAGE"
+            },
+            "condition": "GOOD"
+          }
+        ],
+        "basketReceipts": [],
+        "basketLoads": [],
+        "equipmentJob": null,
+        "toolJob": null,
+        "orders": 0,
+        "services": 0,
+        "trade": 0,
+        "proposals": 0,
+        "gardenJobs": [],
+        "gardenLiveness": [],
+        "plots": [
+          {
+            "id": "y-garden-1",
+            "plantedAt": null,
+            "tendedAt": null
+          },
+          {
+            "id": "y-garden-2",
+            "plantedAt": null,
+            "tendedAt": null
+          }
+        ]
+      },
+      {
+        "minute": 510,
+        "events": 297,
+        "actors": [
+          {
+            "id": "jonas",
+            "hunger": 79,
+            "tile": {
+              "x": 42,
+              "y": 22
+            },
+            "goal": {
+              "blockedSteps": 0,
+              "x": 39,
+              "y": 6
+            },
+            "energy": 66,
+            "stress": 26,
+            "recoveryRequired": false,
+            "rest": null,
+            "activity": "WAIT",
+            "bladder": 72,
+            "hygiene": 59
+          },
+          {
+            "id": "lea",
+            "hunger": 70,
+            "tile": {
+              "x": 23,
+              "y": 16
+            },
+            "goal": {
+              "blockedSteps": 1,
+              "x": 39,
+              "y": 5
+            },
+            "energy": 74,
+            "stress": 24,
+            "recoveryRequired": false,
+            "rest": null,
+            "activity": "WAIT",
+            "bladder": 69,
+            "hygiene": 47
+          },
+          {
+            "id": "mia",
+            "hunger": 77,
+            "tile": {
+              "x": 34,
+              "y": 22
+            },
+            "goal": {
+              "blockedSteps": 0,
+              "x": 38,
+              "y": 6
+            },
+            "energy": 84,
+            "stress": 28,
+            "recoveryRequired": false,
+            "rest": null,
+            "activity": "WAIT",
+            "bladder": 74,
+            "hygiene": 52
+          },
+          {
+            "id": "nora",
+            "hunger": 84,
+            "tile": {
+              "x": 49,
+              "y": 24
+            },
+            "goal": {
+              "blockedSteps": 0,
+              "x": 38,
+              "y": 5
+            },
+            "energy": 85,
+            "stress": 35,
+            "recoveryRequired": false,
+            "rest": null,
+            "activity": "WAIT",
+            "bladder": 80,
+            "hygiene": 54
+          },
+          {
+            "id": "sarah",
+            "hunger": 81,
+            "tile": {
+              "x": 43,
+              "y": 24
+            },
+            "goal": {
+              "blockedSteps": 0,
+              "x": 37,
+              "y": 6
+            },
+            "energy": 75,
+            "stress": 30,
+            "recoveryRequired": false,
+            "rest": null,
+            "activity": "WAIT",
+            "bladder": 83,
+            "hygiene": 47
+          },
+          {
+            "id": "tim",
+            "hunger": 74,
+            "tile": {
+              "x": 25,
+              "y": 22
+            },
+            "goal": {
+              "blockedSteps": 0,
+              "x": 37,
+              "y": 5
+            },
+            "energy": 79,
+            "stress": 29,
+            "recoveryRequired": false,
+            "rest": null,
+            "activity": "WAIT",
+            "bladder": 70,
+            "hygiene": 54
+          }
+        ],
+        "food": {
+          "apple": 4,
+          "bread": 4
+        },
+        "foodSupply": {
+          "task": null,
+          "history": [],
+          "remaining": {
+            "apple": 48,
+            "bread": 48
+          },
+          "delivered": {
+            "apple": 0,
+            "bread": 0
+          }
+        },
+        "consumed": {
+          "apple": 0,
+          "bread": 0
+        },
+        "produce": {},
+        "water": {
+          "source": 60,
+          "canister": 0,
+          "tank": 80,
+          "task": null
+        },
+        "cashCents": 60000,
+        "resourceAwareness": {
+          "kind": "NOMINAL_SHARED_FOOD_V1",
+          "residentCount": 6,
+          "dailyPoints": 288,
+          "ready": {
+            "bread": 4,
+            "apple": 4
+          },
+          "depot": {
+            "bread": 48,
+            "apple": 48
+          },
+          "cargo": {
+            "bread": 0,
+            "apple": 0
+          },
+          "pending": {
+            "bread": 0,
+            "apple": 0
+          },
+          "readyDays": 0.7916666666666666,
+          "stockDays": 10.291666666666666,
+          "includingPendingDays": 10.291666666666666,
+          "pendingDueInMinutes": null,
+          "financial": {
+            "balanceCents": 60000,
+            "basketCents": 1650,
+            "discretionaryCents": 58350,
+            "daysOfBasket": 36.36363636363637
+          },
+          "targetDays": 3,
+          "targetPoints": 864,
+          "gapPoints": 0,
+          "logisticsNeeded": false,
+          "financialPressure": "NORMAL",
+          "horizons": [
+            {
+              "days": 1,
+              "uncoveredPoints": 0,
+              "foodCostLowerBoundCents": 0,
+              "cashAfterFoodLowerBoundCents": 60000
+            },
+            {
+              "days": 3,
+              "uncoveredPoints": 0,
+              "foodCostLowerBoundCents": 0,
+              "cashAfterFoodLowerBoundCents": 60000
+            },
+            {
+              "days": 7,
+              "uncoveredPoints": 0,
+              "foodCostLowerBoundCents": 0,
+              "cashAfterFoodLowerBoundCents": 60000
+            }
+          ],
+          "marketDailyCapacityPoints": 684,
+          "expectedIncomeCents": null
+        },
+        "financialPressure": {
+          "balanceCents": 60000,
+          "basketCents": 1650,
+          "discretionaryCents": 58350,
+          "daysOfBasket": 36.36363636363637
+        },
+        "earnedCents": 0,
+        "condition": {
+          "computer": 120,
+          "door:entrance-hall-door": 120,
+          "door:front-door": 120,
+          "door:living-workshop-threshold": 120,
+          "door:room-door-jonas": 120,
+          "door:room-door-lea": 120,
+          "door:room-door-mia": 120,
+          "door:room-door-nora": 120,
+          "door:room-door-sarah": 120,
+          "door:room-door-tim": 120,
+          "door:shared-bath-door": 120,
+          "door:shared-living-door": 120,
+          "door:shared-pantry-door": 120,
+          "door:shared-utility-door": 120,
+          "door:shared-wc-door": 120,
+          "door:shared-workshop-door": 120,
+          "door:vacant-door": 120,
+          "door:vacant-kitchen-threshold": 120,
+          "pump": 120,
+          "stove": 120,
+          "workbench": 120
+        },
+        "toolDurability": {
+          "tool-start-0": 24,
+          "tool-start-1": 30,
+          "tool-start-2": 36,
+          "tool-start-3": 40,
+          "tool-start-4": 40
+        },
+        "basketCustody": [
+          {
+            "id": "tool-start-2",
+            "location": {
+              "id": "house-cabinet",
+              "kind": "STORAGE"
+            },
+            "condition": "GOOD"
+          }
+        ],
+        "basketReceipts": [],
+        "basketLoads": [],
+        "equipmentJob": null,
+        "toolJob": null,
+        "orders": 0,
+        "services": 0,
+        "trade": 0,
+        "proposals": 0,
+        "gardenJobs": [],
+        "gardenLiveness": [],
+        "plots": [
+          {
+            "id": "y-garden-1",
+            "plantedAt": null,
+            "tendedAt": null
+          },
+          {
+            "id": "y-garden-2",
+            "plantedAt": null,
+            "tendedAt": null
+          }
+        ]
+      },
+      {
+        "minute": 525,
+        "events": 421,
+        "actors": [
+          {
+            "id": "jonas",
+            "hunger": 79,
+            "tile": {
+              "x": 39,
+              "y": 10
+            },
+            "goal": {
+              "blockedSteps": 0,
+              "x": 39,
+              "y": 6
+            },
+            "energy": 66,
+            "stress": 26,
+            "recoveryRequired": false,
+            "rest": null,
+            "activity": "WAIT",
+            "bladder": 73,
+            "hygiene": 59
+          },
+          {
+            "id": "lea",
+            "hunger": 70,
+            "tile": {
+              "x": 30,
+              "y": 22
+            },
+            "goal": {
+              "blockedSteps": 0,
+              "x": 39,
+              "y": 5
+            },
+            "energy": 74,
+            "stress": 24,
+            "recoveryRequired": false,
+            "rest": null,
+            "activity": "WAIT",
+            "bladder": 70,
+            "hygiene": 47
+          },
+          {
+            "id": "mia",
+            "hunger": 77,
+            "tile": {
+              "x": 38,
+              "y": 19
+            },
+            "goal": {
+              "blockedSteps": 0,
+              "x": 38,
+              "y": 6
+            },
+            "energy": 84,
+            "stress": 28,
+            "recoveryRequired": false,
+            "rest": null,
+            "activity": "WAIT",
+            "bladder": 75,
+            "hygiene": 52
+          },
+          {
+            "id": "nora",
+            "hunger": 84,
+            "tile": {
+              "x": 40,
+              "y": 20
+            },
+            "goal": {
+              "blockedSteps": 0,
+              "x": 38,
+              "y": 5
+            },
+            "energy": 85,
+            "stress": 35,
+            "recoveryRequired": false,
+            "rest": null,
+            "activity": "WAIT",
+            "bladder": 81,
+            "hygiene": 54
+          },
+          {
+            "id": "sarah",
+            "hunger": 81,
+            "tile": {
+              "x": 37,
+              "y": 15
+            },
+            "goal": {
+              "blockedSteps": 0,
+              "x": 37,
+              "y": 6
+            },
+            "energy": 75,
+            "stress": 30,
+            "recoveryRequired": false,
+            "rest": null,
+            "activity": "WAIT",
+            "bladder": 84,
+            "hygiene": 47
+          },
+          {
+            "id": "tim",
+            "hunger": 74,
+            "tile": {
+              "x": 40,
+              "y": 22
+            },
+            "goal": {
+              "blockedSteps": 0,
+              "x": 37,
+              "y": 5
+            },
+            "energy": 79,
+            "stress": 29,
+            "recoveryRequired": false,
+            "rest": null,
+            "activity": "WAIT",
+            "bladder": 71,
+            "hygiene": 54
+          }
+        ],
+        "food": {
+          "apple": 4,
+          "bread": 4
+        },
+        "foodSupply": {
+          "task": null,
+          "history": [],
+          "remaining": {
+            "apple": 48,
+            "bread": 48
+          },
+          "delivered": {
+            "apple": 0,
+            "bread": 0
+          }
+        },
+        "consumed": {
+          "apple": 0,
+          "bread": 0
+        },
+        "produce": {},
+        "water": {
+          "source": 60,
+          "canister": 0,
+          "tank": 80,
+          "task": null
+        },
+        "cashCents": 60000,
+        "resourceAwareness": {
+          "kind": "NOMINAL_SHARED_FOOD_V1",
+          "residentCount": 6,
+          "dailyPoints": 288,
+          "ready": {
+            "bread": 4,
+            "apple": 4
+          },
+          "depot": {
+            "bread": 48,
+            "apple": 48
+          },
+          "cargo": {
+            "bread": 0,
+            "apple": 0
+          },
+          "pending": {
+            "bread": 0,
+            "apple": 0
+          },
+          "readyDays": 0.7916666666666666,
+          "stockDays": 10.291666666666666,
+          "includingPendingDays": 10.291666666666666,
+          "pendingDueInMinutes": null,
+          "financial": {
+            "balanceCents": 60000,
+            "basketCents": 1650,
+            "discretionaryCents": 58350,
+            "daysOfBasket": 36.36363636363637
+          },
+          "targetDays": 3,
+          "targetPoints": 864,
+          "gapPoints": 0,
+          "logisticsNeeded": false,
+          "financialPressure": "NORMAL",
+          "horizons": [
+            {
+              "days": 1,
+              "uncoveredPoints": 0,
+              "foodCostLowerBoundCents": 0,
+              "cashAfterFoodLowerBoundCents": 60000
+            },
+            {
+              "days": 3,
+              "uncoveredPoints": 0,
+              "foodCostLowerBoundCents": 0,
+              "cashAfterFoodLowerBoundCents": 60000
+            },
+            {
+              "days": 7,
+              "uncoveredPoints": 0,
+              "foodCostLowerBoundCents": 0,
+              "cashAfterFoodLowerBoundCents": 60000
+            }
+          ],
+          "marketDailyCapacityPoints": 684,
+          "expectedIncomeCents": null
+        },
+        "financialPressure": {
+          "balanceCents": 60000,
+          "basketCents": 1650,
+          "discretionaryCents": 58350,
+          "daysOfBasket": 36.36363636363637
+        },
+        "earnedCents": 0,
+        "condition": {
+          "computer": 120,
+          "door:entrance-hall-door": 120,
+          "door:front-door": 120,
+          "door:living-workshop-threshold": 120,
+          "door:room-door-jonas": 120,
+          "door:room-door-lea": 120,
+          "door:room-door-mia": 120,
+          "door:room-door-nora": 120,
+          "door:room-door-sarah": 120,
+          "door:room-door-tim": 120,
+          "door:shared-bath-door": 120,
+          "door:shared-living-door": 120,
+          "door:shared-pantry-door": 120,
+          "door:shared-utility-door": 120,
+          "door:shared-wc-door": 120,
+          "door:shared-workshop-door": 120,
+          "door:vacant-door": 120,
+          "door:vacant-kitchen-threshold": 120,
+          "pump": 120,
+          "stove": 120,
+          "workbench": 120
+        },
+        "toolDurability": {
+          "tool-start-0": 24,
+          "tool-start-1": 30,
+          "tool-start-2": 36,
+          "tool-start-3": 40,
+          "tool-start-4": 40
+        },
+        "basketCustody": [
+          {
+            "id": "tool-start-2",
+            "location": {
+              "id": "house-cabinet",
+              "kind": "STORAGE"
+            },
+            "condition": "GOOD"
+          }
+        ],
+        "basketReceipts": [],
+        "basketLoads": [],
+        "equipmentJob": null,
+        "toolJob": null,
+        "orders": 0,
+        "services": 0,
+        "trade": 0,
+        "proposals": 0,
+        "gardenJobs": [],
+        "gardenLiveness": [],
+        "plots": [
+          {
+            "id": "y-garden-1",
+            "plantedAt": null,
+            "tendedAt": null
+          },
+          {
+            "id": "y-garden-2",
+            "plantedAt": null,
+            "tendedAt": null
+          }
+        ]
+      },
+      {
+        "minute": 540,
+        "events": 569,
+        "actors": [
+          {
+            "id": "jonas",
+            "hunger": 44,
+            "tile": {
+              "x": 39,
+              "y": 9
+            },
+            "goal": {
+              "blockedSteps": 0,
+              "x": 40,
+              "y": 28
+            },
+            "energy": 65,
+            "stress": 26,
+            "recoveryRequired": false,
+            "rest": null,
+            "activity": "WAIT",
+            "bladder": 74,
+            "hygiene": 58
+          },
+          {
+            "id": "lea",
+            "hunger": 71,
+            "tile": {
+              "x": 41,
+              "y": 20
+            },
+            "goal": {
+              "blockedSteps": 0,
+              "x": 39,
+              "y": 5
+            },
+            "energy": 73,
+            "stress": 24,
+            "recoveryRequired": false,
+            "rest": null,
+            "activity": "WAIT",
+            "bladder": 71,
+            "hygiene": 46
+          },
+          {
+            "id": "mia",
+            "hunger": 42,
+            "tile": {
+              "x": 38,
+              "y": 6
+            },
+            "goal": null,
+            "energy": 84,
+            "stress": 28,
+            "recoveryRequired": false,
+            "rest": null,
+            "activity": "WAIT",
+            "bladder": 76,
+            "hygiene": 51
+          },
+          {
+            "id": "nora",
+            "hunger": 85,
+            "tile": {
+              "x": 39,
+              "y": 10
+            },
+            "goal": {
+              "blockedSteps": 0,
+              "x": 38,
+              "y": 5
+            },
+            "energy": 84,
+            "stress": 35,
+            "recoveryRequired": false,
+            "rest": null,
+            "activity": "WAIT",
+            "bladder": 82,
+            "hygiene": 53
+          },
+          {
+            "id": "sarah",
+            "hunger": 46,
+            "tile": {
+              "x": 42,
+              "y": 6
+            },
+            "goal": {
+              "blockedSteps": 0,
+              "x": 27,
+              "y": 28
+            },
+            "energy": 74,
+            "stress": 30,
+            "recoveryRequired": false,
+            "rest": null,
+            "activity": "WAIT",
+            "bladder": 85,
+            "hygiene": 46
+          },
+          {
+            "id": "tim",
+            "hunger": 75,
+            "tile": {
+              "x": 37,
+              "y": 16
+            },
+            "goal": {
+              "blockedSteps": 0,
+              "x": 37,
+              "y": 5
+            },
+            "energy": 78,
+            "stress": 29,
+            "recoveryRequired": false,
+            "rest": null,
+            "activity": "WAIT",
+            "bladder": 72,
+            "hygiene": 53
+          }
+        ],
+        "food": {
+          "apple": 4,
+          "bread": 1
+        },
+        "foodSupply": {
+          "task": null,
+          "history": [],
+          "remaining": {
+            "apple": 48,
+            "bread": 48
+          },
+          "delivered": {
+            "apple": 0,
+            "bread": 0
+          }
+        },
+        "consumed": {
+          "apple": 0,
+          "bread": 3
+        },
+        "produce": {},
+        "water": {
+          "source": 60,
+          "canister": 0,
+          "tank": 80,
+          "task": null
+        },
+        "cashCents": 60000,
+        "resourceAwareness": {
+          "kind": "NOMINAL_SHARED_FOOD_V1",
+          "residentCount": 6,
+          "dailyPoints": 288,
+          "ready": {
+            "bread": 1,
+            "apple": 4
+          },
+          "depot": {
+            "bread": 48,
+            "apple": 48
+          },
+          "cargo": {
+            "bread": 0,
+            "apple": 0
+          },
+          "pending": {
+            "bread": 0,
+            "apple": 0
+          },
+          "readyDays": 0.4270833333333333,
+          "stockDays": 9.927083333333334,
+          "includingPendingDays": 9.927083333333334,
+          "pendingDueInMinutes": null,
+          "financial": {
+            "balanceCents": 60000,
+            "basketCents": 1650,
+            "discretionaryCents": 58350,
+            "daysOfBasket": 36.36363636363637
+          },
+          "targetDays": 3,
+          "targetPoints": 864,
+          "gapPoints": 0,
+          "logisticsNeeded": true,
+          "financialPressure": "NORMAL",
+          "horizons": [
+            {
+              "days": 1,
+              "uncoveredPoints": 0,
+              "foodCostLowerBoundCents": 0,
+              "cashAfterFoodLowerBoundCents": 60000
+            },
+            {
+              "days": 3,
+              "uncoveredPoints": 0,
+              "foodCostLowerBoundCents": 0,
+              "cashAfterFoodLowerBoundCents": 60000
+            },
+            {
+              "days": 7,
+              "uncoveredPoints": 0,
+              "foodCostLowerBoundCents": 0,
+              "cashAfterFoodLowerBoundCents": 60000
+            }
+          ],
+          "marketDailyCapacityPoints": 684,
+          "expectedIncomeCents": null
+        },
+        "financialPressure": {
+          "balanceCents": 60000,
+          "basketCents": 1650,
+          "discretionaryCents": 58350,
+          "daysOfBasket": 36.36363636363637
+        },
+        "earnedCents": 0,
+        "condition": {
+          "computer": 120,
+          "door:entrance-hall-door": 120,
+          "door:front-door": 120,
+          "door:living-workshop-threshold": 120,
+          "door:room-door-jonas": 120,
+          "door:room-door-lea": 120,
+          "door:room-door-mia": 120,
+          "door:room-door-nora": 120,
+          "door:room-door-sarah": 120,
+          "door:room-door-tim": 120,
+          "door:shared-bath-door": 120,
+          "door:shared-living-door": 120,
+          "door:shared-pantry-door": 120,
+          "door:shared-utility-door": 120,
+          "door:shared-wc-door": 120,
+          "door:shared-workshop-door": 120,
+          "door:vacant-door": 120,
+          "door:vacant-kitchen-threshold": 120,
+          "pump": 120,
+          "stove": 120,
+          "workbench": 120
+        },
+        "toolDurability": {
+          "tool-start-0": 24,
+          "tool-start-1": 30,
+          "tool-start-2": 36,
+          "tool-start-3": 40,
+          "tool-start-4": 40
+        },
+        "basketCustody": [
+          {
+            "id": "tool-start-2",
+            "location": {
+              "id": "house-cabinet",
+              "kind": "STORAGE"
+            },
+            "condition": "GOOD"
+          }
+        ],
+        "basketReceipts": [],
+        "basketLoads": [],
+        "equipmentJob": null,
+        "toolJob": null,
+        "orders": 0,
+        "services": 0,
+        "trade": 0,
+        "proposals": 0,
+        "gardenJobs": [
+          {
+            "actorId": "mia",
+            "assignedAt": 540,
+            "carried": 0,
+            "observedAt": null,
+            "phase": "PLANT",
+            "plotId": "y-garden-2",
+            "seedKind": "typed",
+            "selectedCrop": "lettuce",
+            "workedMinutes": 0
+          }
+        ],
+        "gardenLiveness": [
+          {
+            "plotId": "y-garden-2",
+            "actorId": "mia",
+            "phase": "PLANT",
+            "ageMinutes": 0,
+            "unobservedMinutes": 0,
+            "workedMinutes": 0,
+            "leaseExpired": false,
+            "distance": 33,
+            "context": "cafe",
+            "activity": "WAIT",
+            "rest": null,
+            "blocks": [
+              "CARE",
+              "NOT_AT_STATION"
+            ]
+          }
+        ],
+        "plots": [
+          {
+            "id": "y-garden-1",
+            "plantedAt": null,
+            "tendedAt": null
+          },
+          {
+            "id": "y-garden-2",
+            "crop": "lettuce",
+            "plantedAt": null,
+            "tendedAt": null
+          }
+        ]
+      },
+      {
+        "minute": 555,
+        "events": 680,
+        "actors": [
+          {
+            "id": "jonas",
+            "hunger": 44,
+            "tile": {
+              "x": 42,
+              "y": 19
+            },
+            "goal": {
+              "blockedSteps": 0,
+              "x": 40,
+              "y": 28
+            },
+            "energy": 65,
+            "stress": 26,
+            "recoveryRequired": false,
+            "rest": null,
+            "activity": "WAIT",
+            "bladder": 75,
+            "hygiene": 57
+          },
+          {
+            "id": "lea",
+            "hunger": 71,
+            "tile": {
+              "x": 39,
+              "y": 10
+            },
+            "goal": {
+              "blockedSteps": 0,
+              "x": 39,
+              "y": 5
+            },
+            "energy": 73,
+            "stress": 24,
+            "recoveryRequired": false,
+            "rest": null,
+            "activity": "WAIT",
+            "bladder": 72,
+            "hygiene": 45
+          },
+          {
+            "id": "mia",
+            "hunger": 42,
+            "tile": {
+              "x": 38,
+              "y": 6
+            },
+            "goal": null,
+            "energy": 83,
+            "stress": 28,
+            "recoveryRequired": false,
+            "rest": null,
+            "activity": "WAIT",
+            "bladder": 77,
+            "hygiene": 50
+          },
+          {
+            "id": "nora",
+            "hunger": 50,
+            "tile": {
+              "x": 38,
+              "y": 5
+            },
+            "goal": null,
+            "energy": 84,
+            "stress": 35,
+            "recoveryRequired": false,
+            "rest": null,
+            "activity": "WAIT",
+            "bladder": 83,
+            "hygiene": 52
+          },
+          {
+            "id": "sarah",
+            "hunger": 46,
+            "tile": {
+              "x": 42,
+              "y": 21
+            },
+            "goal": {
+              "blockedSteps": 0,
+              "x": 27,
+              "y": 28
+            },
+            "energy": 74,
+            "stress": 30,
+            "recoveryRequired": false,
+            "rest": null,
+            "activity": "WAIT",
+            "bladder": 86,
+            "hygiene": 45
+          },
+          {
+            "id": "tim",
+            "hunger": 75,
+            "tile": {
+              "x": 39,
+              "y": 7
+            },
+            "goal": {
+              "blockedSteps": 0,
+              "x": 42,
+              "y": 23
+            },
+            "energy": 78,
+            "stress": 29,
+            "recoveryRequired": false,
+            "rest": null,
+            "activity": "WAIT",
+            "bladder": 73,
+            "hygiene": 52
+          }
+        ],
+        "food": {
+          "apple": 4,
+          "bread": 0
+        },
+        "foodSupply": {
+          "task": null,
+          "history": [],
+          "remaining": {
+            "apple": 48,
+            "bread": 48
+          },
+          "delivered": {
+            "apple": 0,
+            "bread": 0
+          }
+        },
+        "consumed": {
+          "apple": 0,
+          "bread": 4
+        },
+        "produce": {},
+        "water": {
+          "source": 60,
+          "canister": 0,
+          "tank": 80,
+          "task": null
+        },
+        "cashCents": 60000,
+        "resourceAwareness": {
+          "kind": "NOMINAL_SHARED_FOOD_V1",
+          "residentCount": 6,
+          "dailyPoints": 288,
+          "ready": {
+            "bread": 0,
+            "apple": 4
+          },
+          "depot": {
+            "bread": 48,
+            "apple": 48
+          },
+          "cargo": {
+            "bread": 0,
+            "apple": 0
+          },
+          "pending": {
+            "bread": 0,
+            "apple": 0
+          },
+          "readyDays": 0.3055555555555556,
+          "stockDays": 9.805555555555555,
+          "includingPendingDays": 9.805555555555555,
+          "pendingDueInMinutes": null,
+          "financial": {
+            "balanceCents": 60000,
+            "basketCents": 1650,
+            "discretionaryCents": 58350,
+            "daysOfBasket": 36.36363636363637
+          },
+          "targetDays": 3,
+          "targetPoints": 864,
+          "gapPoints": 0,
+          "logisticsNeeded": true,
+          "financialPressure": "NORMAL",
+          "horizons": [
+            {
+              "days": 1,
+              "uncoveredPoints": 0,
+              "foodCostLowerBoundCents": 0,
+              "cashAfterFoodLowerBoundCents": 60000
+            },
+            {
+              "days": 3,
+              "uncoveredPoints": 0,
+              "foodCostLowerBoundCents": 0,
+              "cashAfterFoodLowerBoundCents": 60000
+            },
+            {
+              "days": 7,
+              "uncoveredPoints": 0,
+              "foodCostLowerBoundCents": 0,
+              "cashAfterFoodLowerBoundCents": 60000
+            }
+          ],
+          "marketDailyCapacityPoints": 684,
+          "expectedIncomeCents": null
+        },
+        "financialPressure": {
+          "balanceCents": 60000,
+          "basketCents": 1650,
+          "discretionaryCents": 58350,
+          "daysOfBasket": 36.36363636363637
+        },
+        "earnedCents": 0,
+        "condition": {
+          "computer": 120,
+          "door:entrance-hall-door": 120,
+          "door:front-door": 120,
+          "door:living-workshop-threshold": 120,
+          "door:room-door-jonas": 120,
+          "door:room-door-lea": 120,
+          "door:room-door-mia": 120,
+          "door:room-door-nora": 120,
+          "door:room-door-sarah": 120,
+          "door:room-door-tim": 120,
+          "door:shared-bath-door": 120,
+          "door:shared-living-door": 120,
+          "door:shared-pantry-door": 120,
+          "door:shared-utility-door": 120,
+          "door:shared-wc-door": 120,
+          "door:shared-workshop-door": 120,
+          "door:vacant-door": 120,
+          "door:vacant-kitchen-threshold": 120,
+          "pump": 120,
+          "stove": 120,
+          "workbench": 120
+        },
+        "toolDurability": {
+          "tool-start-0": 24,
+          "tool-start-1": 30,
+          "tool-start-2": 36,
+          "tool-start-3": 40,
+          "tool-start-4": 40
+        },
+        "basketCustody": [
+          {
+            "id": "tool-start-2",
+            "location": {
+              "id": "house-cabinet",
+              "kind": "STORAGE"
+            },
+            "condition": "GOOD"
+          }
+        ],
+        "basketReceipts": [],
+        "basketLoads": [],
+        "equipmentJob": null,
+        "toolJob": null,
+        "orders": 0,
+        "services": 0,
+        "trade": 0,
+        "proposals": 0,
+        "gardenJobs": [
+          {
+            "actorId": "nora",
+            "assignedAt": 549,
+            "carried": 0,
+            "observedAt": null,
+            "phase": "PLANT",
+            "plotId": "y-garden-1",
+            "seedKind": "typed",
+            "selectedCrop": "radish",
+            "workedMinutes": 0
+          },
+          {
+            "actorId": "mia",
+            "assignedAt": 540,
+            "carried": 0,
+            "observedAt": null,
+            "phase": "PLANT",
+            "plotId": "y-garden-2",
+            "seedKind": "typed",
+            "selectedCrop": "lettuce",
+            "workedMinutes": 0
+          }
+        ],
+        "gardenLiveness": [
+          {
+            "plotId": "y-garden-1",
+            "actorId": "nora",
+            "phase": "PLANT",
+            "ageMinutes": 6,
+            "unobservedMinutes": 6,
+            "workedMinutes": 0,
+            "leaseExpired": false,
+            "distance": 34,
+            "context": "cafe",
+            "activity": "WAIT",
+            "rest": null,
+            "blocks": [
+              "CARE",
+              "NOT_AT_STATION"
+            ]
+          },
+          {
+            "plotId": "y-garden-2",
+            "actorId": "mia",
+            "phase": "PLANT",
+            "ageMinutes": 15,
+            "unobservedMinutes": 15,
+            "workedMinutes": 0,
+            "leaseExpired": false,
+            "distance": 33,
+            "context": "cafe",
+            "activity": "WAIT",
+            "rest": null,
+            "blocks": [
+              "CARE",
+              "NOT_AT_STATION"
+            ]
+          }
+        ],
+        "plots": [
+          {
+            "id": "y-garden-1",
+            "crop": "radish",
+            "plantedAt": null,
+            "tendedAt": null
+          },
+          {
+            "id": "y-garden-2",
+            "crop": "lettuce",
+            "plantedAt": null,
+            "tendedAt": null
+          }
+        ]
+      },
+      {
+        "minute": 570,
+        "events": 782,
+        "actors": [
+          {
+            "id": "jonas",
+            "hunger": 45,
+            "tile": {
+              "x": 40,
+              "y": 28
+            },
+            "goal": null,
+            "energy": 65,
+            "stress": 26,
+            "recoveryRequired": false,
+            "rest": null,
+            "activity": "WAIT",
+            "bladder": 76,
+            "hygiene": 57
+          },
+          {
+            "id": "lea",
+            "hunger": 49,
+            "tile": {
+              "x": 44,
+              "y": 5
+            },
+            "goal": {
+              "blockedSteps": 0,
+              "x": 11,
+              "y": 36
+            },
+            "energy": 72,
+            "stress": 24,
+            "recoveryRequired": false,
+            "rest": null,
+            "activity": "WAIT",
+            "bladder": 73,
+            "hygiene": 45
+          },
+          {
+            "id": "mia",
+            "hunger": 43,
+            "tile": {
+              "x": 38,
+              "y": 6
+            },
+            "goal": null,
+            "energy": 83,
+            "stress": 28,
+            "recoveryRequired": false,
+            "rest": null,
+            "activity": "WAIT",
+            "bladder": 78,
+            "hygiene": 50
+          },
+          {
+            "id": "nora",
+            "hunger": 50,
+            "tile": {
+              "x": 38,
+              "y": 5
+            },
+            "goal": null,
+            "energy": 84,
+            "stress": 35,
+            "recoveryRequired": false,
+            "rest": null,
+            "activity": "WAIT",
+            "bladder": 84,
+            "hygiene": 52
+          },
+          {
+            "id": "sarah",
+            "hunger": 47,
+            "tile": {
+              "x": 31,
+              "y": 25
+            },
+            "goal": {
+              "blockedSteps": 0,
+              "x": 27,
+              "y": 28
+            },
+            "energy": 73,
+            "stress": 30,
+            "recoveryRequired": false,
+            "rest": null,
+            "activity": "WAIT",
+            "bladder": 87,
+            "hygiene": 45
+          },
+          {
+            "id": "tim",
+            "hunger": 76,
+            "tile": {
+              "x": 42,
+              "y": 18
+            },
+            "goal": {
+              "blockedSteps": 0,
+              "x": 42,
+              "y": 23
+            },
+            "energy": 77,
+            "stress": 29,
+            "recoveryRequired": false,
+            "rest": null,
+            "activity": "WAIT",
+            "bladder": 74,
+            "hygiene": 52
+          }
+        ],
+        "food": {
+          "apple": 3,
+          "bread": 0
+        },
+        "foodSupply": {
+          "task": {
+            "actorId": "lea",
+            "food": "bread",
+            "phase": "COLLECT",
+            "pickedAt": null,
+            "quantity": 0,
+            "startedAt": 564
+          },
+          "history": [
+            {
+              "actorId": "lea",
+              "food": "bread",
+              "id": "food-supply-738",
+              "kind": "ASSIGNED",
+              "minute": 564,
+              "quantity": 0
+            }
+          ],
+          "remaining": {
+            "apple": 48,
+            "bread": 48
+          },
+          "delivered": {
+            "apple": 0,
+            "bread": 0
+          }
+        },
+        "consumed": {
+          "apple": 1,
+          "bread": 4
+        },
+        "produce": {},
+        "water": {
+          "source": 60,
+          "canister": 0,
+          "tank": 80,
+          "task": null
+        },
+        "cashCents": 60000,
+        "resourceAwareness": {
+          "kind": "NOMINAL_SHARED_FOOD_V1",
+          "residentCount": 6,
+          "dailyPoints": 288,
+          "ready": {
+            "bread": 0,
+            "apple": 3
+          },
+          "depot": {
+            "bread": 48,
+            "apple": 48
+          },
+          "cargo": {
+            "bread": 0,
+            "apple": 0
+          },
+          "pending": {
+            "bread": 0,
+            "apple": 0
+          },
+          "readyDays": 0.22916666666666666,
+          "stockDays": 9.729166666666666,
+          "includingPendingDays": 9.729166666666666,
+          "pendingDueInMinutes": null,
+          "financial": {
+            "balanceCents": 60000,
+            "basketCents": 1650,
+            "discretionaryCents": 58350,
+            "daysOfBasket": 36.36363636363637
+          },
+          "targetDays": 3,
+          "targetPoints": 864,
+          "gapPoints": 0,
+          "logisticsNeeded": true,
+          "financialPressure": "NORMAL",
+          "horizons": [
+            {
+              "days": 1,
+              "uncoveredPoints": 0,
+              "foodCostLowerBoundCents": 0,
+              "cashAfterFoodLowerBoundCents": 60000
+            },
+            {
+              "days": 3,
+              "uncoveredPoints": 0,
+              "foodCostLowerBoundCents": 0,
+              "cashAfterFoodLowerBoundCents": 60000
+            },
+            {
+              "days": 7,
+              "uncoveredPoints": 0,
+              "foodCostLowerBoundCents": 0,
+              "cashAfterFoodLowerBoundCents": 60000
+            }
+          ],
+          "marketDailyCapacityPoints": 684,
+          "expectedIncomeCents": null
+        },
+        "financialPressure": {
+          "balanceCents": 60000,
+          "basketCents": 1650,
+          "discretionaryCents": 58350,
+          "daysOfBasket": 36.36363636363637
+        },
+        "earnedCents": 0,
+        "condition": {
+          "computer": 120,
+          "door:entrance-hall-door": 120,
+          "door:front-door": 120,
+          "door:living-workshop-threshold": 120,
+          "door:room-door-jonas": 120,
+          "door:room-door-lea": 120,
+          "door:room-door-mia": 120,
+          "door:room-door-nora": 120,
+          "door:room-door-sarah": 120,
+          "door:room-door-tim": 120,
+          "door:shared-bath-door": 120,
+          "door:shared-living-door": 120,
+          "door:shared-pantry-door": 120,
+          "door:shared-utility-door": 120,
+          "door:shared-wc-door": 120,
+          "door:shared-workshop-door": 120,
+          "door:vacant-door": 120,
+          "door:vacant-kitchen-threshold": 120,
+          "pump": 120,
+          "stove": 120,
+          "workbench": 120
+        },
+        "toolDurability": {
+          "tool-start-0": 24,
+          "tool-start-1": 30,
+          "tool-start-2": 36,
+          "tool-start-3": 40,
+          "tool-start-4": 40
+        },
+        "basketCustody": [
+          {
+            "id": "tool-start-2",
+            "location": {
+              "id": "lea",
+              "kind": "CARRIED"
+            },
+            "condition": "GOOD"
+          }
+        ],
+        "basketReceipts": [
+          {
+            "actorId": "lea",
+            "after": {
+              "access": "COMMUNITY",
+              "condition": "GOOD",
+              "id": "tool-start-2",
+              "kind": "basket",
+              "location": {
+                "id": "lea",
+                "kind": "CARRIED"
+              },
+              "owner": {
+                "id": null,
+                "kind": "COMMUNITY"
+              },
+              "quantity": 1,
+              "title": "Erntekorb",
+              "unit": "St\u00fcck"
+            },
+            "attempted": "TAKE",
+            "before": {
+              "access": "COMMUNITY",
+              "condition": "GOOD",
+              "id": "tool-start-2",
+              "kind": "basket",
+              "location": {
+                "id": "house-cabinet",
+                "kind": "STORAGE"
+              },
+              "owner": {
+                "id": null,
+                "kind": "COMMUNITY"
+              },
+              "quantity": 1,
+              "title": "Erntekorb",
+              "unit": "St\u00fcck"
+            },
+            "id": "prop-basket-supply-take-761",
+            "itemId": "tool-start-2",
+            "kind": "TAKE",
+            "minute": 566,
+            "otherId": null,
+            "quantity": 1,
+            "reason": null,
+            "requestedQuantity": 1,
+            "resultItemId": "tool-start-2",
+            "storageId": "house-cabinet"
+          }
+        ],
+        "basketLoads": [],
+        "equipmentJob": null,
+        "toolJob": null,
+        "orders": 0,
+        "services": 0,
+        "trade": 0,
+        "proposals": 0,
+        "gardenJobs": [
+          {
+            "actorId": "nora",
+            "assignedAt": 549,
+            "carried": 0,
+            "observedAt": null,
+            "phase": "PLANT",
+            "plotId": "y-garden-1",
+            "seedKind": "typed",
+            "selectedCrop": "radish",
+            "workedMinutes": 0
+          },
+          {
+            "actorId": "mia",
+            "assignedAt": 540,
+            "carried": 0,
+            "observedAt": null,
+            "phase": "PLANT",
+            "plotId": "y-garden-2",
+            "seedKind": "typed",
+            "selectedCrop": "lettuce",
+            "workedMinutes": 0
+          }
+        ],
+        "gardenLiveness": [
+          {
+            "plotId": "y-garden-1",
+            "actorId": "nora",
+            "phase": "PLANT",
+            "ageMinutes": 21,
+            "unobservedMinutes": 21,
+            "workedMinutes": 0,
+            "leaseExpired": false,
+            "distance": 34,
+            "context": "cafe",
+            "activity": "WAIT",
+            "rest": null,
+            "blocks": [
+              "CARE",
+              "NOT_AT_STATION"
+            ]
+          },
+          {
+            "plotId": "y-garden-2",
+            "actorId": "mia",
+            "phase": "PLANT",
+            "ageMinutes": 30,
+            "unobservedMinutes": 30,
+            "workedMinutes": 0,
+            "leaseExpired": false,
+            "distance": 33,
+            "context": "cafe",
+            "activity": "WAIT",
+            "rest": null,
+            "blocks": [
+              "CARE",
+              "NOT_AT_STATION"
+            ]
+          }
+        ],
+        "plots": [
+          {
+            "id": "y-garden-1",
+            "crop": "radish",
+            "plantedAt": null,
+            "tendedAt": null
+          },
+          {
+            "id": "y-garden-2",
+            "crop": "lettuce",
+            "plantedAt": null,
+            "tendedAt": null
+          }
+        ]
+      },
+      {
+        "minute": 585,
+        "events": 873,
+        "actors": [
+          {
+            "id": "jonas",
+            "hunger": 45,
+            "tile": {
+              "x": 40,
+              "y": 23
+            },
+            "goal": {
+              "blockedSteps": 0,
+              "x": 37,
+              "y": 23
+            },
+            "energy": 64,
+            "stress": 26,
+            "recoveryRequired": false,
+            "rest": null,
+            "activity": "WAIT",
+            "bladder": 77,
+            "hygiene": 56
+          },
+          {
+            "id": "lea",
+            "hunger": 49,
+            "tile": {
+              "x": 45,
+              "y": 13
+            },
+            "goal": null,
+            "energy": 72,
+            "stress": 24,
+            "recoveryRequired": false,
+            "rest": null,
+            "activity": "WAIT",
+            "bladder": 74,
+            "hygiene": 44
+          },
+          {
+            "id": "mia",
+            "hunger": 43,
+            "tile": {
+              "x": 38,
+              "y": 6
+            },
+            "goal": null,
+            "energy": 82,
+            "stress": 28,
+            "recoveryRequired": false,
+            "rest": null,
+            "activity": "WAIT",
+            "bladder": 79,
+            "hygiene": 49
+          },
+          {
+            "id": "nora",
+            "hunger": 51,
+            "tile": {
+              "x": 38,
+              "y": 5
+            },
+            "goal": {
+              "blockedSteps": 0,
+              "x": 40,
+              "y": 28
+            },
+            "energy": 83,
+            "stress": 35,
+            "recoveryRequired": false,
+            "rest": null,
+            "activity": "WAIT",
+            "bladder": 85,
+            "hygiene": 51
+          },
+          {
+            "id": "sarah",
+            "hunger": 47,
+            "tile": {
+              "x": 30,
+              "y": 27
+            },
+            "goal": {
+              "blockedSteps": 0,
+              "x": 45,
+              "y": 12
+            },
+            "energy": 73,
+            "stress": 30,
+            "recoveryRequired": false,
+            "rest": null,
+            "activity": "WAIT",
+            "bladder": 0,
+            "hygiene": 44
+          },
+          {
+            "id": "tim",
+            "hunger": 76,
+            "tile": {
+              "x": 42,
+              "y": 23
+            },
+            "goal": null,
+            "energy": 77,
+            "stress": 29,
+            "recoveryRequired": false,
+            "rest": null,
+            "activity": "WAIT",
+            "bladder": 75,
+            "hygiene": 51
+          }
+        ],
+        "food": {
+          "apple": 3,
+          "bread": 0
+        },
+        "foodSupply": {
+          "task": {
+            "actorId": "lea",
+            "food": "bread",
+            "phase": "COLLECT",
+            "pickedAt": null,
+            "quantity": 0,
+            "startedAt": 564
+          },
+          "history": [
+            {
+              "actorId": "lea",
+              "food": "bread",
+              "id": "food-supply-738",
+              "kind": "ASSIGNED",
+              "minute": 564,
+              "quantity": 0
+            }
+          ],
+          "remaining": {
+            "apple": 48,
+            "bread": 48
+          },
+          "delivered": {
+            "apple": 0,
+            "bread": 0
+          }
+        },
+        "consumed": {
+          "apple": 1,
+          "bread": 4
+        },
+        "produce": {},
+        "water": {
+          "source": 60,
+          "canister": 0,
+          "tank": 79,
+          "task": null
+        },
+        "cashCents": 60000,
+        "resourceAwareness": {
+          "kind": "NOMINAL_SHARED_FOOD_V1",
+          "residentCount": 6,
+          "dailyPoints": 288,
+          "ready": {
+            "bread": 0,
+            "apple": 3
+          },
+          "depot": {
+            "bread": 48,
+            "apple": 48
+          },
+          "cargo": {
+            "bread": 0,
+            "apple": 0
+          },
+          "pending": {
+            "bread": 0,
+            "apple": 0
+          },
+          "readyDays": 0.22916666666666666,
+          "stockDays": 9.729166666666666,
+          "includingPendingDays": 9.729166666666666,
+          "pendingDueInMinutes": null,
+          "financial": {
+            "balanceCents": 60000,
+            "basketCents": 1650,
+            "discretionaryCents": 58350,
+            "daysOfBasket": 36.36363636363637
+          },
+          "targetDays": 3,
+          "targetPoints": 864,
+          "gapPoints": 0,
+          "logisticsNeeded": true,
+          "financialPressure": "NORMAL",
+          "horizons": [
+            {
+              "days": 1,
+              "uncoveredPoints": 0,
+              "foodCostLowerBoundCents": 0,
+              "cashAfterFoodLowerBoundCents": 60000
+            },
+            {
+              "days": 3,
+              "uncoveredPoints": 0,
+              "foodCostLowerBoundCents": 0,
+              "cashAfterFoodLowerBoundCents": 60000
+            },
+            {
+              "days": 7,
+              "uncoveredPoints": 0,
+              "foodCostLowerBoundCents": 0,
+              "cashAfterFoodLowerBoundCents": 60000
+            }
+          ],
+          "marketDailyCapacityPoints": 684,
+          "expectedIncomeCents": null
+        },
+        "financialPressure": {
+          "balanceCents": 60000,
+          "basketCents": 1650,
+          "discretionaryCents": 58350,
+          "daysOfBasket": 36.36363636363637
+        },
+        "earnedCents": 0,
+        "condition": {
+          "computer": 120,
+          "door:entrance-hall-door": 120,
+          "door:front-door": 120,
+          "door:living-workshop-threshold": 120,
+          "door:room-door-jonas": 120,
+          "door:room-door-lea": 120,
+          "door:room-door-mia": 120,
+          "door:room-door-nora": 120,
+          "door:room-door-sarah": 120,
+          "door:room-door-tim": 120,
+          "door:shared-bath-door": 120,
+          "door:shared-living-door": 120,
+          "door:shared-pantry-door": 120,
+          "door:shared-utility-door": 120,
+          "door:shared-wc-door": 120,
+          "door:shared-workshop-door": 120,
+          "door:vacant-door": 120,
+          "door:vacant-kitchen-threshold": 120,
+          "pump": 120,
+          "stove": 120,
+          "workbench": 120
+        },
+        "toolDurability": {
+          "tool-start-0": 24,
+          "tool-start-1": 30,
+          "tool-start-2": 36,
+          "tool-start-3": 40,
+          "tool-start-4": 40
+        },
+        "basketCustody": [
+          {
+            "id": "tool-start-2",
+            "location": {
+              "id": "lea",
+              "kind": "CARRIED"
+            },
+            "condition": "GOOD"
+          }
+        ],
+        "basketReceipts": [
+          {
+            "actorId": "lea",
+            "after": {
+              "access": "COMMUNITY",
+              "condition": "GOOD",
+              "id": "tool-start-2",
+              "kind": "basket",
+              "location": {
+                "id": "lea",
+                "kind": "CARRIED"
+              },
+              "owner": {
+                "id": null,
+                "kind": "COMMUNITY"
+              },
+              "quantity": 1,
+              "title": "Erntekorb",
+              "unit": "St\u00fcck"
+            },
+            "attempted": "TAKE",
+            "before": {
+              "access": "COMMUNITY",
+              "condition": "GOOD",
+              "id": "tool-start-2",
+              "kind": "basket",
+              "location": {
+                "id": "house-cabinet",
+                "kind": "STORAGE"
+              },
+              "owner": {
+                "id": null,
+                "kind": "COMMUNITY"
+              },
+              "quantity": 1,
+              "title": "Erntekorb",
+              "unit": "St\u00fcck"
+            },
+            "id": "prop-basket-supply-take-761",
+            "itemId": "tool-start-2",
+            "kind": "TAKE",
+            "minute": 566,
+            "otherId": null,
+            "quantity": 1,
+            "reason": null,
+            "requestedQuantity": 1,
+            "resultItemId": "tool-start-2",
+            "storageId": "house-cabinet"
+          }
+        ],
+        "basketLoads": [],
+        "equipmentJob": null,
+        "toolJob": null,
+        "orders": 0,
+        "services": 0,
+        "trade": 0,
+        "proposals": 0,
+        "gardenJobs": [
+          {
+            "actorId": "nora",
+            "assignedAt": 549,
+            "carried": 0,
+            "observedAt": null,
+            "phase": "PLANT",
+            "plotId": "y-garden-1",
+            "seedKind": "typed",
+            "selectedCrop": "radish",
+            "workedMinutes": 0
+          },
+          {
+            "actorId": "mia",
+            "assignedAt": 540,
+            "carried": 0,
+            "observedAt": null,
+            "phase": "PLANT",
+            "plotId": "y-garden-2",
+            "seedKind": "typed",
+            "selectedCrop": "lettuce",
+            "workedMinutes": 0
+          }
+        ],
+        "gardenLiveness": [
+          {
+            "plotId": "y-garden-1",
+            "actorId": "nora",
+            "phase": "PLANT",
+            "ageMinutes": 36,
+            "unobservedMinutes": 36,
+            "workedMinutes": 0,
+            "leaseExpired": false,
+            "distance": 34,
+            "context": "cafe",
+            "activity": "WAIT",
+            "rest": null,
+            "blocks": [
+              "CARE",
+              "ACTIVE_ROUTE",
+              "NOT_AT_STATION"
+            ]
+          },
+          {
+            "plotId": "y-garden-2",
+            "actorId": "mia",
+            "phase": "PLANT",
+            "ageMinutes": 45,
+            "unobservedMinutes": 45,
+            "workedMinutes": 0,
+            "leaseExpired": false,
+            "distance": 33,
+            "context": "cafe",
+            "activity": "WAIT",
+            "rest": null,
+            "blocks": [
+              "CARE",
+              "NOT_AT_STATION"
+            ]
+          }
+        ],
+        "plots": [
+          {
+            "id": "y-garden-1",
+            "crop": "radish",
+            "plantedAt": null,
+            "tendedAt": null
+          },
+          {
+            "id": "y-garden-2",
+            "crop": "lettuce",
+            "plantedAt": null,
+            "tendedAt": null
+          }
+        ]
+      },
+      {
+        "minute": 600,
+        "events": 979,
+        "actors": [
+          {
+            "id": "jonas",
+            "hunger": 46,
+            "tile": {
+              "x": 43,
+              "y": 21
+            },
+            "goal": {
+              "blockedSteps": 0,
+              "x": 43,
+              "y": 12
+            },
+            "energy": 63,
+            "stress": 26,
+            "recoveryRequired": false,
+            "rest": null,
+            "activity": "WAIT",
+            "bladder": 78,
+            "hygiene": 56
+          },
+          {
+            "id": "lea",
+            "hunger": 50,
+            "tile": {
+              "x": 45,
+              "y": 13
+            },
+            "goal": null,
+            "energy": 72,
+            "stress": 24,
+            "recoveryRequired": false,
+            "rest": null,
+            "activity": "WAIT",
+            "bladder": 75,
+            "hygiene": 44
+          },
+          {
+            "id": "mia",
+            "hunger": 44,
+            "tile": {
+              "x": 41,
+              "y": 12
+            },
+            "goal": {
+              "blockedSteps": 0,
+              "x": 27,
+              "y": 28
+            },
+            "energy": 82,
+            "stress": 28,
+            "recoveryRequired": false,
+            "rest": null,
+            "activity": "WAIT",
+            "bladder": 80,
+            "hygiene": 49
+          },
+          {
+            "id": "nora",
+            "hunger": 51,
+            "tile": {
+              "x": 42,
+              "y": 14
+            },
+            "goal": {
+              "blockedSteps": 0,
+              "x": 40,
+              "y": 28
+            },
+            "energy": 83,
+            "stress": 35,
+            "recoveryRequired": false,
+            "rest": null,
+            "activity": "WAIT",
+            "bladder": 86,
+            "hygiene": 51
+          },
+          {
+            "id": "sarah",
+            "hunger": 48,
+            "tile": {
+              "x": 42,
+              "y": 24
+            },
+            "goal": {
+              "blockedSteps": 0,
+              "x": 45,
+              "y": 12
+            },
+            "energy": 72,
+            "stress": 30,
+            "recoveryRequired": false,
+            "rest": null,
+            "activity": "WAIT",
+            "bladder": 1,
+            "hygiene": 44
+          },
+          {
+            "id": "tim",
+            "hunger": 77,
+            "tile": {
+              "x": 38,
+              "y": 23
+            },
+            "goal": null,
+            "energy": 77,
+            "stress": 29,
+            "recoveryRequired": false,
+            "rest": null,
+            "activity": "WAIT",
+            "bladder": 76,
+            "hygiene": 51
+          }
+        ],
+        "food": {
+          "apple": 3,
+          "bread": 0
+        },
+        "foodSupply": {
+          "task": {
+            "actorId": "lea",
+            "food": "bread",
+            "phase": "COLLECT",
+            "pickedAt": null,
+            "quantity": 0,
+            "startedAt": 564
+          },
+          "history": [
+            {
+              "actorId": "lea",
+              "food": "bread",
+              "id": "food-supply-738",
+              "kind": "ASSIGNED",
+              "minute": 564,
+              "quantity": 0
+            }
+          ],
+          "remaining": {
+            "apple": 48,
+            "bread": 48
+          },
+          "delivered": {
+            "apple": 0,
+            "bread": 0
+          }
+        },
+        "consumed": {
+          "apple": 1,
+          "bread": 4
+        },
+        "produce": {},
+        "water": {
+          "source": 60,
+          "canister": 0,
+          "tank": 79,
+          "task": null
+        },
+        "cashCents": 60000,
+        "resourceAwareness": {
+          "kind": "NOMINAL_SHARED_FOOD_V1",
+          "residentCount": 6,
+          "dailyPoints": 288,
+          "ready": {
+            "bread": 0,
+            "apple": 3
+          },
+          "depot": {
+            "bread": 48,
+            "apple": 48
+          },
+          "cargo": {
+            "bread": 0,
+            "apple": 0
+          },
+          "pending": {
+            "bread": 0,
+            "apple": 0
+          },
+          "readyDays": 0.22916666666666666,
+          "stockDays": 9.729166666666666,
+          "includingPendingDays": 9.729166666666666,
+          "pendingDueInMinutes": null,
+          "financial": {
+            "balanceCents": 60000,
+            "basketCents": 1650,
+            "discretionaryCents": 58350,
+            "daysOfBasket": 36.36363636363637
+          },
+          "targetDays": 3,
+          "targetPoints": 864,
+          "gapPoints": 0,
+          "logisticsNeeded": true,
+          "financialPressure": "NORMAL",
+          "horizons": [
+            {
+              "days": 1,
+              "uncoveredPoints": 0,
+              "foodCostLowerBoundCents": 0,
+              "cashAfterFoodLowerBoundCents": 60000
+            },
+            {
+              "days": 3,
+              "uncoveredPoints": 0,
+              "foodCostLowerBoundCents": 0,
+              "cashAfterFoodLowerBoundCents": 60000
+            },
+            {
+              "days": 7,
+              "uncoveredPoints": 0,
+              "foodCostLowerBoundCents": 0,
+              "cashAfterFoodLowerBoundCents": 60000
+            }
+          ],
+          "marketDailyCapacityPoints": 684,
+          "expectedIncomeCents": null
+        },
+        "financialPressure": {
+          "balanceCents": 60000,
+          "basketCents": 1650,
+          "discretionaryCents": 58350,
+          "daysOfBasket": 36.36363636363637
+        },
+        "earnedCents": 0,
+        "condition": {
+          "computer": 120,
+          "door:entrance-hall-door": 120,
+          "door:front-door": 120,
+          "door:living-workshop-threshold": 120,
+          "door:room-door-jonas": 120,
+          "door:room-door-lea": 120,
+          "door:room-door-mia": 120,
+          "door:room-door-nora": 120,
+          "door:room-door-sarah": 120,
+          "door:room-door-tim": 120,
+          "door:shared-bath-door": 120,
+          "door:shared-living-door": 120,
+          "door:shared-pantry-door": 120,
+          "door:shared-utility-door": 120,
+          "door:shared-wc-door": 120,
+          "door:shared-workshop-door": 120,
+          "door:vacant-door": 120,
+          "door:vacant-kitchen-threshold": 120,
+          "pump": 120,
+          "stove": 120,
+          "workbench": 120
+        },
+        "toolDurability": {
+          "tool-start-0": 24,
+          "tool-start-1": 30,
+          "tool-start-2": 36,
+          "tool-start-3": 40,
+          "tool-start-4": 40
+        },
+        "basketCustody": [
+          {
+            "id": "tool-start-2",
+            "location": {
+              "id": "lea",
+              "kind": "CARRIED"
+            },
+            "condition": "GOOD"
+          }
+        ],
+        "basketReceipts": [
+          {
+            "actorId": "lea",
+            "after": {
+              "access": "COMMUNITY",
+              "condition": "GOOD",
+              "id": "tool-start-2",
+              "kind": "basket",
+              "location": {
+                "id": "lea",
+                "kind": "CARRIED"
+              },
+              "owner": {
+                "id": null,
+                "kind": "COMMUNITY"
+              },
+              "quantity": 1,
+              "title": "Erntekorb",
+              "unit": "St\u00fcck"
+            },
+            "attempted": "TAKE",
+            "before": {
+              "access": "COMMUNITY",
+              "condition": "GOOD",
+              "id": "tool-start-2",
+              "kind": "basket",
+              "location": {
+                "id": "house-cabinet",
+                "kind": "STORAGE"
+              },
+              "owner": {
+                "id": null,
+                "kind": "COMMUNITY"
+              },
+              "quantity": 1,
+              "title": "Erntekorb",
+              "unit": "St\u00fcck"
+            },
+            "id": "prop-basket-supply-take-761",
+            "itemId": "tool-start-2",
+            "kind": "TAKE",
+            "minute": 566,
+            "otherId": null,
+            "quantity": 1,
+            "reason": null,
+            "requestedQuantity": 1,
+            "resultItemId": "tool-start-2",
+            "storageId": "house-cabinet"
+          }
+        ],
+        "basketLoads": [],
+        "equipmentJob": null,
+        "toolJob": null,
+        "orders": 0,
+        "services": 0,
+        "trade": 0,
+        "proposals": 0,
+        "gardenJobs": [
+          {
+            "actorId": "nora",
+            "assignedAt": 549,
+            "carried": 0,
+            "observedAt": null,
+            "phase": "PLANT",
+            "plotId": "y-garden-1",
+            "seedKind": "typed",
+            "selectedCrop": "radish",
+            "workedMinutes": 0
+          },
+          {
+            "actorId": "mia",
+            "assignedAt": 540,
+            "carried": 0,
+            "observedAt": null,
+            "phase": "PLANT",
+            "plotId": "y-garden-2",
+            "seedKind": "typed",
+            "selectedCrop": "lettuce",
+            "workedMinutes": 0
+          }
+        ],
+        "gardenLiveness": [
+          {
+            "plotId": "y-garden-1",
+            "actorId": "nora",
+            "phase": "PLANT",
+            "ageMinutes": 51,
+            "unobservedMinutes": 51,
+            "workedMinutes": 0,
+            "leaseExpired": false,
+            "distance": 26,
+            "context": "cafe",
+            "activity": "WAIT",
+            "rest": null,
+            "blocks": [
+              "CARE",
+              "ACTIVE_ROUTE",
+              "NOT_AT_STATION"
+            ]
+          },
+          {
+            "plotId": "y-garden-2",
+            "actorId": "mia",
+            "phase": "PLANT",
+            "ageMinutes": 60,
+            "unobservedMinutes": 60,
+            "workedMinutes": 0,
+            "leaseExpired": false,
+            "distance": 27,
+            "context": "cafe",
+            "activity": "WAIT",
+            "rest": null,
+            "blocks": [
+              "CARE",
+              "ACTIVE_ROUTE",
+              "NOT_AT_STATION"
+            ]
+          }
+        ],
+        "plots": [
+          {
+            "id": "y-garden-1",
+            "crop": "radish",
+            "plantedAt": null,
+            "tendedAt": null
+          },
+          {
+            "id": "y-garden-2",
+            "crop": "lettuce",
+            "plantedAt": null,
+            "tendedAt": null
+          }
+        ]
+      }
+    ],
+    "verifiedCheckpoints": [
+      {
+        "elapsedMinutes": 120,
+        "proof": {
+          "stateHash": "7f7391163fb7a59c8148a01f81ccc23cfbc50011c320d39596d89d5fa88ab56b",
+          "version": 979,
+          "events": 979
+        },
+        "coldReopen": true
+      }
+    ],
+    "elapsedMinutes": 120,
+    "mode": "offline autonomous engine dispatch; no external mind or manual actor commands",
+    "initialMinute": 480,
+    "financialForesightSamples": [
+      {
+        "minute": 480,
+        "preview": {
+          "status": "SCENARIOS_ONLY",
+          "balanceCents": 60000,
+          "purchaseCents": 0,
+          "currentlyAffordable": true,
+          "horizons": [
+            {
+              "days": 1,
+              "scenarioDueCents": 0,
+              "foodWithoutPendingCents": 0,
+              "foodWithScheduledCents": 0,
+              "cashWithoutPendingCents": 60000,
+              "cashWithScheduledCents": 60000,
+              "afterPurchaseWithoutPendingCents": 60000,
+              "afterPurchaseWithScheduledCents": 60000,
+              "discretionarySignal": "NO_MODELED_SHORTFALL"
+            },
+            {
+              "days": 3,
+              "scenarioDueCents": 0,
+              "foodWithoutPendingCents": 0,
+              "foodWithScheduledCents": 0,
+              "cashWithoutPendingCents": 60000,
+              "cashWithScheduledCents": 60000,
+              "afterPurchaseWithoutPendingCents": 60000,
+              "afterPurchaseWithScheduledCents": 60000,
+              "discretionarySignal": "NO_MODELED_SHORTFALL"
+            },
+            {
+              "days": 7,
+              "scenarioDueCents": 0,
+              "foodWithoutPendingCents": 0,
+              "foodWithScheduledCents": 0,
+              "cashWithoutPendingCents": 60000,
+              "cashWithScheduledCents": 60000,
+              "afterPurchaseWithoutPendingCents": 60000,
+              "afterPurchaseWithScheduledCents": 60000,
+              "discretionarySignal": "NO_MODELED_SHORTFALL"
+            }
+          ],
+          "expectedIncomeCents": null,
+          "incomeAssumedCents": 0,
+          "obligationCoverage": "HYPOTHETICAL_UNRESERVED_DUES_ONLY",
+          "scope": "SHARED_HOUSEHOLD",
+          "foodEscrowCents": 0,
+          "projectEscrowCents": 0,
+          "foodSpentCents": 0,
+          "projectSpentCents": 0,
+          "pendingDueInMinutes": null,
+          "readyDays": 0.7916666666666666,
+          "stockDays": 10.291666666666666,
+          "foodEstimate": "NOMINAL_PRICE_LOWER_BOUND_NOT_ACCESS_OR_FULL_LIVING_COST"
+        }
+      },
+      {
+        "minute": 495,
+        "preview": {
+          "status": "SCENARIOS_ONLY",
+          "balanceCents": 60000,
+          "purchaseCents": 0,
+          "currentlyAffordable": true,
+          "horizons": [
+            {
+              "days": 1,
+              "scenarioDueCents": 0,
+              "foodWithoutPendingCents": 0,
+              "foodWithScheduledCents": 0,
+              "cashWithoutPendingCents": 60000,
+              "cashWithScheduledCents": 60000,
+              "afterPurchaseWithoutPendingCents": 60000,
+              "afterPurchaseWithScheduledCents": 60000,
+              "discretionarySignal": "NO_MODELED_SHORTFALL"
+            },
+            {
+              "days": 3,
+              "scenarioDueCents": 0,
+              "foodWithoutPendingCents": 0,
+              "foodWithScheduledCents": 0,
+              "cashWithoutPendingCents": 60000,
+              "cashWithScheduledCents": 60000,
+              "afterPurchaseWithoutPendingCents": 60000,
+              "afterPurchaseWithScheduledCents": 60000,
+              "discretionarySignal": "NO_MODELED_SHORTFALL"
+            },
+            {
+              "days": 7,
+              "scenarioDueCents": 0,
+              "foodWithoutPendingCents": 0,
+              "foodWithScheduledCents": 0,
+              "cashWithoutPendingCents": 60000,
+              "cashWithScheduledCents": 60000,
+              "afterPurchaseWithoutPendingCents": 60000,
+              "afterPurchaseWithScheduledCents": 60000,
+              "discretionarySignal": "NO_MODELED_SHORTFALL"
+            }
+          ],
+          "expectedIncomeCents": null,
+          "incomeAssumedCents": 0,
+          "obligationCoverage": "HYPOTHETICAL_UNRESERVED_DUES_ONLY",
+          "scope": "SHARED_HOUSEHOLD",
+          "foodEscrowCents": 0,
+          "projectEscrowCents": 0,
+          "foodSpentCents": 0,
+          "projectSpentCents": 0,
+          "pendingDueInMinutes": null,
+          "readyDays": 0.7916666666666666,
+          "stockDays": 10.291666666666666,
+          "foodEstimate": "NOMINAL_PRICE_LOWER_BOUND_NOT_ACCESS_OR_FULL_LIVING_COST"
+        }
+      },
+      {
+        "minute": 510,
+        "preview": {
+          "status": "SCENARIOS_ONLY",
+          "balanceCents": 60000,
+          "purchaseCents": 0,
+          "currentlyAffordable": true,
+          "horizons": [
+            {
+              "days": 1,
+              "scenarioDueCents": 0,
+              "foodWithoutPendingCents": 0,
+              "foodWithScheduledCents": 0,
+              "cashWithoutPendingCents": 60000,
+              "cashWithScheduledCents": 60000,
+              "afterPurchaseWithoutPendingCents": 60000,
+              "afterPurchaseWithScheduledCents": 60000,
+              "discretionarySignal": "NO_MODELED_SHORTFALL"
+            },
+            {
+              "days": 3,
+              "scenarioDueCents": 0,
+              "foodWithoutPendingCents": 0,
+              "foodWithScheduledCents": 0,
+              "cashWithoutPendingCents": 60000,
+              "cashWithScheduledCents": 60000,
+              "afterPurchaseWithoutPendingCents": 60000,
+              "afterPurchaseWithScheduledCents": 60000,
+              "discretionarySignal": "NO_MODELED_SHORTFALL"
+            },
+            {
+              "days": 7,
+              "scenarioDueCents": 0,
+              "foodWithoutPendingCents": 0,
+              "foodWithScheduledCents": 0,
+              "cashWithoutPendingCents": 60000,
+              "cashWithScheduledCents": 60000,
+              "afterPurchaseWithoutPendingCents": 60000,
+              "afterPurchaseWithScheduledCents": 60000,
+              "discretionarySignal": "NO_MODELED_SHORTFALL"
+            }
+          ],
+          "expectedIncomeCents": null,
+          "incomeAssumedCents": 0,
+          "obligationCoverage": "HYPOTHETICAL_UNRESERVED_DUES_ONLY",
+          "scope": "SHARED_HOUSEHOLD",
+          "foodEscrowCents": 0,
+          "projectEscrowCents": 0,
+          "foodSpentCents": 0,
+          "projectSpentCents": 0,
+          "pendingDueInMinutes": null,
+          "readyDays": 0.7916666666666666,
+          "stockDays": 10.291666666666666,
+          "foodEstimate": "NOMINAL_PRICE_LOWER_BOUND_NOT_ACCESS_OR_FULL_LIVING_COST"
+        }
+      },
+      {
+        "minute": 525,
+        "preview": {
+          "status": "SCENARIOS_ONLY",
+          "balanceCents": 60000,
+          "purchaseCents": 0,
+          "currentlyAffordable": true,
+          "horizons": [
+            {
+              "days": 1,
+              "scenarioDueCents": 0,
+              "foodWithoutPendingCents": 0,
+              "foodWithScheduledCents": 0,
+              "cashWithoutPendingCents": 60000,
+              "cashWithScheduledCents": 60000,
+              "afterPurchaseWithoutPendingCents": 60000,
+              "afterPurchaseWithScheduledCents": 60000,
+              "discretionarySignal": "NO_MODELED_SHORTFALL"
+            },
+            {
+              "days": 3,
+              "scenarioDueCents": 0,
+              "foodWithoutPendingCents": 0,
+              "foodWithScheduledCents": 0,
+              "cashWithoutPendingCents": 60000,
+              "cashWithScheduledCents": 60000,
+              "afterPurchaseWithoutPendingCents": 60000,
+              "afterPurchaseWithScheduledCents": 60000,
+              "discretionarySignal": "NO_MODELED_SHORTFALL"
+            },
+            {
+              "days": 7,
+              "scenarioDueCents": 0,
+              "foodWithoutPendingCents": 0,
+              "foodWithScheduledCents": 0,
+              "cashWithoutPendingCents": 60000,
+              "cashWithScheduledCents": 60000,
+              "afterPurchaseWithoutPendingCents": 60000,
+              "afterPurchaseWithScheduledCents": 60000,
+              "discretionarySignal": "NO_MODELED_SHORTFALL"
+            }
+          ],
+          "expectedIncomeCents": null,
+          "incomeAssumedCents": 0,
+          "obligationCoverage": "HYPOTHETICAL_UNRESERVED_DUES_ONLY",
+          "scope": "SHARED_HOUSEHOLD",
+          "foodEscrowCents": 0,
+          "projectEscrowCents": 0,
+          "foodSpentCents": 0,
+          "projectSpentCents": 0,
+          "pendingDueInMinutes": null,
+          "readyDays": 0.7916666666666666,
+          "stockDays": 10.291666666666666,
+          "foodEstimate": "NOMINAL_PRICE_LOWER_BOUND_NOT_ACCESS_OR_FULL_LIVING_COST"
+        }
+      },
+      {
+        "minute": 540,
+        "preview": {
+          "status": "SCENARIOS_ONLY",
+          "balanceCents": 60000,
+          "purchaseCents": 0,
+          "currentlyAffordable": true,
+          "horizons": [
+            {
+              "days": 1,
+              "scenarioDueCents": 0,
+              "foodWithoutPendingCents": 0,
+              "foodWithScheduledCents": 0,
+              "cashWithoutPendingCents": 60000,
+              "cashWithScheduledCents": 60000,
+              "afterPurchaseWithoutPendingCents": 60000,
+              "afterPurchaseWithScheduledCents": 60000,
+              "discretionarySignal": "NO_MODELED_SHORTFALL"
+            },
+            {
+              "days": 3,
+              "scenarioDueCents": 0,
+              "foodWithoutPendingCents": 0,
+              "foodWithScheduledCents": 0,
+              "cashWithoutPendingCents": 60000,
+              "cashWithScheduledCents": 60000,
+              "afterPurchaseWithoutPendingCents": 60000,
+              "afterPurchaseWithScheduledCents": 60000,
+              "discretionarySignal": "NO_MODELED_SHORTFALL"
+            },
+            {
+              "days": 7,
+              "scenarioDueCents": 0,
+              "foodWithoutPendingCents": 0,
+              "foodWithScheduledCents": 0,
+              "cashWithoutPendingCents": 60000,
+              "cashWithScheduledCents": 60000,
+              "afterPurchaseWithoutPendingCents": 60000,
+              "afterPurchaseWithScheduledCents": 60000,
+              "discretionarySignal": "NO_MODELED_SHORTFALL"
+            }
+          ],
+          "expectedIncomeCents": null,
+          "incomeAssumedCents": 0,
+          "obligationCoverage": "HYPOTHETICAL_UNRESERVED_DUES_ONLY",
+          "scope": "SHARED_HOUSEHOLD",
+          "foodEscrowCents": 0,
+          "projectEscrowCents": 0,
+          "foodSpentCents": 0,
+          "projectSpentCents": 0,
+          "pendingDueInMinutes": null,
+          "readyDays": 0.4270833333333333,
+          "stockDays": 9.927083333333334,
+          "foodEstimate": "NOMINAL_PRICE_LOWER_BOUND_NOT_ACCESS_OR_FULL_LIVING_COST"
+        }
+      },
+      {
+        "minute": 555,
+        "preview": {
+          "status": "SCENARIOS_ONLY",
+          "balanceCents": 60000,
+          "purchaseCents": 0,
+          "currentlyAffordable": true,
+          "horizons": [
+            {
+              "days": 1,
+              "scenarioDueCents": 0,
+              "foodWithoutPendingCents": 0,
+              "foodWithScheduledCents": 0,
+              "cashWithoutPendingCents": 60000,
+              "cashWithScheduledCents": 60000,
+              "afterPurchaseWithoutPendingCents": 60000,
+              "afterPurchaseWithScheduledCents": 60000,
+              "discretionarySignal": "NO_MODELED_SHORTFALL"
+            },
+            {
+              "days": 3,
+              "scenarioDueCents": 0,
+              "foodWithoutPendingCents": 0,
+              "foodWithScheduledCents": 0,
+              "cashWithoutPendingCents": 60000,
+              "cashWithScheduledCents": 60000,
+              "afterPurchaseWithoutPendingCents": 60000,
+              "afterPurchaseWithScheduledCents": 60000,
+              "discretionarySignal": "NO_MODELED_SHORTFALL"
+            },
+            {
+              "days": 7,
+              "scenarioDueCents": 0,
+              "foodWithoutPendingCents": 0,
+              "foodWithScheduledCents": 0,
+              "cashWithoutPendingCents": 60000,
+              "cashWithScheduledCents": 60000,
+              "afterPurchaseWithoutPendingCents": 60000,
+              "afterPurchaseWithScheduledCents": 60000,
+              "discretionarySignal": "NO_MODELED_SHORTFALL"
+            }
+          ],
+          "expectedIncomeCents": null,
+          "incomeAssumedCents": 0,
+          "obligationCoverage": "HYPOTHETICAL_UNRESERVED_DUES_ONLY",
+          "scope": "SHARED_HOUSEHOLD",
+          "foodEscrowCents": 0,
+          "projectEscrowCents": 0,
+          "foodSpentCents": 0,
+          "projectSpentCents": 0,
+          "pendingDueInMinutes": null,
+          "readyDays": 0.3055555555555556,
+          "stockDays": 9.805555555555555,
+          "foodEstimate": "NOMINAL_PRICE_LOWER_BOUND_NOT_ACCESS_OR_FULL_LIVING_COST"
+        }
+      },
+      {
+        "minute": 570,
+        "preview": {
+          "status": "SCENARIOS_ONLY",
+          "balanceCents": 60000,
+          "purchaseCents": 0,
+          "currentlyAffordable": true,
+          "horizons": [
+            {
+              "days": 1,
+              "scenarioDueCents": 0,
+              "foodWithoutPendingCents": 0,
+              "foodWithScheduledCents": 0,
+              "cashWithoutPendingCents": 60000,
+              "cashWithScheduledCents": 60000,
+              "afterPurchaseWithoutPendingCents": 60000,
+              "afterPurchaseWithScheduledCents": 60000,
+              "discretionarySignal": "NO_MODELED_SHORTFALL"
+            },
+            {
+              "days": 3,
+              "scenarioDueCents": 0,
+              "foodWithoutPendingCents": 0,
+              "foodWithScheduledCents": 0,
+              "cashWithoutPendingCents": 60000,
+              "cashWithScheduledCents": 60000,
+              "afterPurchaseWithoutPendingCents": 60000,
+              "afterPurchaseWithScheduledCents": 60000,
+              "discretionarySignal": "NO_MODELED_SHORTFALL"
+            },
+            {
+              "days": 7,
+              "scenarioDueCents": 0,
+              "foodWithoutPendingCents": 0,
+              "foodWithScheduledCents": 0,
+              "cashWithoutPendingCents": 60000,
+              "cashWithScheduledCents": 60000,
+              "afterPurchaseWithoutPendingCents": 60000,
+              "afterPurchaseWithScheduledCents": 60000,
+              "discretionarySignal": "NO_MODELED_SHORTFALL"
+            }
+          ],
+          "expectedIncomeCents": null,
+          "incomeAssumedCents": 0,
+          "obligationCoverage": "HYPOTHETICAL_UNRESERVED_DUES_ONLY",
+          "scope": "SHARED_HOUSEHOLD",
+          "foodEscrowCents": 0,
+          "projectEscrowCents": 0,
+          "foodSpentCents": 0,
+          "projectSpentCents": 0,
+          "pendingDueInMinutes": null,
+          "readyDays": 0.22916666666666666,
+          "stockDays": 9.729166666666666,
+          "foodEstimate": "NOMINAL_PRICE_LOWER_BOUND_NOT_ACCESS_OR_FULL_LIVING_COST"
+        }
+      },
+      {
+        "minute": 585,
+        "preview": {
+          "status": "SCENARIOS_ONLY",
+          "balanceCents": 60000,
+          "purchaseCents": 0,
+          "currentlyAffordable": true,
+          "horizons": [
+            {
+              "days": 1,
+              "scenarioDueCents": 0,
+              "foodWithoutPendingCents": 0,
+              "foodWithScheduledCents": 0,
+              "cashWithoutPendingCents": 60000,
+              "cashWithScheduledCents": 60000,
+              "afterPurchaseWithoutPendingCents": 60000,
+              "afterPurchaseWithScheduledCents": 60000,
+              "discretionarySignal": "NO_MODELED_SHORTFALL"
+            },
+            {
+              "days": 3,
+              "scenarioDueCents": 0,
+              "foodWithoutPendingCents": 0,
+              "foodWithScheduledCents": 0,
+              "cashWithoutPendingCents": 60000,
+              "cashWithScheduledCents": 60000,
+              "afterPurchaseWithoutPendingCents": 60000,
+              "afterPurchaseWithScheduledCents": 60000,
+              "discretionarySignal": "NO_MODELED_SHORTFALL"
+            },
+            {
+              "days": 7,
+              "scenarioDueCents": 0,
+              "foodWithoutPendingCents": 0,
+              "foodWithScheduledCents": 0,
+              "cashWithoutPendingCents": 60000,
+              "cashWithScheduledCents": 60000,
+              "afterPurchaseWithoutPendingCents": 60000,
+              "afterPurchaseWithScheduledCents": 60000,
+              "discretionarySignal": "NO_MODELED_SHORTFALL"
+            }
+          ],
+          "expectedIncomeCents": null,
+          "incomeAssumedCents": 0,
+          "obligationCoverage": "HYPOTHETICAL_UNRESERVED_DUES_ONLY",
+          "scope": "SHARED_HOUSEHOLD",
+          "foodEscrowCents": 0,
+          "projectEscrowCents": 0,
+          "foodSpentCents": 0,
+          "projectSpentCents": 0,
+          "pendingDueInMinutes": null,
+          "readyDays": 0.22916666666666666,
+          "stockDays": 9.729166666666666,
+          "foodEstimate": "NOMINAL_PRICE_LOWER_BOUND_NOT_ACCESS_OR_FULL_LIVING_COST"
+        }
+      },
+      {
+        "minute": 600,
+        "preview": {
+          "status": "SCENARIOS_ONLY",
+          "balanceCents": 60000,
+          "purchaseCents": 0,
+          "currentlyAffordable": true,
+          "horizons": [
+            {
+              "days": 1,
+              "scenarioDueCents": 0,
+              "foodWithoutPendingCents": 0,
+              "foodWithScheduledCents": 0,
+              "cashWithoutPendingCents": 60000,
+              "cashWithScheduledCents": 60000,
+              "afterPurchaseWithoutPendingCents": 60000,
+              "afterPurchaseWithScheduledCents": 60000,
+              "discretionarySignal": "NO_MODELED_SHORTFALL"
+            },
+            {
+              "days": 3,
+              "scenarioDueCents": 0,
+              "foodWithoutPendingCents": 0,
+              "foodWithScheduledCents": 0,
+              "cashWithoutPendingCents": 60000,
+              "cashWithScheduledCents": 60000,
+              "afterPurchaseWithoutPendingCents": 60000,
+              "afterPurchaseWithScheduledCents": 60000,
+              "discretionarySignal": "NO_MODELED_SHORTFALL"
+            },
+            {
+              "days": 7,
+              "scenarioDueCents": 0,
+              "foodWithoutPendingCents": 0,
+              "foodWithScheduledCents": 0,
+              "cashWithoutPendingCents": 60000,
+              "cashWithScheduledCents": 60000,
+              "afterPurchaseWithoutPendingCents": 60000,
+              "afterPurchaseWithScheduledCents": 60000,
+              "discretionarySignal": "NO_MODELED_SHORTFALL"
+            }
+          ],
+          "expectedIncomeCents": null,
+          "incomeAssumedCents": 0,
+          "obligationCoverage": "HYPOTHETICAL_UNRESERVED_DUES_ONLY",
+          "scope": "SHARED_HOUSEHOLD",
+          "foodEscrowCents": 0,
+          "projectEscrowCents": 0,
+          "foodSpentCents": 0,
+          "projectSpentCents": 0,
+          "pendingDueInMinutes": null,
+          "readyDays": 0.22916666666666666,
+          "stockDays": 9.729166666666666,
+          "foodEstimate": "NOMINAL_PRICE_LOWER_BOUND_NOT_ACCESS_OR_FULL_LIVING_COST"
+        }
+      }
+    ],
+    "wallSeconds": 16.51
+  }
+}

@@ -1,0 +1,1 @@
+PASS: captured authenticated resident dossiers, switch clears private evidence, public downgrade clears private DOM, no writes or JS errors

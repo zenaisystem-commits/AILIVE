@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "purpose": "Canonical-host-only, least-privilege views for autonomous settlement decisions and outside food procurement. Descriptive policy; cannot grant new privileges.",
+  "ports": {
+    "settlement": {
+      "jurisdictionId": "community-development",
+      "readMethods": ["frame", "constructionState", "governanceState", "householdState", "communityConsentState", "lifeState", "careState", "propertyState", "livelihoodState", "citySurveyState", "waterState", "gardenState", "civicGreenState", "localMarketState", "cottageState", "supportedHousingProspects", "housingOffers", "housingUnits", "housingBuildFinance", "needsCottage", "marketWorkerOnDuty", "constructionWorkerBlock", "constructionWorkerOnDuty", "workshopWorkerOnDuty", "marketSellerPresent", "assessHousingPosition"],
+      "actorReadMethods": ["personality"],
+      "actorCommands": ["COMMUNITY_POSITION", "COMMUNITY_VOTE", "COMMUNITY_PROPOSE", "COMMUNITY_SEARCH_SUPPLIER", "CONSTRUCTION_VOLUNTEER"],
+      "controlCommands": [],
+      "actorScope": "CURRENT_RESIDENTS"
+    },
+    "procurement": {
+      "jurisdictionId": "outside-household-food",
+      "readMethods": ["frame", "householdState", "lifeState", "cottageState", "localMarketState", "careState", "waterState", "governanceState", "founderAuthorityState"],
+      "actorReadMethods": ["personality"],
+      "actorCommands": ["HOUSEHOLD_ORDER", "FOUNDER_MANDATE_SET"],
+      "controlCommands": ["HOUSEHOLD_ARCHIVE", "HOUSEHOLD_MARKET_SUPPLY", "HOUSEHOLD_DELAY_DELIVERY", "HOUSEHOLD_DELIVER"],
+      "actorScope": "CURRENT_RESIDENTS"
+    }
+  },
+  "security": {
+    "unknownMethods": "DENY",
+    "unknownCommands": "DENY",
+    "actorSpoofing": "DENY",
+    "crossJurisdiction": "DENY",
+    "canonicalValidation": "REQUIRED",
+    "settingsCannotGrantRights": true
+  }
+}

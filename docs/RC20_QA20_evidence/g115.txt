@@ -1,0 +1,21 @@
+TAP version 13
+# (node:80913) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# study confirmed 640 ai-living-world-main:1092
+# house practice complete 1044 stored 1098
+# canonical practice reflection {"schemaVersion":1,"authority":"READ_ONLY_HYPOTHESIS_NO_ACTION","personId":"nora","at":1098,"worldVersion":4341,"coverage":"BOUNDED_RECALL_NOT_CAUSAL_OR_COMPLETE","saturatedQueries":0,"conflictingSources":0,"hypotheses":[{"recipeId":"assembly:candle-set","contextId":"work","strategy":"KEEP_OPEN","certainty":"SINGLE_OBSERVATION","completedWeight":3,"failedWeight":0,"observations":[{"minute":1044,"outcome":"COMPLETED","weight":3,"sourceEventIds":["ai-living-world-main:3980"]}]}]}
+# Subtest: V4 house practice: real study, carried material, physical output delivery and cold restart
+ok 1 - V4 house practice: real study, carried material, physical output delivery and cold restart
+  ---
+  duration_ms: 54610.191936
+  type: 'test'
+  ...
+1..1
+# tests 1
+# suites 0
+# pass 1
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 55027.651514

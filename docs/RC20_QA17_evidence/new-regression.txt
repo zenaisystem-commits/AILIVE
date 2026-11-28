@@ -1,0 +1,222 @@
+TAP version 13
+# Subtest: early voluntary shopping requires real wallet, stock, proximity and a capable seller
+ok 1 - early voluntary shopping requires real wallet, stock, proximity and a capable seller
+  ---
+  duration_ms: 16.894007
+  type: 'test'
+  ...
+# Subtest: P16 chooses one provisioning action from own stock, kitchen and market
+ok 2 - P16 chooses one provisioning action from own stock, kitchen and market
+  ---
+  duration_ms: 34.271903
+  type: 'test'
+  ...
+# Subtest: the same early purchase changes with the buyer’s own meal evidence and revises after a contrary outcome
+ok 3 - the same early purchase changes with the buyer’s own meal evidence and revises after a contrary outcome
+  ---
+  duration_ms: 79.126459
+  type: 'test'
+  ...
+# Subtest: in the real P07 topology, a funded customer must travel to the counter before a buy action
+ok 4 - in the real P07 topology, a funded customer must travel to the counter before a buy action
+  ---
+  duration_ms: 1.626947
+  type: 'test'
+  ...
+# Subtest: market read model exposes only actual shift and receipt times
+ok 5 - market read model exposes only actual shift and receipt times
+  ---
+  duration_ms: 0.390067
+  type: 'test'
+  ...
+# Subtest: read-only market demand explains the absence or presence of an actual possible buyer
+ok 6 - read-only market demand explains the absence or presence of an actual possible buyer
+  ---
+  duration_ms: 19.785779
+  type: 'test'
+  ...
+# Subtest: a funded buyer travels to the counter while the confirmed seller is still approaching
+ok 7 - a funded buyer travels to the counter while the confirmed seller is still approaching
+  ---
+  duration_ms: 1.272575
+  type: 'test'
+  ...
+# Subtest: an imminent basic need prevents accepting an optional sales shift
+ok 8 - an imminent basic need prevents accepting an optional sales shift
+  ---
+  duration_ms: 2.354913
+  type: 'test'
+  ...
+# Subtest: market diagnostics distinguish a reserved customer route from a blocked counter
+ok 9 - market diagnostics distinguish a reserved customer route from a blocked counter
+  ---
+  duration_ms: 1.592786
+  type: 'test'
+  ...
+# Subtest: an unfunded customer does not trigger route searches, and an apple-only balance still enables buying
+ok 10 - an unfunded customer does not trigger route searches, and an apple-only balance still enables buying
+  ---
+  duration_ms: 1.735812
+  type: 'test'
+  ...
+# Subtest: market diagnostics do not mistake busy, traveling customers for blocked physical paths
+ok 11 - market diagnostics do not mistake busy, traveling customers for blocked physical paths
+  ---
+  duration_ms: 0.287903
+  type: 'test'
+  ...
+# Subtest: a short free walk can inform staffing without advancing or redirecting its buyer
+ok 12 - a short free walk can inform staffing without advancing or redirecting its buyer
+  ---
+  duration_ms: 3.753637
+  type: 'test'
+  ...
+# Subtest: a normal autonomous tick volunteers an eligible seller and sends a funded buyer toward the counter
+ok 13 - a normal autonomous tick volunteers an eligible seller and sends a funded buyer toward the counter
+  ---
+  duration_ms: 3.216519
+  type: 'test'
+  ...
+# Subtest: a single voluntary-task arbiter considers a real market opportunity before assigning garden or paid work
+ok 14 - a single voluntary-task arbiter considers a real market opportunity before assigning garden or paid work
+  ---
+  duration_ms: 1.891986
+  type: 'test'
+  ...
+# Subtest: a live policy dispatch executes only the seller picked by the shared arbiter
+ok 15 - a live policy dispatch executes only the seller picked by the shared arbiter
+  ---
+  duration_ms: 9.719313
+  type: 'test'
+  ...
+# Subtest: an ongoing sales shift ends through a domain action when hunger becomes urgent
+ok 16 - an ongoing sales shift ends through a domain action when hunger becomes urgent
+  ---
+  duration_ms: 0.359601
+  type: 'test'
+  ...
+# Subtest: short encounters still respect forecast toilet and hygiene needs
+ok 17 - short encounters still respect forecast toilet and hygiene needs
+  ---
+  duration_ms: 0.673913
+  type: 'test'
+  ...
+# Subtest: market staffing diagnosis separates missing buyers, protected rest, and voluntary staff
+ok 18 - market staffing diagnosis separates missing buyers, protected rest, and voluntary staff
+  ---
+  duration_ms: 6.751748
+  type: 'test'
+  ...
+# Subtest: market dispatch uses the same opt-in learning gate, only at the counter
+ok 19 - market dispatch uses the same opt-in learning gate, only at the counter
+  ---
+  duration_ms: 4.804809
+  type: 'test'
+  ...
+# Subtest: market routes bind seller and buyer to real market stations, not arbitrary tiles
+ok 20 - market routes bind seller and buyer to real market stations, not arbitrary tiles
+  ---
+  duration_ms: 3.559575
+  type: 'test'
+  ...
+# (node:69016) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: real P07 food-supply and meal routes allow only current destinations
+ok 21 - real P07 food-supply and meal routes allow only current destinations
+  ---
+  duration_ms: 1573.784246
+  type: 'test'
+  ...
+# Subtest: a material need becomes a physical, journalled supply before starting work
+ok 22 - a material need becomes a physical, journalled supply before starting work
+  ---
+  duration_ms: 55.05272
+  type: 'test'
+  ...
+# Subtest: carried material and unfinished work survive simulated cold reopen
+ok 23 - carried material and unfinished work survive simulated cold reopen
+  ---
+  duration_ms: 32.45839
+  type: 'test'
+  ...
+# Subtest: urgent needs block fresh elective supply and never create free stock
+ok 24 - urgent needs block fresh elective supply and never create free stock
+  ---
+  duration_ms: 0.618881
+  type: 'test'
+  ...
+# Subtest: existing output suppresses unnecessary work and no buildings means no work
+ok 25 - existing output suppresses unnecessary work and no buildings means no work
+  ---
+  duration_ms: 0.967476
+  type: 'test'
+  ...
+# Subtest: unrelated carried items are never treated as workshop supply
+ok 26 - unrelated carried items are never treated as workshop supply
+  ---
+  duration_ms: 4.769436
+  type: 'test'
+  ...
+# Subtest: two arbitrary workstations never steal or redirect one another's in-flight cargo
+ok 27 - two arbitrary workstations never steal or redirect one another's in-flight cargo
+  ---
+  duration_ms: 3.70226
+  type: 'test'
+  ...
+# Subtest: generic logistics rejects invalid partial quantities before domain execution
+ok 28 - generic logistics rejects invalid partial quantities before domain execution
+  ---
+  duration_ms: 0.707925
+  type: 'test'
+  ...
+# Subtest: practice mode does not collect material without own study; with evidence the existing logistics and completion run
+ok 29 - practice mode does not collect material without own study; with evidence the existing logistics and completion run
+  ---
+  duration_ms: 5.7628
+  type: 'test'
+  ...
+# Subtest: optional learning delays a voluntary retry but not the baseline or pending cargo delivery
+ok 30 - optional learning delays a voluntary retry but not the baseline or pending cargo delivery
+  ---
+  duration_ms: 3.253635
+  type: 'test'
+  ...
+# Subtest: canonical recipe experience can alter material-source worker selection but never urgent needs
+ok 31 - canonical recipe experience can alter material-source worker selection but never urgent needs
+  ---
+  duration_ms: 1.178883
+  type: 'test'
+  ...
+# Subtest: V2 initiative respects cooldown, completion cap and projects reduced duration through continuation
+ok 32 - V2 initiative respects cooldown, completion cap and projects reduced duration through continuation
+  ---
+  duration_ms: 30.591276
+  type: 'test'
+  ...
+# Subtest: a completed shipment cannot redirect a later unrelated loan of the same physical item
+ok 33 - a completed shipment cannot redirect a later unrelated loan of the same physical item
+  ---
+  duration_ms: 1.062058
+  type: 'test'
+  ...
+# Subtest: home practice only returns a newly produced set carried by its actual maker
+ok 34 - home practice only returns a newly produced set carried by its actual maker
+  ---
+  duration_ms: 0.55813
+  type: 'test'
+  ...
+# Subtest: workshop movement is bounded to current material source, cargo destination and production station
+ok 35 - workshop movement is bounded to current material source, cargo destination and production station
+  ---
+  duration_ms: 12.69487
+  type: 'test'
+  ...
+1..35
+# tests 35
+# suites 0
+# pass 35
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1876.146407

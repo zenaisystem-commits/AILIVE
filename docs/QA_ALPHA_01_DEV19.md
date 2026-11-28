@@ -1,0 +1,18 @@
+# DEV.19 – Adaptive Discovery / erster praktischer Forschungslauf
+
+Stand: 25. November 2026. Basis: DEV.18, unveränderte Weltregeln und Runtime.
+
+## Änderung
+- `ProjectIntelligence` erfasst lokal Quellpfade, SHA-256, Suchbegriffe, Ereigniskennungen, relative Importreferenzen und Namen deklarierter Test-/Build-Skripte. Keine API für Discovery. Persistenter Index unter `logs/alpha-developer/project-index.json`; Inhalte werden bei Refresh erneut gelesen/gehasht, unveränderte Metadaten wiederverwendet. Keine semantische Vollanalyse oder persistente Ursachenkenntnis.
+- Der Signaladapter klassifiziert bekannte technische/Lebens-/Speichersignale weiterhin fest, ordnet ihnen aber keine Datei mehr zu. Exakte Ereigniskennungen haben Vorrang vor lexikalischen Treffern; maximal drei JS/MJS-Dateien, höchstens 32 KiB pro Datei und insgesamt 56.000 Bytes Quellen je Anfrage. Größere Dateien und TypeScript können derzeit im Index stehen, aber nicht als Patchziel ausgewählt werden. Keine passende Quelle: kein API-Aufruf.
+- Radium wählt ein Ziel aus der Kandidatenliste, darf eine Hypothese ohne Änderung zurückgeben. Ein einzelner exakter Edit, unveränderter Review-only-Prozess; keine Host-Ausführung, keine automatische Übernahme. Nicht zugelassene Ziele, veraltete Quellen und ungültige Syntax werden abgelehnt. Die isolierte QA unterstützt weiterhin nur die bisherigen vertrauenswürdigen Prüfpläne. Andere Ziele bleiben ungetestete Review-Vorschläge.
+- Lokale Daten, Logs, Credentials-Verzeichnisse, versteckte Dateien, Symlinks, Tests und Agenteneigencode werden nicht zur Quellenauswahl herangezogen. Secret-Heuristik und Filter reduzieren Offenlegung, garantieren aber keine vollständige Erkennung aller Geheimnisse. Mit Radium-Key werden ausgewählte Quelltexte an Radium gesendet; ohne Key bleibt alles lokal.
+- Kostenbudget, Tycho-Standardmodell, vier Anfragen pro Lauf und persistente Reservierung bleiben unverändert; Deduplizierung berücksichtigt den Fingerabdruck der Kandidatenmenge. Keine zusätzlichen Anfragen für Indexierung. Das Dashboard zeigt die verfügbaren Indexzahlen und dynamischen Pfade.
+
+## Ausgeführte Tests
+`node --test --test-concurrency=1 tools/developer-agent/project-intelligence.test.mjs tools/developer-agent/alpha-research-agent.test.mjs tools/alpha-operations-view.test.mjs tools/alpha-unified-start.test.mjs tools/alpha-dashboard-gateway.test.mjs tools/alpha-watchdog.test.mjs tools/alpha-observation.test.mjs tools/developer-agent/alpha-patch-verifier.test.mjs tools/alpha-gemini.test.mjs`: 54/54 PASS, keine Skips. Enthält echten lokalen Start/Wiederaufnahme, HTTP-Betriebsdiagnose, Wächterfehler, Budget, Mock-API und Mock-QA. Neues fremdes Testprojekt: Dateiauswahl durch Modellmock, Umbenennung/Löschung, Cache, unzulässige Ziele, keine Anfrage ohne Treffer, exakte Kennung bei 60 unspezifischen Treffern.
+
+Lokaler Vollprojektscan: 303 indexierte Dateien (292 Quellen, 11 Metadaten), unveränderter Refresh 303 wiederverwendet, keine Scanbegrenzung erreicht. Architektur und Runtime: siehe Release-Gates.
+
+## Freigabeumfang
+Erster beaufsichtigter Forschungsdurchlauf mit `Starten.command` ist vertretbar. Keine Bestätigung einer mehrtägigen Live-Abnahme. Echte Gemini-/Radium-Verbindungen, Docker, grafischer Browser auf dem Ziel-Mac, vollständige Regression und Langzeit-Replay noch offen. Autonome unbekannte Fehlererkennung, mehrstufige Ursachenforschung, semantisches Projektgedächtnis, dynamische Modellauswahl, beliebige Testentwicklung, Mehrdatei-Patches und sichere Versionsübernahme/Rollback sind nicht fertig. Keine künstliche Freigabe dieser Funktionen. Startprofil, Weltzustand und Budgets unverändert.

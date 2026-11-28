@@ -1,0 +1,2 @@
+Architecture: 441 production source files checked, 32 permitted dependency edges, no boundary violations.
+Runtime cycles: 0 groups, 0 modules; 0 violations. Acyclic runtime required.

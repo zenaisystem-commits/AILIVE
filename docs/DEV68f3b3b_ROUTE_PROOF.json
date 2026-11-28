@@ -1,0 +1,309 @@
+{
+  "profile": "ALPHA_HOME_V1",
+  "seed": 17,
+  "requestedMinutes": 360,
+  "elapsedMinutes": 360,
+  "status": "PASS_INVARIANTS",
+  "wallSeconds": 65.52,
+  "verifiedCheckpoints": [
+    {
+      "elapsedMinutes": 240,
+      "proof": {
+        "stateHash": "84e4ec1f1733812ea8456905f3adc555d7df3e0645b2b728cea53f8c2b5b9502",
+        "version": 1737,
+        "events": 1737
+      },
+      "coldReopen": true
+    },
+    {
+      "elapsedMinutes": 360,
+      "proof": {
+        "stateHash": "67edbe3aa0b19cee6dc046989fc7ad233e5f26f49dffe39442a0b7d11f4aeccb",
+        "version": 2635,
+        "events": 2635
+      },
+      "coldReopen": true
+    }
+  ],
+  "transportEvidence": {
+    "schemaVersion": 1,
+    "method": "consecutive snapshots; signals overlap; unchanged tile is not proven waiting; phase attributed to interval start",
+    "completed": [
+      {
+        "actorId": "jonas",
+        "food": "bread",
+        "startedAt": 600,
+        "marketId": null,
+        "observedFrom": 600,
+        "intervals": 166,
+        "collect": {
+          "tileChanged": 66,
+          "tileUnchanged": 9,
+          "unknown": 2
+        },
+        "deliver": {
+          "tileChanged": 76,
+          "tileUnchanged": 11,
+          "unknown": 2
+        },
+        "signals": {
+          "care": 0,
+          "food": 0,
+          "recovery": 0,
+          "route": 165
+        },
+        "pickedAt": 677,
+        "quantity": 4,
+        "observedUntil": 766,
+        "outcome": "DELIVERED",
+        "receiptId": "food-supply-2101",
+        "deliveredQuantity": 4
+      }
+    ],
+    "active": {
+      "actorId": "jonas",
+      "food": "apple",
+      "startedAt": 769,
+      "marketId": null,
+      "observedFrom": 769,
+      "intervals": 71,
+      "collect": {
+        "tileChanged": 51,
+        "tileUnchanged": 18,
+        "unknown": 2
+      },
+      "deliver": {
+        "tileChanged": 0,
+        "tileUnchanged": 0,
+        "unknown": 0
+      },
+      "signals": {
+        "care": 0,
+        "food": 0,
+        "recovery": 0,
+        "route": 71
+      },
+      "pickedAt": null,
+      "quantity": 0
+    }
+  },
+  "routeEvidence": {
+    "schemaVersion": 2,
+    "method": "committed public movement receipts within supply receipt sequence windows; elapsed intervals by start phase; no causal task ownership claim; missing boundaries excluded",
+    "completed": [
+      {
+        "key": "[\"jonas\",\"bread\",600,null]",
+        "actorId": "jonas",
+        "food": "bread",
+        "startedAt": 600,
+        "observedFrom": 600,
+        "collect": {
+          "intervals": 77,
+          "steps": 68,
+          "zeroDisplacement": 5,
+          "unresolvedDisplacement": 0,
+          "waitBlocked": 5,
+          "abortBlocked": 0,
+          "cancelledTransit": 0,
+          "doorOpened": 0,
+          "doorClosed": 0,
+          "moveRequests": 1,
+          "interruptions": {},
+          "blockReasons": {
+            "AGENT": 5
+          },
+          "yieldSteps": 0,
+          "intervalEndMismatch": 0,
+          "firstSeq": 977,
+          "lastSeq": 1457,
+          "receiptStartSeq": 976,
+          "receiptEndSeq": 1462,
+          "missingBoundary": 0,
+          "preview": {
+            "minute": 600,
+            "station": {
+              "x": 10,
+              "y": 37,
+              "contextId": "park"
+            },
+            "direct": {
+              "estimatedCost": 68,
+              "tile": {
+                "x": 11,
+                "y": 36
+              },
+              "nextAction": {
+                "type": "MOVE_LOCAL",
+                "x": 11,
+                "y": 36
+              }
+            },
+            "adaptive": {
+              "estimatedCost": 68,
+              "tile": {
+                "x": 11,
+                "y": 36
+              },
+              "nextAction": {
+                "type": "MOVE_LOCAL",
+                "x": 11,
+                "y": 36
+              }
+            },
+            "method": "host station preview; current occupancy/doors; not a lower bound or guaranteed travel time"
+          }
+        },
+        "deliver": {
+          "intervals": 89,
+          "steps": 78,
+          "zeroDisplacement": 6,
+          "unresolvedDisplacement": 0,
+          "waitBlocked": 6,
+          "abortBlocked": 0,
+          "cancelledTransit": 0,
+          "doorOpened": 0,
+          "doorClosed": 0,
+          "moveRequests": 1,
+          "interruptions": {},
+          "blockReasons": {
+            "AGENT": 6
+          },
+          "yieldSteps": 0,
+          "intervalEndMismatch": 0,
+          "firstSeq": 1467,
+          "lastSeq": 2095,
+          "receiptStartSeq": 1462,
+          "receiptEndSeq": 2101,
+          "missingBoundary": 0,
+          "preview": {
+            "minute": 677,
+            "station": {
+              "x": 38,
+              "y": 5,
+              "contextId": "cafe"
+            },
+            "direct": {
+              "estimatedCost": 78,
+              "tile": {
+                "x": 39,
+                "y": 6
+              },
+              "nextAction": {
+                "type": "MOVE_LOCAL",
+                "x": 39,
+                "y": 6
+              }
+            },
+            "adaptive": {
+              "estimatedCost": 78,
+              "tile": {
+                "x": 39,
+                "y": 6
+              },
+              "nextAction": {
+                "type": "MOVE_LOCAL",
+                "x": 39,
+                "y": 6
+              }
+            },
+            "method": "host station preview; current occupancy/doors; not a lower bound or guaranteed travel time"
+          }
+        },
+        "observedUntil": 766
+      }
+    ],
+    "active": {
+      "key": "[\"jonas\",\"apple\",769,null]",
+      "actorId": "jonas",
+      "food": "apple",
+      "startedAt": 769,
+      "observedFrom": 769,
+      "collect": {
+        "intervals": 71,
+        "steps": 53,
+        "zeroDisplacement": 10,
+        "unresolvedDisplacement": 0,
+        "waitBlocked": 10,
+        "abortBlocked": 0,
+        "cancelledTransit": 0,
+        "doorOpened": 0,
+        "doorClosed": 0,
+        "moveRequests": 1,
+        "interruptions": {},
+        "blockReasons": {
+          "AGENT": 10
+        },
+        "yieldSteps": 0,
+        "intervalEndMismatch": 0,
+        "firstSeq": 2124,
+        "lastSeq": 2624,
+        "receiptStartSeq": 2123,
+        "receiptEndSeq": null,
+        "missingBoundary": 0,
+        "preview": {
+          "minute": 769,
+          "station": {
+            "x": 10,
+            "y": 37,
+            "contextId": "park"
+          },
+          "direct": {
+            "estimatedCost": 75,
+            "tile": {
+              "x": 11,
+              "y": 36
+            },
+            "nextAction": {
+              "type": "MOVE_LOCAL",
+              "x": 11,
+              "y": 36
+            }
+          },
+          "adaptive": {
+            "estimatedCost": 75,
+            "tile": {
+              "x": 11,
+              "y": 36
+            },
+            "nextAction": {
+              "type": "MOVE_LOCAL",
+              "x": 11,
+              "y": 36
+            }
+          },
+          "method": "host station preview; current occupancy/doors; not a lower bound or guaranteed travel time"
+        }
+      },
+      "deliver": {
+        "intervals": 0,
+        "steps": 0,
+        "zeroDisplacement": 0,
+        "unresolvedDisplacement": 0,
+        "waitBlocked": 0,
+        "abortBlocked": 0,
+        "cancelledTransit": 0,
+        "doorOpened": 0,
+        "doorClosed": 0,
+        "moveRequests": 0,
+        "interruptions": {},
+        "blockReasons": {},
+        "yieldSteps": 0,
+        "intervalEndMismatch": 0,
+        "firstSeq": null,
+        "lastSeq": null,
+        "receiptStartSeq": null,
+        "receiptEndSeq": null,
+        "missingBoundary": 0,
+        "preview": null
+      }
+    }
+  },
+  "control": {
+    "status": "PASS_INVARIANTS",
+    "wallSeconds": 65.36,
+    "all25SamplesIdentical": true,
+    "checkpointProofsIdentical": true,
+    "archivedB3aCheckpointProofsIdentical": true
+  },
+  "sampleCount": 25
+}

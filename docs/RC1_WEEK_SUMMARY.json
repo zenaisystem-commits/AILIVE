@@ -1,0 +1,212 @@
+{
+  "profile": "ALPHA_HOME_V1",
+  "seed": 17,
+  "verifiedThroughMinutes": 2880,
+  "days": [
+    {
+      "day": 1,
+      "elapsedMinutes": 1440,
+      "fullDay": true,
+      "withinVerifiedPrefix": true,
+      "foodEnd": 5,
+      "waterEnd": 60,
+      "cashEndCents": 76360,
+      "earnedDeltaCents": 16800,
+      "minSampledFood": 3,
+      "minSampledWater": 49,
+      "maxSampledHunger": 85,
+      "depotEnd": 84,
+      "deliveredDelta": 12,
+      "consumedDelta": 15
+    },
+    {
+      "day": 2,
+      "elapsedMinutes": 1440,
+      "fullDay": true,
+      "withinVerifiedPrefix": true,
+      "foodEnd": 6,
+      "waterEnd": 63,
+      "cashEndCents": 77960,
+      "earnedDeltaCents": 2400,
+      "minSampledFood": 5,
+      "minSampledWater": 48,
+      "maxSampledHunger": 76,
+      "depotEnd": 76,
+      "deliveredDelta": 8,
+      "consumedDelta": 7
+    }
+  ],
+  "observedShortages": {
+    "emptyFood": {
+      "count": 0,
+      "observations": 0,
+      "longest": null,
+      "episodes": []
+    },
+    "emptyWaterTank": {
+      "count": 0,
+      "observations": 0,
+      "longest": null,
+      "episodes": []
+    },
+    "emptyTankWithSourceWater": {
+      "count": 0,
+      "observations": 0,
+      "longest": null,
+      "episodes": []
+    },
+    "highHunger": {
+      "count": 0,
+      "observations": 0,
+      "longest": null,
+      "episodes": []
+    },
+    "byFood": {
+      "apple": {
+        "count": 0,
+        "observations": 0,
+        "longest": null,
+        "episodes": []
+      },
+      "bread": {
+        "count": 3,
+        "observations": 32,
+        "longest": {
+          "firstMinute": 555,
+          "lastMinute": 765,
+          "observations": 15,
+          "spanMinutes": 210
+        },
+        "episodes": [
+          {
+            "firstMinute": 555,
+            "lastMinute": 765,
+            "observations": 15,
+            "spanMinutes": 210
+          },
+          {
+            "firstMinute": 1095,
+            "lastMinute": 1215,
+            "observations": 9,
+            "spanMinutes": 120
+          },
+          {
+            "firstMinute": 1905,
+            "lastMinute": 2010,
+            "observations": 8,
+            "spanMinutes": 105
+          }
+        ]
+      }
+    }
+  },
+  "logistics": {
+    "depotStart": 96,
+    "depotEnd": 76,
+    "minSampledDepot": 76,
+    "deliveredDelta": 20,
+    "consumedDelta": 22,
+    "emptyFridgeWithDepot": {
+      "count": 0,
+      "observations": 0,
+      "longest": null,
+      "episodes": []
+    },
+    "emptyFoodWithMatchingDepot": {
+      "apple": {
+        "count": 0,
+        "observations": 0,
+        "longest": null,
+        "episodes": []
+      },
+      "bread": {
+        "count": 3,
+        "observations": 32,
+        "longest": {
+          "firstMinute": 555,
+          "lastMinute": 765,
+          "observations": 15,
+          "spanMinutes": 210
+        },
+        "episodes": [
+          {
+            "firstMinute": 555,
+            "lastMinute": 765,
+            "observations": 15,
+            "spanMinutes": 210
+          },
+          {
+            "firstMinute": 1095,
+            "lastMinute": 1215,
+            "observations": 9,
+            "spanMinutes": 120
+          },
+          {
+            "firstMinute": 1905,
+            "lastMinute": 2010,
+            "observations": 8,
+            "spanMinutes": 105
+          }
+        ]
+      }
+    }
+  },
+  "technicalStatus": "NOT_FULLY_VERIFIED",
+  "requestedMinutes": 10080,
+  "elapsedMinutes": 2880,
+  "events": 18515,
+  "coldReopens": 16,
+  "samples": 193,
+  "food": {
+    "start": 8,
+    "end": 6,
+    "minSampled": 3,
+    "emptySamples": 0
+  },
+  "water": {
+    "start": 80,
+    "end": 63,
+    "minSampled": 48,
+    "emptySamples": 0
+  },
+  "finance": {
+    "startCents": 60000,
+    "endCents": 77960,
+    "earnedDeltaCents": 19200
+  },
+  "maxSampledHunger": 85,
+  "highHungerSamples": 0,
+  "residents": {
+    "jonas": {
+      "maxHunger": 79,
+      "highHungerSamples": 0,
+      "minEnergy": 36
+    },
+    "lea": {
+      "maxHunger": 79,
+      "highHungerSamples": 0,
+      "minEnergy": 38
+    },
+    "mia": {
+      "maxHunger": 77,
+      "highHungerSamples": 0,
+      "minEnergy": 47
+    },
+    "nora": {
+      "maxHunger": 85,
+      "highHungerSamples": 0,
+      "minEnergy": 30
+    },
+    "sarah": {
+      "maxHunger": 81,
+      "highHungerSamples": 0,
+      "minEnergy": 48
+    },
+    "tim": {
+      "maxHunger": 76,
+      "highHungerSamples": 0,
+      "minEnergy": 40
+    }
+  },
+  "scope": "Derived from recorded samples and reported cold-reopen proofs, not an independent replay. Sampled minima are not continuous minima. No welfare pass implied."
+}

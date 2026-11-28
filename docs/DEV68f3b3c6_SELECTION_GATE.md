@@ -1,0 +1,17 @@
+# DEV68f3b3c6 – Decision Transparency
+
+## Architecture and policies
+- Existing Host food dispatcher records the first decisive exclusion in its original evaluation order, actual reachable baseline order, forecast priorities in predictive mode, attempted actor IDs and successful canonical assignment. No extra forecasting for non-predictive profiles; no changes to eligibility, ranking, commands, resources, authority, laws or world state.
+- Existing Verification block aggregates observed dispatch opportunities, not unique jobs or people. Bounded first 128 successful and 128 unsuccessful samples, with explicit omission counters and uncapped aggregate counts. Records contain detached data, not a WorldStore reference. Evidence is only available via explicitly configured offline basket research; observer failure fails the research run rather than authorizing another action. The trusted diagnostic callback is not a public plugin/sandbox API. Selection is observed only for adaptive assignment opportunities, not tool returns or active assignments; exclusion groups record only the first decisive reason, not all simultaneous reasons. Selection reasons are diagnostic classifications, not inferred resident thoughts.
+- `--selection-trace` may be combined with welfare and feasibility traces; standard Alpha cannot enable it. No persistent secondary ledger, no expanded authority. Previous PREDICTIVE/PILOT manual-copy caveat remains.
+
+## Evidence
+Seed 73 PREDICTIVE, 240 simulated minutes, 1733 events, PASS_INVARIANTS. 17 samples, final verified cold reopen and welfare evidence identical to archived c5 PREDICTIVE. 36 observed assignment opportunities: 34 with no reachable eligible volunteer, 2 with exactly one (Lea minute 564, Jonas minute 685). Lea's selected forecast had bladder and hygiene delivery risk; Jonas none in the limited forecast. This explains unchanged candidate selection in the measured prefix, but is not proof of why Lea's collection failed. No efficiency gain claimed. 106 targeted tests passed; architecture/dispatcher/scoped authority/decision/operational gates and 128-module runtime fingerprint passed. Full QUICK/FULL, more seeds and longer horizons remain open.
+
+## Next: biological reserves and timing coordination
+Avoid a permanent logistics-only loop. Integrate timing/availability as a reusable read-only input in the existing host task evaluation and biology branches. First quantify whether care, existing commitments or movement are about to end from legitimately accessible actor-specific evidence. Compare short bounded deferral vs immediate assignment only with demonstrably adequate edible stock and a known alternative; uncertain or emergency supply retains existing path. No preemption of unrelated work, hard exclusion of sole volunteers, or artificial resource grants. Test eventual assignment, maximum delay, per-resident welfare, custody and starvation risk in isolated runs before activation. Treat forecasts as estimates, not omniscient knowledge. Carry forward independent biological reserve, finance, learning and institutional milestones; technical policies are distinct from emergent laws.
+
+## Reproduce
+`node simulation/scripts/verify-alpha-maintenance-freerun.mjs --minutes 240 --max-seconds 180 --seed 73 --basket-research PREDICTIVE --feasibility-trace --welfare-trace --selection-trace --report /tmp/selection.json`
+
+Evidence: `DEV68f3b3c6_SELECTION_PROOF.json`. Test registered in existing QUICK suite. No GitHub publication or standard-mode activation.

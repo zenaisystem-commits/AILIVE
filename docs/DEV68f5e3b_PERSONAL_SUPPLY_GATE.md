@@ -1,0 +1,16 @@
+# DEV68f5e3b — Balanced personal autonomy
+
+## Scope and policies
+No new behavior or world state. Research-only optional `--personal-supply-trace`: observes terminal goalpilot STUDY entries and correlates exact actor, object, minute, context and structured own confirmed memory. Missing or ambiguous memory remains unconfirmed in this read model; no skill credit, no global knowledge. Existing read-only recall limited to 32 matches, no exhaustive archival guarantee. Study outcome and current recall projection checked at each cold reopen. Food-supply dispatcher emits actual first return gate reason for visited custody candidates, not all hypothetical opportunities. The observer is allowed only in isolated research mode; callback never grants authority. Existing return eligibility, priority, commands, rights and world state unchanged. No extra assets or laws. Existing experimental profiles unchanged; no promotion.
+
+## Evidence
+Four 480-minute runs, seeds 17 and 73, INFRASTRUCTURE vs GOODLIFE. All PASS_INVARIANTS, eight cold reopens. Seed 73 samples reproduce archived DEV68f5e3 runs exactly. Seed 17: control study route interrupted minute 708; GOODLIFE confirmed pantry observation minute 705 and own memory. Seed 73: control expires minute 792; GOODLIFE confirmed pantry minute 767 and yard minute 860, both with own memories. Total 0 vs 3 confirmed learning outcomes, 0 vs 9 study occupation minutes across paired runs. No evidence of new skill or workshop practice. Seed 17 food deliveries 8 bread + 4 apples each, critical exposure 965→970, basket unavailable 350→351 minutes. Seed 73 food deliveries 4 bread each, apples 4→0, critical exposure 873→825, basket unavailable 243→395. Both controls record at least one accepted return; neither pilot does. Seed 17 GOODLIFE first return checks: elective unavailable 241, need interruption 56, supply window 5, personal reservation 4, approach accepted 1. Seed 73 GOODLIFE: elective unavailable 179, supply window 156, need interruption 57, approach accepted 2. Counts are first reasons for visited candidates, not mutually exclusive causes of the overall tradeoff. No proof that basket delay causes missed apple delivery. No standard promotion. Proof contains full reports.
+
+Reproduce for each of seeds 17 and 73 and each of modes INFRASTRUCTURE and GOODLIFE:
+`node simulation/scripts/verify-alpha-maintenance-freerun.mjs --seed 17 --basket-research GOODLIFE --minutes 480 --max-seconds 240 --personal-supply-trace --integrated-life-trace --welfare-trace --transport-trace --report /tmp/personal-supply.json`
+
+## Next
+Test safe return continuity for already acquired shared tools (no forced movement, emergency or care overrides, new custody rights, fake returns, or replacement resource); compare both seeds including learning outcome, food deliveries, welfare and availability. Then broader DEV69 planning. Full QUICK/FULL, longer/more-seed runs, linked tool/furniture pickup and GitHub upload remain open.
+
+## Verification
+74 targeted tests passed (3 new evidence tests), all six architectural/release checks. 399 production source files and 128 unchanged runtime modules. Existing SQLite shared-basket return test also asserts the actual return observer.

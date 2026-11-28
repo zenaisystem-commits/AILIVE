@@ -1,0 +1,572 @@
+
+> @ai-living-world/simulation@2.0.0 test:controller:unit
+> node --test --test-concurrency=2 sandbox-web/resident-opportunities.test.mjs sandbox-web/resident-goals.test.mjs sandbox-web/resident-goal-pilot.test.mjs sandbox-web/resident-garden-goal.test.mjs sandbox-web/garden-cycle-evidence.test.mjs sandbox-web/resident-controller.test.mjs sandbox-web/work-continuation-policy.test.mjs sandbox-web/workshop-initiative.test.mjs ../mind/actor-opportunities.test.mjs ../mind/memory-context.test.mjs ../mind/decision-priorities.test.mjs ../mind/autonomous-day.test.mjs sandbox-web/meal-strategy-learning.test.mjs
+
+TAP version 13
+# (node:39565) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: pending intent prevents extra provider call and quota spending
+ok 1 - pending intent prevents extra provider call and quota spending
+  ---
+  duration_ms: 3.628199
+  type: 'test'
+  ...
+# Subtest: cross-actor catalogue is rejected before private recall or spending
+ok 2 - cross-actor catalogue is rejected before private recall or spending
+  ---
+  duration_ms: 0.885672
+  type: 'test'
+  ...
+# Subtest: stale catalogue is rejected before spending
+ok 3 - stale catalogue is rejected before spending
+  ---
+  duration_ms: 0.568045
+  type: 'test'
+  ...
+# (node:39566) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: proactive model pantry goal -> real path -> finite TAKE and EAT -> journal and next perception after restart
+ok 4 - proactive model pantry goal -> real path -> finite TAKE and EAT -> journal and next perception after restart
+  ---
+  duration_ms: 8776.824437
+  type: 'test'
+  ...
+# Subtest: unavailable food cannot produce an invented canonical meal
+ok 5 - unavailable food cannot produce an invented canonical meal
+  ---
+  duration_ms: 118.397289
+  type: 'test'
+  ...
+# Subtest: each available resident gets an individual decision without sharing neighbors’ inventories
+ok 6 - each available resident gets an individual decision without sharing neighbors’ inventories
+  ---
+  duration_ms: 1097.656668
+  type: 'test'
+  ...
+# Subtest: EAT without owned food is rejected by the live validation gate
+ok 7 - EAT without owned food is rejected by the live validation gate
+  ---
+  duration_ms: 90.570547
+  type: 'test'
+  ...
+# Subtest: slow provider cannot cause overlapping requests or duplicate daily quota consumption
+ok 8 - slow provider cannot cause overlapping requests or duplicate daily quota consumption
+  ---
+  duration_ms: 192.26328
+  type: 'test'
+  ...
+# (node:39587) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: confirmed personal experience changes elective priority, but rumors and old events do not
+ok 9 - confirmed personal experience changes elective priority, but rumors and old events do not
+  ---
+  duration_ms: 10.386908
+  type: 'test'
+  ...
+# Subtest: verified recent failure reduces retry priority, later expires
+ok 10 - verified recent failure reduces retry priority, later expires
+  ---
+  duration_ms: 0.260632
+  type: 'test'
+  ...
+# Subtest: confirmed sales affect the choice of a market shift for a resident with multiple roles
+ok 11 - confirmed sales affect the choice of a market shift for a resident with multiple roles
+  ---
+  duration_ms: 0.215334
+  type: 'test'
+  ...
+# Subtest: the scoped opportunity result steers only the matching retry and supersedes older failures
+ok 12 - the scoped opportunity result steers only the matching retry and supersedes older failures
+  ---
+  duration_ms: 0.226291
+  type: 'test'
+  ...
+# Subtest: hunger safety outranks and removes optional intentions even with strong memories
+ok 13 - hunger safety outranks and removes optional intentions even with strong memories
+  ---
+  duration_ms: 0.200702
+  type: 'test'
+  ...
+# Subtest: mind rejects elective model proposal while a feasible urgent meal has priority
+ok 14 - mind rejects elective model proposal while a feasible urgent meal has priority
+  ---
+  duration_ms: 5.107975
+  type: 'test'
+  ...
+# (node:39598) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: authenticated recall is actor-scoped and tied to a world version
+ok 15 - authenticated recall is actor-scoped and tied to a world version
+  ---
+  duration_ms: 347.577575
+  type: 'test'
+  ...
+# Subtest: mind passes only the selected actor memories into its model prompt
+ok 16 - mind passes only the selected actor memories into its model prompt
+  ---
+  duration_ms: 5.065692
+  type: 'test'
+  ...
+# Subtest: stale memory read never triggers paid model call or consumes quota
+ok 17 - stale memory read never triggers paid model call or consumes quota
+  ---
+  duration_ms: 1.582682
+  type: 'test'
+  ...
+# Subtest: full real chronology requires physical planting, tending, picking and storage
+ok 18 - full real chronology requires physical planting, tending, picking and storage
+  ---
+  duration_ms: 2.986995
+  type: 'test'
+  ...
+# Subtest: a picked harvest without delivered goods is not a complete cycle
+ok 19 - a picked harvest without delivered goods is not a complete cycle
+  ---
+  duration_ms: 0.371139
+  type: 'test'
+  ...
+# Subtest: no milestone can be invented from a scheduled garden job or expected ripeness
+ok 20 - no milestone can be invented from a scheduled garden job or expected ripeness
+  ---
+  duration_ms: 1.190381
+  type: 'test'
+  ...
+# Subtest: a harvest before biological growth or missing tending is never accepted
+ok 21 - a harvest before biological growth or missing tending is never accepted
+  ---
+  duration_ms: 0.813104
+  type: 'test'
+  ...
+# Subtest: a different plot cannot complete another plot’s partial crop
+ok 22 - a different plot cannot complete another plot’s partial crop
+  ---
+  duration_ms: 0.263136
+  type: 'test'
+  ...
+# Subtest: archived history is visibly partial, not a fabricated complete crop
+ok 23 - archived history is visibly partial, not a fabricated complete crop
+  ---
+  duration_ms: 0.843289
+  type: 'test'
+  ...
+# Subtest: waiting to tend and growing are distinguished from an actual harvest
+ok 24 - waiting to tend and growing are distinguished from an actual harvest
+  ---
+  duration_ms: 0.342986
+  type: 'test'
+  ...
+# Subtest: an entirely retained four-stage crop remains proven after unrelated older archive
+ok 25 - an entirely retained four-stage crop remains proven after unrelated older archive
+  ---
+  duration_ms: 0.264798
+  type: 'test'
+  ...
+# Subtest: two crops on a plot cannot overlap while the first harvest is undelivered
+ok 26 - two crops on a plot cannot overlap while the first harvest is undelivered
+  ---
+  duration_ms: 0.544389
+  type: 'test'
+  ...
+# Subtest: replayed garden records require unique nonempty receipt IDs
+ok 27 - replayed garden records require unique nonempty receipt IDs
+  ---
+  duration_ms: 0.636768
+  type: 'test'
+  ...
+# Subtest: A5: paired own, completed meals change food strategy; ablation removes the effect
+ok 28 - A5: paired own, completed meals change food strategy; ablation removes the effect
+  ---
+  duration_ms: 18.199995
+  type: 'test'
+  ...
+# Subtest: A5: contrary meal outcome invalidates earlier experience, later evidence can recover
+ok 29 - A5: contrary meal outcome invalidates earlier experience, later evidence can recover
+  ---
+  duration_ms: 0.356536
+  type: 'test'
+  ...
+# Subtest: A5: the same contract requires a genuine lower purchase price at market
+ok 30 - A5: the same contract requires a genuine lower purchase price at market
+  ---
+  duration_ms: 0.262315
+  type: 'test'
+  ...
+# Subtest: A5: invalid contexts and unoffered strategies fail closed; input remains immutable
+ok 31 - A5: invalid contexts and unoffered strategies fail closed; input remains immutable
+  ---
+  duration_ms: 0.79746
+  type: 'test'
+  ...
+# Subtest: A5 physical chain: genuine consumption leads to a different legal TAKE and correct resource balance
+ok 32 - A5 physical chain: genuine consumption leads to a different legal TAKE and correct resource balance
+  ---
+  duration_ms: 4.37337
+  type: 'test'
+  ...
+# Subtest: A5 physical counterevidence makes a resident revert to conservative pantry food
+ok 33 - A5 physical counterevidence makes a resident revert to conservative pantry food
+  ---
+  duration_ms: 2.393422
+  type: 'test'
+  ...
+# (node:39671) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: A5 host stays fail-closed on invalid learning mode
+ok 34 - A5 host stays fail-closed on invalid learning mode
+  ---
+  duration_ms: 272.18662
+  type: 'test'
+  ...
+# Subtest: DEV68e2 autonomous food projection falls back to raw produce or cold recipes when the stove is down
+ok 35 - DEV68e2 autonomous food projection falls back to raw produce or cold recipes when the stove is down
+  ---
+  duration_ms: 1.189881
+  type: 'test'
+  ...
+# (node:39682) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: one resident intent reserves only that resident, not the whole community
+ok 36 - one resident intent reserves only that resident, not the whole community
+  ---
+  duration_ms: 1.506997
+  type: 'test'
+  ...
+# Subtest: only executable Mind work or garden is preferred, without broadening its authority
+ok 37 - only executable Mind work or garden is preferred, without broadening its authority
+  ---
+  duration_ms: 0.215113
+  type: 'test'
+  ...
+# Subtest: local elective arbitration can exclude an actor without excluding everyone
+ok 38 - local elective arbitration can exclude an actor without excluding everyone
+  ---
+  duration_ms: 231.649047
+  type: 'test'
+  ...
+# Subtest: online Mind heartbeat alone never pauses unrelated offline residents
+ok 39 - online Mind heartbeat alone never pauses unrelated offline residents
+  ---
+  duration_ms: 261.939222
+  type: 'test'
+  ...
+# Subtest: cultivation goal resolves an existing garden offer, not a new action or plot
+ok 40 - cultivation goal resolves an existing garden offer, not a new action or plot
+  ---
+  duration_ms: 2.612901
+  type: 'test'
+  ...
+# Subtest: phases reuse the same domain executor and unsupported phases fail closed
+ok 41 - phases reuse the same domain executor and unsupported phases fail closed
+  ---
+  duration_ms: 0.37942
+  type: 'test'
+  ...
+# Subtest: no offer, foreign domain or invented goal action never becomes a garden task
+ok 42 - no offer, foreign domain or invented goal action never becomes a garden task
+  ---
+  duration_ms: 0.399301
+  type: 'test'
+  ...
+# Subtest: critical hunger, urgent care and open tasks stop voluntary gardening
+ok 43 - critical hunger, urgent care and open tasks stop voluntary gardening
+  ---
+  duration_ms: 0.225399
+  type: 'test'
+  ...
+# Subtest: own, recent verified garden failures cool down only cultivation
+ok 44 - own, recent verified garden failures cool down only cultivation
+  ---
+  duration_ms: 0.229785
+  type: 'test'
+  ...
+# Subtest: invalid requested goals and mixed resident offers cannot register
+ok 45 - invalid requested goals and mixed resident offers cannot register
+  ---
+  duration_ms: 0.435505
+  type: 'test'
+  ...
+# Subtest: AUTO uses goal priority but cannot choose gardening during critical hunger
+ok 46 - AUTO uses goal priority but cannot choose gardening during critical hunger
+  ---
+  duration_ms: 1.571023
+  type: 'test'
+  ...
+# Subtest: AUTO selects food first when available, garden after basic need is satisfied
+ok 47 - AUTO selects food first when available, garden after basic need is satisfied
+  ---
+  duration_ms: 0.267513
+  type: 'test'
+  ...
+# Subtest: verified completed planting adjusts only the gardener’s future CULTIVATE motive
+ok 48 - verified completed planting adjusts only the gardener’s future CULTIVATE motive
+  ---
+  duration_ms: 0.466992
+  type: 'test'
+  ...
+# Subtest: an independently verified harvest memory and an intent receipt are not double scored
+ok 49 - an independently verified harvest memory and an intent receipt are not double scored
+  ---
+  duration_ms: 0.432951
+  type: 'test'
+  ...
+# Subtest: personal nourishment becomes a bounded existing PANTRY chain, with no world command
+ok 50 - personal nourishment becomes a bounded existing PANTRY chain, with no world command
+  ---
+  duration_ms: 4.42032
+  type: 'test'
+  ...
+# Subtest: owned food is preferred over visiting the fridge
+ok 51 - owned food is preferred over visiting the fridge
+  ---
+  duration_ms: 0.255784
+  type: 'test'
+  ...
+# Subtest: urgent care and an existing intention take precedence
+ok 52 - urgent care and an existing intention take precedence
+  ---
+  duration_ms: 0.336095
+  type: 'test'
+  ...
+# Subtest: a hungry person without reachable food gets NO plan, never imaginary supply
+ok 53 - a hungry person without reachable food gets NO plan, never imaginary supply
+  ---
+  duration_ms: 0.292941
+  type: 'test'
+  ...
+# Subtest: recent unsuccessful food goal cools down only its actor
+ok 54 - recent unsuccessful food goal cools down only its actor
+  ---
+  duration_ms: 0.401113
+  type: 'test'
+  ...
+# Subtest: stale version and foreign actor action are rejected, not registered
+ok 55 - stale version and foreign actor action are rejected, not registered
+  ---
+  duration_ms: 0.578059
+  type: 'test'
+  ...
+# Subtest: specialist or invented actions cannot enter the food executor
+ok 56 - specialist or invented actions cannot enter the food executor
+  ---
+  duration_ms: 0.479432
+  type: 'test'
+  ...
+# Subtest: a missing pantry item only cools down that food, not a fresh alternative
+ok 57 - a missing pantry item only cools down that food, not a fresh alternative
+  ---
+  duration_ms: 0.381473
+  type: 'test'
+  ...
+# Subtest: hunger without reachable offered food is an unmet goal, never invented food
+ok 58 - hunger without reachable offered food is an unmet goal, never invented food
+  ---
+  duration_ms: 6.536603
+  type: 'test'
+  ...
+# Subtest: urgent hunger outweighs ordinary preferences only when an offered meal exists
+ok 59 - urgent hunger outweighs ordinary preferences only when an offered meal exists
+  ---
+  duration_ms: 0.362235
+  type: 'test'
+  ...
+# Subtest: identical opportunities permit distinct personal motives without changing actions
+ok 60 - identical opportunities permit distinct personal motives without changing actions
+  ---
+  duration_ms: 0.30601
+  type: 'test'
+  ...
+# Subtest: only source-linked, personal, confirmed episodes change a matching goal
+ok 61 - only source-linked, personal, confirmed episodes change a matching goal
+  ---
+  duration_ms: 0.501714
+  type: 'test'
+  ...
+# Subtest: recent failure gives a temporary reason, but cannot suppress urgent nourishment
+ok 62 - recent failure gives a temporary reason, but cannot suppress urgent nourishment
+  ---
+  duration_ms: 0.419141
+  type: 'test'
+  ...
+# Subtest: care precedence is a warning, not a permission to bypass the care system
+ok 63 - care precedence is a warning, not a permission to bypass the care system
+  ---
+  duration_ms: 0.134793
+  type: 'test'
+  ...
+# Subtest: retry guidance is limited to the same partner and revises after a confirmed encounter
+ok 64 - retry guidance is limited to the same partner and revises after a confirmed encounter
+  ---
+  duration_ms: 0.530167
+  type: 'test'
+  ...
+# Subtest: cross-actor or stale actions are rejected, source objects remain untouched
+ok 65 - cross-actor or stale actions are rejected, source objects remain untouched
+  ---
+  duration_ms: 0.483918
+  type: 'test'
+  ...
+# Subtest: community votes are motive-neutral; YES/NO are both preserved
+ok 66 - community votes are motive-neutral; YES/NO are both preserved
+  ---
+  duration_ms: 0.29268
+  type: 'test'
+  ...
+# Subtest: real garden lifecycle opportunities increase completion priority without inventing them
+ok 67 - real garden lifecycle opportunities increase completion priority without inventing them
+  ---
+  duration_ms: 0.468414
+  type: 'test'
+  ...
+# Subtest: catalogue isolates one resident across independent providers
+ok 68 - catalogue isolates one resident across independent providers
+  ---
+  duration_ms: 1.532436
+  type: 'test'
+  ...
+# Subtest: open intention is visible only for its own actor and does not invent an action
+ok 69 - open intention is visible only for its own actor and does not invent an action
+  ---
+  duration_ms: 1.490462
+  type: 'test'
+  ...
+# Subtest: duplicate identifiers and malformed sources fail closed
+ok 70 - duplicate identifiers and malformed sources fail closed
+  ---
+  duration_ms: 0.441904
+  type: 'test'
+  ...
+# Subtest: unknown kinds are explainable but not treated as domain authorization
+ok 71 - unknown kinds are explainable but not treated as domain authorization
+  ---
+  duration_ms: 0.261804
+  type: 'test'
+  ...
+# Subtest: domain-specific category stays untouched when action classification is added
+ok 72 - domain-specific category stays untouched when action classification is added
+  ---
+  duration_ms: 0.153461
+  type: 'test'
+  ...
+# Subtest: study is a learning opportunity, not a grant of authorization
+ok 73 - study is a learning opportunity, not a grant of authorization
+  ---
+  duration_ms: 0.122073
+  type: 'test'
+  ...
+# Subtest: idle worlds do not create work or even read the expensive work projection
+ok 74 - idle worlds do not create work or even read the expensive work projection
+  ---
+  duration_ms: 2.456666
+  type: 'test'
+  ...
+# Subtest: accepted order completes only six real, separately dated minutes; stock receipt is exact
+ok 75 - accepted order completes only six real, separately dated minutes; stock receipt is exact
+  ---
+  duration_ms: 29.128598
+  type: 'test'
+  ...
+# Subtest: urgent needs, care and other activities pause but never erase canonical work
+ok 76 - urgent needs, care and other activities pause but never erase canonical work
+  ---
+  duration_ms: 2.547122
+  type: 'test'
+  ...
+# Subtest: off-site workers are re-routed only when free and a physical route is available
+ok 77 - off-site workers are re-routed only when free and a physical route is available
+  ---
+  duration_ms: 2.205478
+  type: 'test'
+  ...
+# Subtest: restart-equivalent job state survives and continues from confirmed credited minutes
+ok 78 - restart-equivalent job state survives and continues from confirmed credited minutes
+  ---
+  duration_ms: 3.307455
+  type: 'test'
+  ...
+# Subtest: missing ingredients suspend work without creating stock or repeatedly moving workers
+ok 79 - missing ingredients suspend work without creating stock or repeatedly moving workers
+  ---
+  duration_ms: 1.07019
+  type: 'test'
+  ...
+# Subtest: one inherited workshop job may never be claimed by a second resident
+ok 80 - one inherited workshop job may never be claimed by a second resident
+  ---
+  duration_ms: 1.052454
+  type: 'test'
+  ...
+# Subtest: a material need becomes a physical, journalled supply before starting work
+ok 81 - a material need becomes a physical, journalled supply before starting work
+  ---
+  duration_ms: 70.244597
+  type: 'test'
+  ...
+# Subtest: carried material and unfinished work survive simulated cold reopen
+ok 82 - carried material and unfinished work survive simulated cold reopen
+  ---
+  duration_ms: 7.284758
+  type: 'test'
+  ...
+# Subtest: urgent needs block fresh elective supply and never create free stock
+ok 83 - urgent needs block fresh elective supply and never create free stock
+  ---
+  duration_ms: 3.768458
+  type: 'test'
+  ...
+# Subtest: existing output suppresses unnecessary work and no buildings means no work
+ok 84 - existing output suppresses unnecessary work and no buildings means no work
+  ---
+  duration_ms: 1.134517
+  type: 'test'
+  ...
+# Subtest: unrelated carried items are never treated as workshop supply
+ok 85 - unrelated carried items are never treated as workshop supply
+  ---
+  duration_ms: 0.39171
+  type: 'test'
+  ...
+# Subtest: two arbitrary workstations never steal or redirect one another's in-flight cargo
+ok 86 - two arbitrary workstations never steal or redirect one another's in-flight cargo
+  ---
+  duration_ms: 2.791379
+  type: 'test'
+  ...
+# Subtest: generic logistics rejects invalid partial quantities before domain execution
+ok 87 - generic logistics rejects invalid partial quantities before domain execution
+  ---
+  duration_ms: 0.60482
+  type: 'test'
+  ...
+# Subtest: practice mode does not collect material without own study; with evidence the existing logistics and completion run
+ok 88 - practice mode does not collect material without own study; with evidence the existing logistics and completion run
+  ---
+  duration_ms: 4.637687
+  type: 'test'
+  ...
+# Subtest: optional learning delays a voluntary retry but not the baseline or pending cargo delivery
+ok 89 - optional learning delays a voluntary retry but not the baseline or pending cargo delivery
+  ---
+  duration_ms: 2.135453
+  type: 'test'
+  ...
+# Subtest: canonical recipe experience can alter material-source worker selection but never urgent needs
+ok 90 - canonical recipe experience can alter material-source worker selection but never urgent needs
+  ---
+  duration_ms: 1.279024
+  type: 'test'
+  ...
+# Subtest: V2 initiative respects cooldown, completion cap and projects reduced duration through continuation
+ok 91 - V2 initiative respects cooldown, completion cap and projects reduced duration through continuation
+  ---
+  duration_ms: 22.067406
+  type: 'test'
+  ...
+1..91
+# tests 91
+# suites 0
+# pass 91
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 10562.248311

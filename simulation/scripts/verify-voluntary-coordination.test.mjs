@@ -1,0 +1,10 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {MODES,runVoluntaryCoordination} from './verify-voluntary-coordination.mjs';
+import {projectVoluntaryCoordination as project} from '../sandbox-web/voluntary-coordination.mjs';
+for(const mode of MODES)test(`autonomous ${mode}: no work before consent, own evidence, SQLite replay`,()=>{const r=runVoluntaryCoordination(mode);assert.equal(r.coldReopen,true);assert.equal(r.final.minute,250);assert.equal(r.own.ada.episodes.length,1);assert.equal(r.own.bea.episodes.length,1);});
+const row={id:'a',requesterId:'ada',promisorId:'bea',actionId:'repair',targetId:'device',contextId:'room',proposedAt:1,dueAt:10,status:'PROPOSED',acceptedAt:null,responseEventId:null};
+const p=(rows,personId='ada',simMinute=3)=>project({npc:{commitments:()=>rows},personId,simMinute});
+test('offer reverses respondent, not beneficiary or helper; pending is not consent',()=>{const r={...row,origin:'OFFER'};assert.equal(p([r]).open[0].next,'CONSIDER_RESPONSE');assert.equal(p([r],'bea').open[0].next,'AWAIT_RESPONSE');assert.equal(p([r]).open[0].role,'BENEFICIARY');});
+test('overdue does not manufacture expiry or release; invalid consent and foreign rows rejected',()=>{assert.equal(p([row],'ada',11).open[0].next,'AWAIT_CANONICAL_EXPIRY');assert.throws(()=>p([row],'cy'),/INVALID/);assert.throws(()=>p([row,row]),/INVALID/);assert.throws(()=>p([{...row,status:'ACCEPTED'}]),/INVALID/);assert.throws(()=>p([{...row,acceptedAt:2}]),/INVALID/);});
+test('disabled differs from empty; refusal and expiry never imply missed accepted work',()=>{const v=project({npc:{commitments(){throw Object.assign(Error(),{code:'FEATURE_NOT_ENABLED'});}},personId:'ada',simMinute:3});assert.equal(v.enabled,false);assert.equal(p([]).enabled,true);assert.deepEqual(p([{...row,status:'DECLINED'},{...row,id:'b',status:'EXPIRED'}]).terminalCounts,{DECLINED:1,EXPIRED:1});assert.throws(()=>runVoluntaryCoordination('alpha'),/Unknown/);});

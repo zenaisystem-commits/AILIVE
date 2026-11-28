@@ -1,0 +1,6561 @@
+{
+  "status": "OBSERVED",
+  "seed": 41,
+  "mode": "open-curious",
+  "minutes": 1440,
+  "configuration": {
+    "goalPilotGoalId": "OPEN_CURIOUS",
+    "goalPilotPersonIds": [
+      "jonas",
+      "lea",
+      "mia",
+      "nora",
+      "sarah",
+      "tim"
+    ],
+    "memoryRuleVersion": 4,
+    "workshopPilotPurpose": "PRACTICE",
+    "workshopPracticeVersion": 2,
+    "enableWorkLearning": true,
+    "enableHousePractice": true,
+    "autoDevelopment": false,
+    "enableGovernance": false
+  },
+  "initial": {
+    "minute": 480,
+    "version": 10,
+    "actors": {
+      "jonas": {
+        "activity": "WAIT",
+        "tile": {
+          "x": 19,
+          "y": 28
+        },
+        "hunger": 78,
+        "bladder": 70,
+        "hygiene": 60
+      },
+      "lea": {
+        "activity": "WAIT",
+        "tile": {
+          "x": 8,
+          "y": 9
+        },
+        "hunger": 69,
+        "bladder": 67,
+        "hygiene": 48
+      },
+      "mia": {
+        "activity": "WAIT",
+        "tile": {
+          "x": 19,
+          "y": 9
+        },
+        "hunger": 76,
+        "bladder": 72,
+        "hygiene": 53
+      },
+      "nora": {
+        "activity": "WAIT",
+        "tile": {
+          "x": 73,
+          "y": 29
+        },
+        "hunger": 83,
+        "bladder": 78,
+        "hygiene": 55
+      },
+      "sarah": {
+        "activity": "WAIT",
+        "tile": {
+          "x": 65,
+          "y": 29
+        },
+        "hunger": 80,
+        "bladder": 81,
+        "hygiene": 48
+      },
+      "tim": {
+        "activity": "WAIT",
+        "tile": {
+          "x": 8,
+          "y": 28
+        },
+        "hunger": 73,
+        "bladder": 68,
+        "hygiene": 55
+      }
+    },
+    "structures": [],
+    "project": null,
+    "receipts": [],
+    "pantry": {
+      "apple": 4,
+      "bread": 4
+    },
+    "pending": [],
+    "governance": false
+  },
+  "final": {
+    "minute": 1920,
+    "version": 9129,
+    "actors": {
+      "jonas": {
+        "activity": "WAIT",
+        "tile": {
+          "x": 49,
+          "y": 23
+        },
+        "hunger": 55,
+        "bladder": 13,
+        "hygiene": 59
+      },
+      "lea": {
+        "activity": "WAIT",
+        "tile": {
+          "x": 36,
+          "y": 22
+        },
+        "hunger": 46,
+        "bladder": 77,
+        "hygiene": 56
+      },
+      "mia": {
+        "activity": "WAIT",
+        "tile": {
+          "x": 50,
+          "y": 19
+        },
+        "hunger": 52,
+        "bladder": 4,
+        "hygiene": 54
+      },
+      "nora": {
+        "activity": "WAIT",
+        "tile": {
+          "x": 30,
+          "y": 36
+        },
+        "hunger": 60,
+        "bladder": 4,
+        "hygiene": 64
+      },
+      "sarah": {
+        "activity": "WAIT",
+        "tile": {
+          "x": 43,
+          "y": 6
+        },
+        "hunger": 57,
+        "bladder": 13,
+        "hygiene": 50
+      },
+      "tim": {
+        "activity": "WAIT",
+        "tile": {
+          "x": 40,
+          "y": 28
+        },
+        "hunger": 41,
+        "bladder": 80,
+        "hygiene": 60
+      }
+    },
+    "structures": [],
+    "project": null,
+    "receipts": [],
+    "pantry": {
+      "apple": 6,
+      "bread": 5
+    },
+    "pending": [],
+    "governance": false
+  },
+  "samples": [
+    {
+      "minute": 480,
+      "version": 10,
+      "actors": {
+        "jonas": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 19,
+            "y": 28
+          },
+          "hunger": 78,
+          "bladder": 70,
+          "hygiene": 60
+        },
+        "lea": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 8,
+            "y": 9
+          },
+          "hunger": 69,
+          "bladder": 67,
+          "hygiene": 48
+        },
+        "mia": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 19,
+            "y": 9
+          },
+          "hunger": 76,
+          "bladder": 72,
+          "hygiene": 53
+        },
+        "nora": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 73,
+            "y": 29
+          },
+          "hunger": 83,
+          "bladder": 78,
+          "hygiene": 55
+        },
+        "sarah": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 65,
+            "y": 29
+          },
+          "hunger": 80,
+          "bladder": 81,
+          "hygiene": 48
+        },
+        "tim": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 8,
+            "y": 28
+          },
+          "hunger": 73,
+          "bladder": 68,
+          "hygiene": 55
+        }
+      },
+      "structures": [],
+      "project": null,
+      "receipts": [],
+      "pantry": {
+        "apple": 4,
+        "bread": 4
+      },
+      "pending": [],
+      "governance": false
+    },
+    {
+      "minute": 540,
+      "version": 550,
+      "actors": {
+        "jonas": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 39,
+            "y": 9
+          },
+          "hunger": 44,
+          "bladder": 74,
+          "hygiene": 58
+        },
+        "lea": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 41,
+            "y": 20
+          },
+          "hunger": 71,
+          "bladder": 71,
+          "hygiene": 46
+        },
+        "mia": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 38,
+            "y": 6
+          },
+          "hunger": 42,
+          "bladder": 76,
+          "hygiene": 51
+        },
+        "nora": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 39,
+            "y": 10
+          },
+          "hunger": 85,
+          "bladder": 82,
+          "hygiene": 53
+        },
+        "sarah": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 42,
+            "y": 6
+          },
+          "hunger": 46,
+          "bladder": 85,
+          "hygiene": 46
+        },
+        "tim": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 37,
+            "y": 16
+          },
+          "hunger": 75,
+          "bladder": 72,
+          "hygiene": 53
+        }
+      },
+      "structures": [],
+      "project": null,
+      "receipts": [],
+      "pantry": {
+        "apple": 4,
+        "bread": 1
+      },
+      "pending": [
+        {
+          "personId": "lea",
+          "kind": "PANTRY",
+          "reason": "WALKING_TO_FOOD",
+          "stage": "ACTIVE"
+        },
+        {
+          "personId": "mia",
+          "kind": "GARDEN",
+          "reason": "GARDEN_ASSIGN",
+          "stage": "ACTIVE"
+        },
+        {
+          "personId": "nora",
+          "kind": "PANTRY",
+          "reason": "WALKING_TO_FOOD",
+          "stage": "ACTIVE"
+        },
+        {
+          "personId": "tim",
+          "kind": "PANTRY",
+          "reason": "WALKING_TO_FOOD",
+          "stage": "ACTIVE"
+        }
+      ],
+      "governance": false
+    },
+    {
+      "minute": 600,
+      "version": 972,
+      "actors": {
+        "jonas": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 43,
+            "y": 12
+          },
+          "hunger": 46,
+          "bladder": 1,
+          "hygiene": 56
+        },
+        "lea": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 59,
+            "y": 17
+          },
+          "hunger": 73,
+          "bladder": 75,
+          "hygiene": 44
+        },
+        "mia": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 42,
+            "y": 13
+          },
+          "hunger": 44,
+          "bladder": 80,
+          "hygiene": 49
+        },
+        "nora": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 41,
+            "y": 12
+          },
+          "hunger": 51,
+          "bladder": 86,
+          "hygiene": 51
+        },
+        "sarah": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 42,
+            "y": 24
+          },
+          "hunger": 48,
+          "bladder": 1,
+          "hygiene": 44
+        },
+        "tim": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 40,
+            "y": 7
+          },
+          "hunger": 54,
+          "bladder": 76,
+          "hygiene": 51
+        }
+      },
+      "structures": [],
+      "project": null,
+      "receipts": [],
+      "pantry": {
+        "apple": 3,
+        "bread": 0
+      },
+      "pending": [
+        {
+          "personId": "mia",
+          "kind": "GARDEN",
+          "reason": "GARDEN_ASSIGN",
+          "stage": "ACTIVE"
+        }
+      ],
+      "governance": false
+    },
+    {
+      "minute": 660,
+      "version": 1403,
+      "actors": {
+        "jonas": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 21,
+            "y": 37
+          },
+          "hunger": 48,
+          "bladder": 5,
+          "hygiene": 53
+        },
+        "lea": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 70,
+            "y": 18
+          },
+          "hunger": 75,
+          "bladder": 79,
+          "hygiene": 41
+        },
+        "mia": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 34,
+            "y": 24
+          },
+          "hunger": 46,
+          "bladder": 1,
+          "hygiene": 46
+        },
+        "nora": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 40,
+            "y": 28
+          },
+          "hunger": 53,
+          "bladder": 90,
+          "hygiene": 48
+        },
+        "sarah": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 43,
+            "y": 9
+          },
+          "hunger": 50,
+          "bladder": 5,
+          "hygiene": 41
+        },
+        "tim": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 49,
+            "y": 32
+          },
+          "hunger": 56,
+          "bladder": 80,
+          "hygiene": 48
+        }
+      },
+      "structures": [],
+      "project": null,
+      "receipts": [],
+      "pantry": {
+        "apple": 3,
+        "bread": 0
+      },
+      "pending": [
+        {
+          "personId": "mia",
+          "kind": "GARDEN",
+          "reason": "GARDEN_ASSIGN",
+          "stage": "ACTIVE"
+        }
+      ],
+      "governance": false
+    },
+    {
+      "minute": 720,
+      "version": 1821,
+      "actors": {
+        "jonas": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 34,
+            "y": 36
+          },
+          "hunger": 50,
+          "bladder": 9,
+          "hygiene": 51
+        },
+        "lea": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 69,
+            "y": 24
+          },
+          "hunger": 77,
+          "bladder": 83,
+          "hygiene": 39
+        },
+        "mia": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 59,
+            "y": 39
+          },
+          "hunger": 48,
+          "bladder": 5,
+          "hygiene": 44
+        },
+        "nora": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 53,
+            "y": 22
+          },
+          "hunger": 55,
+          "bladder": 1,
+          "hygiene": 47
+        },
+        "sarah": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 42,
+            "y": 5
+          },
+          "hunger": 52,
+          "bladder": 9,
+          "hygiene": 39
+        },
+        "tim": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 42,
+            "y": 23
+          },
+          "hunger": 58,
+          "bladder": 1,
+          "hygiene": 47
+        }
+      },
+      "structures": [],
+      "project": null,
+      "receipts": [],
+      "pantry": {
+        "apple": 3,
+        "bread": 0
+      },
+      "pending": [
+        {
+          "personId": "mia",
+          "kind": "GARDEN",
+          "reason": "GARDEN_ASSIGN",
+          "stage": "ACTIVE"
+        }
+      ],
+      "governance": false
+    },
+    {
+      "minute": 780,
+      "version": 2303,
+      "actors": {
+        "jonas": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 40,
+            "y": 6
+          },
+          "hunger": 52,
+          "bladder": 13,
+          "hygiene": 48
+        },
+        "lea": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 40,
+            "y": 16
+          },
+          "hunger": 79,
+          "bladder": 1,
+          "hygiene": 37
+        },
+        "mia": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 24,
+            "y": 38
+          },
+          "hunger": 50,
+          "bladder": 9,
+          "hygiene": 42
+        },
+        "nora": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 69,
+            "y": 12
+          },
+          "hunger": 57,
+          "bladder": 5,
+          "hygiene": 44
+        },
+        "sarah": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 32,
+            "y": 26
+          },
+          "hunger": 54,
+          "bladder": 13,
+          "hygiene": 95
+        },
+        "tim": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 42,
+            "y": 5
+          },
+          "hunger": 38,
+          "bladder": 5,
+          "hygiene": 44
+        }
+      },
+      "structures": [],
+      "project": null,
+      "receipts": [],
+      "pantry": {
+        "apple": 2,
+        "bread": 4
+      },
+      "pending": [
+        {
+          "personId": "mia",
+          "kind": "GARDEN",
+          "reason": "GARDEN_ASSIGN",
+          "stage": "ACTIVE"
+        }
+      ],
+      "governance": false
+    },
+    {
+      "minute": 840,
+      "version": 2749,
+      "actors": {
+        "jonas": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 71,
+            "y": 9
+          },
+          "hunger": 54,
+          "bladder": 17,
+          "hygiene": 46
+        },
+        "lea": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 40,
+            "y": 5
+          },
+          "hunger": 45,
+          "bladder": 5,
+          "hygiene": 34
+        },
+        "mia": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 48,
+            "y": 24
+          },
+          "hunger": 52,
+          "bladder": 13,
+          "hygiene": 39
+        },
+        "nora": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 39,
+            "y": 5
+          },
+          "hunger": 59,
+          "bladder": 9,
+          "hygiene": 42
+        },
+        "sarah": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 25,
+            "y": 39
+          },
+          "hunger": 56,
+          "bladder": 17,
+          "hygiene": 92
+        },
+        "tim": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 38,
+            "y": 36
+          },
+          "hunger": 40,
+          "bladder": 9,
+          "hygiene": 42
+        }
+      },
+      "structures": [],
+      "project": null,
+      "receipts": [],
+      "pantry": {
+        "apple": 2,
+        "bread": 3
+      },
+      "pending": [
+        {
+          "personId": "mia",
+          "kind": "GARDEN",
+          "reason": "GARDEN_ASSIGN",
+          "stage": "ACTIVE"
+        }
+      ],
+      "governance": false
+    },
+    {
+      "minute": 900,
+      "version": 3134,
+      "actors": {
+        "jonas": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 43,
+            "y": 10
+          },
+          "hunger": 56,
+          "bladder": 21,
+          "hygiene": 44
+        },
+        "lea": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 42,
+            "y": 23
+          },
+          "hunger": 47,
+          "bladder": 9,
+          "hygiene": 32
+        },
+        "mia": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 49,
+            "y": 28
+          },
+          "hunger": 54,
+          "bladder": 17,
+          "hygiene": 94
+        },
+        "nora": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 39,
+            "y": 5
+          },
+          "hunger": 61,
+          "bladder": 13,
+          "hygiene": 39
+        },
+        "sarah": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 25,
+            "y": 39
+          },
+          "hunger": 58,
+          "bladder": 21,
+          "hygiene": 90
+        },
+        "tim": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 29,
+            "y": 37
+          },
+          "hunger": 42,
+          "bladder": 13,
+          "hygiene": 39
+        }
+      },
+      "structures": [],
+      "project": null,
+      "receipts": [],
+      "pantry": {
+        "apple": 2,
+        "bread": 3
+      },
+      "pending": [
+        {
+          "personId": "mia",
+          "kind": "GARDEN",
+          "reason": "GARDEN_ASSIGN",
+          "stage": "ACTIVE"
+        }
+      ],
+      "governance": false
+    },
+    {
+      "minute": 960,
+      "version": 3568,
+      "actors": {
+        "jonas": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 39,
+            "y": 24
+          },
+          "hunger": 58,
+          "bladder": 25,
+          "hygiene": 41
+        },
+        "lea": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 36,
+            "y": 14
+          },
+          "hunger": 49,
+          "bladder": 13,
+          "hygiene": 94
+        },
+        "mia": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 29,
+            "y": 39
+          },
+          "hunger": 56,
+          "bladder": 21,
+          "hygiene": 92
+        },
+        "nora": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 49,
+            "y": 18
+          },
+          "hunger": 63,
+          "bladder": 17,
+          "hygiene": 37
+        },
+        "sarah": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 11,
+            "y": 37
+          },
+          "hunger": 60,
+          "bladder": 25,
+          "hygiene": 88
+        },
+        "tim": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 47,
+            "y": 24
+          },
+          "hunger": 44,
+          "bladder": 17,
+          "hygiene": 37
+        }
+      },
+      "structures": [],
+      "project": null,
+      "receipts": [],
+      "pantry": {
+        "apple": 2,
+        "bread": 3
+      },
+      "pending": [
+        {
+          "personId": "mia",
+          "kind": "GARDEN",
+          "reason": "GARDEN_ASSIGN",
+          "stage": "ACTIVE"
+        }
+      ],
+      "governance": false
+    },
+    {
+      "minute": 1020,
+      "version": 4031,
+      "actors": {
+        "jonas": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 19,
+            "y": 29
+          },
+          "hunger": 60,
+          "bladder": 28,
+          "hygiene": 94
+        },
+        "lea": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 46,
+            "y": 15
+          },
+          "hunger": 51,
+          "bladder": 17,
+          "hygiene": 92
+        },
+        "mia": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 50,
+            "y": 39
+          },
+          "hunger": 58,
+          "bladder": 25,
+          "hygiene": 89
+        },
+        "nora": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 45,
+            "y": 37
+          },
+          "hunger": 65,
+          "bladder": 21,
+          "hygiene": 35
+        },
+        "sarah": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 45,
+            "y": 24
+          },
+          "hunger": 62,
+          "bladder": 29,
+          "hygiene": 85
+        },
+        "tim": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 42,
+            "y": 24
+          },
+          "hunger": 46,
+          "bladder": 21,
+          "hygiene": 35
+        }
+      },
+      "structures": [],
+      "project": null,
+      "receipts": [],
+      "pantry": {
+        "apple": 2,
+        "bread": 3
+      },
+      "pending": [
+        {
+          "personId": "jonas",
+          "kind": "PANTRY",
+          "reason": "WALKING_TO_FOOD",
+          "stage": "ACTIVE"
+        },
+        {
+          "personId": "mia",
+          "kind": "GARDEN",
+          "reason": "GARDEN_ASSIGN",
+          "stage": "ACTIVE"
+        }
+      ],
+      "governance": false
+    },
+    {
+      "minute": 1080,
+      "version": 4531,
+      "actors": {
+        "jonas": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 38,
+            "y": 5
+          },
+          "hunger": 27,
+          "bladder": 32,
+          "hygiene": 92
+        },
+        "lea": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 70,
+            "y": 18
+          },
+          "hunger": 53,
+          "bladder": 21,
+          "hygiene": 89
+        },
+        "mia": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 24,
+            "y": 38
+          },
+          "hunger": 60,
+          "bladder": 29,
+          "hygiene": 87
+        },
+        "nora": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 43,
+            "y": 6
+          },
+          "hunger": 67,
+          "bladder": 25,
+          "hygiene": 32
+        },
+        "sarah": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 49,
+            "y": 26
+          },
+          "hunger": 29,
+          "bladder": 33,
+          "hygiene": 83
+        },
+        "tim": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 42,
+            "y": 7
+          },
+          "hunger": 48,
+          "bladder": 24,
+          "hygiene": 94
+        }
+      },
+      "structures": [],
+      "project": null,
+      "receipts": [],
+      "pantry": {
+        "apple": 6,
+        "bread": 1
+      },
+      "pending": [
+        {
+          "personId": "mia",
+          "kind": "GARDEN",
+          "reason": "GARDEN_ASSIGN",
+          "stage": "ACTIVE"
+        }
+      ],
+      "governance": false
+    },
+    {
+      "minute": 1140,
+      "version": 5019,
+      "actors": {
+        "jonas": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 41,
+            "y": 37
+          },
+          "hunger": 29,
+          "bladder": 36,
+          "hygiene": 89
+        },
+        "lea": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 40,
+            "y": 6
+          },
+          "hunger": 55,
+          "bladder": 25,
+          "hygiene": 87
+        },
+        "mia": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 43,
+            "y": 39
+          },
+          "hunger": 62,
+          "bladder": 33,
+          "hygiene": 85
+        },
+        "nora": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 40,
+            "y": 24
+          },
+          "hunger": 69,
+          "bladder": 29,
+          "hygiene": 95
+        },
+        "sarah": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 19,
+            "y": 37
+          },
+          "hunger": 31,
+          "bladder": 37,
+          "hygiene": 80
+        },
+        "tim": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 45,
+            "y": 5
+          },
+          "hunger": 50,
+          "bladder": 28,
+          "hygiene": 92
+        }
+      },
+      "structures": [],
+      "project": null,
+      "receipts": [],
+      "pantry": {
+        "apple": 6,
+        "bread": 1
+      },
+      "pending": [
+        {
+          "personId": "mia",
+          "kind": "GARDEN",
+          "reason": "GARDEN_ASSIGN",
+          "stage": "ACTIVE"
+        }
+      ],
+      "governance": false
+    },
+    {
+      "minute": 1200,
+      "version": 5499,
+      "actors": {
+        "jonas": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 57,
+            "y": 14
+          },
+          "hunger": 31,
+          "bladder": 40,
+          "hygiene": 87
+        },
+        "lea": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 46,
+            "y": 15
+          },
+          "hunger": 57,
+          "bladder": 29,
+          "hygiene": 84
+        },
+        "mia": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 62,
+            "y": 39
+          },
+          "hunger": 64,
+          "bladder": 37,
+          "hygiene": 82
+        },
+        "nora": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 40,
+            "y": 5
+          },
+          "hunger": 36,
+          "bladder": 33,
+          "hygiene": 92
+        },
+        "sarah": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 41,
+            "y": 20
+          },
+          "hunger": 33,
+          "bladder": 41,
+          "hygiene": 78
+        },
+        "tim": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 73,
+            "y": 19
+          },
+          "hunger": 52,
+          "bladder": 32,
+          "hygiene": 89
+        }
+      },
+      "structures": [],
+      "project": null,
+      "receipts": [],
+      "pantry": {
+        "apple": 6,
+        "bread": 0
+      },
+      "pending": [
+        {
+          "personId": "mia",
+          "kind": "GARDEN",
+          "reason": "GARDEN_ASSIGN",
+          "stage": "ACTIVE"
+        }
+      ],
+      "governance": false
+    },
+    {
+      "minute": 1260,
+      "version": 5930,
+      "actors": {
+        "jonas": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 41,
+            "y": 8
+          },
+          "hunger": 33,
+          "bladder": 44,
+          "hygiene": 84
+        },
+        "lea": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 70,
+            "y": 18
+          },
+          "hunger": 59,
+          "bladder": 33,
+          "hygiene": 82
+        },
+        "mia": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 43,
+            "y": 6
+          },
+          "hunger": 66,
+          "bladder": 41,
+          "hygiene": 80
+        },
+        "nora": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 45,
+            "y": 11
+          },
+          "hunger": 38,
+          "bladder": 37,
+          "hygiene": 90
+        },
+        "sarah": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 42,
+            "y": 9
+          },
+          "hunger": 35,
+          "bladder": 45,
+          "hygiene": 76
+        },
+        "tim": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 45,
+            "y": 36
+          },
+          "hunger": 54,
+          "bladder": 36,
+          "hygiene": 87
+        }
+      },
+      "structures": [],
+      "project": null,
+      "receipts": [],
+      "pantry": {
+        "apple": 6,
+        "bread": 4
+      },
+      "pending": [
+        {
+          "personId": "tim",
+          "kind": "GARDEN",
+          "reason": "GARDEN_ASSIGN",
+          "stage": "ACTIVE"
+        }
+      ],
+      "governance": false
+    },
+    {
+      "minute": 1320,
+      "version": 6383,
+      "actors": {
+        "jonas": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 17,
+            "y": 29
+          },
+          "hunger": 35,
+          "bladder": 48,
+          "hygiene": 82
+        },
+        "lea": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 41,
+            "y": 6
+          },
+          "hunger": 26,
+          "bladder": 37,
+          "hygiene": 80
+        },
+        "mia": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 40,
+            "y": 36
+          },
+          "hunger": 32,
+          "bladder": 45,
+          "hygiene": 77
+        },
+        "nora": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 49,
+            "y": 10
+          },
+          "hunger": 40,
+          "bladder": 41,
+          "hygiene": 88
+        },
+        "sarah": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 59,
+            "y": 17
+          },
+          "hunger": 37,
+          "bladder": 49,
+          "hygiene": 73
+        },
+        "tim": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 36,
+            "y": 34
+          },
+          "hunger": 56,
+          "bladder": 40,
+          "hygiene": 84
+        }
+      },
+      "structures": [],
+      "project": null,
+      "receipts": [],
+      "pantry": {
+        "apple": 6,
+        "bread": 2
+      },
+      "pending": [],
+      "governance": false
+    },
+    {
+      "minute": 1380,
+      "version": 6771,
+      "actors": {
+        "jonas": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 17,
+            "y": 29
+          },
+          "hunger": 37,
+          "bladder": 52,
+          "hygiene": 80
+        },
+        "lea": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 11,
+            "y": 22
+          },
+          "hunger": 28,
+          "bladder": 41,
+          "hygiene": 77
+        },
+        "mia": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 37,
+            "y": 36
+          },
+          "hunger": 34,
+          "bladder": 49,
+          "hygiene": 75
+        },
+        "nora": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 72,
+            "y": 29
+          },
+          "hunger": 42,
+          "bladder": 45,
+          "hygiene": 85
+        },
+        "sarah": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 64,
+            "y": 29
+          },
+          "hunger": 39,
+          "bladder": 53,
+          "hygiene": 71
+        },
+        "tim": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 42,
+            "y": 8
+          },
+          "hunger": 58,
+          "bladder": 44,
+          "hygiene": 82
+        }
+      },
+      "structures": [],
+      "project": null,
+      "receipts": [],
+      "pantry": {
+        "apple": 6,
+        "bread": 2
+      },
+      "pending": [],
+      "governance": false
+    },
+    {
+      "minute": 1440,
+      "version": 7049,
+      "actors": {
+        "jonas": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 17,
+            "y": 29
+          },
+          "hunger": 39,
+          "bladder": 56,
+          "hygiene": 77
+        },
+        "lea": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 7,
+            "y": 6
+          },
+          "hunger": 30,
+          "bladder": 45,
+          "hygiene": 75
+        },
+        "mia": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 42,
+            "y": 6
+          },
+          "hunger": 36,
+          "bladder": 53,
+          "hygiene": 73
+        },
+        "nora": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 72,
+            "y": 29
+          },
+          "hunger": 44,
+          "bladder": 49,
+          "hygiene": 83
+        },
+        "sarah": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 64,
+            "y": 29
+          },
+          "hunger": 41,
+          "bladder": 57,
+          "hygiene": 68
+        },
+        "tim": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 8,
+            "y": 29
+          },
+          "hunger": 60,
+          "bladder": 48,
+          "hygiene": 80
+        }
+      },
+      "structures": [],
+      "project": null,
+      "receipts": [],
+      "pantry": {
+        "apple": 6,
+        "bread": 6
+      },
+      "pending": [
+        {
+          "personId": "tim",
+          "kind": "PANTRY",
+          "reason": "WALKING_TO_FOOD",
+          "stage": "ACTIVE"
+        }
+      ],
+      "governance": false
+    },
+    {
+      "minute": 1500,
+      "version": 7301,
+      "actors": {
+        "jonas": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 17,
+            "y": 29
+          },
+          "hunger": 41,
+          "bladder": 60,
+          "hygiene": 75
+        },
+        "lea": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 7,
+            "y": 6
+          },
+          "hunger": 32,
+          "bladder": 49,
+          "hygiene": 72
+        },
+        "mia": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 18,
+            "y": 7
+          },
+          "hunger": 38,
+          "bladder": 57,
+          "hygiene": 70
+        },
+        "nora": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 72,
+            "y": 29
+          },
+          "hunger": 46,
+          "bladder": 53,
+          "hygiene": 80
+        },
+        "sarah": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 64,
+            "y": 29
+          },
+          "hunger": 43,
+          "bladder": 61,
+          "hygiene": 66
+        },
+        "tim": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 39,
+            "y": 6
+          },
+          "hunger": 27,
+          "bladder": 52,
+          "hygiene": 77
+        }
+      },
+      "structures": [],
+      "project": null,
+      "receipts": [],
+      "pantry": {
+        "apple": 6,
+        "bread": 5
+      },
+      "pending": [],
+      "governance": false
+    },
+    {
+      "minute": 1560,
+      "version": 7504,
+      "actors": {
+        "jonas": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 17,
+            "y": 29
+          },
+          "hunger": 43,
+          "bladder": 64,
+          "hygiene": 72
+        },
+        "lea": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 7,
+            "y": 6
+          },
+          "hunger": 34,
+          "bladder": 53,
+          "hygiene": 70
+        },
+        "mia": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 18,
+            "y": 6
+          },
+          "hunger": 40,
+          "bladder": 61,
+          "hygiene": 68
+        },
+        "nora": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 72,
+            "y": 29
+          },
+          "hunger": 48,
+          "bladder": 57,
+          "hygiene": 78
+        },
+        "sarah": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 64,
+            "y": 29
+          },
+          "hunger": 45,
+          "bladder": 65,
+          "hygiene": 64
+        },
+        "tim": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 19,
+            "y": 22
+          },
+          "hunger": 29,
+          "bladder": 56,
+          "hygiene": 75
+        }
+      },
+      "structures": [],
+      "project": null,
+      "receipts": [],
+      "pantry": {
+        "apple": 6,
+        "bread": 5
+      },
+      "pending": [],
+      "governance": false
+    },
+    {
+      "minute": 1620,
+      "version": 7692,
+      "actors": {
+        "jonas": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 17,
+            "y": 29
+          },
+          "hunger": 45,
+          "bladder": 68,
+          "hygiene": 70
+        },
+        "lea": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 7,
+            "y": 6
+          },
+          "hunger": 36,
+          "bladder": 57,
+          "hygiene": 68
+        },
+        "mia": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 18,
+            "y": 8
+          },
+          "hunger": 42,
+          "bladder": 65,
+          "hygiene": 65
+        },
+        "nora": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 72,
+            "y": 29
+          },
+          "hunger": 50,
+          "bladder": 61,
+          "hygiene": 76
+        },
+        "sarah": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 64,
+            "y": 29
+          },
+          "hunger": 47,
+          "bladder": 69,
+          "hygiene": 61
+        },
+        "tim": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 6,
+            "y": 29
+          },
+          "hunger": 31,
+          "bladder": 60,
+          "hygiene": 72
+        }
+      },
+      "structures": [],
+      "project": null,
+      "receipts": [],
+      "pantry": {
+        "apple": 6,
+        "bread": 5
+      },
+      "pending": [
+        {
+          "personId": "mia",
+          "kind": "ROAM",
+          "reason": "MOVE_REQUESTED",
+          "stage": "ACTIVE"
+        }
+      ],
+      "governance": false
+    },
+    {
+      "minute": 1680,
+      "version": 7870,
+      "actors": {
+        "jonas": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 17,
+            "y": 29
+          },
+          "hunger": 47,
+          "bladder": 72,
+          "hygiene": 68
+        },
+        "lea": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 7,
+            "y": 6
+          },
+          "hunger": 38,
+          "bladder": 61,
+          "hygiene": 65
+        },
+        "mia": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 18,
+            "y": 6
+          },
+          "hunger": 44,
+          "bladder": 69,
+          "hygiene": 63
+        },
+        "nora": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 72,
+            "y": 29
+          },
+          "hunger": 52,
+          "bladder": 65,
+          "hygiene": 73
+        },
+        "sarah": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 65,
+            "y": 29
+          },
+          "hunger": 49,
+          "bladder": 73,
+          "hygiene": 59
+        },
+        "tim": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 6,
+            "y": 29
+          },
+          "hunger": 33,
+          "bladder": 64,
+          "hygiene": 70
+        }
+      },
+      "structures": [],
+      "project": null,
+      "receipts": [],
+      "pantry": {
+        "apple": 6,
+        "bread": 5
+      },
+      "pending": [],
+      "governance": false
+    },
+    {
+      "minute": 1740,
+      "version": 8122,
+      "actors": {
+        "jonas": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 30,
+            "y": 27
+          },
+          "hunger": 49,
+          "bladder": 1,
+          "hygiene": 66
+        },
+        "lea": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 7,
+            "y": 6
+          },
+          "hunger": 40,
+          "bladder": 65,
+          "hygiene": 63
+        },
+        "mia": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 18,
+            "y": 10
+          },
+          "hunger": 46,
+          "bladder": 73,
+          "hygiene": 61
+        },
+        "nora": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 72,
+            "y": 29
+          },
+          "hunger": 54,
+          "bladder": 69,
+          "hygiene": 71
+        },
+        "sarah": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 41,
+            "y": 25
+          },
+          "hunger": 51,
+          "bladder": 1,
+          "hygiene": 57
+        },
+        "tim": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 6,
+            "y": 29
+          },
+          "hunger": 35,
+          "bladder": 68,
+          "hygiene": 68
+        }
+      },
+      "structures": [],
+      "project": null,
+      "receipts": [],
+      "pantry": {
+        "apple": 6,
+        "bread": 5
+      },
+      "pending": [],
+      "governance": false
+    },
+    {
+      "minute": 1800,
+      "version": 8410,
+      "actors": {
+        "jonas": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 17,
+            "y": 29
+          },
+          "hunger": 51,
+          "bladder": 5,
+          "hygiene": 63
+        },
+        "lea": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 7,
+            "y": 6
+          },
+          "hunger": 42,
+          "bladder": 69,
+          "hygiene": 60
+        },
+        "mia": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 40,
+            "y": 28
+          },
+          "hunger": 48,
+          "bladder": 77,
+          "hygiene": 58
+        },
+        "nora": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 73,
+            "y": 29
+          },
+          "hunger": 56,
+          "bladder": 73,
+          "hygiene": 68
+        },
+        "sarah": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 43,
+            "y": 23
+          },
+          "hunger": 53,
+          "bladder": 5,
+          "hygiene": 54
+        },
+        "tim": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 10,
+            "y": 25
+          },
+          "hunger": 37,
+          "bladder": 72,
+          "hygiene": 65
+        }
+      },
+      "structures": [],
+      "project": null,
+      "receipts": [],
+      "pantry": {
+        "apple": 6,
+        "bread": 5
+      },
+      "pending": [],
+      "governance": false
+    },
+    {
+      "minute": 1860,
+      "version": 8668,
+      "actors": {
+        "jonas": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 17,
+            "y": 29
+          },
+          "hunger": 53,
+          "bladder": 9,
+          "hygiene": 61
+        },
+        "lea": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 7,
+            "y": 6
+          },
+          "hunger": 44,
+          "bladder": 73,
+          "hygiene": 58
+        },
+        "mia": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 40,
+            "y": 28
+          },
+          "hunger": 50,
+          "bladder": 0,
+          "hygiene": 56
+        },
+        "nora": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 28,
+            "y": 28
+          },
+          "hunger": 58,
+          "bladder": 0,
+          "hygiene": 66
+        },
+        "sarah": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 60,
+            "y": 22
+          },
+          "hunger": 55,
+          "bladder": 9,
+          "hygiene": 52
+        },
+        "tim": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 6,
+            "y": 29
+          },
+          "hunger": 39,
+          "bladder": 76,
+          "hygiene": 63
+        }
+      },
+      "structures": [],
+      "project": null,
+      "receipts": [],
+      "pantry": {
+        "apple": 6,
+        "bread": 5
+      },
+      "pending": [
+        {
+          "personId": "nora",
+          "kind": "ROAM",
+          "reason": "MOVE_REQUESTED",
+          "stage": "ACTIVE"
+        }
+      ],
+      "governance": false
+    },
+    {
+      "minute": 1920,
+      "version": 9129,
+      "actors": {
+        "jonas": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 49,
+            "y": 23
+          },
+          "hunger": 55,
+          "bladder": 13,
+          "hygiene": 59
+        },
+        "lea": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 36,
+            "y": 22
+          },
+          "hunger": 46,
+          "bladder": 77,
+          "hygiene": 56
+        },
+        "mia": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 50,
+            "y": 19
+          },
+          "hunger": 52,
+          "bladder": 4,
+          "hygiene": 54
+        },
+        "nora": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 30,
+            "y": 36
+          },
+          "hunger": 60,
+          "bladder": 4,
+          "hygiene": 64
+        },
+        "sarah": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 43,
+            "y": 6
+          },
+          "hunger": 57,
+          "bladder": 13,
+          "hygiene": 50
+        },
+        "tim": {
+          "activity": "WAIT",
+          "tile": {
+            "x": 40,
+            "y": 28
+          },
+          "hunger": 41,
+          "bladder": 80,
+          "hygiene": 60
+        }
+      },
+      "structures": [],
+      "project": null,
+      "receipts": [],
+      "pantry": {
+        "apple": 6,
+        "bread": 5
+      },
+      "pending": [],
+      "governance": false
+    }
+  ],
+  "timeBudget": {
+    "schemaVersion": 1,
+    "method": "START_BOUNDARY_WITH_DISPLACEMENT",
+    "startMinute": 480,
+    "endMinute": 1920,
+    "minutes": 1440,
+    "actors": {
+      "jonas": {
+        "counts": {
+          "TRAVEL": 803,
+          "WAIT_ROUTE": 27,
+          "CARE": 12,
+          "WAIT_CARE": 11,
+          "REST_WINDOW": 459,
+          "DAY_RECOVERY": 13,
+          "SUPPLY": 10,
+          "GARDEN": 0,
+          "WORK": 25,
+          "PRACTICE": 0,
+          "STUDY": 0,
+          "EXPLORATION": 0,
+          "SOCIAL_COMMITMENT": 0,
+          "ACTION_OTHER": 0,
+          "WAIT_INTENT": 0,
+          "WAIT_UNKNOWN": 80,
+          "UNKNOWN": 0
+        },
+        "segments": [
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 480,
+            "endMinute": 481
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 481,
+            "endMinute": 529
+          },
+          {
+            "category": "WAIT_CARE",
+            "startMinute": 529,
+            "endMinute": 530
+          },
+          {
+            "category": "WAIT_ROUTE",
+            "startMinute": 530,
+            "endMinute": 531
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 531,
+            "endMinute": 558
+          },
+          {
+            "category": "WAIT_ROUTE",
+            "startMinute": 558,
+            "endMinute": 559
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 559,
+            "endMinute": 569
+          },
+          {
+            "category": "WAIT_CARE",
+            "startMinute": 569,
+            "endMinute": 577
+          },
+          {
+            "category": "CARE",
+            "startMinute": 577,
+            "endMinute": 580
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 580,
+            "endMinute": 581
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 581,
+            "endMinute": 600
+          },
+          {
+            "category": "SUPPLY",
+            "startMinute": 600,
+            "endMinute": 601
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 601,
+            "endMinute": 693
+          },
+          {
+            "category": "SUPPLY",
+            "startMinute": 693,
+            "endMinute": 694
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 694,
+            "endMinute": 714
+          },
+          {
+            "category": "WAIT_ROUTE",
+            "startMinute": 714,
+            "endMinute": 715
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 715,
+            "endMinute": 740
+          },
+          {
+            "category": "WAIT_ROUTE",
+            "startMinute": 740,
+            "endMinute": 743
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 743,
+            "endMinute": 778
+          },
+          {
+            "category": "WAIT_ROUTE",
+            "startMinute": 778,
+            "endMinute": 779
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 779,
+            "endMinute": 784
+          },
+          {
+            "category": "WORK",
+            "startMinute": 784,
+            "endMinute": 785
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 785,
+            "endMinute": 833
+          },
+          {
+            "category": "WORK",
+            "startMinute": 833,
+            "endMinute": 857
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 857,
+            "endMinute": 905
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 905,
+            "endMinute": 911
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 911,
+            "endMinute": 916
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 916,
+            "endMinute": 925
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 925,
+            "endMinute": 928
+          },
+          {
+            "category": "WAIT_ROUTE",
+            "startMinute": 928,
+            "endMinute": 929
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 929,
+            "endMinute": 931
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 931,
+            "endMinute": 934
+          },
+          {
+            "category": "WAIT_CARE",
+            "startMinute": 934,
+            "endMinute": 935
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 935,
+            "endMinute": 975
+          },
+          {
+            "category": "CARE",
+            "startMinute": 975,
+            "endMinute": 981
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 981,
+            "endMinute": 986
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 986,
+            "endMinute": 1049
+          },
+          {
+            "category": "WAIT_ROUTE",
+            "startMinute": 1049,
+            "endMinute": 1050
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1050,
+            "endMinute": 1071
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 1071,
+            "endMinute": 1076
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1076,
+            "endMinute": 1077
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 1077,
+            "endMinute": 1079
+          },
+          {
+            "category": "SUPPLY",
+            "startMinute": 1079,
+            "endMinute": 1080
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1080,
+            "endMinute": 1083
+          },
+          {
+            "category": "SUPPLY",
+            "startMinute": 1083,
+            "endMinute": 1084
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1084,
+            "endMinute": 1085
+          },
+          {
+            "category": "WAIT_ROUTE",
+            "startMinute": 1085,
+            "endMinute": 1091
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1091,
+            "endMinute": 1148
+          },
+          {
+            "category": "SUPPLY",
+            "startMinute": 1148,
+            "endMinute": 1152
+          },
+          {
+            "category": "WAIT_ROUTE",
+            "startMinute": 1152,
+            "endMinute": 1153
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1153,
+            "endMinute": 1208
+          },
+          {
+            "category": "SUPPLY",
+            "startMinute": 1208,
+            "endMinute": 1210
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1210,
+            "endMinute": 1214
+          },
+          {
+            "category": "WAIT_ROUTE",
+            "startMinute": 1214,
+            "endMinute": 1215
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1215,
+            "endMinute": 1227
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 1227,
+            "endMinute": 1238
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1238,
+            "endMinute": 1240
+          },
+          {
+            "category": "WAIT_ROUTE",
+            "startMinute": 1240,
+            "endMinute": 1241
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1241,
+            "endMinute": 1242
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 1242,
+            "endMinute": 1247
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1247,
+            "endMinute": 1250
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 1250,
+            "endMinute": 1256
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1256,
+            "endMinute": 1307
+          },
+          {
+            "category": "DAY_RECOVERY",
+            "startMinute": 1307,
+            "endMinute": 1320
+          },
+          {
+            "category": "REST_WINDOW",
+            "startMinute": 1320,
+            "endMinute": 1686
+          },
+          {
+            "category": "WAIT_CARE",
+            "startMinute": 1686,
+            "endMinute": 1687
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1687,
+            "endMinute": 1718
+          },
+          {
+            "category": "CARE",
+            "startMinute": 1718,
+            "endMinute": 1721
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 1721,
+            "endMinute": 1736
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1736,
+            "endMinute": 1767
+          },
+          {
+            "category": "REST_WINDOW",
+            "startMinute": 1767,
+            "endMinute": 1860
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 1860,
+            "endMinute": 1871
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1871,
+            "endMinute": 1889
+          },
+          {
+            "category": "WAIT_ROUTE",
+            "startMinute": 1889,
+            "endMinute": 1892
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1892,
+            "endMinute": 1896
+          },
+          {
+            "category": "WAIT_ROUTE",
+            "startMinute": 1896,
+            "endMinute": 1902
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1902,
+            "endMinute": 1920
+          }
+        ]
+      },
+      "lea": {
+        "counts": {
+          "TRAVEL": 679,
+          "WAIT_ROUTE": 18,
+          "CARE": 9,
+          "WAIT_CARE": 5,
+          "REST_WINDOW": 460,
+          "DAY_RECOVERY": 0,
+          "SUPPLY": 0,
+          "GARDEN": 0,
+          "WORK": 0,
+          "PRACTICE": 0,
+          "STUDY": 0,
+          "EXPLORATION": 0,
+          "SOCIAL_COMMITMENT": 0,
+          "ACTION_OTHER": 0,
+          "WAIT_INTENT": 0,
+          "WAIT_UNKNOWN": 269,
+          "UNKNOWN": 0
+        },
+        "segments": [
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 480,
+            "endMinute": 481
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 481,
+            "endMinute": 491
+          },
+          {
+            "category": "WAIT_ROUTE",
+            "startMinute": 491,
+            "endMinute": 494
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 494,
+            "endMinute": 500
+          },
+          {
+            "category": "WAIT_ROUTE",
+            "startMinute": 500,
+            "endMinute": 503
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 503,
+            "endMinute": 509
+          },
+          {
+            "category": "WAIT_ROUTE",
+            "startMinute": 509,
+            "endMinute": 512
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 512,
+            "endMinute": 561
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 561,
+            "endMinute": 566
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 566,
+            "endMinute": 577
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 577,
+            "endMinute": 581
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 581,
+            "endMinute": 608
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 608,
+            "endMinute": 611
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 611,
+            "endMinute": 619
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 619,
+            "endMinute": 626
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 626,
+            "endMinute": 634
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 634,
+            "endMinute": 641
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 641,
+            "endMinute": 649
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 649,
+            "endMinute": 656
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 656,
+            "endMinute": 664
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 664,
+            "endMinute": 671
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 671,
+            "endMinute": 679
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 679,
+            "endMinute": 686
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 686,
+            "endMinute": 694
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 694,
+            "endMinute": 701
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 701,
+            "endMinute": 709
+          },
+          {
+            "category": "WAIT_CARE",
+            "startMinute": 709,
+            "endMinute": 710
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 710,
+            "endMinute": 717
+          },
+          {
+            "category": "WAIT_ROUTE",
+            "startMinute": 717,
+            "endMinute": 718
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 718,
+            "endMinute": 740
+          },
+          {
+            "category": "WAIT_ROUTE",
+            "startMinute": 740,
+            "endMinute": 741
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 741,
+            "endMinute": 754
+          },
+          {
+            "category": "WAIT_CARE",
+            "startMinute": 754,
+            "endMinute": 757
+          },
+          {
+            "category": "CARE",
+            "startMinute": 757,
+            "endMinute": 760
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 760,
+            "endMinute": 765
+          },
+          {
+            "category": "WAIT_ROUTE",
+            "startMinute": 765,
+            "endMinute": 766
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 766,
+            "endMinute": 777
+          },
+          {
+            "category": "WAIT_ROUTE",
+            "startMinute": 777,
+            "endMinute": 778
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 778,
+            "endMinute": 794
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 794,
+            "endMinute": 806
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 806,
+            "endMinute": 807
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 807,
+            "endMinute": 815
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 815,
+            "endMinute": 816
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 816,
+            "endMinute": 821
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 821,
+            "endMinute": 822
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 822,
+            "endMinute": 879
+          },
+          {
+            "category": "WAIT_CARE",
+            "startMinute": 879,
+            "endMinute": 880
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 880,
+            "endMinute": 919
+          },
+          {
+            "category": "CARE",
+            "startMinute": 919,
+            "endMinute": 925
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 925,
+            "endMinute": 926
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 926,
+            "endMinute": 969
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 969,
+            "endMinute": 986
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 986,
+            "endMinute": 988
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 988,
+            "endMinute": 1001
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1001,
+            "endMinute": 1015
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 1015,
+            "endMinute": 1016
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1016,
+            "endMinute": 1043
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 1043,
+            "endMinute": 1046
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1046,
+            "endMinute": 1054
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 1054,
+            "endMinute": 1061
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1061,
+            "endMinute": 1069
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 1069,
+            "endMinute": 1076
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1076,
+            "endMinute": 1091
+          },
+          {
+            "category": "WAIT_ROUTE",
+            "startMinute": 1091,
+            "endMinute": 1092
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1092,
+            "endMinute": 1129
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 1129,
+            "endMinute": 1136
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1136,
+            "endMinute": 1143
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 1143,
+            "endMinute": 1149
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1149,
+            "endMinute": 1152
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 1152,
+            "endMinute": 1166
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1166,
+            "endMinute": 1171
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 1171,
+            "endMinute": 1181
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1181,
+            "endMinute": 1195
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 1195,
+            "endMinute": 1196
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1196,
+            "endMinute": 1223
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 1223,
+            "endMinute": 1226
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1226,
+            "endMinute": 1234
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 1234,
+            "endMinute": 1241
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1241,
+            "endMinute": 1249
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 1249,
+            "endMinute": 1256
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1256,
+            "endMinute": 1264
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 1264,
+            "endMinute": 1271
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1271,
+            "endMinute": 1321
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 1321,
+            "endMinute": 1331
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1331,
+            "endMinute": 1400
+          },
+          {
+            "category": "REST_WINDOW",
+            "startMinute": 1400,
+            "endMinute": 1860
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 1860,
+            "endMinute": 1871
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1871,
+            "endMinute": 1884
+          },
+          {
+            "category": "WAIT_ROUTE",
+            "startMinute": 1884,
+            "endMinute": 1885
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1885,
+            "endMinute": 1895
+          },
+          {
+            "category": "WAIT_ROUTE",
+            "startMinute": 1895,
+            "endMinute": 1898
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1898,
+            "endMinute": 1920
+          }
+        ]
+      },
+      "mia": {
+        "counts": {
+          "TRAVEL": 991,
+          "WAIT_ROUTE": 58,
+          "CARE": 12,
+          "WAIT_CARE": 64,
+          "REST_WINDOW": 173,
+          "DAY_RECOVERY": 0,
+          "SUPPLY": 4,
+          "GARDEN": 98,
+          "WORK": 0,
+          "PRACTICE": 0,
+          "STUDY": 0,
+          "EXPLORATION": 0,
+          "SOCIAL_COMMITMENT": 0,
+          "ACTION_OTHER": 0,
+          "WAIT_INTENT": 0,
+          "WAIT_UNKNOWN": 40,
+          "UNKNOWN": 0
+        },
+        "segments": [
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 480,
+            "endMinute": 481
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 481,
+            "endMinute": 491
+          },
+          {
+            "category": "WAIT_ROUTE",
+            "startMinute": 491,
+            "endMinute": 492
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 492,
+            "endMinute": 536
+          },
+          {
+            "category": "WAIT_ROUTE",
+            "startMinute": 536,
+            "endMinute": 537
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 537,
+            "endMinute": 539
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 539,
+            "endMinute": 540
+          },
+          {
+            "category": "GARDEN",
+            "startMinute": 540,
+            "endMinute": 542
+          },
+          {
+            "category": "WAIT_ROUTE",
+            "startMinute": 542,
+            "endMinute": 543
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 543,
+            "endMinute": 547
+          },
+          {
+            "category": "GARDEN",
+            "startMinute": 547,
+            "endMinute": 551
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 551,
+            "endMinute": 556
+          },
+          {
+            "category": "GARDEN",
+            "startMinute": 556,
+            "endMinute": 566
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 566,
+            "endMinute": 568
+          },
+          {
+            "category": "GARDEN",
+            "startMinute": 568,
+            "endMinute": 589
+          },
+          {
+            "category": "WAIT_CARE",
+            "startMinute": 589,
+            "endMinute": 590
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 590,
+            "endMinute": 630
+          },
+          {
+            "category": "CARE",
+            "startMinute": 630,
+            "endMinute": 633
+          },
+          {
+            "category": "GARDEN",
+            "startMinute": 633,
+            "endMinute": 634
+          },
+          {
+            "category": "WAIT_ROUTE",
+            "startMinute": 634,
+            "endMinute": 640
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 640,
+            "endMinute": 643
+          },
+          {
+            "category": "WAIT_ROUTE",
+            "startMinute": 643,
+            "endMinute": 652
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 652,
+            "endMinute": 660
+          },
+          {
+            "category": "WAIT_ROUTE",
+            "startMinute": 660,
+            "endMinute": 663
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 663,
+            "endMinute": 667
+          },
+          {
+            "category": "WAIT_ROUTE",
+            "startMinute": 667,
+            "endMinute": 670
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 670,
+            "endMinute": 708
+          },
+          {
+            "category": "GARDEN",
+            "startMinute": 708,
+            "endMinute": 716
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 716,
+            "endMinute": 756
+          },
+          {
+            "category": "GARDEN",
+            "startMinute": 756,
+            "endMinute": 784
+          },
+          {
+            "category": "WAIT_CARE",
+            "startMinute": 784,
+            "endMinute": 785
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 785,
+            "endMinute": 800
+          },
+          {
+            "category": "WAIT_ROUTE",
+            "startMinute": 800,
+            "endMinute": 806
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 806,
+            "endMinute": 809
+          },
+          {
+            "category": "WAIT_ROUTE",
+            "startMinute": 809,
+            "endMinute": 812
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 812,
+            "endMinute": 817
+          },
+          {
+            "category": "WAIT_ROUTE",
+            "startMinute": 817,
+            "endMinute": 820
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 820,
+            "endMinute": 825
+          },
+          {
+            "category": "WAIT_ROUTE",
+            "startMinute": 825,
+            "endMinute": 828
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 828,
+            "endMinute": 864
+          },
+          {
+            "category": "CARE",
+            "startMinute": 864,
+            "endMinute": 870
+          },
+          {
+            "category": "GARDEN",
+            "startMinute": 870,
+            "endMinute": 871
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 871,
+            "endMinute": 923
+          },
+          {
+            "category": "GARDEN",
+            "startMinute": 923,
+            "endMinute": 926
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 926,
+            "endMinute": 1005
+          },
+          {
+            "category": "GARDEN",
+            "startMinute": 1005,
+            "endMinute": 1006
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 1006,
+            "endMinute": 1007
+          },
+          {
+            "category": "GARDEN",
+            "startMinute": 1007,
+            "endMinute": 1008
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1008,
+            "endMinute": 1053
+          },
+          {
+            "category": "GARDEN",
+            "startMinute": 1053,
+            "endMinute": 1061
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1061,
+            "endMinute": 1068
+          },
+          {
+            "category": "GARDEN",
+            "startMinute": 1068,
+            "endMinute": 1071
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 1071,
+            "endMinute": 1072
+          },
+          {
+            "category": "GARDEN",
+            "startMinute": 1072,
+            "endMinute": 1073
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1073,
+            "endMinute": 1119
+          },
+          {
+            "category": "GARDEN",
+            "startMinute": 1119,
+            "endMinute": 1121
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1121,
+            "endMinute": 1199
+          },
+          {
+            "category": "GARDEN",
+            "startMinute": 1199,
+            "endMinute": 1203
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1203,
+            "endMinute": 1209
+          },
+          {
+            "category": "WAIT_ROUTE",
+            "startMinute": 1209,
+            "endMinute": 1210
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1210,
+            "endMinute": 1213
+          },
+          {
+            "category": "WAIT_ROUTE",
+            "startMinute": 1213,
+            "endMinute": 1214
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1214,
+            "endMinute": 1252
+          },
+          {
+            "category": "WAIT_ROUTE",
+            "startMinute": 1252,
+            "endMinute": 1253
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1253,
+            "endMinute": 1265
+          },
+          {
+            "category": "SUPPLY",
+            "startMinute": 1265,
+            "endMinute": 1266
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1266,
+            "endMinute": 1351
+          },
+          {
+            "category": "SUPPLY",
+            "startMinute": 1351,
+            "endMinute": 1352
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1352,
+            "endMinute": 1432
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 1432,
+            "endMinute": 1433
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1433,
+            "endMinute": 1434
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 1434,
+            "endMinute": 1436
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1436,
+            "endMinute": 1463
+          },
+          {
+            "category": "WAIT_ROUTE",
+            "startMinute": 1463,
+            "endMinute": 1466
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1466,
+            "endMinute": 1501
+          },
+          {
+            "category": "REST_WINDOW",
+            "startMinute": 1501,
+            "endMinute": 1524
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1524,
+            "endMinute": 1528
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 1528,
+            "endMinute": 1541
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1541,
+            "endMinute": 1545
+          },
+          {
+            "category": "REST_WINDOW",
+            "startMinute": 1545,
+            "endMinute": 1618
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1618,
+            "endMinute": 1625
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 1625,
+            "endMinute": 1631
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1631,
+            "endMinute": 1638
+          },
+          {
+            "category": "REST_WINDOW",
+            "startMinute": 1638,
+            "endMinute": 1715
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1715,
+            "endMinute": 1723
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 1723,
+            "endMinute": 1736
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1736,
+            "endMinute": 1744
+          },
+          {
+            "category": "WAIT_CARE",
+            "startMinute": 1744,
+            "endMinute": 1745
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1745,
+            "endMinute": 1751
+          },
+          {
+            "category": "WAIT_ROUTE",
+            "startMinute": 1751,
+            "endMinute": 1752
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1752,
+            "endMinute": 1794
+          },
+          {
+            "category": "WAIT_CARE",
+            "startMinute": 1794,
+            "endMinute": 1855
+          },
+          {
+            "category": "CARE",
+            "startMinute": 1855,
+            "endMinute": 1858
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 1858,
+            "endMinute": 1859
+          },
+          {
+            "category": "SUPPLY",
+            "startMinute": 1859,
+            "endMinute": 1860
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1860,
+            "endMinute": 1885
+          },
+          {
+            "category": "SUPPLY",
+            "startMinute": 1885,
+            "endMinute": 1886
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1886,
+            "endMinute": 1888
+          },
+          {
+            "category": "WAIT_ROUTE",
+            "startMinute": 1888,
+            "endMinute": 1894
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1894,
+            "endMinute": 1896
+          },
+          {
+            "category": "WAIT_ROUTE",
+            "startMinute": 1896,
+            "endMinute": 1902
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1902,
+            "endMinute": 1920
+          }
+        ]
+      },
+      "nora": {
+        "counts": {
+          "TRAVEL": 698,
+          "WAIT_ROUTE": 23,
+          "CARE": 12,
+          "WAIT_CARE": 66,
+          "REST_WINDOW": 434,
+          "DAY_RECOVERY": 0,
+          "SUPPLY": 8,
+          "GARDEN": 0,
+          "WORK": 55,
+          "PRACTICE": 0,
+          "STUDY": 0,
+          "EXPLORATION": 0,
+          "SOCIAL_COMMITMENT": 0,
+          "ACTION_OTHER": 0,
+          "WAIT_INTENT": 0,
+          "WAIT_UNKNOWN": 144,
+          "UNKNOWN": 0
+        },
+        "segments": [
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 480,
+            "endMinute": 481
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 481,
+            "endMinute": 548
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 548,
+            "endMinute": 549
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 549,
+            "endMinute": 550
+          },
+          {
+            "category": "WORK",
+            "startMinute": 550,
+            "endMinute": 554
+          },
+          {
+            "category": "WAIT_ROUTE",
+            "startMinute": 554,
+            "endMinute": 555
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 555,
+            "endMinute": 559
+          },
+          {
+            "category": "WORK",
+            "startMinute": 559,
+            "endMinute": 566
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 566,
+            "endMinute": 568
+          },
+          {
+            "category": "WORK",
+            "startMinute": 568,
+            "endMinute": 587
+          },
+          {
+            "category": "WAIT_CARE",
+            "startMinute": 587,
+            "endMinute": 588
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 588,
+            "endMinute": 598
+          },
+          {
+            "category": "WAIT_ROUTE",
+            "startMinute": 598,
+            "endMinute": 599
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 599,
+            "endMinute": 612
+          },
+          {
+            "category": "WAIT_ROUTE",
+            "startMinute": 612,
+            "endMinute": 613
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 613,
+            "endMinute": 622
+          },
+          {
+            "category": "WAIT_CARE",
+            "startMinute": 622,
+            "endMinute": 626
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 626,
+            "endMinute": 638
+          },
+          {
+            "category": "WAIT_CARE",
+            "startMinute": 638,
+            "endMinute": 697
+          },
+          {
+            "category": "CARE",
+            "startMinute": 697,
+            "endMinute": 700
+          },
+          {
+            "category": "WORK",
+            "startMinute": 700,
+            "endMinute": 701
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 701,
+            "endMinute": 751
+          },
+          {
+            "category": "WORK",
+            "startMinute": 751,
+            "endMinute": 775
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 775,
+            "endMinute": 823
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 823,
+            "endMinute": 830
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 830,
+            "endMinute": 832
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 832,
+            "endMinute": 836
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 836,
+            "endMinute": 840
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 840,
+            "endMinute": 843
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 843,
+            "endMinute": 847
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 847,
+            "endMinute": 866
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 866,
+            "endMinute": 870
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 870,
+            "endMinute": 902
+          },
+          {
+            "category": "WAIT_ROUTE",
+            "startMinute": 902,
+            "endMinute": 903
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 903,
+            "endMinute": 909
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 909,
+            "endMinute": 911
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 911,
+            "endMinute": 913
+          },
+          {
+            "category": "WAIT_ROUTE",
+            "startMinute": 913,
+            "endMinute": 914
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 914,
+            "endMinute": 917
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 917,
+            "endMinute": 926
+          },
+          {
+            "category": "SUPPLY",
+            "startMinute": 926,
+            "endMinute": 927
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 927,
+            "endMinute": 929
+          },
+          {
+            "category": "SUPPLY",
+            "startMinute": 929,
+            "endMinute": 930
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 930,
+            "endMinute": 948
+          },
+          {
+            "category": "WAIT_ROUTE",
+            "startMinute": 948,
+            "endMinute": 951
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 951,
+            "endMinute": 956
+          },
+          {
+            "category": "WAIT_ROUTE",
+            "startMinute": 956,
+            "endMinute": 959
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 959,
+            "endMinute": 995
+          },
+          {
+            "category": "SUPPLY",
+            "startMinute": 995,
+            "endMinute": 999
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 999,
+            "endMinute": 1005
+          },
+          {
+            "category": "WAIT_ROUTE",
+            "startMinute": 1005,
+            "endMinute": 1011
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1011,
+            "endMinute": 1014
+          },
+          {
+            "category": "WAIT_ROUTE",
+            "startMinute": 1014,
+            "endMinute": 1017
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1017,
+            "endMinute": 1062
+          },
+          {
+            "category": "SUPPLY",
+            "startMinute": 1062,
+            "endMinute": 1064
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1064,
+            "endMinute": 1078
+          },
+          {
+            "category": "WAIT_CARE",
+            "startMinute": 1078,
+            "endMinute": 1079
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1079,
+            "endMinute": 1117
+          },
+          {
+            "category": "CARE",
+            "startMinute": 1117,
+            "endMinute": 1123
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1123,
+            "endMinute": 1137
+          },
+          {
+            "category": "WAIT_ROUTE",
+            "startMinute": 1137,
+            "endMinute": 1138
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1138,
+            "endMinute": 1191
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 1191,
+            "endMinute": 1196
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1196,
+            "endMinute": 1198
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 1198,
+            "endMinute": 1206
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1206,
+            "endMinute": 1217
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 1217,
+            "endMinute": 1226
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1226,
+            "endMinute": 1229
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 1229,
+            "endMinute": 1238
+          },
+          {
+            "category": "WAIT_ROUTE",
+            "startMinute": 1238,
+            "endMinute": 1239
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1239,
+            "endMinute": 1248
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 1248,
+            "endMinute": 1250
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1250,
+            "endMinute": 1261
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 1261,
+            "endMinute": 1262
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1262,
+            "endMinute": 1267
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 1267,
+            "endMinute": 1271
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1271,
+            "endMinute": 1280
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 1280,
+            "endMinute": 1286
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1286,
+            "endMinute": 1292
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 1292,
+            "endMinute": 1298
+          },
+          {
+            "category": "WAIT_ROUTE",
+            "startMinute": 1298,
+            "endMinute": 1299
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1299,
+            "endMinute": 1305
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 1305,
+            "endMinute": 1316
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1316,
+            "endMinute": 1364
+          },
+          {
+            "category": "REST_WINDOW",
+            "startMinute": 1364,
+            "endMinute": 1798
+          },
+          {
+            "category": "WAIT_CARE",
+            "startMinute": 1798,
+            "endMinute": 1799
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1799,
+            "endMinute": 1855
+          },
+          {
+            "category": "CARE",
+            "startMinute": 1855,
+            "endMinute": 1858
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 1858,
+            "endMinute": 1859
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1859,
+            "endMinute": 1867
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 1867,
+            "endMinute": 1871
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1871,
+            "endMinute": 1920
+          }
+        ]
+      },
+      "sarah": {
+        "counts": {
+          "TRAVEL": 917,
+          "WAIT_ROUTE": 19,
+          "CARE": 12,
+          "WAIT_CARE": 7,
+          "REST_WINDOW": 328,
+          "DAY_RECOVERY": 0,
+          "SUPPLY": 4,
+          "GARDEN": 0,
+          "WORK": 0,
+          "PRACTICE": 0,
+          "STUDY": 0,
+          "EXPLORATION": 0,
+          "SOCIAL_COMMITMENT": 0,
+          "ACTION_OTHER": 0,
+          "WAIT_INTENT": 0,
+          "WAIT_UNKNOWN": 153,
+          "UNKNOWN": 0
+        },
+        "segments": [
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 480,
+            "endMinute": 481
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 481,
+            "endMinute": 534
+          },
+          {
+            "category": "WAIT_CARE",
+            "startMinute": 534,
+            "endMinute": 535
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 535,
+            "endMinute": 577
+          },
+          {
+            "category": "CARE",
+            "startMinute": 577,
+            "endMinute": 580
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 580,
+            "endMinute": 592
+          },
+          {
+            "category": "WAIT_ROUTE",
+            "startMinute": 592,
+            "endMinute": 593
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 593,
+            "endMinute": 623
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 623,
+            "endMinute": 626
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 626,
+            "endMinute": 630
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 630,
+            "endMinute": 641
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 641,
+            "endMinute": 664
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 664,
+            "endMinute": 671
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 671,
+            "endMinute": 676
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 676,
+            "endMinute": 686
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 686,
+            "endMinute": 700
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 700,
+            "endMinute": 701
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 701,
+            "endMinute": 715
+          },
+          {
+            "category": "WAIT_CARE",
+            "startMinute": 715,
+            "endMinute": 716
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 716,
+            "endMinute": 757
+          },
+          {
+            "category": "CARE",
+            "startMinute": 757,
+            "endMinute": 763
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 763,
+            "endMinute": 776
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 776,
+            "endMinute": 844
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 844,
+            "endMinute": 851
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 851,
+            "endMinute": 874
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 874,
+            "endMinute": 881
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 881,
+            "endMinute": 904
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 904,
+            "endMinute": 939
+          },
+          {
+            "category": "SUPPLY",
+            "startMinute": 939,
+            "endMinute": 940
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 940,
+            "endMinute": 953
+          },
+          {
+            "category": "SUPPLY",
+            "startMinute": 953,
+            "endMinute": 954
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 954,
+            "endMinute": 955
+          },
+          {
+            "category": "WAIT_ROUTE",
+            "startMinute": 955,
+            "endMinute": 961
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 961,
+            "endMinute": 966
+          },
+          {
+            "category": "WAIT_ROUTE",
+            "startMinute": 966,
+            "endMinute": 967
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 967,
+            "endMinute": 974
+          },
+          {
+            "category": "WAIT_ROUTE",
+            "startMinute": 974,
+            "endMinute": 975
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 975,
+            "endMinute": 992
+          },
+          {
+            "category": "WAIT_ROUTE",
+            "startMinute": 992,
+            "endMinute": 993
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 993,
+            "endMinute": 999
+          },
+          {
+            "category": "WAIT_ROUTE",
+            "startMinute": 999,
+            "endMinute": 1000
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1000,
+            "endMinute": 1044
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 1044,
+            "endMinute": 1045
+          },
+          {
+            "category": "SUPPLY",
+            "startMinute": 1045,
+            "endMinute": 1046
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1046,
+            "endMinute": 1130
+          },
+          {
+            "category": "SUPPLY",
+            "startMinute": 1130,
+            "endMinute": 1131
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1131,
+            "endMinute": 1141
+          },
+          {
+            "category": "WAIT_ROUTE",
+            "startMinute": 1141,
+            "endMinute": 1142
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1142,
+            "endMinute": 1165
+          },
+          {
+            "category": "WAIT_ROUTE",
+            "startMinute": 1165,
+            "endMinute": 1166
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1166,
+            "endMinute": 1169
+          },
+          {
+            "category": "WAIT_ROUTE",
+            "startMinute": 1169,
+            "endMinute": 1170
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1170,
+            "endMinute": 1172
+          },
+          {
+            "category": "WAIT_ROUTE",
+            "startMinute": 1172,
+            "endMinute": 1173
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1173,
+            "endMinute": 1179
+          },
+          {
+            "category": "WAIT_ROUTE",
+            "startMinute": 1179,
+            "endMinute": 1180
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1180,
+            "endMinute": 1220
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 1220,
+            "endMinute": 1226
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1226,
+            "endMinute": 1230
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 1230,
+            "endMinute": 1238
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1238,
+            "endMinute": 1262
+          },
+          {
+            "category": "WAIT_ROUTE",
+            "startMinute": 1262,
+            "endMinute": 1263
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1263,
+            "endMinute": 1265
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 1265,
+            "endMinute": 1271
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1271,
+            "endMinute": 1275
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 1275,
+            "endMinute": 1286
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1286,
+            "endMinute": 1289
+          },
+          {
+            "category": "WAIT_ROUTE",
+            "startMinute": 1289,
+            "endMinute": 1290
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1290,
+            "endMinute": 1328
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 1328,
+            "endMinute": 1331
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1331,
+            "endMinute": 1350
+          },
+          {
+            "category": "REST_WINDOW",
+            "startMinute": 1350,
+            "endMinute": 1678
+          },
+          {
+            "category": "WAIT_CARE",
+            "startMinute": 1678,
+            "endMinute": 1679
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1679,
+            "endMinute": 1714
+          },
+          {
+            "category": "WAIT_CARE",
+            "startMinute": 1714,
+            "endMinute": 1718
+          },
+          {
+            "category": "CARE",
+            "startMinute": 1718,
+            "endMinute": 1721
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 1721,
+            "endMinute": 1736
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1736,
+            "endMinute": 1818
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 1818,
+            "endMinute": 1826
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1826,
+            "endMinute": 1887
+          },
+          {
+            "category": "WAIT_ROUTE",
+            "startMinute": 1887,
+            "endMinute": 1888
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1888,
+            "endMinute": 1920
+          }
+        ]
+      },
+      "tim": {
+        "counts": {
+          "TRAVEL": 1006,
+          "WAIT_ROUTE": 24,
+          "CARE": 9,
+          "WAIT_CARE": 3,
+          "REST_WINDOW": 219,
+          "DAY_RECOVERY": 0,
+          "SUPPLY": 13,
+          "GARDEN": 6,
+          "WORK": 0,
+          "PRACTICE": 0,
+          "STUDY": 4,
+          "EXPLORATION": 0,
+          "SOCIAL_COMMITMENT": 0,
+          "ACTION_OTHER": 0,
+          "WAIT_INTENT": 0,
+          "WAIT_UNKNOWN": 156,
+          "UNKNOWN": 0
+        },
+        "segments": [
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 480,
+            "endMinute": 481
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 481,
+            "endMinute": 491
+          },
+          {
+            "category": "WAIT_ROUTE",
+            "startMinute": 491,
+            "endMinute": 492
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 492,
+            "endMinute": 499
+          },
+          {
+            "category": "WAIT_ROUTE",
+            "startMinute": 499,
+            "endMinute": 500
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 500,
+            "endMinute": 550
+          },
+          {
+            "category": "WAIT_ROUTE",
+            "startMinute": 550,
+            "endMinute": 556
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 556,
+            "endMinute": 557
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 557,
+            "endMinute": 558
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 558,
+            "endMinute": 559
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 559,
+            "endMinute": 566
+          },
+          {
+            "category": "WAIT_ROUTE",
+            "startMinute": 566,
+            "endMinute": 567
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 567,
+            "endMinute": 569
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 569,
+            "endMinute": 578
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 578,
+            "endMinute": 582
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 582,
+            "endMinute": 596
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 596,
+            "endMinute": 609
+          },
+          {
+            "category": "WAIT_ROUTE",
+            "startMinute": 609,
+            "endMinute": 610
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 610,
+            "endMinute": 619
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 619,
+            "endMinute": 626
+          },
+          {
+            "category": "WAIT_ROUTE",
+            "startMinute": 626,
+            "endMinute": 627
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 627,
+            "endMinute": 643
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 643,
+            "endMinute": 649
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 649,
+            "endMinute": 653
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 653,
+            "endMinute": 656
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 656,
+            "endMinute": 660
+          },
+          {
+            "category": "WAIT_CARE",
+            "startMinute": 660,
+            "endMinute": 661
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 661,
+            "endMinute": 697
+          },
+          {
+            "category": "CARE",
+            "startMinute": 697,
+            "endMinute": 700
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 700,
+            "endMinute": 720
+          },
+          {
+            "category": "WAIT_ROUTE",
+            "startMinute": 720,
+            "endMinute": 721
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 721,
+            "endMinute": 758
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 758,
+            "endMinute": 761
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 761,
+            "endMinute": 766
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 766,
+            "endMinute": 776
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 776,
+            "endMinute": 798
+          },
+          {
+            "category": "SUPPLY",
+            "startMinute": 798,
+            "endMinute": 799
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 799,
+            "endMinute": 800
+          },
+          {
+            "category": "WAIT_ROUTE",
+            "startMinute": 800,
+            "endMinute": 801
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 801,
+            "endMinute": 808
+          },
+          {
+            "category": "WAIT_ROUTE",
+            "startMinute": 808,
+            "endMinute": 809
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 809,
+            "endMinute": 869
+          },
+          {
+            "category": "SUPPLY",
+            "startMinute": 869,
+            "endMinute": 881
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 881,
+            "endMinute": 903
+          },
+          {
+            "category": "WAIT_ROUTE",
+            "startMinute": 903,
+            "endMinute": 904
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 904,
+            "endMinute": 983
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 983,
+            "endMinute": 986
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 986,
+            "endMinute": 987
+          },
+          {
+            "category": "WAIT_ROUTE",
+            "startMinute": 987,
+            "endMinute": 988
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 988,
+            "endMinute": 995
+          },
+          {
+            "category": "WAIT_CARE",
+            "startMinute": 995,
+            "endMinute": 996
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 996,
+            "endMinute": 1038
+          },
+          {
+            "category": "CARE",
+            "startMinute": 1038,
+            "endMinute": 1044
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1044,
+            "endMinute": 1052
+          },
+          {
+            "category": "WAIT_ROUTE",
+            "startMinute": 1052,
+            "endMinute": 1053
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1053,
+            "endMinute": 1103
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 1103,
+            "endMinute": 1106
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1106,
+            "endMinute": 1107
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 1107,
+            "endMinute": 1119
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1119,
+            "endMinute": 1123
+          },
+          {
+            "category": "STUDY",
+            "startMinute": 1123,
+            "endMinute": 1124
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1124,
+            "endMinute": 1129
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 1129,
+            "endMinute": 1136
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1136,
+            "endMinute": 1174
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 1174,
+            "endMinute": 1181
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1181,
+            "endMinute": 1190
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 1190,
+            "endMinute": 1191
+          },
+          {
+            "category": "STUDY",
+            "startMinute": 1191,
+            "endMinute": 1194
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 1194,
+            "endMinute": 1196
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1196,
+            "endMinute": 1197
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 1197,
+            "endMinute": 1204
+          },
+          {
+            "category": "GARDEN",
+            "startMinute": 1204,
+            "endMinute": 1205
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1205,
+            "endMinute": 1222
+          },
+          {
+            "category": "WAIT_ROUTE",
+            "startMinute": 1222,
+            "endMinute": 1223
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1223,
+            "endMinute": 1230
+          },
+          {
+            "category": "WAIT_ROUTE",
+            "startMinute": 1230,
+            "endMinute": 1231
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1231,
+            "endMinute": 1290
+          },
+          {
+            "category": "GARDEN",
+            "startMinute": 1290,
+            "endMinute": 1295
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1295,
+            "endMinute": 1298
+          },
+          {
+            "category": "WAIT_ROUTE",
+            "startMinute": 1298,
+            "endMinute": 1299
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1299,
+            "endMinute": 1306
+          },
+          {
+            "category": "WAIT_ROUTE",
+            "startMinute": 1306,
+            "endMinute": 1307
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1307,
+            "endMinute": 1370
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 1370,
+            "endMinute": 1371
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1371,
+            "endMinute": 1375
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 1375,
+            "endMinute": 1376
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1376,
+            "endMinute": 1382
+          },
+          {
+            "category": "WAIT_ROUTE",
+            "startMinute": 1382,
+            "endMinute": 1383
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1383,
+            "endMinute": 1500
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 1500,
+            "endMinute": 1501
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1501,
+            "endMinute": 1504
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 1504,
+            "endMinute": 1505
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1505,
+            "endMinute": 1512
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 1512,
+            "endMinute": 1526
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1526,
+            "endMinute": 1580
+          },
+          {
+            "category": "REST_WINDOW",
+            "startMinute": 1580,
+            "endMinute": 1602
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1602,
+            "endMinute": 1606
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 1606,
+            "endMinute": 1616
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1616,
+            "endMinute": 1620
+          },
+          {
+            "category": "REST_WINDOW",
+            "startMinute": 1620,
+            "endMinute": 1696
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1696,
+            "endMinute": 1700
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 1700,
+            "endMinute": 1706
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1706,
+            "endMinute": 1710
+          },
+          {
+            "category": "REST_WINDOW",
+            "startMinute": 1710,
+            "endMinute": 1790
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1790,
+            "endMinute": 1798
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 1798,
+            "endMinute": 1811
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1811,
+            "endMinute": 1819
+          },
+          {
+            "category": "REST_WINDOW",
+            "startMinute": 1819,
+            "endMinute": 1860
+          },
+          {
+            "category": "WAIT_UNKNOWN",
+            "startMinute": 1860,
+            "endMinute": 1866
+          },
+          {
+            "category": "WAIT_CARE",
+            "startMinute": 1866,
+            "endMinute": 1867
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1867,
+            "endMinute": 1881
+          },
+          {
+            "category": "WAIT_ROUTE",
+            "startMinute": 1881,
+            "endMinute": 1882
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1882,
+            "endMinute": 1885
+          },
+          {
+            "category": "WAIT_ROUTE",
+            "startMinute": 1885,
+            "endMinute": 1886
+          },
+          {
+            "category": "TRAVEL",
+            "startMinute": 1886,
+            "endMinute": 1920
+          }
+        ]
+      }
+    },
+    "limitations": "Minute-boundary occupation proxy, not exact sub-minute action durations. REST_WINDOW is protected rest, not proven sleep. Task and contact categories are commitments, not proven continuous work/conversation. WAIT_UNKNOWN is not voluntary leisure."
+  },
+  "studyFailures": [
+    {
+      "traceId": "goalpilot_tim_560_712",
+      "personId": "tim",
+      "stage": "CANCELLED",
+      "reason": "STUDY_EVIDENCE_UNAVAILABLE",
+      "minute": 560,
+      "version": 713,
+      "priorStage": "REGISTERED",
+      "priorReason": null,
+      "priorUpdatedAt": 560,
+      "actor": {
+        "activity": "WAIT",
+        "contextId": "cafe",
+        "tile": {
+          "x": 36,
+          "y": 5
+        },
+        "goal": null,
+        "transit": false
+      },
+      "target": {
+        "x": 36,
+        "y": 5
+      },
+      "objectId": "house-pantry",
+      "objectContext": "cafe",
+      "objectTile": {
+        "x": 38,
+        "y": 5
+      },
+      "atTarget": true,
+      "contextMatches": true,
+      "withinRadius": true,
+      "visible": true,
+      "privateTarget": false,
+      "privateObject": false,
+      "constructionBlock": "CARE",
+      "constructionDuty": false,
+      "workshopDuty": false,
+      "marketDuty": false,
+      "civicDuty": false,
+      "care": null,
+      "hunger": 75,
+      "bladder": 73,
+      "hygiene": 52,
+      "recoveryProtected": false,
+      "waterTask": false,
+      "foodSupplyTask": false,
+      "gardenTask": false,
+      "paidWork": false,
+      "contactBusy": false,
+      "runningAction": false
+    },
+    {
+      "traceId": "goalpilot_tim_741_2007",
+      "personId": "tim",
+      "stage": "CANCELLED",
+      "reason": "STUDY_INTERRUPTED",
+      "minute": 747,
+      "version": 2065,
+      "priorStage": "ACTIVE",
+      "priorReason": "STUDY_AT_OBJECT_V1",
+      "priorUpdatedAt": 747,
+      "actor": {
+        "activity": "WAIT",
+        "contextId": "cafe",
+        "tile": {
+          "x": 36,
+          "y": 5
+        },
+        "goal": {
+          "x": 41,
+          "y": 5
+        },
+        "transit": false
+      },
+      "target": {
+        "x": 36,
+        "y": 5
+      },
+      "objectId": "house-pantry",
+      "objectContext": "cafe",
+      "objectTile": {
+        "x": 38,
+        "y": 5
+      },
+      "atTarget": true,
+      "contextMatches": true,
+      "withinRadius": true,
+      "visible": true,
+      "privateTarget": false,
+      "privateObject": false,
+      "constructionBlock": null,
+      "constructionDuty": false,
+      "workshopDuty": false,
+      "marketDuty": false,
+      "civicDuty": false,
+      "care": null,
+      "hunger": 59,
+      "bladder": 3,
+      "hygiene": 46,
+      "recoveryProtected": false,
+      "waterTask": false,
+      "foodSupplyTask": false,
+      "gardenTask": false,
+      "paidWork": false,
+      "contactBusy": false,
+      "runningAction": false
+    },
+    {
+      "traceId": "goalpilot_tim_1085_4575",
+      "personId": "tim",
+      "stage": "CANCELLED",
+      "reason": "STUDY_INTERRUPTED",
+      "minute": 1089,
+      "version": 4609,
+      "priorStage": "ACTIVE",
+      "priorReason": "STUDY_AT_OBJECT_V1",
+      "priorUpdatedAt": 1089,
+      "actor": {
+        "activity": "WAIT",
+        "contextId": "cafe",
+        "tile": {
+          "x": 45,
+          "y": 5
+        },
+        "goal": {
+          "x": 41,
+          "y": 5
+        },
+        "transit": false
+      },
+      "target": {
+        "x": 45,
+        "y": 5
+      },
+      "objectId": "house-pantry",
+      "objectContext": "cafe",
+      "objectTile": {
+        "x": 38,
+        "y": 5
+      },
+      "atTarget": true,
+      "contextMatches": true,
+      "withinRadius": true,
+      "visible": true,
+      "privateTarget": false,
+      "privateObject": false,
+      "constructionBlock": null,
+      "constructionDuty": false,
+      "workshopDuty": false,
+      "marketDuty": false,
+      "civicDuty": false,
+      "care": null,
+      "hunger": 48,
+      "bladder": 25,
+      "hygiene": 94,
+      "recoveryProtected": false,
+      "waterTask": false,
+      "foodSupplyTask": false,
+      "gardenTask": false,
+      "paidWork": false,
+      "contactBusy": false,
+      "runningAction": false
+    },
+    {
+      "traceId": "goalpilot_tim_1119_4855",
+      "personId": "tim",
+      "stage": "CANCELLED",
+      "reason": "STUDY_INTERRUPTED",
+      "minute": 1124,
+      "version": 4903,
+      "priorStage": "ACTIVE",
+      "priorReason": "STUDY_MINUTE_1_V1",
+      "priorUpdatedAt": 1124,
+      "actor": {
+        "activity": "WAIT",
+        "contextId": "cafe",
+        "tile": {
+          "x": 36,
+          "y": 5
+        },
+        "goal": {
+          "x": 41,
+          "y": 5
+        },
+        "transit": false
+      },
+      "target": {
+        "x": 36,
+        "y": 5
+      },
+      "objectId": "house-pantry",
+      "objectContext": "cafe",
+      "objectTile": {
+        "x": 38,
+        "y": 5
+      },
+      "atTarget": true,
+      "contextMatches": true,
+      "withinRadius": true,
+      "visible": true,
+      "privateTarget": false,
+      "privateObject": false,
+      "constructionBlock": null,
+      "constructionDuty": false,
+      "workshopDuty": false,
+      "marketDuty": false,
+      "civicDuty": false,
+      "care": null,
+      "hunger": 49,
+      "bladder": 27,
+      "hygiene": 92,
+      "recoveryProtected": false,
+      "waterTask": false,
+      "foodSupplyTask": false,
+      "gardenTask": false,
+      "paidWork": false,
+      "contactBusy": false,
+      "runningAction": false
+    },
+    {
+      "traceId": "goalpilot_nora_1169_5250",
+      "personId": "nora",
+      "stage": "CANCELLED",
+      "reason": "STUDY_INTERRUPTED",
+      "minute": 1176,
+      "version": 5299,
+      "priorStage": "ACTIVE",
+      "priorReason": "STUDY_AT_OBJECT_V1",
+      "priorUpdatedAt": 1176,
+      "actor": {
+        "activity": "WAIT",
+        "contextId": "cafe",
+        "tile": {
+          "x": 37,
+          "y": 5
+        },
+        "goal": {
+          "x": 41,
+          "y": 5
+        },
+        "transit": false
+      },
+      "target": {
+        "x": 37,
+        "y": 5
+      },
+      "objectId": "house-pantry",
+      "objectContext": "cafe",
+      "objectTile": {
+        "x": 38,
+        "y": 5
+      },
+      "atTarget": true,
+      "contextMatches": true,
+      "withinRadius": true,
+      "visible": true,
+      "privateTarget": false,
+      "privateObject": false,
+      "constructionBlock": null,
+      "constructionDuty": false,
+      "workshopDuty": false,
+      "marketDuty": false,
+      "civicDuty": false,
+      "care": null,
+      "hunger": 35,
+      "bladder": 31,
+      "hygiene": 93,
+      "recoveryProtected": false,
+      "waterTask": false,
+      "foodSupplyTask": false,
+      "gardenTask": false,
+      "paidWork": false,
+      "contactBusy": false,
+      "runningAction": false
+    },
+    {
+      "traceId": "goalpilot_nora_1206_5548",
+      "personId": "nora",
+      "stage": "FAILED",
+      "reason": "STUDY_ROUTE_INTERRUPTED",
+      "minute": 1216,
+      "version": 5639,
+      "priorStage": "ACTIVE",
+      "priorReason": "MOVE_REQUESTED",
+      "priorUpdatedAt": 1206,
+      "actor": {
+        "activity": "WAIT",
+        "contextId": "cafe",
+        "tile": {
+          "x": 40,
+          "y": 5
+        },
+        "goal": null,
+        "transit": false
+      },
+      "target": {
+        "x": 45,
+        "y": 5
+      },
+      "objectId": "house-pantry",
+      "objectContext": "cafe",
+      "objectTile": {
+        "x": 38,
+        "y": 5
+      },
+      "atTarget": false,
+      "contextMatches": true,
+      "withinRadius": true,
+      "visible": true,
+      "privateTarget": false,
+      "privateObject": false,
+      "constructionBlock": null,
+      "constructionDuty": false,
+      "workshopDuty": false,
+      "marketDuty": false,
+      "civicDuty": false,
+      "care": null,
+      "hunger": 36,
+      "bladder": 34,
+      "hygiene": 92,
+      "recoveryProtected": false,
+      "waterTask": false,
+      "foodSupplyTask": false,
+      "gardenTask": false,
+      "paidWork": false,
+      "contactBusy": false,
+      "runningAction": false
+    },
+    {
+      "traceId": "goalpilot_tim_1368_6697",
+      "personId": "tim",
+      "stage": "CANCELLED",
+      "reason": "STUDY_EVIDENCE_UNAVAILABLE",
+      "minute": 1370,
+      "version": 6714,
+      "priorStage": "ACTIVE",
+      "priorReason": "MOVE_REQUESTED",
+      "priorUpdatedAt": 1368,
+      "actor": {
+        "activity": "WAIT",
+        "contextId": "cafe",
+        "tile": {
+          "x": 45,
+          "y": 5
+        },
+        "goal": null,
+        "transit": false
+      },
+      "target": {
+        "x": 45,
+        "y": 5
+      },
+      "objectId": "house-pantry",
+      "objectContext": "cafe",
+      "objectTile": {
+        "x": 38,
+        "y": 5
+      },
+      "atTarget": true,
+      "contextMatches": true,
+      "withinRadius": true,
+      "visible": true,
+      "privateTarget": false,
+      "privateObject": false,
+      "constructionBlock": "REST",
+      "constructionDuty": false,
+      "workshopDuty": false,
+      "marketDuty": false,
+      "civicDuty": false,
+      "care": null,
+      "hunger": 58,
+      "bladder": 43,
+      "hygiene": 82,
+      "recoveryProtected": false,
+      "waterTask": false,
+      "foodSupplyTask": false,
+      "gardenTask": false,
+      "paidWork": false,
+      "contactBusy": false,
+      "runningAction": false
+    },
+    {
+      "traceId": "goalpilot_tim_1501_7303",
+      "personId": "tim",
+      "stage": "CANCELLED",
+      "reason": "STUDY_EVIDENCE_UNAVAILABLE",
+      "minute": 1504,
+      "version": 7318,
+      "priorStage": "ACTIVE",
+      "priorReason": "MOVE_REQUESTED",
+      "priorUpdatedAt": 1501,
+      "actor": {
+        "activity": "WAIT",
+        "contextId": "cafe",
+        "tile": {
+          "x": 41,
+          "y": 5
+        },
+        "goal": null,
+        "transit": false
+      },
+      "target": {
+        "x": 41,
+        "y": 5
+      },
+      "objectId": "house-pantry",
+      "objectContext": "cafe",
+      "objectTile": {
+        "x": 38,
+        "y": 5
+      },
+      "atTarget": true,
+      "contextMatches": true,
+      "withinRadius": true,
+      "visible": true,
+      "privateTarget": false,
+      "privateObject": false,
+      "constructionBlock": "REST",
+      "constructionDuty": false,
+      "workshopDuty": false,
+      "marketDuty": false,
+      "civicDuty": false,
+      "care": null,
+      "hunger": 27,
+      "bladder": 52,
+      "hygiene": 77,
+      "recoveryProtected": false,
+      "waterTask": false,
+      "foodSupplyTask": false,
+      "gardenTask": false,
+      "paidWork": false,
+      "contactBusy": false,
+      "runningAction": false
+    }
+  ],
+  "studyFailuresDropped": 0,
+  "outcomes": [
+    {
+      "personId": "jonas",
+      "kind": "PANTRY",
+      "stage": "CONFIRMED",
+      "reason": "FOOD_EATEN",
+      "minute": 529,
+      "objectId": null,
+      "target": null
+    },
+    {
+      "personId": "sarah",
+      "kind": "PANTRY",
+      "stage": "CONFIRMED",
+      "reason": "FOOD_EATEN",
+      "minute": 534,
+      "objectId": null,
+      "target": null
+    },
+    {
+      "personId": "mia",
+      "kind": "PANTRY",
+      "stage": "CONFIRMED",
+      "reason": "FOOD_EATEN",
+      "minute": 539,
+      "objectId": null,
+      "target": null
+    },
+    {
+      "personId": "nora",
+      "kind": "PANTRY",
+      "stage": "CONFIRMED",
+      "reason": "FOOD_EATEN",
+      "minute": 548,
+      "objectId": null,
+      "target": null
+    },
+    {
+      "personId": "nora",
+      "kind": "ROAM",
+      "stage": "CONFIRMED",
+      "reason": "EXPLORATION_ARRIVAL_V1",
+      "minute": 550,
+      "objectId": null,
+      "target": {
+        "x": 37,
+        "y": 5
+      }
+    },
+    {
+      "personId": "tim",
+      "kind": "PANTRY",
+      "stage": "INVALIDATED",
+      "reason": "PANTRY_EMPTY",
+      "minute": 557,
+      "objectId": null,
+      "target": null
+    },
+    {
+      "personId": "tim",
+      "kind": "ROAM",
+      "stage": "CONFIRMED",
+      "reason": "EXPLORATION_ARRIVAL_V1",
+      "minute": 559,
+      "objectId": null,
+      "target": {
+        "x": 36,
+        "y": 5
+      }
+    },
+    {
+      "personId": "lea",
+      "kind": "PANTRY",
+      "stage": "INVALIDATED",
+      "reason": "PANTRY_EMPTY",
+      "minute": 559,
+      "objectId": null,
+      "target": null
+    },
+    {
+      "personId": "tim",
+      "kind": "STUDY",
+      "stage": "CANCELLED",
+      "reason": "STUDY_EVIDENCE_UNAVAILABLE",
+      "minute": 560,
+      "objectId": "house-pantry",
+      "target": {
+        "x": 36,
+        "y": 5
+      }
+    },
+    {
+      "personId": "tim",
+      "kind": "PANTRY",
+      "stage": "CONFIRMED",
+      "reason": "FOOD_EATEN",
+      "minute": 587,
+      "objectId": null,
+      "target": null
+    },
+    {
+      "personId": "tim",
+      "kind": "ROAM",
+      "stage": "CONFIRMED",
+      "reason": "EXPLORATION_ARRIVAL_V1",
+      "minute": 653,
+      "objectId": null,
+      "target": {
+        "x": 49,
+        "y": 28
+      }
+    },
+    {
+      "personId": "tim",
+      "kind": "STUDY",
+      "stage": "CANCELLED",
+      "reason": "STUDY_INTERRUPTED",
+      "minute": 747,
+      "objectId": "house-pantry",
+      "target": {
+        "x": 36,
+        "y": 5
+      }
+    },
+    {
+      "personId": "tim",
+      "kind": "ROAM",
+      "stage": "CONFIRMED",
+      "reason": "EXPLORATION_ARRIVAL_V1",
+      "minute": 756,
+      "objectId": null,
+      "target": {
+        "x": 45,
+        "y": 5
+      }
+    },
+    {
+      "personId": "tim",
+      "kind": "PANTRY",
+      "stage": "CONFIRMED",
+      "reason": "FOOD_EATEN",
+      "minute": 767,
+      "objectId": null,
+      "target": null
+    },
+    {
+      "personId": "mia",
+      "kind": "GARDEN",
+      "stage": "CONFIRMED",
+      "reason": "GARDEN_PLANTED",
+      "minute": 1006,
+      "objectId": null,
+      "target": null
+    },
+    {
+      "personId": "sarah",
+      "kind": "PANTRY",
+      "stage": "CONFIRMED",
+      "reason": "FOOD_EATEN",
+      "minute": 1045,
+      "objectId": null,
+      "target": null
+    },
+    {
+      "personId": "jonas",
+      "kind": "PANTRY",
+      "stage": "CONFIRMED",
+      "reason": "FOOD_EATEN",
+      "minute": 1071,
+      "objectId": null,
+      "target": null
+    },
+    {
+      "personId": "mia",
+      "kind": "GARDEN",
+      "stage": "CONFIRMED",
+      "reason": "GARDEN_PLANTED",
+      "minute": 1071,
+      "objectId": null,
+      "target": null
+    },
+    {
+      "personId": "tim",
+      "kind": "STUDY",
+      "stage": "CANCELLED",
+      "reason": "STUDY_INTERRUPTED",
+      "minute": 1089,
+      "objectId": "house-pantry",
+      "target": {
+        "x": 45,
+        "y": 5
+      }
+    },
+    {
+      "personId": "tim",
+      "kind": "ROAM",
+      "stage": "CONFIRMED",
+      "reason": "EXPLORATION_ARRIVAL_V1",
+      "minute": 1099,
+      "objectId": null,
+      "target": {
+        "x": 41,
+        "y": 9
+      }
+    },
+    {
+      "personId": "tim",
+      "kind": "STUDY",
+      "stage": "CANCELLED",
+      "reason": "STUDY_INTERRUPTED",
+      "minute": 1124,
+      "objectId": "house-pantry",
+      "target": {
+        "x": 36,
+        "y": 5
+      }
+    },
+    {
+      "personId": "nora",
+      "kind": "PANTRY",
+      "stage": "CONFIRMED",
+      "reason": "FOOD_EATEN",
+      "minute": 1166,
+      "objectId": null,
+      "target": null
+    },
+    {
+      "personId": "nora",
+      "kind": "STUDY",
+      "stage": "CANCELLED",
+      "reason": "STUDY_INTERRUPTED",
+      "minute": 1176,
+      "objectId": "house-pantry",
+      "target": {
+        "x": 37,
+        "y": 5
+      }
+    },
+    {
+      "personId": "nora",
+      "kind": "ROAM",
+      "stage": "CONFIRMED",
+      "reason": "EXPLORATION_ARRIVAL_V1",
+      "minute": 1186,
+      "objectId": null,
+      "target": {
+        "x": 45,
+        "y": 5
+      }
+    },
+    {
+      "personId": "tim",
+      "kind": "ROAM",
+      "stage": "CONFIRMED",
+      "reason": "EXPLORATION_ARRIVAL_V1",
+      "minute": 1190,
+      "objectId": null,
+      "target": {
+        "x": 73,
+        "y": 18
+      }
+    },
+    {
+      "personId": "tim",
+      "kind": "STUDY",
+      "stage": "CONFIRMED",
+      "reason": "STUDY_COMPLETED_V1",
+      "minute": 1194,
+      "objectId": "house-reading",
+      "target": {
+        "x": 73,
+        "y": 18
+      }
+    },
+    {
+      "personId": "mia",
+      "kind": "GARDEN",
+      "stage": "CONFIRMED",
+      "reason": "GARDEN_TENDED",
+      "minute": 1203,
+      "objectId": null,
+      "target": null
+    },
+    {
+      "personId": "nora",
+      "kind": "STUDY",
+      "stage": "FAILED",
+      "reason": "STUDY_ROUTE_INTERRUPTED",
+      "minute": 1216,
+      "objectId": "house-pantry",
+      "target": {
+        "x": 45,
+        "y": 5
+      }
+    },
+    {
+      "personId": "mia",
+      "kind": "PANTRY",
+      "stage": "CONFIRMED",
+      "reason": "FOOD_EATEN",
+      "minute": 1265,
+      "objectId": null,
+      "target": null
+    },
+    {
+      "personId": "nora",
+      "kind": "ROAM",
+      "stage": "CONFIRMED",
+      "reason": "EXPLORATION_ARRIVAL_V1",
+      "minute": 1280,
+      "objectId": null,
+      "target": {
+        "x": 45,
+        "y": 8
+      }
+    },
+    {
+      "personId": "tim",
+      "kind": "GARDEN",
+      "stage": "CONFIRMED",
+      "reason": "GARDEN_TENDED",
+      "minute": 1295,
+      "objectId": null,
+      "target": null
+    },
+    {
+      "personId": "lea",
+      "kind": "PANTRY",
+      "stage": "CONFIRMED",
+      "reason": "FOOD_EATEN",
+      "minute": 1318,
+      "objectId": null,
+      "target": null
+    },
+    {
+      "personId": "tim",
+      "kind": "STUDY",
+      "stage": "CANCELLED",
+      "reason": "STUDY_EVIDENCE_UNAVAILABLE",
+      "minute": 1370,
+      "objectId": "house-pantry",
+      "target": {
+        "x": 45,
+        "y": 5
+      }
+    },
+    {
+      "personId": "tim",
+      "kind": "ROAM",
+      "stage": "CONFIRMED",
+      "reason": "EXPLORATION_ARRIVAL_V1",
+      "minute": 1375,
+      "objectId": null,
+      "target": {
+        "x": 41,
+        "y": 5
+      }
+    },
+    {
+      "personId": "mia",
+      "kind": "ROAM",
+      "stage": "CONFIRMED",
+      "reason": "EXPLORATION_ARRIVAL_V1",
+      "minute": 1434,
+      "objectId": null,
+      "target": {
+        "x": 39,
+        "y": 5
+      }
+    },
+    {
+      "personId": "tim",
+      "kind": "PANTRY",
+      "stage": "CONFIRMED",
+      "reason": "FOOD_EATEN",
+      "minute": 1500,
+      "objectId": null,
+      "target": null
+    },
+    {
+      "personId": "tim",
+      "kind": "STUDY",
+      "stage": "CANCELLED",
+      "reason": "STUDY_EVIDENCE_UNAVAILABLE",
+      "minute": 1504,
+      "objectId": "house-pantry",
+      "target": {
+        "x": 41,
+        "y": 5
+      }
+    },
+    {
+      "personId": "tim",
+      "kind": "ROAM",
+      "stage": "CONFIRMED",
+      "reason": "EXPLORATION_ARRIVAL_V1",
+      "minute": 1512,
+      "objectId": null,
+      "target": {
+        "x": 41,
+        "y": 12
+      }
+    },
+    {
+      "personId": "mia",
+      "kind": "ROAM",
+      "stage": "CONFIRMED",
+      "reason": "EXPLORATION_ARRIVAL_V1",
+      "minute": 1528,
+      "objectId": null,
+      "target": {
+        "x": 18,
+        "y": 10
+      }
+    },
+    {
+      "personId": "tim",
+      "kind": "ROAM",
+      "stage": "CONFIRMED",
+      "reason": "EXPLORATION_ARRIVAL_V1",
+      "minute": 1606,
+      "objectId": null,
+      "target": {
+        "x": 6,
+        "y": 25
+      }
+    },
+    {
+      "personId": "mia",
+      "kind": "ROAM",
+      "stage": "CONFIRMED",
+      "reason": "EXPLORATION_ARRIVAL_V1",
+      "minute": 1625,
+      "objectId": null,
+      "target": {
+        "x": 18,
+        "y": 13
+      }
+    },
+    {
+      "personId": "tim",
+      "kind": "ROAM",
+      "stage": "CONFIRMED",
+      "reason": "EXPLORATION_ARRIVAL_V1",
+      "minute": 1700,
+      "objectId": null,
+      "target": {
+        "x": 10,
+        "y": 29
+      }
+    },
+    {
+      "personId": "mia",
+      "kind": "ROAM",
+      "stage": "CONFIRMED",
+      "reason": "EXPLORATION_ARRIVAL_V1",
+      "minute": 1723,
+      "objectId": null,
+      "target": {
+        "x": 22,
+        "y": 10
+      }
+    },
+    {
+      "personId": "tim",
+      "kind": "ROAM",
+      "stage": "CONFIRMED",
+      "reason": "EXPLORATION_ARRIVAL_V1",
+      "minute": 1798,
+      "objectId": null,
+      "target": {
+        "x": 10,
+        "y": 25
+      }
+    },
+    {
+      "personId": "nora",
+      "kind": "ROAM",
+      "stage": "CONFIRMED",
+      "reason": "EXPLORATION_ARRIVAL_V1",
+      "minute": 1867,
+      "objectId": null,
+      "target": {
+        "x": 31,
+        "y": 24
+      }
+    }
+  ],
+  "memories": {
+    "jonas": [],
+    "lea": [],
+    "mia": [
+      {
+        "topic": "alltag:erkundung:22:10",
+        "at": 1723,
+        "sourceEventId": "ai-living-world-main:8062",
+        "entities": [
+          "mia",
+          "home",
+          "landmark-evidence:v1"
+        ]
+      },
+      {
+        "topic": "alltag:erkundung:18:13",
+        "at": 1625,
+        "sourceEventId": "ai-living-world-main:7709",
+        "entities": [
+          "mia",
+          "home",
+          "landmark-evidence:v1"
+        ]
+      },
+      {
+        "topic": "alltag:erkundung:18:10",
+        "at": 1528,
+        "sourceEventId": "ai-living-world-main:7402",
+        "entities": [
+          "mia",
+          "home",
+          "landmark-evidence:v1",
+          "landmark:home-bed-mia"
+        ]
+      },
+      {
+        "topic": "alltag:erkundung:39:5",
+        "at": 1434,
+        "sourceEventId": "ai-living-world-main:7021",
+        "entities": [
+          "mia",
+          "cafe",
+          "landmark-evidence:v1",
+          "landmark:house-pantry"
+        ]
+      }
+    ],
+    "nora": [
+      {
+        "topic": "alltag:erkundung:31:24",
+        "at": 1867,
+        "sourceEventId": "ai-living-world-main:8704",
+        "entities": [
+          "nora",
+          "street",
+          "landmark-evidence:v1"
+        ]
+      },
+      {
+        "topic": "alltag:erkundung:45:8",
+        "at": 1280,
+        "sourceEventId": "ai-living-world-main:6084",
+        "entities": [
+          "nora",
+          "cafe",
+          "landmark-evidence:v1",
+          "landmark:house-table"
+        ]
+      },
+      {
+        "topic": "alltag:erkundung:45:5",
+        "at": 1186,
+        "sourceEventId": "ai-living-world-main:5378",
+        "entities": [
+          "nora",
+          "cafe",
+          "landmark-evidence:v1",
+          "landmark:house-pantry",
+          "landmark:house-table"
+        ]
+      },
+      {
+        "topic": "alltag:erkundung:37:5",
+        "at": 550,
+        "sourceEventId": "ai-living-world-main:629",
+        "entities": [
+          "nora",
+          "cafe",
+          "landmark-evidence:v1",
+          "landmark:house-pantry"
+        ]
+      }
+    ],
+    "sarah": [],
+    "tim": [
+      {
+        "topic": "alltag:erkundung:10:25",
+        "at": 1798,
+        "sourceEventId": "ai-living-world-main:8401",
+        "entities": [
+          "tim",
+          "home",
+          "landmark-evidence:v1"
+        ]
+      },
+      {
+        "topic": "alltag:erkundung:10:29",
+        "at": 1700,
+        "sourceEventId": "ai-living-world-main:7955",
+        "entities": [
+          "tim",
+          "home",
+          "landmark-evidence:v1",
+          "landmark:home-bed-tim"
+        ]
+      },
+      {
+        "topic": "alltag:erkundung:6:25",
+        "at": 1606,
+        "sourceEventId": "ai-living-world-main:7647",
+        "entities": [
+          "tim",
+          "home",
+          "landmark-evidence:v1",
+          "landmark:home-bed-tim"
+        ]
+      },
+      {
+        "topic": "alltag:erkundung:41:12",
+        "at": 1512,
+        "sourceEventId": "ai-living-world-main:7345",
+        "entities": [
+          "tim",
+          "cafe",
+          "landmark-evidence:v1",
+          "landmark:house-table"
+        ]
+      },
+      {
+        "topic": "alltag:erkundung:41:5",
+        "at": 1375,
+        "sourceEventId": "ai-living-world-main:6738",
+        "entities": [
+          "tim",
+          "cafe",
+          "landmark-evidence:v1",
+          "landmark:house-pantry"
+        ]
+      },
+      {
+        "topic": "alltag:erkundung:73:18",
+        "at": 1190,
+        "sourceEventId": "ai-living-world-main:5421",
+        "entities": [
+          "tim",
+          "work",
+          "landmark-evidence:v1",
+          "landmark:house-reading"
+        ]
+      },
+      {
+        "topic": "alltag:erkundung:41:9",
+        "at": 1099,
+        "sourceEventId": "ai-living-world-main:4698",
+        "entities": [
+          "tim",
+          "cafe",
+          "landmark-evidence:v1",
+          "landmark:house-pantry",
+          "landmark:house-table"
+        ]
+      },
+      {
+        "topic": "alltag:erkundung:45:5",
+        "at": 756,
+        "sourceEventId": "ai-living-world-main:2137",
+        "entities": [
+          "tim",
+          "cafe",
+          "landmark-evidence:v1",
+          "landmark:house-pantry",
+          "landmark:house-table"
+        ]
+      },
+      {
+        "topic": "alltag:erkundung:49:28",
+        "at": 653,
+        "sourceEventId": "ai-living-world-main:1351",
+        "entities": [
+          "tim",
+          "street",
+          "landmark-evidence:v1",
+          "landmark:house-front-door"
+        ]
+      },
+      {
+        "topic": "alltag:erkundung:36:5",
+        "at": 559,
+        "sourceEventId": "ai-living-world-main:702",
+        "entities": [
+          "tim",
+          "cafe",
+          "landmark-evidence:v1",
+          "landmark:house-pantry"
+        ]
+      },
+      {
+        "topic": "alltag:interesse:house-reading",
+        "at": 1194,
+        "sourceEventId": "ai-living-world-main:5450",
+        "entities": [
+          "tim",
+          "work",
+          "landmark-evidence:v1",
+          "landmark:house-reading"
+        ]
+      }
+    ]
+  },
+  "elapsedMs": 130951,
+  "diagnostics": {
+    "advanceCalls": 1440,
+    "requestedMinutes": 1440,
+    "optionalTaskSelections": {
+      "NONE": 1433,
+      "GARDEN": 4,
+      "WORK": 2,
+      "VISIT": 1
+    },
+    "goalPilotDecisions": {
+      "sarah:NOURISH:PROPOSED": 2,
+      "sarah:NOURISH:REGISTERED": 2,
+      "tim:NOURISH:PROPOSED": 4,
+      "tim:NOURISH:REGISTERED": 4,
+      "jonas:NOURISH:PROPOSED": 2,
+      "jonas:NOURISH:REGISTERED": 2,
+      "lea:NOURISH:PROPOSED": 2,
+      "lea:NOURISH:REGISTERED": 2,
+      "mia:NOURISH:PROPOSED": 2,
+      "mia:NOURISH:REGISTERED": 2,
+      "nora:NOURISH:PROPOSED": 2,
+      "nora:NOURISH:REGISTERED": 2,
+      "jonas:NOURISH:NO_FOOD_NEED": 1251,
+      "jonas:CULTIVATE:NO_FEASIBLE_GARDEN_ACTION": 636,
+      "jonas:EXPLORE:NO_FEASIBLE_EXPLORATION": 726,
+      "jonas:EARN:NO_DISCOVERED_WORK_OPPORTUNITY": 1259,
+      "jonas:STUDY:NO_STUDY_OPPORTUNITY": 1259,
+      "sarah:NOURISH:NO_FOOD_NEED": 1094,
+      "sarah:CULTIVATE:NO_FEASIBLE_GARDEN_ACTION": 631,
+      "sarah:EXPLORE:NO_FEASIBLE_EXPLORATION": 735,
+      "sarah:EARN:NO_DISCOVERED_WORK_OPPORTUNITY": 1185,
+      "sarah:STUDY:NO_STUDY_OPPORTUNITY": 1185,
+      "sarah:NOURISH:CARE_HAS_PRIORITY": 200,
+      "sarah:CULTIVATE:CARE_HAS_PRIORITY": 200,
+      "sarah:EXPLORE:CARE_HAS_PRIORITY": 200,
+      "sarah:EARN:CARE_HAS_PRIORITY": 200,
+      "sarah:STUDY:CARE_HAS_PRIORITY": 200,
+      "mia:EARN:NO_DISCOVERED_WORK_OPPORTUNITY": 689,
+      "mia:CULTIVATE:PROPOSED": 3,
+      "mia:CULTIVATE:REGISTERED": 3,
+      "jonas:CULTIVATE:SHARED_GARDEN_RESERVED": 623,
+      "nora:EXPLORE:PROPOSED": 4,
+      "nora:EXPLORE:REGISTERED": 4,
+      "nora:NOURISH:NO_FOOD_NEED": 844,
+      "nora:CULTIVATE:SHARED_GARDEN_RESERVED": 270,
+      "nora:EXPLORE:NO_FEASIBLE_EXPLORATION": 817,
+      "nora:EARN:NO_DISCOVERED_WORK_OPPORTUNITY": 886,
+      "nora:STUDY:NO_STUDY_OPPORTUNITY": 873,
+      "tim:NOURISH:RECENT_FOOD_FAILURE": 21,
+      "tim:EXPLORE:PROPOSED": 10,
+      "tim:EXPLORE:REGISTERED": 10,
+      "tim:STUDY:PROPOSED": 7,
+      "tim:STUDY:REGISTERED": 7,
+      "lea:NOURISH:NO_FEASIBLE_FOOD_ACTION": 41,
+      "lea:CULTIVATE:SHARED_GARDEN_RESERVED": 398,
+      "lea:EXPLORE:NO_FEASIBLE_EXPLORATION": 398,
+      "lea:EARN:NO_DISCOVERED_WORK_OPPORTUNITY": 1000,
+      "lea:STUDY:NO_STUDY_OPPORTUNITY": 1000,
+      "tim:EXPLORE:RECENT_EXPLORATION": 358,
+      "tim:CULTIVATE:SHARED_GARDEN_RESERVED": 357,
+      "tim:EARN:NO_DISCOVERED_WORK_OPPORTUNITY": 880,
+      "tim:STUDY:NO_STUDY_OPPORTUNITY": 833,
+      "lea:NOURISH:RECENT_FOOD_FAILURE": 9,
+      "lea:EXPLORE:LOW_EXPLORATION_MOTIVE": 602,
+      "tim:NOURISH:NO_FEASIBLE_FOOD_ACTION": 18,
+      "tim:EXPLORE:NO_FEASIBLE_EXPLORATION": 522,
+      "sarah:CULTIVATE:SHARED_GARDEN_RESERVED": 554,
+      "nora:NOURISH:CARE_HAS_PRIORITY": 440,
+      "nora:CULTIVATE:CARE_HAS_PRIORITY": 440,
+      "nora:EXPLORE:CARE_HAS_PRIORITY": 440,
+      "nora:EARN:CARE_HAS_PRIORITY": 440,
+      "nora:STUDY:CARE_HAS_PRIORITY": 440,
+      "tim:NOURISH:NO_FOOD_NEED": 843,
+      "jonas:EXPLORE:LOW_EXPLORATION_MOTIVE": 533,
+      "lea:NOURISH:CARE_HAS_PRIORITY": 321,
+      "lea:CULTIVATE:CARE_HAS_PRIORITY": 321,
+      "lea:EXPLORE:CARE_HAS_PRIORITY": 321,
+      "lea:EARN:CARE_HAS_PRIORITY": 321,
+      "lea:STUDY:CARE_HAS_PRIORITY": 321,
+      "tim:STUDY:RECENT_STUDY": 50,
+      "sarah:EXPLORE:LOW_EXPLORATION_MOTIVE": 450,
+      "tim:NOURISH:CARE_HAS_PRIORITY": 245,
+      "tim:CULTIVATE:CARE_HAS_PRIORITY": 245,
+      "tim:EXPLORE:CARE_HAS_PRIORITY": 245,
+      "tim:EARN:CARE_HAS_PRIORITY": 245,
+      "tim:STUDY:CARE_HAS_PRIORITY": 245,
+      "jonas:NOURISH:CARE_HAS_PRIORITY": 77,
+      "jonas:CULTIVATE:CARE_HAS_PRIORITY": 77,
+      "jonas:EXPLORE:CARE_HAS_PRIORITY": 77,
+      "jonas:EARN:CARE_HAS_PRIORITY": 77,
+      "jonas:STUDY:CARE_HAS_PRIORITY": 77,
+      "lea:NOURISH:NO_FOOD_NEED": 950,
+      "sarah:NOURISH:NO_FEASIBLE_FOOD_ACTION": 91,
+      "jonas:NOURISH:NO_FEASIBLE_FOOD_ACTION": 8,
+      "nora:NOURISH:NO_FEASIBLE_FOOD_ACTION": 42,
+      "nora:STUDY:PROPOSED": 2,
+      "nora:STUDY:REGISTERED": 2,
+      "nora:STUDY:RECENT_STUDY": 13,
+      "nora:EXPLORE:RECENT_EXPLORATION": 69,
+      "tim:CULTIVATE:PROPOSED": 1,
+      "tim:CULTIVATE:REGISTERED": 1,
+      "mia:NOURISH:NO_FEASIBLE_FOOD_ACTION": 57,
+      "mia:CULTIVATE:SHARED_GARDEN_RESERVED": 87,
+      "mia:EXPLORE:NO_FEASIBLE_EXPLORATION": 484,
+      "mia:STUDY:NO_STUDY_OPPORTUNITY": 688,
+      "mia:NOURISH:NO_FOOD_NEED": 631,
+      "tim:CULTIVATE:NO_FEASIBLE_GARDEN_ACTION": 523,
+      "mia:CULTIVATE:NO_FEASIBLE_GARDEN_ACTION": 601,
+      "nora:CULTIVATE:NO_FEASIBLE_GARDEN_ACTION": 616,
+      "lea:CULTIVATE:NO_FEASIBLE_GARDEN_ACTION": 602,
+      "mia:EXPLORE:PROPOSED": 4,
+      "mia:EXPLORE:REGISTERED": 4,
+      "mia:EXPLORE:RECENT_EXPLORATION": 204
+    },
+    "workshopPilotDecisions": {
+      "NO_INTERESTED_WORKER": 1440
+    },
+    "totalMs": 129974,
+    "phases": [
+      {
+        "name": "goalPilot",
+        "calls": 1440,
+        "totalMs": 57561,
+        "avgMs": 39.97
+      },
+      {
+        "name": "workshopInitiative",
+        "calls": 1440,
+        "totalMs": 5874,
+        "avgMs": 4.08
+      },
+      {
+        "name": "intentions",
+        "calls": 1440,
+        "totalMs": 4499,
+        "avgMs": 3.12
+      },
+      {
+        "name": "waterProperty",
+        "calls": 1440,
+        "totalMs": 2317,
+        "avgMs": 1.61
+      },
+      {
+        "name": "travelInterruptions",
+        "calls": 1440,
+        "totalMs": 1414,
+        "avgMs": 0.98
+      },
+      {
+        "name": "care",
+        "calls": 1440,
+        "totalMs": 1293,
+        "avgMs": 0.9
+      },
+      {
+        "name": "water",
+        "calls": 1440,
+        "totalMs": 809,
+        "avgMs": 0.56
+      },
+      {
+        "name": "careObserve",
+        "calls": 1440,
+        "totalMs": 641,
+        "avgMs": 0.44
+      },
+      {
+        "name": "foodSupply",
+        "calls": 1440,
+        "totalMs": 582,
+        "avgMs": 0.4
+      },
+      {
+        "name": "foodSocial",
+        "calls": 1440,
+        "totalMs": 581,
+        "avgMs": 0.4
+      },
+      {
+        "name": "procurement",
+        "calls": 1440,
+        "totalMs": 416,
+        "avgMs": 0.29
+      },
+      {
+        "name": "food",
+        "calls": 1440,
+        "totalMs": 384,
+        "avgMs": 0.27
+      },
+      {
+        "name": "workContinuation",
+        "calls": 1440,
+        "totalMs": 294,
+        "avgMs": 0.2
+      },
+      {
+        "name": "externalVisitor",
+        "calls": 1440,
+        "totalMs": 281,
+        "avgMs": 0.19
+      },
+      {
+        "name": "intentReconcile",
+        "calls": 1440,
+        "totalMs": 281,
+        "avgMs": 0.2
+      },
+      {
+        "name": "archive",
+        "calls": 1440,
+        "totalMs": 271,
+        "avgMs": 0.19
+      },
+      {
+        "name": "visitorApproach",
+        "calls": 1440,
+        "totalMs": 167,
+        "avgMs": 0.12
+      },
+      {
+        "name": "construction",
+        "calls": 1440,
+        "totalMs": 164,
+        "avgMs": 0.11
+      },
+      {
+        "name": "livelihoodOffers",
+        "calls": 1440,
+        "totalMs": 157,
+        "avgMs": 0.11
+      },
+      {
+        "name": "furnishings",
+        "calls": 1440,
+        "totalMs": 120,
+        "avgMs": 0.08
+      },
+      {
+        "name": "prospectiveResidents",
+        "calls": 1440,
+        "totalMs": 112,
+        "avgMs": 0.08
+      },
+      {
+        "name": "supplier",
+        "calls": 1440,
+        "totalMs": 20,
+        "avgMs": 0.01
+      },
+      {
+        "name": "market",
+        "calls": 1440,
+        "totalMs": 15,
+        "avgMs": 0.01
+      },
+      {
+        "name": "visitorInvitation",
+        "calls": 1440,
+        "totalMs": 11,
+        "avgMs": 0.01
+      },
+      {
+        "name": "cottageSupply",
+        "calls": 1440,
+        "totalMs": 5,
+        "avgMs": 0
+      }
+    ],
+    "otherMs": 51705
+  },
+  "restarted": true,
+  "proof": {
+    "stateHash": "32f42a4acd82c97384562ddb61ecadd47bb91bb7ffc02056de3c0ed07577f89e",
+    "version": 9129,
+    "events": 9129
+  },
+  "limitations": "Bounded pilot; no guaranteed practice or spontaneous construction. Recent ledger and recall projections are not an exhaustive event export."
+}

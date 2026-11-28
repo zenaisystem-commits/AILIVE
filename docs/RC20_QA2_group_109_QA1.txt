@@ -1,0 +1,23 @@
+
+> @ai-living-world/simulation@2.0.0 test:city-autonomy:freerun
+> node --test sandbox-web/city-autonomy.freerun.integration.test.mjs
+
+TAP version 13
+# (node:34359) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# {"districtId":"extension-south-80-45","minutes":646,"from":480,"to":1126,"proposerId":"mia","workerId":"mia","workMinutes":180,"worldVersion":5130}
+# Subtest: offline residents independently propose, approve, source and build on a surveyed city parcel, then resume
+ok 1 - offline residents independently propose, approve, source and build on a surveyed city parcel, then resume
+  ---
+  duration_ms: 44618.532874
+  type: 'test'
+  ...
+1..1
+# tests 1
+# suites 0
+# pass 1
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 44889.761605

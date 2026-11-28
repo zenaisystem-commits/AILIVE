@@ -1,0 +1,260 @@
+TAP version 13
+# (node:43711) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: V4 remembers a blocked destination from an actual failed local step
+ok 1 - V4 remembers a blocked destination from an actual failed local step
+  ---
+  duration_ms: 25.985333
+  type: 'test'
+  ...
+# Subtest: V4 tries a different reachable activity and cools down failed destination
+ok 2 - V4 tries a different reachable activity and cools down failed destination
+  ---
+  duration_ms: 31.822532
+  type: 'test'
+  ...
+# Subtest: V3 retains historical behavior and does not create recovery state
+ok 3 - V3 retains historical behavior and does not create recovery state
+  ---
+  duration_ms: 38.541158
+  type: 'test'
+  ...
+# Subtest: saved navigation V3 and V2 seeds are selected verbatim; V4 is only for new worlds
+ok 4 - saved navigation V3 and V2 seeds are selected verbatim; V4 is only for new worlds
+  ---
+  duration_ms: 314.506787
+  type: 'test'
+  ...
+# Subtest: short activity reservation is actor-scoped, fresh, stationary and physically present
+ok 5 - short activity reservation is actor-scoped, fresh, stationary and physically present
+  ---
+  duration_ms: 10.61825
+  type: 'test'
+  ...
+# Subtest: host preflight honors all existing canonical blocks including preventive care and protected rest
+ok 6 - host preflight honors all existing canonical blocks including preventive care and protected rest
+  ---
+  duration_ms: 0.369055
+  type: 'test'
+  ...
+# Subtest: movement attribution uses committed event sequence, not a guessed destination or identical command prefix
+ok 7 - movement attribution uses committed event sequence, not a guessed destination or identical command prefix
+  ---
+  duration_ms: 0.628034
+  type: 'test'
+  ...
+# Subtest: perception approach is independently attributed and superseded routes are counted
+ok 8 - perception approach is independently attributed and superseded routes are counted
+  ---
+  duration_ms: 0.42529
+  type: 'test'
+  ...
+# Subtest: a fresh V2 rest protects only its own stationary resident from optional peer approaches
+ok 9 - a fresh V2 rest protects only its own stationary resident from optional peer approaches
+  ---
+  duration_ms: 0.467794
+  type: 'test'
+  ...
+# Subtest: own rest arrival and fresh recovery share the personal reservation projection
+ok 10 - own rest arrival and fresh recovery share the personal reservation projection
+  ---
+  duration_ms: 0.666762
+  type: 'test'
+  ...
+# Subtest: GOODLIFE arrival protection is opt-in, exact, bounded, and never bypasses care
+ok 11 - GOODLIFE arrival protection is opt-in, exact, bounded, and never bypasses care
+  ---
+  duration_ms: 1.324913
+  type: 'test'
+  ...
+# Subtest: a confirmed building completion refreshes the host collision layout exactly once
+ok 12 - a confirmed building completion refreshes the host collision layout exactly once
+  ---
+  duration_ms: 18.054946
+  type: 'test'
+  ...
+# Subtest: distant but reachable city building remains a voluntary opportunity
+ok 13 - distant but reachable city building remains a voluntary opportunity
+  ---
+  duration_ms: 5.793544
+  type: 'test'
+  ...
+# Subtest: no route is not treated as zero-distance permission; low willingness still declines
+ok 14 - no route is not treated as zero-distance permission; low willingness still declines
+  ---
+  duration_ms: 6.447898
+  type: 'test'
+  ...
+# Subtest: skill, distance and identity produce stable ordering without overriding authorization
+ok 15 - skill, distance and identity produce stable ordering without overriding authorization
+  ---
+  duration_ms: 22.950598
+  type: 'test'
+  ...
+# (node:43803) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: object lifecycle: only the owner can reserve; start requires actual approach; exact observed minutes confer benefit once
+ok 16 - object lifecycle: only the owner can reserve; start requires actual approach; exact observed minutes confer benefit once
+  ---
+  duration_ms: 352.088413
+  type: 'test'
+  ...
+# Subtest: movement, skipped observation, urgency and expiry release the lease without effects
+ok 17 - movement, skipped observation, urgency and expiry release the lease without effects
+  ---
+  duration_ms: 1527.406505
+  type: 'test'
+  ...
+# Subtest: legacy and not-yet-placed objects have no use; malformed reservation rejected
+ok 18 - legacy and not-yet-placed objects have no use; malformed reservation rejected
+  ---
+  duration_ms: 314.616653
+  type: 'test'
+  ...
+# Subtest: different residents can reserve separate objects; a resident cannot hold two simultaneous slots
+ok 19 - different residents can reserve separate objects; a resident cannot hold two simultaneous slots
+  ---
+  duration_ms: 782.771647
+  type: 'test'
+  ...
+# Subtest: host selects a reachable owned object from current needs, then starts and measures its use
+ok 20 - host selects a reachable owned object from current needs, then starts and measures its use
+  ---
+  duration_ms: 165.134257
+  type: 'test'
+  ...
+# (node:43814) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: registered and in-progress intentions survive restart in the SAME world; arrival is not invented
+ok 21 - registered and in-progress intentions survive restart in the SAME world; arrival is not invented
+  ---
+  duration_ms: 9033.235753
+  type: 'test'
+  ...
+# Subtest: cancelled task remains cancelled after restart and no false completion is recorded
+ok 22 - cancelled task remains cancelled after restart and no false completion is recorded
+  ---
+  duration_ms: 943.994814
+  type: 'test'
+  ...
+# Subtest: a social approach cannot claim a real conversation or verified relationship outcome
+ok 23 - a social approach cannot claim a real conversation or verified relationship outcome
+  ---
+  duration_ms: 630.351628
+  type: 'test'
+  ...
+# Subtest: route help spends only the time left on the original intention
+ok 24 - route help spends only the time left on the original intention
+  ---
+  duration_ms: 0.550599
+  type: 'test'
+  ...
+# Subtest: internal help waits for a blocked door and retries the same intention after reopening
+ok 25 - internal help waits for a blocked door and retries the same intention after reopening
+  ---
+  duration_ms: 2404.731067
+  type: 'test'
+  ...
+# Subtest: internal help records a second verified obstruction as failure
+ok 26 - internal help records a second verified obstruction as failure
+  ---
+  duration_ms: 1786.37219
+  type: 'test'
+  ...
+# (node:43847) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: urgent needs take precedence over elective work, garden and optional Mind goals
+ok 27 - urgent needs take precedence over elective work, garden and optional Mind goals
+  ---
+  duration_ms: 0.821836
+  type: 'test'
+  ...
+# Subtest: arbiter chooses reachable garden work only for a free resident; Mind cannot override urgent needs
+ok 28 - arbiter chooses reachable garden work only for a free resident; Mind cannot override urgent needs
+  ---
+  duration_ms: 271.685233
+  type: 'test'
+  ...
+# Subtest: financial shortage can outrank planting, without performing a world mutation
+ok 29 - financial shortage can outrank planting, without performing a world mutation
+  ---
+  duration_ms: 297.577977
+  type: 'test'
+  ...
+# Subtest: one live minute assigns a task through the existing verified domain policy
+ok 30 - one live minute assigns a task through the existing verified domain policy
+  ---
+  duration_ms: 390.221575
+  type: 'test'
+  ...
+# Subtest: opt-in completed-work experience changes the EXISTING paid-work arbiter, with an exact ablation
+ok 31 - opt-in completed-work experience changes the EXISTING paid-work arbiter, with an exact ablation
+  ---
+  duration_ms: 581.805518
+  type: 'test'
+  ...
+# Subtest: unsupported learning server flags fail before opening the world
+ok 32 - unsupported learning server flags fail before opening the world
+  ---
+  duration_ms: 0.307613
+  type: 'test'
+  ...
+# (node:43858) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: cold restart and HTTP chunking preserve every canonical event causation and command key
+ok 33 - cold restart and HTTP chunking preserve every canonical event causation and command key
+  ---
+  duration_ms: 4338.739378
+  type: 'test'
+  ...
+# Subtest: partial work lease expires only after 720 minutes without observation; delivery protected
+ok 34 - partial work lease expires only after 720 minutes without observation; delivery protected
+  ---
+  duration_ms: 0.740142
+  type: 'test'
+  ...
+# Subtest: advanced stale lease is released through canonical action despite hunger, not by changing state
+ok 35 - advanced stale lease is released through canonical action despite hunger, not by changing state
+  ---
+  duration_ms: 0.932972
+  type: 'test'
+  ...
+# Subtest: normal need interruption retains partially completed job before expiration
+ok 36 - normal need interruption retains partially completed job before expiration
+  ---
+  duration_ms: 0.255313
+  type: 'test'
+  ...
+# Subtest: observer reports canonical age, partial work and concurrent hunger without mutation
+ok 37 - observer reports canonical age, partial work and concurrent hunger without mutation
+  ---
+  duration_ms: 0.334383
+  type: 'test'
+  ...
+# Subtest: physical recovery requirement pauses advanced plot work without losing its credited minutes
+ok 38 - physical recovery requirement pauses advanced plot work without losing its credited minutes
+  ---
+  duration_ms: 0.337347
+  type: 'test'
+  ...
+# Subtest: supply projection reports phase, cargo and exact milestone ages without mutation
+ok 39 - supply projection reports phase, cargo and exact milestone ages without mutation
+  ---
+  duration_ms: 0.35268
+  type: 'test'
+  ...
+# Subtest: absent supply task yields null without fabricating a task
+ok 40 - absent supply task yields null without fabricating a task
+  ---
+  duration_ms: 0.116195
+  type: 'test'
+  ...
+1..40
+# tests 40
+# suites 0
+# pass 40
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 16589.231135

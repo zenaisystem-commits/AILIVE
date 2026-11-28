@@ -1,0 +1,22 @@
+
+> @ai-living-world/simulation@2.0.0 test:city-autonomy:initiative
+> node --test sandbox-web/city-autonomy.initiative.test.mjs
+
+TAP version 13
+# (node:37513) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: verified communal need leads to a resident-originated city-lot building idea without a scripted build proposal
+ok 1 - verified communal need leads to a resident-originated city-lot building idea without a scripted build proposal
+  ---
+  duration_ms: 6338.82987
+  type: 'test'
+  ...
+1..1
+# tests 1
+# suites 0
+# pass 1
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 6708.617175

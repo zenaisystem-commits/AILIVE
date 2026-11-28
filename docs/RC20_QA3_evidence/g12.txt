@@ -1,0 +1,82 @@
+TAP version 13
+# Subtest: three operational leaves have only their own frozen, detached capabilities
+ok 1 - three operational leaves have only their own frozen, detached capabilities
+  ---
+  duration_ms: 2.919638
+  type: 'test'
+  ...
+# Subtest: market command scope prevents off-catalog sale, actor spoofing and hidden flags
+ok 2 - market command scope prevents off-catalog sale, actor spoofing and hidden flags
+  ---
+  duration_ms: 1.276738
+  type: 'test'
+  ...
+# Subtest: construction controls accept only canonical project operations and valid assigned-worker routes
+ok 3 - construction controls accept only canonical project operations and valid assigned-worker routes
+  ---
+  duration_ms: 0.790578
+  type: 'test'
+  ...
+# Subtest: supplier responder may answer only searched, registered trade contacts with exact request
+ok 4 - supplier responder may answer only searched, registered trade contacts with exact request
+  ---
+  duration_ms: 0.547733
+  type: 'test'
+  ...
+# Subtest: JSON settings cannot expand operational read methods or commands
+ok 5 - JSON settings cannot expand operational read methods or commands
+  ---
+  duration_ms: 0.57889
+  type: 'test'
+  ...
+# Subtest: operational and decision reads share bounded argument shapes without broadening access
+ok 6 - operational and decision reads share bounded argument shapes without broadening access
+  ---
+  duration_ms: 0.349045
+  type: 'test'
+  ...
+# Subtest: retail employment command is narrowly scoped to actor, site and proposal
+ok 7 - retail employment command is narrowly scoped to actor, site and proposal
+  ---
+  duration_ms: 0.430146
+  type: 'test'
+  ...
+# Subtest: construction founder commands are bound to existing commitments, actor and short procurement scope
+ok 8 - construction founder commands are bound to existing commitments, actor and short procurement scope
+  ---
+  duration_ms: 0.507783
+  type: 'test'
+  ...
+# Subtest: green port cannot move non-workers, write cottage state or forge another actor
+ok 9 - green port cannot move non-workers, write cottage state or forge another actor
+  ---
+  duration_ms: 1.402948
+  type: 'test'
+  ...
+# Subtest: cottage port restricts founder mandate, request ownership and system operations
+ok 10 - cottage port restricts founder mandate, request ownership and system operations
+  ---
+  duration_ms: 1.09154
+  type: 'test'
+  ...
+# Subtest: visitor port limits contact, mandate, movement and meeting operations
+ok 11 - visitor port limits contact, mandate, movement and meeting operations
+  ---
+  duration_ms: 0.64565
+  type: 'test'
+  ...
+# Subtest: mutating a caller-owned policy after port creation cannot expand command permissions
+ok 12 - mutating a caller-owned policy after port creation cannot expand command permissions
+  ---
+  duration_ms: 0.257226
+  type: 'test'
+  ...
+1..12
+# tests 12
+# suites 0
+# pass 12
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 24.611425

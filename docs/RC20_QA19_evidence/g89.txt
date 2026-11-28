@@ -1,0 +1,42 @@
+(node:76780) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+TAP version 13
+# Subtest: validation is read-only and sees added/removed obstacles on every call
+ok 1 - validation is read-only and sees added/removed obstacles on every call
+  ---
+  duration_ms: 14.226632
+  type: 'test'
+  ...
+# Subtest: door state is read freshly and cannot be confused with a fixed obstacle
+ok 2 - door state is read freshly and cannot be confused with a fixed obstacle
+  ---
+  duration_ms: 4.08837
+  type: 'test'
+  ...
+# Subtest: local step counts are exact, actor-scoped and rebuilt on queue changes
+ok 3 - local step counts are exact, actor-scoped and rebuilt on queue changes
+  ---
+  duration_ms: 4.12133
+  type: 'test'
+  ...
+# Subtest: enabled perception requires exactly one sense task per actor, not just total count
+ok 4 - enabled perception requires exactly one sense task per actor, not just total count
+  ---
+  duration_ms: 2.862927
+  type: 'test'
+  ...
+# Subtest: two residents on the same valid tile remain invalid
+ok 5 - two residents on the same valid tile remain invalid
+  ---
+  duration_ms: 20.546509
+  type: 'test'
+  ...
+1..5
+# tests 5
+# suites 0
+# pass 5
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 67.659904

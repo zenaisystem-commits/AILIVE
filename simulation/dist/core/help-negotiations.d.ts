@@ -1,0 +1,26 @@
+import type { Change, DomainEvent, WorldState } from './types.js';
+export declare const NEGOTIATION_EVENTS: Set<string>;
+export type CounterOffer = {
+    contractVersion: 1;
+    originalRequestId: string;
+    newRequestId: string;
+    sourceResponseEventId: string;
+    helperId: string;
+    senderId: string;
+    locationId: string;
+    startsAt: number;
+    endsAt: number;
+    expiresAt: number;
+    proposedAt: number;
+    status: 'PROPOSED' | 'ACCEPTED' | 'EXPIRED';
+    acceptedEventId?: string;
+};
+export declare function prepareNegotiationsEnable(s: WorldState): Change;
+export declare function planCounterOffer(s: WorldState, requestId: string, at: number): CounterOffer | null;
+export declare function counterOfferChange(s: WorldState, requestId: string, at: number): Change | null;
+export declare function planCounterAcceptance(s: WorldState, senderId: string, at: number): CounterOffer | null;
+export declare function counterAcceptanceChange(s: WorldState, offer: CounterOffer, taskId: number): Change;
+export declare function expiredCounterChanges(s: WorldState, senderId: string, at: number, taskId: number): Change[];
+export declare function validateNegotiationEvent(s: WorldState, e: DomainEvent): void;
+export declare function applyNegotiationEvent(s: WorldState, e: DomainEvent): void;
+export declare function validateNegotiationState(s: WorldState): void;

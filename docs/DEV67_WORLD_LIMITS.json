@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "scope": "isolated-in-memory-domain-fixtures",
+  "probes": [
+    {
+      "id": "recipe-coverage",
+      "status": "CONFIRMED",
+      "evidence": {
+        "combinations": 4096,
+        "old": 2776,
+        "expanded": 3616,
+        "recipes": 12
+      },
+      "next": "Measure actual harvest variety; combinations are not empirical frequency."
+    },
+    {
+      "id": "furniture-physical-collision",
+      "status": "CONFIRMED",
+      "evidence": {
+        "productId": "loft-full-bed",
+        "status": "PLACED",
+        "footprint": {
+          "w": 2,
+          "h": 2
+        },
+        "blocking": true,
+        "pathIntoFootprint": null
+      },
+      "next": "Physical private-room footprint and access confirmed; general public geometry remains open."
+    },
+    {
+      "id": "furniture-use",
+      "status": "CONFIRMED",
+      "evidence": {
+        "productId": "loft-full-bed",
+        "receipt": {
+          "actorId": "lea",
+          "at": 595,
+          "minutes": 25,
+          "outcome": "COMPLETED"
+        },
+        "energyBefore": 70,
+        "energyAfter": 82
+      },
+      "next": "Extend the private, exclusive use contract to shared slots, storage and resource-bearing stations."
+    },
+    {
+      "id": "parallel-garden-work",
+      "status": "CONFIRMED",
+      "evidence": {
+        "secondResidentResult": "ACCEPTED",
+        "plots": 2,
+        "jobs": [
+          {
+            "actorId": "lea",
+            "plotId": "y-garden-1"
+          },
+          {
+            "actorId": "tim",
+            "plotId": "y-garden-2"
+          }
+        ]
+      },
+      "next": "Two per-bed leases; full cycle covered by advanced-garden.test.mjs; autonomous multi-day test open."
+    },
+    {
+      "id": "typed-seed-stock",
+      "status": "CONFIRMED",
+      "evidence": {
+        "seedCount": 6,
+        "freeSeeds": 4,
+        "typed": {
+          "lettuce": 1,
+          "radish": 1,
+          "carrot": 1
+        },
+        "selected": [
+          "lettuce",
+          "radish"
+        ]
+      },
+      "next": "Typed lots reserve and consume the selected species. Legacy generic pool and seed purchasing remain open."
+    },
+    {
+      "id": "competing-meal-ingredients",
+      "status": "CONFIRMED",
+      "evidence": {
+        "secondResidentResult": "GARDEN_COOK_UNAVAILABLE",
+        "remaining": 4,
+        "unchangedAfterDenial": true
+      },
+      "next": "One kitchen slot; separate finished meal inventory remains open."
+    },
+    {
+      "id": "cooking-duration",
+      "status": "CONFIRMED",
+      "evidence": {
+        "recipeId": "tomatoOnion",
+        "minutes": 4,
+        "premature": false,
+        "remaining": 2
+      },
+      "next": "Timed preparation and immediate consumption confirmed in a fixture. Separate serving, storage and equipment remain open."
+    },
+    {
+      "id": "real-object-visual",
+      "status": "CONFIRMED",
+      "evidence": {
+        "carry": "property-toolbox"
+      },
+      "next": "Project future use poses only from confirmed actions."
+    }
+  ]
+}

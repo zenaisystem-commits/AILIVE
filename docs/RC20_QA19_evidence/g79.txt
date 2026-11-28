@@ -1,0 +1,34 @@
+TAP version 13
+# Subtest: gateway rejects cross-origin, non-loopback host, writes, missing token; fixed proxy destination; recovery after disconnect
+ok 1 - gateway rejects cross-origin, non-loopback host, writes, missing token; fixed proxy destination; recovery after disconnect
+  ---
+  duration_ms: 64.467488
+  type: 'test'
+  ...
+# Subtest: real public launcher survives a killed world, retains diagnostics at the same URL, and resumes the saved world
+ok 2 - real public launcher survives a killed world, retains diagnostics at the same URL, and resumes the saved world
+  ---
+  duration_ms: 9822.075198
+  type: 'test'
+  ...
+# Subtest: hosted bridge requires separate credential and denies private routes even with it
+ok 3 - hosted bridge requires separate credential and denies private routes even with it
+  ---
+  duration_ms: 89.755877
+  type: 'test'
+  ...
+# Subtest: bridge credentials cannot reuse the operator secret or a weak value
+ok 4 - bridge credentials cannot reuse the operator secret or a weak value
+  ---
+  duration_ms: 0.745191
+  type: 'test'
+  ...
+1..4
+# tests 4
+# suites 0
+# pass 4
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 9982.982229

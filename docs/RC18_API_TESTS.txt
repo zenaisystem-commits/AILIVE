@@ -1,0 +1,246 @@
+TAP version 13
+# (node:21560) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: mind records are journaled, counted, replay-safe and survive a restart of the same world
+ok 1 - mind records are journaled, counted, replay-safe and survive a restart of the same world
+  ---
+  duration_ms: 596.984305
+  type: 'test'
+  ...
+# Subtest: intentions are validated against feasible options and executed through the canonical path
+ok 2 - intentions are validated against feasible options and executed through the canonical path
+  ---
+  duration_ms: 787.696034
+  type: 'test'
+  ...
+# Subtest: domain invariants: only the trusted host may record; rings and counters stay consistent
+ok 3 - domain invariants: only the trusted host may record; rings and counters stay consistent
+  ---
+  duration_ms: 6.873933
+  type: 'test'
+  ...
+# Subtest: stale pantry intent releases only at a free boundary, with no invented meal
+ok 4 - stale pantry intent releases only at a free boundary, with no invented meal
+  ---
+  duration_ms: 1.112593
+  type: 'test'
+  ...
+# (node:21561) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: one persistent world with one canonical layout, no reset or revision selector
+ok 5 - one persistent world with one canonical layout, no reset or revision selector
+  ---
+  duration_ms: 1523.325991
+  type: 'test'
+  ...
+# Subtest: old world variants and office profiles cannot be selected
+ok 6 - old world variants and office profiles cannot be selected
+  ---
+  duration_ms: 1.040786
+  type: 'test'
+  ...
+# (node:21562) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: genesis roster is exact and never derived from later population or role
+ok 7 - genesis roster is exact and never derived from later population or role
+  ---
+  duration_ms: 12.089709
+  type: 'test'
+  ...
+# Subtest: direct, replay and world paths enforce scope, expiry, and revocation; local work remains unguarded
+ok 8 - direct, replay and world paths enforce scope, expiry, and revocation; local work remains unguarded
+  ---
+  duration_ms: 5.506565
+  type: 'test'
+  ...
+# Subtest: forged legacy authorization event is rejected by the real reducer on opted-in world
+ok 9 - forged legacy authorization event is rejected by the real reducer on opted-in world
+  ---
+  duration_ms: 6.366488
+  type: 'test'
+  ...
+# Subtest: real SQLite: consent, order reservation, revoke, cancel, idempotency and cold reopen
+ok 10 - real SQLite: consent, order reservation, revoke, cancel, idempotency and cold reopen
+  ---
+  duration_ms: 317.414304
+  type: 'test'
+  ...
+# Subtest: legacy journal still uses original state schema and can reopen
+ok 11 - legacy journal still uses original state schema and can reopen
+  ---
+  duration_ms: 148.286013
+  type: 'test'
+  ...
+# Subtest: an already authorized import survives revocation and delivers exactly once after actual elapsed time
+ok 12 - an already authorized import survives revocation and delivers exactly once after actual elapsed time
+  ---
+  duration_ms: 2166.873131
+  type: 'test'
+  ...
+# (node:21606) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: method and credential matrix
+ok 13 - method and credential matrix
+  ---
+  duration_ms: 1.723724
+  type: 'test'
+  ...
+# Subtest: canonical targets, host and origin
+ok 14 - canonical targets, host and origin
+  ---
+  duration_ms: 0.24626
+  type: 'test'
+  ...
+# Subtest: real observation host: denied routes never mutate journal
+ok 15 - real observation host: denied routes never mutate journal
+  ---
+  duration_ms: 634.775612
+  type: 'test'
+  ...
+# Subtest: isolated operator host preserves commands but rejects malformed JSON
+ok 16 - isolated operator host preserves commands but rejects malformed JSON
+  ---
+  duration_ms: 202.955866
+  type: 'test'
+  ...
+# Subtest: gateway rejects cross-origin, non-loopback host, writes, missing token; fixed proxy destination; recovery after disconnect
+ok 17 - gateway rejects cross-origin, non-loopback host, writes, missing token; fixed proxy destination; recovery after disconnect
+  ---
+  duration_ms: 79.069389
+  type: 'test'
+  ...
+# Subtest: real public launcher survives a killed world, retains diagnostics at the same URL, and resumes the saved world
+ok 18 - real public launcher survives a killed world, retains diagnostics at the same URL, and resumes the saved world
+  ---
+  duration_ms: 3834.858759
+  type: 'test'
+  ...
+# Subtest: hosted bridge requires separate credential and denies private routes even with it
+ok 19 - hosted bridge requires separate credential and denies private routes even with it
+  ---
+  duration_ms: 20.45178
+  type: 'test'
+  ...
+# Subtest: bridge credentials cannot reuse the operator secret or a weak value
+ok 20 - bridge credentials cannot reuse the operator secret or a weak value
+  ---
+  duration_ms: 0.767555
+  type: 'test'
+  ...
+# Subtest: current project respects architecture manifest
+ok 21 - current project respects architecture manifest
+  ---
+  duration_ms: 49.39045
+  type: 'test'
+  ...
+# Subtest: legal read-model domain import is allowed
+ok 22 - legal read-model domain import is allowed
+  ---
+  duration_ms: 2.972091
+  type: 'test'
+  ...
+# Subtest: domain cannot import host or persistence
+ok 23 - domain cannot import host or persistence
+  ---
+  duration_ms: 2.387812
+  type: 'test'
+  ...
+# Subtest: host policies cannot touch raw SQLite or WorldStore
+ok 24 - host policies cannot touch raw SQLite or WorldStore
+  ---
+  duration_ms: 1.980439
+  type: 'test'
+  ...
+# Subtest: unregistered browser import and generated paths cannot silently bypass checks
+ok 25 - unregistered browser import and generated paths cannot silently bypass checks
+  ---
+  duration_ms: 1.964886
+  type: 'test'
+  ...
+# Subtest: browser imports are resolved through the documented HTTP asset alias
+ok 26 - browser imports are resolved through the documented HTTP asset alias
+  ---
+  duration_ms: 1.594709
+  type: 'test'
+  ...
+# Subtest: compiled runtime imports need a real TypeScript source in the owning block
+ok 27 - compiled runtime imports need a real TypeScript source in the owning block
+  ---
+  duration_ms: 2.440372
+  type: 'test'
+  ...
+# Subtest: new production folders are not silently outside the architecture
+ok 28 - new production folders are not silently outside the architecture
+  ---
+  duration_ms: 1.623032
+  type: 'test'
+  ...
+# Subtest: critical boundaries are not widened by a policy edit
+ok 29 - critical boundaries are not widened by a policy edit
+  ---
+  duration_ms: 0.402465
+  type: 'test'
+  ...
+# Subtest: deleting an entrypoint protection does not open its module
+ok 30 - deleting an entrypoint protection does not open its module
+  ---
+  duration_ms: 0.394594
+  type: 'test'
+  ...
+# Subtest: additional privileged importers are explicitly denied
+ok 31 - additional privileged importers are explicitly denied
+  ---
+  duration_ms: 0.299811
+  type: 'test'
+  ...
+# Subtest: new raw sqlite readers cannot be authorized by editing JSON alone
+ok 32 - new raw sqlite readers cannot be authorized by editing JSON alone
+  ---
+  duration_ms: 0.127051
+  type: 'test'
+  ...
+# Subtest: narrowing critical permissions remains possible
+ok 33 - narrowing critical permissions remains possible
+  ---
+  duration_ms: 0.122965
+  type: 'test'
+  ...
+# Subtest: water recovery diagnostic access is exact, not a directory-wide permission
+ok 34 - water recovery diagnostic access is exact, not a directory-wide permission
+  ---
+  duration_ms: 0.152359
+  type: 'test'
+  ...
+# Subtest: compiled runtime requires zero cycles; editing allowances cannot waive the gate
+ok 35 - compiled runtime requires zero cycles; editing allowances cannot waive the gate
+  ---
+  duration_ms: 2.181372
+  type: 'test'
+  ...
+# Subtest: current compiled runtime is acyclic
+ok 36 - current compiled runtime is acyclic
+  ---
+  duration_ms: 7.544761
+  type: 'test'
+  ...
+# Subtest: host action capabilities cannot be imported by arbitrary production policies
+ok 37 - host action capabilities cannot be imported by arbitrary production policies
+  ---
+  duration_ms: 0.181302
+  type: 'test'
+  ...
+# Subtest: current host wiring and negative generic submit / raw NPC bypasses
+ok 38 - current host wiring and negative generic submit / raw NPC bypasses
+  ---
+  duration_ms: 1.507027
+  type: 'test'
+  ...
+1..38
+# tests 38
+# suites 0
+# pass 38
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 5879.590121

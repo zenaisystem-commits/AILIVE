@@ -1,0 +1,85 @@
+{
+  "status": "PASS",
+  "commissions": 2,
+  "order": {
+    "actorId": "lea",
+    "collectedAt": 962,
+    "deliveredAt": 830,
+    "dueAt": 830,
+    "fund": "EARNED",
+    "id": "furnishing-431",
+    "lastUse": {
+      "actorId": "lea",
+      "at": 1094,
+      "minutes": 12,
+      "outcome": "COMPLETED"
+    },
+    "orderedAt": 740,
+    "placedAt": 1082,
+    "priceCents": 1600,
+    "productId": "loft-full-sofa",
+    "proposalId": null,
+    "roomId": "room-lea",
+    "tile": {
+      "x": 4,
+      "y": 4
+    },
+    "status": "PLACED",
+    "moveSpots": [
+      {
+        "x": 5,
+        "y": 4
+      }
+    ],
+    "capability": {
+      "kind": "RELAX",
+      "duration": 12,
+      "energy": 3,
+      "stress": -8
+    },
+    "blocking": true,
+    "accessTiles": [
+      {
+        "x": 6,
+        "y": 4
+      },
+      {
+        "x": 4,
+        "y": 5
+      },
+      {
+        "x": 5,
+        "y": 5
+      }
+    ],
+    "moveAccess": {
+      "5,4": [
+        {
+          "x": 5,
+          "y": 5
+        }
+      ]
+    }
+  },
+  "initialNeeds": {
+    "energy": 57,
+    "social": 55,
+    "stress": 6
+  },
+  "finalNeeds": {
+    "energy": 58,
+    "social": 53,
+    "stress": 0
+  },
+  "halfwayJournal": {
+    "stateHash": "82577a56e9669f4c94aede80431909c184e3dcca4862b8d3e28d7ec7cbd0d01c",
+    "version": 914,
+    "events": 914
+  },
+  "journal": {
+    "stateHash": "dcd7b3cf4d05ef8812bb6473332087aa438c3e0de64405058b1d981c8baadef1",
+    "version": 940,
+    "events": 940
+  },
+  "simMinute": 1094
+}

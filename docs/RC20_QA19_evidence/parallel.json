@@ -1,0 +1,766 @@
+[
+  {
+    "number": 42,
+    "id": "adaptive-supply-policy",
+    "status": "PASS",
+    "exitCode": 0,
+    "tests": 170,
+    "passed": 170,
+    "failed": 0
+  },
+  {
+    "number": 43,
+    "id": "incidental-perception",
+    "status": "PASS",
+    "exitCode": 0,
+    "tests": 6,
+    "passed": 6,
+    "failed": 0
+  },
+  {
+    "number": 44,
+    "id": "resident-interests",
+    "status": "PASS",
+    "exitCode": 0,
+    "tests": 5,
+    "passed": 5,
+    "failed": 0
+  },
+  {
+    "number": 45,
+    "id": "leisure-goals",
+    "status": "PASS",
+    "exitCode": 0,
+    "tests": 7,
+    "passed": 7,
+    "failed": 0
+  },
+  {
+    "number": 46,
+    "id": "activity-budget",
+    "status": "PASS",
+    "exitCode": 0,
+    "tests": 5,
+    "passed": 5,
+    "failed": 0
+  },
+  {
+    "number": 47,
+    "id": "financial-foresight",
+    "status": "PASS",
+    "exitCode": 0,
+    "tests": 26,
+    "passed": 26,
+    "failed": 0
+  },
+  {
+    "number": 48,
+    "id": "income-preference-pilot",
+    "status": "PASS",
+    "exitCode": 0,
+    "tests": 9,
+    "passed": 9,
+    "failed": 0
+  },
+  {
+    "number": 49,
+    "id": "resource-scarcity-contract",
+    "status": "PASS",
+    "exitCode": 0,
+    "tests": 5,
+    "passed": 5,
+    "failed": 0
+  },
+  {
+    "number": 50,
+    "id": "crisis-adaptation-contract",
+    "status": "PASS",
+    "exitCode": 0,
+    "tests": 2,
+    "passed": 2,
+    "failed": 0
+  },
+  {
+    "number": 51,
+    "id": "autonomous-outage-contract",
+    "status": "PASS",
+    "exitCode": 0,
+    "tests": 5,
+    "passed": 5,
+    "failed": 0
+  },
+  {
+    "number": 52,
+    "id": "practice-reflection",
+    "status": "PASS",
+    "exitCode": 0,
+    "tests": 8,
+    "passed": 8,
+    "failed": 0
+  },
+  {
+    "number": 53,
+    "id": "reflective-practice-pilot",
+    "status": "PASS",
+    "exitCode": 0,
+    "tests": 13,
+    "passed": 13,
+    "failed": 0
+  },
+  {
+    "number": 54,
+    "id": "infrastructure-life-comparison",
+    "status": "PASS",
+    "exitCode": 0,
+    "tests": 5,
+    "passed": 5,
+    "failed": 0
+  },
+  {
+    "number": 55,
+    "id": "personal-supply-evidence",
+    "status": "PASS",
+    "exitCode": 0,
+    "tests": 3,
+    "passed": 3,
+    "failed": 0
+  },
+  {
+    "number": 56,
+    "id": "integrated-life-evidence",
+    "status": "PASS",
+    "exitCode": 0,
+    "tests": 5,
+    "passed": 5,
+    "failed": 0
+  },
+  {
+    "number": 57,
+    "id": "practice-longitudinal-evidence",
+    "status": "PASS",
+    "exitCode": 0,
+    "tests": 4,
+    "passed": 4,
+    "failed": 0
+  },
+  {
+    "number": 58,
+    "id": "social-food-aid-evidence",
+    "status": "PASS",
+    "exitCode": 0,
+    "tests": 3,
+    "passed": 3,
+    "failed": 0
+  },
+  {
+    "number": 59,
+    "id": "contextual-social-reflection",
+    "status": "PASS",
+    "exitCode": 0,
+    "tests": 7,
+    "passed": 7,
+    "failed": 0
+  },
+  {
+    "number": 60,
+    "id": "social-claim-credibility",
+    "status": "PASS",
+    "exitCode": 0,
+    "tests": 6,
+    "passed": 6,
+    "failed": 0
+  },
+  {
+    "number": 61,
+    "id": "local-food-request",
+    "status": "PASS",
+    "exitCode": 0,
+    "tests": 10,
+    "passed": 10,
+    "failed": 0
+  },
+  {
+    "number": 62,
+    "id": "timed-food-offer",
+    "status": "PASS",
+    "exitCode": 0,
+    "tests": 2,
+    "passed": 2,
+    "failed": 0
+  },
+  {
+    "number": 63,
+    "id": "physical-cooperation",
+    "status": "PASS",
+    "exitCode": 0,
+    "tests": 2,
+    "passed": 2,
+    "failed": 0
+  },
+  {
+    "number": 64,
+    "id": "voluntary-coordination",
+    "status": "PASS",
+    "exitCode": 0,
+    "tests": 6,
+    "passed": 6,
+    "failed": 0
+  },
+  {
+    "number": 65,
+    "id": "social-contact-preference",
+    "status": "PASS",
+    "exitCode": 0,
+    "tests": 6,
+    "passed": 6,
+    "failed": 0
+  },
+  {
+    "number": 66,
+    "id": "social-belief-correction",
+    "status": "PASS",
+    "exitCode": 0,
+    "tests": 5,
+    "passed": 5,
+    "failed": 0
+  },
+  {
+    "number": 67,
+    "id": "social-experience-evidence",
+    "status": "PASS",
+    "exitCode": 0,
+    "tests": 7,
+    "passed": 7,
+    "failed": 0
+  },
+  {
+    "number": 68,
+    "id": "individual-experience-evidence",
+    "status": "PASS",
+    "exitCode": 0,
+    "tests": 6,
+    "passed": 6,
+    "failed": 0
+  },
+  {
+    "number": 69,
+    "id": "combined-crisis-contract",
+    "status": "PASS",
+    "exitCode": 0,
+    "tests": 6,
+    "passed": 6,
+    "failed": 0
+  },
+  {
+    "number": 70,
+    "id": "maintenance-foresight",
+    "status": "PASS",
+    "exitCode": 0,
+    "tests": 8,
+    "passed": 8,
+    "failed": 0
+  },
+  {
+    "number": 71,
+    "id": "maintenance-trace",
+    "status": "PASS",
+    "exitCode": 0,
+    "tests": 1,
+    "passed": 1,
+    "failed": 0
+  },
+  {
+    "number": 72,
+    "id": "financial-purchase-pilot",
+    "status": "PASS",
+    "exitCode": 0,
+    "tests": 9,
+    "passed": 9,
+    "failed": 0
+  },
+  {
+    "number": 73,
+    "id": "cashflow-evidence",
+    "status": "PASS",
+    "exitCode": 0,
+    "tests": 10,
+    "passed": 10,
+    "failed": 0
+  },
+  {
+    "number": 74,
+    "id": "daily-task-planning",
+    "status": "PASS",
+    "exitCode": 0,
+    "tests": 10,
+    "passed": 10,
+    "failed": 0
+  },
+  {
+    "number": 75,
+    "id": "activity-recovery-evidence",
+    "status": "PASS",
+    "exitCode": 0,
+    "tests": 9,
+    "passed": 9,
+    "failed": 0
+  },
+  {
+    "number": 76,
+    "id": "alpha-profile",
+    "status": "PASS",
+    "exitCode": 0,
+    "tests": 3,
+    "passed": 3,
+    "failed": 0
+  },
+  {
+    "number": 77,
+    "id": "basket-research-profile",
+    "status": "PASS",
+    "exitCode": 0,
+    "tests": 2,
+    "passed": 2,
+    "failed": 0
+  },
+  {
+    "number": 78,
+    "id": "alpha-hardening",
+    "status": "PASS",
+    "exitCode": 0,
+    "tests": 5,
+    "passed": 5,
+    "failed": 0
+  },
+  {
+    "number": 79,
+    "id": "alpha-gateway",
+    "status": "PASS",
+    "exitCode": 0,
+    "tests": 4,
+    "passed": 4,
+    "failed": 0
+  },
+  {
+    "number": 80,
+    "id": "alpha-watchdog",
+    "status": "PASS",
+    "exitCode": 0,
+    "tests": 10,
+    "passed": 10,
+    "failed": 0
+  },
+  {
+    "number": 81,
+    "id": "alpha-observation",
+    "status": "PASS",
+    "exitCode": 0,
+    "tests": 6,
+    "passed": 6,
+    "failed": 0
+  },
+  {
+    "number": 82,
+    "id": "alpha-share-report",
+    "status": "PASS",
+    "exitCode": 0,
+    "tests": 6,
+    "passed": 6,
+    "failed": 0
+  },
+  {
+    "number": 83,
+    "id": "alpha-gemini-cost",
+    "status": "PASS",
+    "exitCode": 0,
+    "tests": 19,
+    "passed": 19,
+    "failed": 0
+  },
+  {
+    "number": 84,
+    "id": "studio-suite",
+    "status": "PASS",
+    "exitCode": 0,
+    "tests": 122,
+    "passed": 122,
+    "failed": 0
+  },
+  {
+    "number": 85,
+    "id": "developer-suite",
+    "status": "PASS",
+    "exitCode": 0,
+    "tests": 69,
+    "passed": 69,
+    "failed": 0
+  },
+  {
+    "number": 86,
+    "id": "alpha-operations",
+    "status": "PASS",
+    "exitCode": 0,
+    "tests": 24,
+    "passed": 24,
+    "failed": 0
+  },
+  {
+    "number": 87,
+    "id": "alpha-launch",
+    "status": "PASS",
+    "exitCode": 0,
+    "tests": 3,
+    "passed": 3,
+    "failed": 0
+  },
+  {
+    "number": 88,
+    "id": "checkpoint-suffix",
+    "status": "PASS",
+    "exitCode": 0,
+    "tests": 1,
+    "passed": 1,
+    "failed": 0
+  },
+  {
+    "number": 89,
+    "id": "local-validation-index",
+    "status": "PASS",
+    "exitCode": 0,
+    "tests": 5,
+    "passed": 5,
+    "failed": 0
+  },
+  {
+    "number": 90,
+    "id": "free-practice-smoke",
+    "status": "PASS",
+    "exitCode": 0,
+    "tests": 9,
+    "passed": 9,
+    "failed": 0
+  },
+  {
+    "number": 91,
+    "id": "agency-ablation",
+    "status": "PASS",
+    "exitCode": 0,
+    "tests": 1,
+    "passed": 1,
+    "failed": 0
+  },
+  {
+    "number": 92,
+    "id": "resident-exploration-unit",
+    "status": "PASS",
+    "exitCode": 0,
+    "tests": 14,
+    "passed": 14,
+    "failed": 0
+  },
+  {
+    "number": 93,
+    "id": "resident-exploration-e2e",
+    "status": "PASS",
+    "exitCode": 0,
+    "tests": 2,
+    "passed": 2,
+    "failed": 0
+  },
+  {
+    "number": 94,
+    "id": "resident-exploration-v4",
+    "status": "PASS",
+    "exitCode": 0,
+    "tests": 2,
+    "passed": 2,
+    "failed": 0
+  },
+  {
+    "number": 95,
+    "id": "meal-experience-e2e",
+    "status": "PASS",
+    "exitCode": 0,
+    "tests": 1,
+    "passed": 1,
+    "failed": 0
+  },
+  {
+    "number": 96,
+    "id": "controller-unit",
+    "status": "PASS",
+    "exitCode": 0,
+    "tests": 95,
+    "passed": 95,
+    "failed": 0
+  },
+  {
+    "number": 97,
+    "id": "controller-goals",
+    "status": "PASS",
+    "exitCode": 0,
+    "tests": 7,
+    "passed": 7,
+    "failed": 0
+  },
+  {
+    "number": 98,
+    "id": "controller-experiences",
+    "status": "PASS",
+    "exitCode": 0,
+    "tests": 12,
+    "passed": 12,
+    "failed": 0
+  },
+  {
+    "number": 99,
+    "id": "needs",
+    "status": "PASS",
+    "exitCode": 0,
+    "tests": 26,
+    "passed": 26,
+    "failed": 0
+  },
+  {
+    "number": 100,
+    "id": "foundations",
+    "status": "PASS",
+    "exitCode": 0,
+    "tests": 8,
+    "passed": 8,
+    "failed": 0
+  },
+  {
+    "number": 101,
+    "id": "regression",
+    "status": "PASS",
+    "exitCode": 0,
+    "tests": 62,
+    "passed": 62,
+    "failed": 0
+  },
+  {
+    "number": 102,
+    "id": "boundary",
+    "status": "PASS",
+    "exitCode": 0,
+    "tests": 0,
+    "passed": 0,
+    "failed": 0
+  },
+  {
+    "number": 103,
+    "id": "world-shape",
+    "status": "PASS",
+    "exitCode": 0,
+    "tests": 0,
+    "passed": 0,
+    "failed": 0
+  },
+  {
+    "number": 104,
+    "id": "typescript-build",
+    "status": "PASS",
+    "exitCode": 0,
+    "tests": 0,
+    "passed": 0,
+    "failed": 0
+  },
+  {
+    "number": 105,
+    "id": "built-fingerprint",
+    "status": "PASS",
+    "exitCode": 0,
+    "tests": 0,
+    "passed": 0,
+    "failed": 0
+  },
+  {
+    "number": 106,
+    "id": "world",
+    "status": "TIMEOUT",
+    "exitCode": null,
+    "tests": 0,
+    "passed": 0,
+    "failed": 0
+  },
+  {
+    "number": 107,
+    "id": "initial-world",
+    "status": "PASS",
+    "exitCode": 0,
+    "tests": 9,
+    "passed": 9,
+    "failed": 0
+  },
+  {
+    "number": 108,
+    "id": "map-expansion",
+    "status": "PASS",
+    "exitCode": 0,
+    "tests": 1,
+    "passed": 1,
+    "failed": 0
+  },
+  {
+    "number": 109,
+    "id": "city-construction-integration",
+    "status": "TIMEOUT",
+    "exitCode": null,
+    "tests": 0,
+    "passed": 0,
+    "failed": 0
+  },
+  {
+    "number": 110,
+    "id": "grocery-construction",
+    "status": "TIMEOUT",
+    "exitCode": null,
+    "tests": 0,
+    "passed": 0,
+    "failed": 0
+  },
+  {
+    "number": 111,
+    "id": "city-autonomy-freerun",
+    "status": "NOT_RUN",
+    "tests": 0,
+    "passed": 0,
+    "failed": 0
+  },
+  {
+    "number": 112,
+    "id": "civic-freerun",
+    "status": "NOT_RUN",
+    "tests": 0,
+    "passed": 0,
+    "failed": 0
+  },
+  {
+    "number": 113,
+    "id": "workshop-p15",
+    "status": "NOT_RUN",
+    "tests": 0,
+    "passed": 0,
+    "failed": 0
+  },
+  {
+    "number": 114,
+    "id": "workshop-practice-v4",
+    "status": "NOT_RUN",
+    "tests": 0,
+    "passed": 0,
+    "failed": 0
+  },
+  {
+    "number": 115,
+    "id": "house-practice-v4",
+    "status": "NOT_RUN",
+    "tests": 0,
+    "passed": 0,
+    "failed": 0
+  },
+  {
+    "number": 116,
+    "id": "goal-shadow",
+    "status": "NOT_RUN",
+    "tests": 0,
+    "passed": 0,
+    "failed": 0
+  },
+  {
+    "number": 117,
+    "id": "goal-pilot",
+    "status": "NOT_RUN",
+    "tests": 0,
+    "passed": 0,
+    "failed": 0
+  },
+  {
+    "number": 118,
+    "id": "garden-goal-pilot",
+    "status": "NOT_RUN",
+    "tests": 0,
+    "passed": 0,
+    "failed": 0
+  },
+  {
+    "number": 119,
+    "id": "multi-goal-pilot",
+    "status": "NOT_RUN",
+    "tests": 0,
+    "passed": 0,
+    "failed": 0
+  },
+  {
+    "number": 120,
+    "id": "garden-cycle-resume",
+    "status": "PASS",
+    "exitCode": 0,
+    "tests": 2,
+    "passed": 2,
+    "failed": 0
+  },
+  {
+    "number": 121,
+    "id": "market",
+    "status": "PASS",
+    "exitCode": 0,
+    "tests": 23,
+    "passed": 23,
+    "failed": 0
+  },
+  {
+    "number": 122,
+    "id": "market-integration",
+    "status": "NOT_RUN",
+    "tests": 0,
+    "passed": 0,
+    "failed": 0
+  },
+  {
+    "number": 123,
+    "id": "runtime",
+    "status": "PASS",
+    "exitCode": 0,
+    "tests": 29,
+    "passed": 29,
+    "failed": 0
+  },
+  {
+    "number": 124,
+    "id": "recovery",
+    "status": "PASS",
+    "exitCode": 0,
+    "tests": 15,
+    "passed": 15,
+    "failed": 0
+  },
+  {
+    "number": 125,
+    "id": "visits",
+    "status": "PASS",
+    "exitCode": 0,
+    "tests": 5,
+    "passed": 5,
+    "failed": 0
+  },
+  {
+    "number": 126,
+    "id": "residency",
+    "status": "PASS",
+    "exitCode": 0,
+    "tests": 12,
+    "passed": 12,
+    "failed": 0
+  },
+  {
+    "number": 127,
+    "id": "housing",
+    "status": "PASS",
+    "exitCode": 0,
+    "tests": 8,
+    "passed": 8,
+    "failed": 0
+  }
+]

@@ -1,0 +1,64 @@
+
+> @ai-living-world/simulation@2.0.0 test:foundations
+> node --test sandbox-web/social-food-policy.test.mjs sandbox-web/life-social-evidence.test.mjs sandbox-web/social-food-dispatch.test.mjs
+
+TAP version 13
+# (node:38193) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: L3: an available, satiated helper can fetch food for a hungry neighbor – without inventing transfer
+ok 1 - L3: an available, satiated helper can fetch food for a hungry neighbor – without inventing transfer
+  ---
+  duration_ms: 0.886874
+  type: 'test'
+  ...
+# Subtest: L3: ONLY canonical offer outcomes influence future sharing preferences
+ok 2 - L3: ONLY canonical offer outcomes influence future sharing preferences
+  ---
+  duration_ms: 0.396737
+  type: 'test'
+  ...
+# Subtest: L3: independent receipt-based inspector distinguishes offers from accepted transfers
+ok 3 - L3: independent receipt-based inspector distinguishes offers from accepted transfers
+  ---
+  duration_ms: 0.794856
+  type: 'test'
+  ...
+# Subtest: L3: protected inspector reads only canonical receipts and rejects unknown actors
+ok 4 - L3: protected inspector reads only canonical receipts and rejects unknown actors
+  ---
+  duration_ms: 194.501037
+  type: 'test'
+  ...
+# Subtest: the actual dispatcher fetches with empty hands, then offers in the next round
+ok 5 - the actual dispatcher fetches with empty hands, then offers in the next round
+  ---
+  duration_ms: 1.840389
+  type: 'test'
+  ...
+# Subtest: the dispatcher never fetches pantry aid when stock, proximity or helper capacity are absent
+ok 6 - the dispatcher never fetches pantry aid when stock, proximity or helper capacity are absent
+  ---
+  duration_ms: 0.466873
+  type: 'test'
+  ...
+# Subtest: L2: proximity, personal hunger and subjective relationship influence voluntary offers
+ok 7 - L2: proximity, personal hunger and subjective relationship influence voluntary offers
+  ---
+  duration_ms: 1.755572
+  type: 'test'
+  ...
+# Subtest: L2: acceptance is a separate consent decision, not an automatic gift
+ok 8 - L2: acceptance is a separate consent decision, not an automatic gift
+  ---
+  duration_ms: 0.293182
+  type: 'test'
+  ...
+1..8
+# tests 8
+# suites 0
+# pass 8
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 468.363634

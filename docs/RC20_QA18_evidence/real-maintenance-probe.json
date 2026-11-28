@@ -1,0 +1,30 @@
+{
+  "scope": "actual P07 in-memory WorldStore; maintenance activated via canonical control; no projected overrides; separate worlds",
+  "results": [
+    {
+      "positive": true,
+      "actor": "jonas",
+      "target": {
+        "x": 42,
+        "y": 5
+      },
+      "outcome": {
+        "status": "COMMITTED"
+      },
+      "versionDelta": 1
+    },
+    {
+      "positive": false,
+      "actor": "jonas",
+      "target": {
+        "x": 13,
+        "y": 22
+      },
+      "outcome": {
+        "status": "REJECTED",
+        "code": "OPERATIONAL_COMMAND_INVALID"
+      },
+      "versionDelta": 0
+    }
+  ]
+}

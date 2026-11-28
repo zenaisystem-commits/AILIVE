@@ -1,0 +1,258 @@
+TAP version 13
+# (node:42524) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: V4 remembers a blocked destination from an actual failed local step
+ok 1 - V4 remembers a blocked destination from an actual failed local step
+  ---
+  duration_ms: 31.161468
+  type: 'test'
+  ...
+# Subtest: V4 tries a different reachable activity and cools down failed destination
+ok 2 - V4 tries a different reachable activity and cools down failed destination
+  ---
+  duration_ms: 30.246109
+  type: 'test'
+  ...
+# Subtest: V3 retains historical behavior and does not create recovery state
+ok 3 - V3 retains historical behavior and does not create recovery state
+  ---
+  duration_ms: 6.878334
+  type: 'test'
+  ...
+# Subtest: saved navigation V3 and V2 seeds are selected verbatim; V4 is only for new worlds
+ok 4 - saved navigation V3 and V2 seeds are selected verbatim; V4 is only for new worlds
+  ---
+  duration_ms: 165.924863
+  type: 'test'
+  ...
+# Subtest: short activity reservation is actor-scoped, fresh, stationary and physically present
+ok 5 - short activity reservation is actor-scoped, fresh, stationary and physically present
+  ---
+  duration_ms: 5.609202
+  type: 'test'
+  ...
+# Subtest: host preflight honors all existing canonical blocks including preventive care and protected rest
+ok 6 - host preflight honors all existing canonical blocks including preventive care and protected rest
+  ---
+  duration_ms: 0.235024
+  type: 'test'
+  ...
+# Subtest: movement attribution uses committed event sequence, not a guessed destination or identical command prefix
+ok 7 - movement attribution uses committed event sequence, not a guessed destination or identical command prefix
+  ---
+  duration_ms: 0.826456
+  type: 'test'
+  ...
+# Subtest: perception approach is independently attributed and superseded routes are counted
+ok 8 - perception approach is independently attributed and superseded routes are counted
+  ---
+  duration_ms: 0.479302
+  type: 'test'
+  ...
+# Subtest: a fresh V2 rest protects only its own stationary resident from optional peer approaches
+ok 9 - a fresh V2 rest protects only its own stationary resident from optional peer approaches
+  ---
+  duration_ms: 0.470209
+  type: 'test'
+  ...
+# Subtest: own rest arrival and fresh recovery share the personal reservation projection
+ok 10 - own rest arrival and fresh recovery share the personal reservation projection
+  ---
+  duration_ms: 0.679393
+  type: 'test'
+  ...
+# Subtest: GOODLIFE arrival protection is opt-in, exact, bounded, and never bypasses care
+ok 11 - GOODLIFE arrival protection is opt-in, exact, bounded, and never bypasses care
+  ---
+  duration_ms: 0.603539
+  type: 'test'
+  ...
+# (node:42531) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: object lifecycle: only the owner can reserve; start requires actual approach; exact observed minutes confer benefit once
+ok 12 - object lifecycle: only the owner can reserve; start requires actual approach; exact observed minutes confer benefit once
+  ---
+  duration_ms: 214.15174
+  type: 'test'
+  ...
+# Subtest: movement, skipped observation, urgency and expiry release the lease without effects
+ok 13 - movement, skipped observation, urgency and expiry release the lease without effects
+  ---
+  duration_ms: 833.545247
+  type: 'test'
+  ...
+# Subtest: legacy and not-yet-placed objects have no use; malformed reservation rejected
+ok 14 - legacy and not-yet-placed objects have no use; malformed reservation rejected
+  ---
+  duration_ms: 120.007625
+  type: 'test'
+  ...
+# Subtest: different residents can reserve separate objects; a resident cannot hold two simultaneous slots
+ok 15 - different residents can reserve separate objects; a resident cannot hold two simultaneous slots
+  ---
+  duration_ms: 370.657906
+  type: 'test'
+  ...
+# Subtest: host selects a reachable owned object from current needs, then starts and measures its use
+ok 16 - host selects a reachable owned object from current needs, then starts and measures its use
+  ---
+  duration_ms: 92.304363
+  type: 'test'
+  ...
+# (node:42557) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: registered and in-progress intentions survive restart in the SAME world; arrival is not invented
+ok 17 - registered and in-progress intentions survive restart in the SAME world; arrival is not invented
+  ---
+  duration_ms: 5448.672811
+  type: 'test'
+  ...
+# Subtest: cancelled task remains cancelled after restart and no false completion is recorded
+ok 18 - cancelled task remains cancelled after restart and no false completion is recorded
+  ---
+  duration_ms: 671.747367
+  type: 'test'
+  ...
+# Subtest: a social approach cannot claim a real conversation or verified relationship outcome
+ok 19 - a social approach cannot claim a real conversation or verified relationship outcome
+  ---
+  duration_ms: 353.659388
+  type: 'test'
+  ...
+# Subtest: route help spends only the time left on the original intention
+ok 20 - route help spends only the time left on the original intention
+  ---
+  duration_ms: 0.619789
+  type: 'test'
+  ...
+# Subtest: internal help waits for a blocked door and retries the same intention after reopening
+ok 21 - internal help waits for a blocked door and retries the same intention after reopening
+  ---
+  duration_ms: 1690.184592
+  type: 'test'
+  ...
+# Subtest: internal help records a second verified obstruction as failure
+ok 22 - internal help records a second verified obstruction as failure
+  ---
+  duration_ms: 1960.821375
+  type: 'test'
+  ...
+# (node:42573) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: cold restart and HTTP chunking preserve every canonical event causation and command key
+ok 23 - cold restart and HTTP chunking preserve every canonical event causation and command key
+  ---
+  duration_ms: 3079.373972
+  type: 'test'
+  ...
+# Subtest: water, household loans and food transport cannot borrow each other’s objects
+ok 24 - water, household loans and food transport cannot borrow each other’s objects
+  ---
+  duration_ms: 3.450729
+  type: 'test'
+  ...
+# Subtest: water assignment, relay and control are isolated from catchment project authority
+ok 25 - water assignment, relay and control are isolated from catchment project authority
+  ---
+  duration_ms: 0.909751
+  type: 'test'
+  ...
+# Subtest: food transport is bound to the task actor and reads detached limited snapshots
+ok 26 - food transport is bound to the task actor and reads detached limited snapshots
+  ---
+  duration_ms: 0.740827
+  type: 'test'
+  ...
+# Subtest: verification adviser cannot obtain a writable port or mutate its input and snapshots
+ok 27 - verification adviser cannot obtain a writable port or mutate its input and snapshots
+  ---
+  duration_ms: 0.52372
+  type: 'test'
+  ...
+# Subtest: water source, tank, relay and catchment movement cannot target unrelated stations
+ok 28 - water source, tank, relay and catchment movement cannot target unrelated stations
+  ---
+  duration_ms: 0.929039
+  type: 'test'
+  ...
+# Subtest: cabinet journeys are bound to the current storage, including the historical P06 approach
+ok 29 - cabinet journeys are bound to the current storage, including the historical P06 approach
+  ---
+  duration_ms: 0.527235
+  type: 'test'
+  ...
+# Subtest: household return authority follows the current successful custody record
+ok 30 - household return authority follows the current successful custody record
+  ---
+  duration_ms: 0.358079
+  type: 'test'
+  ...
+# Subtest: paid commission and renewal authority are separate, control receipts tied to current job
+ok 31 - paid commission and renewal authority are separate, control receipts tied to current job
+  ---
+  duration_ms: 2.536792
+  type: 'test'
+  ...
+# Subtest: garden workers may only collect a tool for their current garden phase; export is separate
+ok 32 - garden workers may only collect a tool for their current garden phase; export is separate
+  ---
+  duration_ms: 0.921809
+  type: 'test'
+  ...
+# Subtest: maintenance cannot complete another resident job or trigger general control or proposal
+ok 33 - maintenance cannot complete another resident job or trigger general control or proposal
+  ---
+  duration_ms: 0.667776
+  type: 'test'
+  ...
+# Subtest: workshop continuation is actor-owned and cannot start or acquire materials
+ok 34 - workshop continuation is actor-owned and cannot start or acquire materials
+  ---
+  duration_ms: 0.400203
+  type: 'test'
+  ...
+# Subtest: workshop input receipts bind actor, actual station, material and version; read snapshots detached
+ok 35 - workshop input receipts bind actor, actual station, material and version; read snapshots detached
+  ---
+  duration_ms: 1.796437
+  type: 'test'
+  ...
+# Subtest: paid work and garden moves are restricted to actual work, kitchen or tool stations
+ok 36 - paid work and garden moves are restricted to actual work, kitchen or tool stations
+  ---
+  duration_ms: 0.871823
+  type: 'test'
+  ...
+# Subtest: house workshop finished output returns only with its canonical actor-owned completion receipt
+ok 37 - house workshop finished output returns only with its canonical actor-owned completion receipt
+  ---
+  duration_ms: 0.653915
+  type: 'test'
+  ...
+# Subtest: maintenance dispatcher can make a voluntary repair-material vote using the resident personality
+ok 38 - maintenance dispatcher can make a voluntary repair-material vote using the resident personality
+  ---
+  duration_ms: 2.481039
+  type: 'test'
+  ...
+# Subtest: maintenance pickup is bound to the delivered order, not personal ownership of a communal repair kit
+ok 39 - maintenance pickup is bound to the delivered order, not personal ownership of a communal repair kit
+  ---
+  duration_ms: 0.777091
+  type: 'test'
+  ...
+# Subtest: workshop return cannot reclaim a delivered product or input after a new unrelated loan
+ok 40 - workshop return cannot reclaim a delivered product or input after a new unrelated loan
+  ---
+  duration_ms: 0.670821
+  type: 'test'
+  ...
+1..40
+# tests 40
+# suites 0
+# pass 40
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 10627.043715

@@ -1,0 +1,200 @@
+TAP version 13
+# Subtest: design scope allows own private purchase only with live founder mandate; spots are detached
+ok 1 - design scope allows own private purchase only with live founder mandate; spots are detached
+  ---
+  duration_ms: 2.480692
+  type: 'test'
+  ...
+# Subtest: production furnishing dispatcher reaches scoped purchase with unchanged action
+ok 2 - production furnishing dispatcher reaches scoped purchase with unchanged action
+  ---
+  duration_ms: 1.801871
+  type: 'test'
+  ...
+# Subtest: delivery, placement and use controls are separated and tied to current order
+ok 3 - delivery, placement and use controls are separated and tied to current order
+  ---
+  duration_ms: 0.932363
+  type: 'test'
+  ...
+# Subtest: discussion requires own met visitor, cannot approve admission
+ok 4 - discussion requires own met visitor, cannot approve admission
+  ---
+  duration_ms: 0.712042
+  type: 'test'
+  ...
+# Subtest: admission votes, sponsorship and mandates stay separate from unrelated powers
+ok 5 - admission votes, sponsorship and mandates stay separate from unrelated powers
+  ---
+  duration_ms: 1.275148
+  type: 'test'
+  ...
+# Subtest: three operational leaves have only their own frozen, detached capabilities
+ok 6 - three operational leaves have only their own frozen, detached capabilities
+  ---
+  duration_ms: 2.207391
+  type: 'test'
+  ...
+# Subtest: market command scope prevents off-catalog sale, actor spoofing and hidden flags
+ok 7 - market command scope prevents off-catalog sale, actor spoofing and hidden flags
+  ---
+  duration_ms: 0.985233
+  type: 'test'
+  ...
+# Subtest: construction controls accept only canonical project operations and valid assigned-worker routes
+not ok 8 - construction controls accept only canonical project operations and valid assigned-worker routes
+  ---
+  duration_ms: 0.610368
+  type: 'test'
+  location: '/mnt/data/rc20_qa18_work/AI_Living_World/simulation/sandbox-web/operational-world-ports.test.mjs:57:1'
+  failureType: 'testCodeFailure'
+  error: 'OPERATIONAL_COMMAND_INVALID'
+  code: 'OPERATIONAL_COMMAND_INVALID'
+  stack: |-
+    deny (file:///mnt/data/rc20_qa18_work/AI_Living_World/simulation/sandbox-web/operational-world-ports.mjs:70:39)
+    actor.submit (file:///mnt/data/rc20_qa18_work/AI_Living_World/simulation/sandbox-web/operational-world-ports.mjs:580:5)
+    TestContext.<anonymous> (file:///mnt/data/rc20_qa18_work/AI_Living_World/simulation/sandbox-web/operational-world-ports.test.mjs:63:28)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: supplier responder may answer only searched, registered trade contacts with exact request
+ok 9 - supplier responder may answer only searched, registered trade contacts with exact request
+  ---
+  duration_ms: 0.402816
+  type: 'test'
+  ...
+# Subtest: JSON settings cannot expand operational read methods or commands
+ok 10 - JSON settings cannot expand operational read methods or commands
+  ---
+  duration_ms: 0.380002
+  type: 'test'
+  ...
+# Subtest: operational and decision reads share bounded argument shapes without broadening access
+ok 11 - operational and decision reads share bounded argument shapes without broadening access
+  ---
+  duration_ms: 0.279902
+  type: 'test'
+  ...
+# Subtest: retail employment command is narrowly scoped to actor, site and proposal
+ok 12 - retail employment command is narrowly scoped to actor, site and proposal
+  ---
+  duration_ms: 0.468845
+  type: 'test'
+  ...
+# Subtest: construction founder commands are bound to existing commitments, actor and short procurement scope
+ok 13 - construction founder commands are bound to existing commitments, actor and short procurement scope
+  ---
+  duration_ms: 0.53795
+  type: 'test'
+  ...
+# Subtest: green port cannot move non-workers, write cottage state or forge another actor
+ok 14 - green port cannot move non-workers, write cottage state or forge another actor
+  ---
+  duration_ms: 0.764079
+  type: 'test'
+  ...
+# Subtest: cottage port restricts founder mandate, request ownership and system operations
+ok 15 - cottage port restricts founder mandate, request ownership and system operations
+  ---
+  duration_ms: 0.711591
+  type: 'test'
+  ...
+# Subtest: visitor port limits contact, mandate, movement and meeting operations
+not ok 16 - visitor port limits contact, mandate, movement and meeting operations
+  ---
+  duration_ms: 0.559952
+  type: 'test'
+  location: '/mnt/data/rc20_qa18_work/AI_Living_World/simulation/sandbox-web/operational-world-ports.test.mjs:164:1'
+  failureType: 'testCodeFailure'
+  error: 'OPERATIONAL_COMMAND_INVALID'
+  code: 'OPERATIONAL_COMMAND_INVALID'
+  stack: |-
+    deny (file:///mnt/data/rc20_qa18_work/AI_Living_World/simulation/sandbox-web/operational-world-ports.mjs:70:39)
+    actor.submit (file:///mnt/data/rc20_qa18_work/AI_Living_World/simulation/sandbox-web/operational-world-ports.mjs:580:5)
+    TestContext.<anonymous> (file:///mnt/data/rc20_qa18_work/AI_Living_World/simulation/sandbox-web/operational-world-ports.test.mjs:173:4)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: mutating a caller-owned policy after port creation cannot expand command permissions
+ok 17 - mutating a caller-owned policy after port creation cannot expand command permissions
+  ---
+  duration_ms: 0.376557
+  type: 'test'
+  ...
+# Subtest: paid commission and renewal authority are separate, control receipts tied to current job
+ok 18 - paid commission and renewal authority are separate, control receipts tied to current job
+  ---
+  duration_ms: 2.609176
+  type: 'test'
+  ...
+# Subtest: garden workers may only collect a tool for their current garden phase; export is separate
+ok 19 - garden workers may only collect a tool for their current garden phase; export is separate
+  ---
+  duration_ms: 1.068237
+  type: 'test'
+  ...
+# Subtest: maintenance cannot complete another resident job or trigger general control or proposal
+ok 20 - maintenance cannot complete another resident job or trigger general control or proposal
+  ---
+  duration_ms: 0.707745
+  type: 'test'
+  ...
+# Subtest: workshop continuation is actor-owned and cannot start or acquire materials
+ok 21 - workshop continuation is actor-owned and cannot start or acquire materials
+  ---
+  duration_ms: 0.416767
+  type: 'test'
+  ...
+# Subtest: workshop input receipts bind actor, actual station, material and version; read snapshots detached
+ok 22 - workshop input receipts bind actor, actual station, material and version; read snapshots detached
+  ---
+  duration_ms: 1.531314
+  type: 'test'
+  ...
+# Subtest: paid work and garden moves are restricted to actual work, kitchen or tool stations
+ok 23 - paid work and garden moves are restricted to actual work, kitchen or tool stations
+  ---
+  duration_ms: 0.898412
+  type: 'test'
+  ...
+# Subtest: house workshop finished output returns only with its canonical actor-owned completion receipt
+ok 24 - house workshop finished output returns only with its canonical actor-owned completion receipt
+  ---
+  duration_ms: 0.797771
+  type: 'test'
+  ...
+# Subtest: maintenance dispatcher can make a voluntary repair-material vote using the resident personality
+ok 25 - maintenance dispatcher can make a voluntary repair-material vote using the resident personality
+  ---
+  duration_ms: 2.585761
+  type: 'test'
+  ...
+# Subtest: maintenance pickup is bound to the delivered order, not personal ownership of a communal repair kit
+ok 26 - maintenance pickup is bound to the delivered order, not personal ownership of a communal repair kit
+  ---
+  duration_ms: 1.025533
+  type: 'test'
+  ...
+# Subtest: workshop return cannot reclaim a delivered product or input after a new unrelated loan
+ok 27 - workshop return cannot reclaim a delivered product or input after a new unrelated loan
+  ---
+  duration_ms: 1.157362
+  type: 'test'
+  ...
+1..27
+# tests 27
+# suites 0
+# pass 25
+# fail 2
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 133.587799

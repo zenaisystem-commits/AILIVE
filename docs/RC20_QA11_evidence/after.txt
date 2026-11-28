@@ -1,0 +1,24 @@
+TAP version 13
+# (node:50065) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: GARDEN recovers assignment before activation marker
+ok 1 - GARDEN recovers assignment before activation marker
+  ---
+  duration_ms: 4650.256482
+  type: 'test'
+  ...
+# Subtest: GARDEN recovers completed planting before activation marker
+ok 2 - GARDEN recovers completed planting before activation marker
+  ---
+  duration_ms: 5248.673148
+  type: 'test'
+  ...
+1..2
+# tests 2
+# suites 0
+# pass 2
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 10137.772051

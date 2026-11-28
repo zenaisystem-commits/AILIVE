@@ -1,0 +1,19 @@
+=== tools/check-architecture.mjs
+Architecture: 441 production source files checked, 32 permitted dependency edges, no boundary violations.
+Runtime cycles: 0 groups, 0 modules; 0 violations. Acyclic runtime required.
+=== tools/check-dispatcher-contract.mjs
+Dispatcher ownership OK: 33 named action entrypoints, 752 source files scanned; no alternate production owners.
+=== tools/check-scoped-authority.mjs
+Scoped authority OK: governance leaf limited to constructionState, frame, governanceControl, governanceState, livelihoodState, npc; host connection verified.
+=== tools/check-decision-ports.mjs
+Decision port boundaries OK: settlement + procurement have scoped world views.
+=== tools/check-operational-ports.mjs
+Operational ports OK: twenty-nine dispatchers are scoped.
+=== tools/check-runtime-build.mjs
+Build fingerprint OK (155 modules)
+=== tools/check-project-contract.mjs
+Project contract OK: one world, stable layout schemas, clean entrypoints, active status and explicit open gates.
+=== tools/verify-strategy-contract.mjs
+Strategy contract OK: 2 read-only strategies; no authority granted.
+=== tools/verify-learning-contract.mjs
+Learning contract: 3 verified read-only sources; no permissions granted.

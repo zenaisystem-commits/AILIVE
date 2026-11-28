@@ -1,0 +1,13 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {mkdtempSync,mkdirSync,rmSync,writeFileSync} from 'node:fs';
+import {tmpdir} from 'node:os';
+import {join} from 'node:path';
+import {EventEmitter} from 'node:events';
+import {createStudioMenu} from './menu-server.mjs';
+import {recoveryOverview} from './recovery-center.mjs';
+const ids=['fault-process','fault-recovery','fault-provider','fault-knowledge'];
+function fixture(t){const root=mkdtempSync(join(tmpdir(),'alw-fault-ui-'));t.after(()=>rmSync(root,{recursive:true,force:true}));mkdirSync(join(root,'test-reports'));return root;}
+function report(root,steps,status='PASS'){writeFileSync(join(root,'test-reports','2026-11-25T06-00-00-000Z-1-resilience.json'),JSON.stringify({schemaVersion:1,profile:'resilience',status,startedAt:'2026-11-25T06:00:00Z',steps,summary:{executedSteps:steps.length,plannedSteps:4,reportedTests:8,reportedPassed:8,reportedFailed:0},logfile:'private-file'}));}
+test('incomplete PASS cannot be displayed as successful safety check',t=>{const root=fixture(t);report(root,ids.slice(0,3).map(id=>({id,status:'PASS'})));assert.equal(recoveryOverview(root).resilience.status,'FAIL');report(root,ids.map(id=>({id,status:'PASS',raw:'secret'})));const r=recoveryOverview(root).resilience;assert.equal(r.status,'PASS');assert.equal(r.checks.length,4);assert.ok(!JSON.stringify(r).includes('secret'));assert.ok(!JSON.stringify(r).includes('private-file'));});
+test('safety action is authenticated, fixed, exclusive and persisted',async t=>{const root=fixture(t);const child=new EventEmitter();let captured;const menu=await createStudioMenu({root,home:root,env:{OPENAI_API_KEY:'fake',GEMINI_API_KEY:'fake'},launch:(cmd,args,opts)=>{captured={cmd,args,opts};return child;}});t.after(()=>menu.close());const call=(path,data)=>fetch(menu.url+path,{method:data?'POST':'GET',headers:{Authorization:'Bearer '+menu.token,...(data?{Origin:menu.url,'Content-Type':'application/json'}:{})},...(data?{body:JSON.stringify(data)}:{})});assert.equal((await fetch(menu.url+'/api/recovery')).status,401);assert.equal((await call('/api/start',{action:'resilience'})).status,200);assert.deepEqual(captured.args,['Starten.command','--test-resilience']);assert.equal(captured.opts.env.OPENAI_API_KEY,undefined);assert.equal(captured.opts.env.GEMINI_API_KEY,undefined);assert.equal((await call('/api/start',{action:'offline'})).status,409);child.emit('close',1,null);const r=await (await call('/api/recovery')).json();assert.equal(r.records[0].action,'resilience');assert.equal(r.records[0].state,'failed');assert.equal((await call('/api/exit',{})).status,200);});

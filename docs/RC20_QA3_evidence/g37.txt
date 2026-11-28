@@ -1,0 +1,64 @@
+TAP version 13
+# Subtest: TAP summary reports only completed actual test counts
+ok 1 - TAP summary reports only completed actual test counts
+  ---
+  duration_ms: 1.701649
+  type: 'test'
+  ...
+# Subtest: failed child process is never reported as success
+ok 2 - failed child process is never reported as success
+  ---
+  duration_ms: 29.766933
+  type: 'test'
+  ...
+# Subtest: hung child is terminated, not silently marked as passed
+ok 3 - hung child is terminated, not silently marked as passed
+  ---
+  duration_ms: 304.842399
+  type: 'test'
+  ...
+# Subtest: a real subprocess succeeds with an attributable duration
+ok 4 - a real subprocess succeeds with an attributable duration
+  ---
+  duration_ms: 43.056472
+  type: 'test'
+  ...
+# Subtest: FULL QA includes the real market sale and replay with a feasible timeout
+ok 5 - FULL QA includes the real market sale and replay with a feasible timeout
+  ---
+  duration_ms: 0.932863
+  type: 'test'
+  ...
+# Subtest: quick plan discovers all studio and developer agent test modules
+ok 6 - quick plan discovers all studio and developer agent test modules
+  ---
+  duration_ms: 0.317497
+  type: 'test'
+  ...
+# Subtest: interrupt escalates for a child that ignores SIGTERM without waiting for the original timeout
+ok 7 - interrupt escalates for a child that ignores SIGTERM without waiting for the original timeout
+  ---
+  duration_ms: 1525.965522
+  type: 'test'
+  ...
+# Subtest: runner publishes completed steps before termination and retains them in an interrupted report
+ok 8 - runner publishes completed steps before termination and retains them in an interrupted report
+  ---
+  duration_ms: 104.990146
+  type: 'test'
+  ...
+# Subtest: quick and full QA do not inherit provider keys or production world paths
+ok 9 - quick and full QA do not inherit provider keys or production world paths
+  ---
+  duration_ms: 194.999316
+  type: 'test'
+  ...
+1..9
+# tests 9
+# suites 0
+# pass 9
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 2213.738953

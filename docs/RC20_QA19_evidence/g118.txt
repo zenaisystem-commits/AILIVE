@@ -1,0 +1,45 @@
+
+> @ai-living-world/simulation@2.0.0 test:garden-goal:compare
+> node scripts/verify-garden-goal-pilot.mjs
+
+(node:80402) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+{
+  "status": "PASS",
+  "model": "P6_SINGLE_RESIDENT_CULTIVATION_PILOT",
+  "caveat": "A bounded opt-in experiment, not proof of population-wide improvement. Default game is untouched.",
+  "comparisons": [
+    {
+      "baseline": {
+        "seed": 17,
+        "mode": "OFFLINE",
+        "layout": "P07",
+        "minutes": 260,
+        "finalMinute": 740,
+        "verified": true,
+        "stateHash": "7e37cca39f476626a95411914958b7f9d141670ab88de9d62cab18938d5352d7",
+        "firstVerifiedPlantAt": null,
+        "firstPilotConfirmationAt": null,
+        "workedMinutes": 0,
+        "planted": 0,
+        "consumedSeeds": 0,
+        "completedPilotIntents": 0
+      },
+      "pilot": {
+        "seed": 17,
+        "mode": "CULTIVATE_PILOT",
+        "layout": "P07",
+        "minutes": 260,
+        "finalMinute": 740,
+        "verified": true,
+        "stateHash": "527059f2c09320cf4221250ad3b78b43bbc15aab14217a04f685ec36c5e2d601",
+        "firstVerifiedPlantAt": 205,
+        "firstPilotConfirmationAt": 205,
+        "workedMinutes": 11,
+        "planted": 1,
+        "consumedSeeds": 1,
+        "completedPilotIntents": 1
+      }
+    }
+  ]
+}

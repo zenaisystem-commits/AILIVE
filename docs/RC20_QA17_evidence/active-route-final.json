@@ -1,0 +1,117 @@
+{
+  "scope": "Real P07 in-memory WorldStore; controlled legal commands; no injected domain state; separate world per probe; unrelated destinations deliberately outside all three household food stations",
+  "rows": [
+    {
+      "label": "COLLECT:canonical",
+      "task": {
+        "actorId": "lea",
+        "food": "bread",
+        "phase": "COLLECT",
+        "pickedAt": null,
+        "quantity": 0,
+        "startedAt": 550
+      },
+      "action": {
+        "type": "MOVE_LOCAL",
+        "x": 11,
+        "y": 36
+      },
+      "result": {
+        "status": "COMMITTED"
+      },
+      "versionDelta": 1
+    },
+    {
+      "label": "COLLECT:unrelated",
+      "task": {
+        "actorId": "lea",
+        "food": "bread",
+        "phase": "COLLECT",
+        "pickedAt": null,
+        "quantity": 0,
+        "startedAt": 550
+      },
+      "action": {
+        "type": "MOVE_LOCAL",
+        "x": 33,
+        "y": 1
+      },
+      "result": {
+        "status": "REJECTED",
+        "code": "OPERATIONAL_COMMAND_INVALID",
+        "message": "OPERATIONAL_COMMAND_INVALID"
+      },
+      "versionDelta": 0
+    },
+    {
+      "label": "DELIVER:canonical",
+      "task": {
+        "actorId": "lea",
+        "food": "bread",
+        "phase": "DELIVER",
+        "pickedAt": 630,
+        "quantity": 4,
+        "startedAt": 550
+      },
+      "action": {
+        "type": "MOVE_LOCAL",
+        "x": 39,
+        "y": 6
+      },
+      "result": {
+        "status": "COMMITTED"
+      },
+      "versionDelta": 1
+    },
+    {
+      "label": "DELIVER:unrelated",
+      "task": {
+        "actorId": "lea",
+        "food": "bread",
+        "phase": "DELIVER",
+        "pickedAt": 630,
+        "quantity": 4,
+        "startedAt": 550
+      },
+      "action": {
+        "type": "MOVE_LOCAL",
+        "x": 5,
+        "y": 34
+      },
+      "result": {
+        "status": "REJECTED",
+        "code": "OPERATIONAL_COMMAND_INVALID",
+        "message": "OPERATIONAL_COMMAND_INVALID"
+      },
+      "versionDelta": 0
+    },
+    {
+      "label": "FOOD_NEED:canonical",
+      "task": null,
+      "action": {
+        "type": "MOVE_LOCAL",
+        "x": 39,
+        "y": 6
+      },
+      "result": {
+        "status": "COMMITTED"
+      },
+      "versionDelta": 1
+    },
+    {
+      "label": "FOOD_NEED:unrelated",
+      "task": null,
+      "action": {
+        "type": "MOVE_LOCAL",
+        "x": 2,
+        "y": 3
+      },
+      "result": {
+        "status": "REJECTED",
+        "code": "OPERATIONAL_COMMAND_INVALID",
+        "message": "OPERATIONAL_COMMAND_INVALID"
+      },
+      "versionDelta": 0
+    }
+  ]
+}

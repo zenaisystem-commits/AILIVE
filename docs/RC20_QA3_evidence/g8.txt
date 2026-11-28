@@ -1,0 +1,52 @@
+TAP version 13
+# Subtest: a governance leaf receives detached reads and no raw WorldStore operations
+ok 1 - a governance leaf receives detached reads and no raw WorldStore operations
+  ---
+  duration_ms: 1.58852
+  type: 'test'
+  ...
+# Subtest: only a voter in the current election may submit a matching ballot action
+ok 2 - only a voter in the current election may submit a matching ballot action
+  ---
+  duration_ms: 0.916529
+  type: 'test'
+  ...
+# Subtest: a cached voting handle loses rights when the active electorate changes
+ok 3 - a cached voting handle loses rights when the active electorate changes
+  ---
+  duration_ms: 0.327733
+  type: 'test'
+  ...
+# Subtest: only election lifecycle commands reach the canonical WorldStore
+ok 4 - only election lifecycle commands reach the canonical WorldStore
+  ---
+  duration_ms: 0.372831
+  type: 'test'
+  ...
+# Subtest: governance policy can complete a normal decision using ONLY its narrow port
+ok 5 - governance policy can complete a normal decision using ONLY its narrow port
+  ---
+  duration_ms: 0.562436
+  type: 'test'
+  ...
+# Subtest: jurisdiction and product categories are strict, like police districts and merchant licenses
+ok 6 - jurisdiction and product categories are strict, like police districts and merchant licenses
+  ---
+  duration_ms: 0.381394
+  type: 'test'
+  ...
+# Subtest: changed policy cannot silently expand governance permissions
+ok 7 - changed policy cannot silently expand governance permissions
+  ---
+  duration_ms: 0.856899
+  type: 'test'
+  ...
+1..7
+# tests 7
+# suites 0
+# pass 7
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 13.495256

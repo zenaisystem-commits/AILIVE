@@ -1,0 +1,600 @@
+TAP version 13
+# Subtest: stored basket compares two physical trips, acquisition and return; does not mutate state
+ok 1 - stored basket compares two physical trips, acquisition and return; does not mutate state
+  ---
+  duration_ms: 17.749847
+  type: 'test'
+  ...
+# Subtest: held basket is preferred at the depot, with an exact authorized pickup proposal
+ok 2 - held basket is preferred at the depot, with an exact authorized pickup proposal
+  ---
+  duration_ms: 8.34469
+  type: 'test'
+  ...
+# Subtest: normal fallback: too little stock
+ok 3 - normal fallback: too little stock
+  ---
+  duration_ms: 0.279971
+  type: 'test'
+  ...
+# Subtest: normal fallback: target too full
+ok 4 - normal fallback: target too full
+  ---
+  duration_ms: 0.39921
+  type: 'test'
+  ...
+# Subtest: normal fallback: foreign ownership
+ok 5 - normal fallback: foreign ownership
+  ---
+  duration_ms: 23.640957
+  type: 'test'
+  ...
+# Subtest: normal fallback: another carrier
+ok 6 - normal fallback: another carrier
+  ---
+  duration_ms: 1.275118
+  type: 'test'
+  ...
+# Subtest: normal fallback: broken
+ok 7 - normal fallback: broken
+  ---
+  duration_ms: 0.930249
+  type: 'test'
+  ...
+# Subtest: normal fallback: reserved
+ok 8 - normal fallback: reserved
+  ---
+  duration_ms: 1.051221
+  type: 'test'
+  ...
+# Subtest: normal fallback: full hands
+ok 9 - normal fallback: full hands
+  ---
+  duration_ms: 14.823946
+  type: 'test'
+  ...
+# Subtest: normal fallback: care
+ok 10 - normal fallback: care
+  ---
+  duration_ms: 0.954305
+  type: 'test'
+  ...
+# Subtest: normal fallback: hunger
+ok 11 - normal fallback: hunger
+  ---
+  duration_ms: 0.301513
+  type: 'test'
+  ...
+# Subtest: normal fallback: recovery
+ok 12 - normal fallback: recovery
+  ---
+  duration_ms: 0.228864
+  type: 'test'
+  ...
+# Subtest: normal fallback: harvest demand
+ok 13 - normal fallback: harvest demand
+  ---
+  duration_ms: 0.242214
+  type: 'test'
+  ...
+# Subtest: normal fallback: ripe plot
+ok 14 - normal fallback: ripe plot
+  ---
+  duration_ms: 0.328864
+  type: 'test'
+  ...
+# Subtest: normal fallback: market
+ok 15 - normal fallback: market
+  ---
+  duration_ms: 0.151688
+  type: 'test'
+  ...
+# Subtest: normal fallback: cottage
+ok 16 - normal fallback: cottage
+  ---
+  duration_ms: 0.175033
+  type: 'test'
+  ...
+# Subtest: normal fallback: task conflict
+ok 17 - normal fallback: task conflict
+  ---
+  duration_ms: 0.144558
+  type: 'test'
+  ...
+# Subtest: normal fallback: late collection
+ok 18 - normal fallback: late collection
+  ---
+  duration_ms: 1.299765
+  type: 'test'
+  ...
+# Subtest: normal fallback: unreachable route
+ok 19 - normal fallback: unreachable route
+  ---
+  duration_ms: 0.415976
+  type: 'test'
+  ...
+# Subtest: normal fallback: urgent detour
+ok 20 - normal fallback: urgent detour
+  ---
+  duration_ms: 1.518204
+  type: 'test'
+  ...
+# Subtest: normal fallback: unprofitable detour
+ok 21 - normal fallback: unprofitable detour
+  ---
+  duration_ms: 1.939417
+  type: 'test'
+  ...
+# Subtest: borrowed held basket requires enough remaining loan time
+ok 22 - borrowed held basket requires enough remaining loan time
+  ---
+  duration_ms: 4.042721
+  type: 'test'
+  ...
+# Subtest: explicit dispatch and seed gates both required; rejection retains ordinary pickup
+ok 23 - explicit dispatch and seed gates both required; rejection retains ordinary pickup
+  ---
+  duration_ms: 5.445826
+  type: 'test'
+  ...
+# Subtest: active service and offered basket cannot be proposed
+ok 24 - active service and offered basket cannot be proposed
+  ---
+  duration_ms: 1.067215
+  type: 'test'
+  ...
+# Subtest: explicit preview is still read-only when stored basket is unavailable to the dispatcher
+ok 25 - explicit preview is still read-only when stored basket is unavailable to the dispatcher
+  ---
+  duration_ms: 4.867591
+  type: 'test'
+  ...
+# Subtest: return provenance recognizes only current successful shared-cabinet acquisition
+ok 26 - return provenance recognizes only current successful shared-cabinet acquisition
+  ---
+  duration_ms: 0.63136
+  type: 'test'
+  ...
+# Subtest: acquisition requires third explicit gate; timeout releases before retrying and return respects needs
+ok 27 - acquisition requires third explicit gate; timeout releases before retrying and return respects needs
+  ---
+  duration_ms: 7.577328
+  type: 'test'
+  ...
+# Subtest: custody pilot opens a short independent return window, with hard fallbacks
+ok 28 - custody pilot opens a short independent return window, with hard fallbacks
+  ---
+  duration_ms: 10.057827
+  type: 'test'
+  ...
+# (node:41387) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: explicit basket cargo wears once, conserves food, locks custody and can be deposited even when worn out
+ok 29 - explicit basket cargo wears once, conserves food, locks custody and can be deposited even when worn out
+  ---
+  duration_ms: 48.525554
+  type: 'test'
+  ...
+# Subtest: historical profile rejects explicit basket and old pickup receipt is unchanged
+ok 30 - historical profile rejects explicit basket and old pickup receipt is unchanged
+  ---
+  duration_ms: 12.52004
+  type: 'test'
+  ...
+# Subtest: rejects not carried basket without mutation
+ok 31 - rejects not carried basket without mutation
+  ---
+  duration_ms: 12.929046
+  type: 'test'
+  ...
+# Subtest: rejects carried by another basket without mutation
+ok 32 - rejects carried by another basket without mutation
+  ---
+  duration_ms: 11.26963
+  type: 'test'
+  ...
+# Subtest: rejects defective basket without mutation
+ok 33 - rejects defective basket without mutation
+  ---
+  duration_ms: 7.88547
+  type: 'test'
+  ...
+# Subtest: rejects private without permission basket without mutation
+ok 34 - rejects private without permission basket without mutation
+  ---
+  duration_ms: 3.99586
+  type: 'test'
+  ...
+# Subtest: no gain: finite stock prevents wear or implicit fallback
+ok 35 - no gain: finite stock prevents wear or implicit fallback
+  ---
+  duration_ms: 7.28016
+  type: 'test'
+  ...
+# Subtest: valid loan can be used, expired loan cannot start a new load
+ok 36 - valid loan can be used, expired loan cannot start a new load
+  ---
+  duration_ms: 29.067449
+  type: 'test'
+  ...
+# Subtest: invalid pilot flag cannot open a new world
+ok 37 - invalid pilot flag cannot open a new world
+  ---
+  duration_ms: 5.535796
+  type: 'test'
+  ...
+# Subtest: reserved basket is denied without mutation
+ok 38 - reserved basket is denied without mutation
+  ---
+  duration_ms: 4.636683
+  type: 'test'
+  ...
+# Subtest: SQLite controlled pilot (explicit pickup): physical pickup, cold restart with loaded basket, delivery and second restart
+ok 39 - SQLite controlled pilot (explicit pickup): physical pickup, cold restart with loaded basket, delivery and second restart
+  ---
+  duration_ms: 3289.515012
+  type: 'test'
+  ...
+# Subtest: SQLite controlled pilot (host choice): physical pickup, cold restart with loaded basket, delivery and second restart
+ok 40 - SQLite controlled pilot (host choice): physical pickup, cold restart with loaded basket, delivery and second restart
+  ---
+  duration_ms: 2745.763792
+  type: 'test'
+  ...
+# Subtest: full destination never consumes basket wear or loses carried cargo
+ok 41 - full destination never consumes basket wear or loses carried cargo
+  ---
+  duration_ms: 7.220069
+  type: 'test'
+  ...
+# Subtest: SQLite shared basket acquisition, delivery, return with cold restarts
+ok 42 - SQLite shared basket acquisition, delivery, return with cold restarts
+  ---
+  duration_ms: 7463.911807
+  type: 'test'
+  ...
+# Subtest: two branches receive detached, frozen, non-overlapping capabilities
+ok 43 - two branches receive detached, frozen, non-overlapping capabilities
+  ---
+  duration_ms: 1.976993
+  type: 'test'
+  ...
+# Subtest: procurement dispatcher can order only stocked food via its bounded port
+ok 44 - procurement dispatcher can order only stocked food via its bounded port
+  ---
+  duration_ms: 8.479123
+  type: 'test'
+  ...
+# Subtest: household port rejects illicit categories, spoofed identities and malformed commands
+ok 45 - household port rejects illicit categories, spoofed identities and malformed commands
+  ---
+  duration_ms: 2.866722
+  type: 'test'
+  ...
+# Subtest: procurement control allows only four exactly-shaped canonical commands
+ok 46 - procurement control allows only four exactly-shaped canonical commands
+  ---
+  duration_ms: 0.903589
+  type: 'test'
+  ...
+# Subtest: settlement port rejects arbitrary proposals, external categories, and cross-branch authority
+ok 47 - settlement port rejects arbitrary proposals, external categories, and cross-branch authority
+  ---
+  duration_ms: 1.907149
+  type: 'test'
+  ...
+# Subtest: runtime policy cannot grant new reads, commands or jurisdictions
+ok 48 - runtime policy cannot grant new reads, commands or jurisdictions
+  ---
+  duration_ms: 0.322365
+  type: 'test'
+  ...
+# Subtest: read-only decision ports reject arguments outside their explicit query contracts
+ok 49 - read-only decision ports reject arguments outside their explicit query contracts
+  ---
+  duration_ms: 0.59865
+  type: 'test'
+  ...
+# Subtest: design scope allows own private purchase only with live founder mandate; spots are detached
+ok 50 - design scope allows own private purchase only with live founder mandate; spots are detached
+  ---
+  duration_ms: 2.614312
+  type: 'test'
+  ...
+# Subtest: production furnishing dispatcher reaches scoped purchase with unchanged action
+ok 51 - production furnishing dispatcher reaches scoped purchase with unchanged action
+  ---
+  duration_ms: 1.732546
+  type: 'test'
+  ...
+# Subtest: delivery, placement and use controls are separated and tied to current order
+ok 52 - delivery, placement and use controls are separated and tied to current order
+  ---
+  duration_ms: 0.981536
+  type: 'test'
+  ...
+# Subtest: discussion requires own met visitor, cannot approve admission
+ok 53 - discussion requires own met visitor, cannot approve admission
+  ---
+  duration_ms: 0.768886
+  type: 'test'
+  ...
+# Subtest: admission votes, sponsorship and mandates stay separate from unrelated powers
+ok 54 - admission votes, sponsorship and mandates stay separate from unrelated powers
+  ---
+  duration_ms: 1.777233
+  type: 'test'
+  ...
+# Subtest: meal and market rights are separate from transport, employment and aid
+ok 55 - meal and market rights are separate from transport, employment and aid
+  ---
+  duration_ms: 12.165818
+  type: 'test'
+  ...
+# Subtest: cooking may progress only for the active cook; dispatcher retains original idempotency
+ok 56 - cooking may progress only for the active cook; dispatcher retains original idempotency
+  ---
+  duration_ms: 1.373856
+  type: 'test'
+  ...
+# Subtest: social callback cannot bypass scopes or forge actors; relationship observations are detached
+ok 57 - social callback cannot bypass scopes or forge actors; relationship observations are detached
+  ---
+  duration_ms: 1.076299
+  type: 'test'
+  ...
+# Subtest: local voluntary requests and delayed-delivery aid have different scopes and role binding
+ok 58 - local voluntary requests and delayed-delivery aid have different scopes and role binding
+  ---
+  duration_ms: 0.970069
+  type: 'test'
+  ...
+# Subtest: canonical expected soft rejection is unchanged, unexpected errors propagate
+ok 59 - canonical expected soft rejection is unchanged, unexpected errors propagate
+  ---
+  duration_ms: 2.654552
+  type: 'test'
+  ...
+# Subtest: resident meal movement is limited to the resident’s own pantry approach
+ok 60 - resident meal movement is limited to the resident’s own pantry approach
+  ---
+  duration_ms: 0.579933
+  type: 'test'
+  ...
+# Subtest: three operational leaves have only their own frozen, detached capabilities
+ok 61 - three operational leaves have only their own frozen, detached capabilities
+  ---
+  duration_ms: 2.901564
+  type: 'test'
+  ...
+# Subtest: market command scope prevents off-catalog sale, actor spoofing and hidden flags
+ok 62 - market command scope prevents off-catalog sale, actor spoofing and hidden flags
+  ---
+  duration_ms: 2.594012
+  type: 'test'
+  ...
+# Subtest: construction controls accept only canonical project operations and valid assigned-worker routes
+ok 63 - construction controls accept only canonical project operations and valid assigned-worker routes
+  ---
+  duration_ms: 0.757168
+  type: 'test'
+  ...
+# Subtest: supplier responder may answer only searched, registered trade contacts with exact request
+ok 64 - supplier responder may answer only searched, registered trade contacts with exact request
+  ---
+  duration_ms: 0.487023
+  type: 'test'
+  ...
+# Subtest: JSON settings cannot expand operational read methods or commands
+ok 65 - JSON settings cannot expand operational read methods or commands
+  ---
+  duration_ms: 0.446141
+  type: 'test'
+  ...
+# Subtest: operational and decision reads share bounded argument shapes without broadening access
+ok 66 - operational and decision reads share bounded argument shapes without broadening access
+  ---
+  duration_ms: 0.241803
+  type: 'test'
+  ...
+# Subtest: retail employment command is narrowly scoped to actor, site and proposal
+ok 67 - retail employment command is narrowly scoped to actor, site and proposal
+  ---
+  duration_ms: 0.435405
+  type: 'test'
+  ...
+# Subtest: construction founder commands are bound to existing commitments, actor and short procurement scope
+ok 68 - construction founder commands are bound to existing commitments, actor and short procurement scope
+  ---
+  duration_ms: 0.873073
+  type: 'test'
+  ...
+# Subtest: green port cannot move non-workers, write cottage state or forge another actor
+ok 69 - green port cannot move non-workers, write cottage state or forge another actor
+  ---
+  duration_ms: 1.088607
+  type: 'test'
+  ...
+# Subtest: cottage port restricts founder mandate, request ownership and system operations
+ok 70 - cottage port restricts founder mandate, request ownership and system operations
+  ---
+  duration_ms: 0.881737
+  type: 'test'
+  ...
+# Subtest: visitor port limits contact, mandate, movement and meeting operations
+ok 71 - visitor port limits contact, mandate, movement and meeting operations
+  ---
+  duration_ms: 0.654304
+  type: 'test'
+  ...
+# Subtest: mutating a caller-owned policy after port creation cannot expand command permissions
+ok 72 - mutating a caller-owned policy after port creation cannot expand command permissions
+  ---
+  duration_ms: 0.263706
+  type: 'test'
+  ...
+# Subtest: idle worlds do not create work or even read the expensive work projection
+ok 73 - idle worlds do not create work or even read the expensive work projection
+  ---
+  duration_ms: 2.271496
+  type: 'test'
+  ...
+# Subtest: accepted order completes only six real, separately dated minutes; stock receipt is exact
+ok 74 - accepted order completes only six real, separately dated minutes; stock receipt is exact
+  ---
+  duration_ms: 45.682739
+  type: 'test'
+  ...
+# Subtest: urgent needs, care and other activities pause but never erase canonical work
+ok 75 - urgent needs, care and other activities pause but never erase canonical work
+  ---
+  duration_ms: 6.92772
+  type: 'test'
+  ...
+# Subtest: off-site workers are re-routed only when free and a physical route is available
+ok 76 - off-site workers are re-routed only when free and a physical route is available
+  ---
+  duration_ms: 8.21117
+  type: 'test'
+  ...
+# Subtest: restart-equivalent job state survives and continues from confirmed credited minutes
+ok 77 - restart-equivalent job state survives and continues from confirmed credited minutes
+  ---
+  duration_ms: 7.097825
+  type: 'test'
+  ...
+# Subtest: missing ingredients suspend work without creating stock or repeatedly moving workers
+ok 78 - missing ingredients suspend work without creating stock or repeatedly moving workers
+  ---
+  duration_ms: 0.827004
+  type: 'test'
+  ...
+# Subtest: one inherited workshop job may never be claimed by a second resident
+ok 79 - one inherited workshop job may never be claimed by a second resident
+  ---
+  duration_ms: 0.67163
+  type: 'test'
+  ...
+# Subtest: current project respects architecture manifest
+ok 80 - current project respects architecture manifest
+  ---
+  duration_ms: 84.294562
+  type: 'test'
+  ...
+# Subtest: legal read-model domain import is allowed
+ok 81 - legal read-model domain import is allowed
+  ---
+  duration_ms: 3.918934
+  type: 'test'
+  ...
+# Subtest: domain cannot import host or persistence
+ok 82 - domain cannot import host or persistence
+  ---
+  duration_ms: 2.995646
+  type: 'test'
+  ...
+# Subtest: host policies cannot touch raw SQLite or WorldStore
+ok 83 - host policies cannot touch raw SQLite or WorldStore
+  ---
+  duration_ms: 2.403044
+  type: 'test'
+  ...
+# Subtest: unregistered browser import and generated paths cannot silently bypass checks
+ok 84 - unregistered browser import and generated paths cannot silently bypass checks
+  ---
+  duration_ms: 2.24713
+  type: 'test'
+  ...
+# Subtest: browser imports are resolved through the documented HTTP asset alias
+ok 85 - browser imports are resolved through the documented HTTP asset alias
+  ---
+  duration_ms: 4.011644
+  type: 'test'
+  ...
+# Subtest: compiled runtime imports need a real TypeScript source in the owning block
+ok 86 - compiled runtime imports need a real TypeScript source in the owning block
+  ---
+  duration_ms: 4.424935
+  type: 'test'
+  ...
+# Subtest: new production folders are not silently outside the architecture
+ok 87 - new production folders are not silently outside the architecture
+  ---
+  duration_ms: 2.628283
+  type: 'test'
+  ...
+# Subtest: critical boundaries are not widened by a policy edit
+ok 88 - critical boundaries are not widened by a policy edit
+  ---
+  duration_ms: 1.499676
+  type: 'test'
+  ...
+# Subtest: deleting an entrypoint protection does not open its module
+ok 89 - deleting an entrypoint protection does not open its module
+  ---
+  duration_ms: 0.763999
+  type: 'test'
+  ...
+# Subtest: additional privileged importers are explicitly denied
+ok 90 - additional privileged importers are explicitly denied
+  ---
+  duration_ms: 6.081087
+  type: 'test'
+  ...
+# Subtest: new raw sqlite readers cannot be authorized by editing JSON alone
+ok 91 - new raw sqlite readers cannot be authorized by editing JSON alone
+  ---
+  duration_ms: 0.980615
+  type: 'test'
+  ...
+# Subtest: narrowing critical permissions remains possible
+ok 92 - narrowing critical permissions remains possible
+  ---
+  duration_ms: 5.404498
+  type: 'test'
+  ...
+# Subtest: water recovery diagnostic access is exact, not a directory-wide permission
+ok 93 - water recovery diagnostic access is exact, not a directory-wide permission
+  ---
+  duration_ms: 4.338696
+  type: 'test'
+  ...
+# Subtest: compiled runtime requires zero cycles; editing allowances cannot waive the gate
+ok 94 - compiled runtime requires zero cycles; editing allowances cannot waive the gate
+  ---
+  duration_ms: 6.012333
+  type: 'test'
+  ...
+# Subtest: current compiled runtime is acyclic
+ok 95 - current compiled runtime is acyclic
+  ---
+  duration_ms: 10.354723
+  type: 'test'
+  ...
+# Subtest: host action capabilities cannot be imported by arbitrary production policies
+ok 96 - host action capabilities cannot be imported by arbitrary production policies
+  ---
+  duration_ms: 0.173511
+  type: 'test'
+  ...
+# Subtest: current host wiring and negative generic submit / raw NPC bypasses
+ok 97 - current host wiring and negative generic submit / raw NPC bypasses
+  ---
+  duration_ms: 3.639413
+  type: 'test'
+  ...
+# Subtest: HTTP admission ownership cannot be widened or removed in architecture configuration
+ok 98 - HTTP admission ownership cannot be widened or removed in architecture configuration
+  ---
+  duration_ms: 0.206701
+  type: 'test'
+  ...
+1..98
+# tests 98
+# suites 0
+# pass 98
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 13957.216806

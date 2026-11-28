@@ -1,0 +1,14 @@
+# DEV68f4b – Resource Scarcity
+
+## Scope and policies
+- Existing Host profile/seed compatibility and Verification blocks only. SCARCITY inherits INCOME basket, predictive, financial and income policies; only the canonical opening food depot changes from 48 bread + 48 apples to 2 + 2. The fridge and all other seed fields are unchanged (tested). No runtime/core edits, forced order, deletion, grants or new authority. These are research conditions, not societal laws.
+- SCARCITY is restricted to the existing offline basket research profile with a separate marker/path. Canonical seed comparison rejects a copied INCOME database, including if the destination marker is valid. No migration. The default profile and prior profile markers are unchanged. Initial quantities chosen for a bounded experiment, not a calibrated scarcity threshold.
+- Runner creates fresh temporary directories only and removes them on completion/failure. Allowed seeds 17/41/73, horizon 1–360 minutes. Every minute checks food and water conservation and nonnegative funds, measures welfare and cashflow using existing observers. Cold replay at midpoint and end. A depot receipt is not fridge replenishment. Proof verifies engine consistency, not resilience or intelligent individual learning. No API/model calls or live world changes.
+
+## Executed evidence
+Node 22.16.0: 31/31 tests (4 new), plus 21/21 resource/welfare/cashflow regressions; all six release gates passed, 381 production files, 128 unchanged runtime modules. Seed 73, 165 min per arm, 1204/1206 total journal events; cold replay at elapsed 83 and 165 per arm. Initial canonical seeds equal apart from depot quantities. No injected orders. Existing procurement dispatcher orders 12 apples attributed to Jonas at minute 481, depot delivery 571, another 12 at 572 still pending at 645. Control: no order. Cashflow reconciled: 60000 → 57120 available, 1440 spent, 1440 escrow. Control 60000 unchanged. Both consumed 5 units, final fridge 3 apples/0 bread, no food transferred to fridge, identical personal welfare: 8 high-hunger person-minutes, 182 any-critical person-minutes, 0 empty-fridge minutes. Depot never completely empty. Basket absent from cabinet 80/0 minutes. See proof JSON.
+
+## Next gate
+Investigate repeated apple purchase despite bread shortage; distinguish real pending stock from accessible stock, consumption preference, pricing and task continuity before modifying purchase scoring. Compare matched longer horizons and other seeds. Technical equipment failures and combined crises follow; avoid forced failure or recovery. No demonstrated individual crisis strategy, starvation, prolonged scarcity or stable recovery. Persistent market/income A/B, full QUICK/FULL, long runs, GUI/Mac and GitHub remain open.
+
+Reproduce: `node simulation/scripts/verify-resource-scarcity.mjs 73 165 > /tmp/scarcity.json`

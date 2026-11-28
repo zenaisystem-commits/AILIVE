@@ -1,0 +1,12 @@
+{
+  "profile": "ALPHA_HOME_V1",
+  "seed": 17,
+  "requestedMinutes": 1440,
+  "status": "FAIL",
+  "samples": [],
+  "verifiedCheckpoints": [],
+  "elapsedMinutes": 0,
+  "mode": "offline autonomous engine dispatch; no external mind or manual actor commands",
+  "error": "WorldError: Invalid tool control\n    at deny (file:///mnt/data/dev68fwork/AI_Living_World/simulation/adapters/living-core.mjs:43:34)\n    at Object.toolControl (file:///mnt/data/dev68fwork/AI_Living_World/simulation/adapters/living-core.mjs:451:391)\n    at enableSharedEquipment (file:///mnt/data/dev68fwork/AI_Living_World/simulation/sandbox-web/server.mjs:56:576)\n    at openWorld (file:///mnt/data/dev68fwork/AI_Living_World/simulation/sandbox-web/server.mjs:292:26)\n    at createSandboxServer (file:///mnt/data/dev68fwork/AI_Living_World/simulation/sandbox-web/server.mjs:314:3)\n    at open (file:///mnt/data/dev68fwork/AI_Living_World/simulation/scripts/verify-alpha-maintenance-freerun.mjs:21:24)\n    at file:///mnt/data/dev68fwork/AI_Living_World/simulation/scripts/verify-alpha-maintenance-freerun.mjs:38:6",
+  "wallSeconds": 0.3
+}

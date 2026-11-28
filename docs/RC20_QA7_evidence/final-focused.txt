@@ -1,0 +1,742 @@
+TAP version 13
+# (node:45208) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: parallel physical crop cycles conserve two harvests, and seed saving preserves species
+ok 1 - parallel physical crop cycles conserve two harvests, and seed saving preserves species
+  ---
+  duration_ms: 24.511612
+  type: 'test'
+  ...
+# Subtest: release returns reserved seeds; one actor and one plot per lease
+ok 2 - release returns reserved seeds; one actor and one plot per lease
+  ---
+  duration_ms: 1.693588
+  type: 'test'
+  ...
+# Subtest: SQLite advanced activation persists and is not repeatable
+ok 3 - SQLite advanced activation persists and is not repeatable
+  ---
+  duration_ms: 199.635951
+  type: 'test'
+  ...
+# (node:45209) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: SQLite: independent founder contract and worker claim; physical work pays once, survives resignation and reopen
+ok 4 - SQLite: independent founder contract and worker claim; physical work pays once, survives resignation and reopen
+  ---
+  duration_ms: 2768.10513
+  type: 'test'
+  ...
+# Subtest: unclaimed contract expires, cannot be claimed or pay; offer can be contracted afresh
+ok 5 - unclaimed contract expires, cannot be claimed or pay; offer can be contracted afresh
+  ---
+  duration_ms: 2279.102637
+  type: 'test'
+  ...
+# Subtest: domain: later non-founder may claim but may never create external contract; world cannot impersonate
+ok 6 - domain: later non-founder may claim but may never create external contract; world cannot impersonate
+  ---
+  duration_ms: 2.37862
+  type: 'test'
+  ...
+# Subtest: autonomous work dispatcher obtains separate mandate, contract and voluntary work claim in a real world
+ok 7 - autonomous work dispatcher obtains separate mandate, contract and voluntary work claim in a real world
+  ---
+  duration_ms: 94.455322
+  type: 'test'
+  ...
+# Subtest: domain: existing market wallet split is conserved for an authorized digital service
+ok 8 - domain: existing market wallet split is conserved for an authorized digital service
+  ---
+  duration_ms: 2.631541
+  type: 'test'
+  ...
+# Subtest: QA7 SQLite: active garden job rejects competing paid claim without changing the journal or consuming the offer
+ok 9 - QA7 SQLite: active garden job rejects competing paid claim without changing the journal or consuming the offer
+  ---
+  duration_ms: 209.105501
+  type: 'test'
+  ...
+# (node:45232) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: stored vegetables: at the meal threshold
+ok 10 - stored vegetables: at the meal threshold
+  ---
+  duration_ms: 3.91982
+  type: 'test'
+  ...
+# Subtest: stored vegetables: below the urgent food threshold
+ok 11 - stored vegetables: below the urgent food threshold
+  ---
+  duration_ms: 0.592412
+  type: 'test'
+  ...
+# Subtest: stored vegetables: at the urgent food threshold
+ok 12 - stored vegetables: at the urgent food threshold
+  ---
+  duration_ms: 0.455296
+  type: 'test'
+  ...
+# Subtest: stored vegetables: with critical hunger
+ok 13 - stored vegetables: with critical hunger
+  ---
+  duration_ms: 0.546452
+  type: 'test'
+  ...
+# Subtest: stored vegetables: below the meal threshold
+ok 14 - stored vegetables: below the meal threshold
+  ---
+  duration_ms: 0.306812
+  type: 'test'
+  ...
+# Subtest: stored vegetables: with an empty store
+ok 15 - stored vegetables: with an empty store
+  ---
+  duration_ms: 0.55136
+  type: 'test'
+  ...
+# Subtest: stored vegetables: away from the kitchen store below the travel threshold
+ok 16 - stored vegetables: away from the kitchen store below the travel threshold
+  ---
+  duration_ms: 0.252029
+  type: 'test'
+  ...
+# Subtest: stored vegetables: with an urgent care need
+ok 17 - stored vegetables: with an urgent care need
+  ---
+  duration_ms: 0.218168
+  type: 'test'
+  ...
+# Subtest: an active garden job does not prevent another resident from reaching and eating stored produce
+ok 18 - an active garden job does not prevent another resident from reaching and eating stored produce
+  ---
+  duration_ms: 53.669607
+  type: 'test'
+  ...
+# Subtest: owned food avoids an unnecessary trip to the garden store
+ok 19 - owned food avoids an unnecessary trip to the garden store
+  ---
+  duration_ms: 2.91674
+  type: 'test'
+  ...
+# Subtest: a resident behind a closed door cannot consume stored vegetables remotely
+ok 20 - a resident behind a closed door cannot consume stored vegetables remotely
+  ---
+  duration_ms: 3.075068
+  type: 'test'
+  ...
+# Subtest: two hungry residents recheck the last portion before either can eat it twice
+ok 21 - two hungry residents recheck the last portion before either can eat it twice
+  ---
+  duration_ms: 0.469617
+  type: 'test'
+  ...
+# Subtest: seed 73: urgent hunger is not sidelined by a new garden assignment
+ok 22 - seed 73: urgent hunger is not sidelined by a new garden assignment
+  ---
+  duration_ms: 492.400584
+  type: 'test'
+  ...
+# Subtest: an already assigned gardener can release the job on urgent hunger before 180 minutes
+ok 23 - an already assigned gardener can release the job on urgent hunger before 180 minutes
+  ---
+  duration_ms: 0.872563
+  type: 'test'
+  ...
+# Subtest: seed 73: urgent hunger leads to a real journaled meal within 180 simulated minutes
+ok 24 - seed 73: urgent hunger leads to a real journaled meal within 180 simulated minutes
+  ---
+  duration_ms: 8643.705821
+  type: 'test'
+  ...
+# Subtest: autonomous kitchen choice prepares a recipe only when ingredients and reserve exist
+ok 25 - autonomous kitchen choice prepares a recipe only when ingredients and reserve exist
+  ---
+  duration_ms: 1.04257
+  type: 'test'
+  ...
+# (node:45248) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: bounded seeds -> planting -> tending -> 48h growth -> physical harvest -> kitchen vegetables -> actual food
+ok 26 - bounded seeds -> planting -> tending -> 48h growth -> physical harvest -> kitchen vegetables -> actual food
+  ---
+  duration_ms: 11.797336
+  type: 'test'
+  ...
+# Subtest: no phantom harvest, job duplication, late cancellation of carried produce or early growth
+ok 27 - no phantom harvest, job duplication, late cancellation of carried produce or early growth
+  ---
+  duration_ms: 0.676979
+  type: 'test'
+  ...
+# Subtest: garden opens in the same persisted world and is available through read-only API
+ok 28 - garden opens in the same persisted world and is available through read-only API
+  ---
+  duration_ms: 288.314413
+  type: 'test'
+  ...
+# Subtest: gardening counts verified working minutes, never arrival, walking or skipped time
+ok 29 - gardening counts verified working minutes, never arrival, walking or skipped time
+  ---
+  duration_ms: 1.098984
+  type: 'test'
+  ...
+# (node:45259) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: verified paid work at the P06 workstation survives a journal reopen
+ok 30 - verified paid work at the P06 workstation survives a journal reopen
+  ---
+  duration_ms: 3935.457203
+  type: 'test'
+  ...
+# Subtest: verified paid work at the P07 workstation survives a journal reopen
+ok 31 - verified paid work at the P07 workstation survives a journal reopen
+  ---
+  duration_ms: 5692.494976
+  type: 'test'
+  ...
+# Subtest: P07 cognition offers and validates work at the actual shared desk
+ok 32 - P07 cognition offers and validates work at the actual shared desk
+  ---
+  duration_ms: 157.755693
+  type: 'test'
+  ...
+# Subtest: workstation access is layout-specific and rejects fake/unreachable attendance
+ok 33 - workstation access is layout-specific and rejects fake/unreachable attendance
+  ---
+  duration_ms: 0.981277
+  type: 'test'
+  ...
+# Subtest: finite offers, authorizations and the physical attendance gate reject phantom pay
+ok 34 - finite offers, authorizations and the physical attendance gate reject phantom pay
+  ---
+  duration_ms: 0.927486
+  type: 'test'
+  ...
+# Subtest: cancelled contract restores limited offer and never pays unverified work
+ok 35 - cancelled contract restores limited offer and never pays unverified work
+  ---
+  duration_ms: 0.234403
+  type: 'test'
+  ...
+# Subtest: renewed commissions stay at one offer per day and pay only verified work
+ok 36 - renewed commissions stay at one offer per day and pay only verified work
+  ---
+  duration_ms: 3.538836
+  type: 'test'
+  ...
+# Subtest: V2 work credits require the saved layout access while V1 remains replay-compatible
+ok 37 - V2 work credits require the saved layout access while V1 remains replay-compatible
+  ---
+  duration_ms: 0.2593
+  type: 'test'
+  ...
+# (node:45272) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: urgent needs take precedence over elective work, garden and optional Mind goals
+ok 38 - urgent needs take precedence over elective work, garden and optional Mind goals
+  ---
+  duration_ms: 0.91053
+  type: 'test'
+  ...
+# Subtest: arbiter chooses reachable garden work only for a free resident; Mind cannot override urgent needs
+ok 39 - arbiter chooses reachable garden work only for a free resident; Mind cannot override urgent needs
+  ---
+  duration_ms: 151.78652
+  type: 'test'
+  ...
+# Subtest: financial shortage can outrank planting, without performing a world mutation
+ok 40 - financial shortage can outrank planting, without performing a world mutation
+  ---
+  duration_ms: 103.349766
+  type: 'test'
+  ...
+# Subtest: one live minute assigns a task through the existing verified domain policy
+ok 41 - one live minute assigns a task through the existing verified domain policy
+  ---
+  duration_ms: 312.330238
+  type: 'test'
+  ...
+# Subtest: opt-in completed-work experience changes the EXISTING paid-work arbiter, with an exact ablation
+ok 42 - opt-in completed-work experience changes the EXISTING paid-work arbiter, with an exact ablation
+  ---
+  duration_ms: 294.094145
+  type: 'test'
+  ...
+# Subtest: unsupported learning server flags fail before opening the world
+ok 43 - unsupported learning server flags fail before opening the world
+  ---
+  duration_ms: 0.248254
+  type: 'test'
+  ...
+# (node:45302) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: cold restart and HTTP chunking preserve every canonical event causation and command key
+ok 44 - cold restart and HTTP chunking preserve every canonical event causation and command key
+  ---
+  duration_ms: 3121.223688
+  type: 'test'
+  ...
+# Subtest: funded paid retail contract: one acceptance, actual attendance, sale bonus, early end/refund and no new money
+ok 45 - funded paid retail contract: one acceptance, actual attendance, sale bonus, early end/refund and no new money
+  ---
+  duration_ms: 4.356987
+  type: 'test'
+  ...
+# Subtest: retail payroll fails closed for missing consent, incomplete electorate, wrong terms, empty stock and insufficient reserve
+ok 46 - retail payroll fails closed for missing consent, incomplete electorate, wrong terms, empty stock and insufficient reserve
+  ---
+  duration_ms: 0.464619
+  type: 'test'
+  ...
+# Subtest: wage cap, no work during hunger or other activity, and a new day requires fresh consent
+ok 47 - wage cap, no work during hunger or other activity, and a new day requires fresh consent
+  ---
+  duration_ms: 5.520999
+  type: 'test'
+  ...
+# (node:45326) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: garden break keeps verified minutes, an actual meal frees the actor, and work resumes
+ok 48 - garden break keeps verified minutes, an actual meal frees the actor, and work resumes
+  ---
+  duration_ms: 12.457388
+  type: 'test'
+  ...
+# Subtest: paid work yields for food/care without cancelling an already credited commission
+ok 49 - paid work yields for food/care without cancelling an already credited commission
+  ---
+  duration_ms: 1.413537
+  type: 'test'
+  ...
+# Subtest: a carrier still delivers the last food when there is nothing to eat yet
+ok 50 - a carrier still delivers the last food when there is nothing to eat yet
+  ---
+  duration_ms: 5.045993
+  type: 'test'
+  ...
+# Subtest: existing world journal reopens unchanged after a real paused worker eats
+ok 51 - existing world journal reopens unchanged after a real paused worker eats
+  ---
+  duration_ms: 3989.282415
+  type: 'test'
+  ...
+# (node:45337) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: work registry is a descriptor, not a new authority or job store
+ok 52 - work registry is a descriptor, not a new authority or job store
+  ---
+  duration_ms: 1.291414
+  type: 'test'
+  ...
+# Subtest: all existing recipes and unknown additional workshop/glasshouse recipes use the same schema
+ok 53 - all existing recipes and unknown additional workshop/glasshouse recipes use the same schema
+  ---
+  duration_ms: 0.889288
+  type: 'test'
+  ...
+# Subtest: P06: real garden plots and paid commissions use the shared work view
+ok 54 - P06: real garden plots and paid commissions use the shared work view
+  ---
+  duration_ms: 164.66902
+  type: 'test'
+  ...
+# Subtest: P07: real garden plots and paid commissions use the shared work view
+ok 55 - P07: real garden plots and paid commissions use the shared work view
+  ---
+  duration_ms: 91.197018
+  type: 'test'
+  ...
+# Subtest: garden and livelihood jobs remain distinct; a current assignment is not a successful receipt
+ok 56 - garden and livelihood jobs remain distinct; a current assignment is not a successful receipt
+  ---
+  duration_ms: 78.149124
+  type: 'test'
+  ...
+# Subtest: confirmed workshop stage verifies exact consumed materials, actual outputs, time and unique receipt
+ok 57 - confirmed workshop stage verifies exact consumed materials, actual outputs, time and unique receipt
+  ---
+  duration_ms: 0.736659
+  type: 'test'
+  ...
+# Subtest: growth waiting periods and material transfers use same receipt model without free goods
+ok 58 - growth waiting periods and material transfers use same receipt model without free goods
+  ---
+  duration_ms: 0.314694
+  type: 'test'
+  ...
+# Subtest: new worksite and active workshop order use the generic projection validator
+ok 59 - new worksite and active workshop order use the generic projection validator
+  ---
+  duration_ms: 47.025487
+  type: 'test'
+  ...
+# Subtest: actual confirmed work survives SQLite reopening without adding a second ledger
+ok 60 - actual confirmed work survives SQLite reopening without adding a second ledger
+  ---
+  duration_ms: 189.925209
+  type: 'test'
+  ...
+# Subtest: one built workshop advertises a real work station by service capability, not by building name
+ok 61 - one built workshop advertises a real work station by service capability, not by building name
+  ---
+  duration_ms: 45.761574
+  type: 'test'
+  ...
+# Subtest: work action port proposes only existing domain commands, no free execution rights
+ok 62 - work action port proposes only existing domain commands, no free execution rights
+  ---
+  duration_ms: 70.63153
+  type: 'test'
+  ...
+# Subtest: yard-tool-shed-v1: same work contract describes material-ready construction on a real parcel
+ok 63 - yard-tool-shed-v1: same work contract describes material-ready construction on a real parcel
+  ---
+  duration_ms: 41.41277
+  type: 'test'
+  ...
+# Subtest: neighborhood-workshop-v1: same work contract describes material-ready construction on a real parcel
+ok 64 - neighborhood-workshop-v1: same work contract describes material-ready construction on a real parcel
+  ---
+  duration_ms: 43.07365
+  type: 'test'
+  ...
+# Subtest: courtyard-market-stall-v1: same work contract describes material-ready construction on a real parcel
+ok 65 - courtyard-market-stall-v1: same work contract describes material-ready construction on a real parcel
+  ---
+  duration_ms: 38.78777
+  type: 'test'
+  ...
+# Subtest: neighborhood-seating-v1: same work contract describes material-ready construction on a real parcel
+ok 66 - neighborhood-seating-v1: same work contract describes material-ready construction on a real parcel
+  ---
+  duration_ms: 36.433597
+  type: 'test'
+  ...
+# Subtest: neighborhood-pergola-v1: same work contract describes material-ready construction on a real parcel
+ok 67 - neighborhood-pergola-v1: same work contract describes material-ready construction on a real parcel
+  ---
+  duration_ms: 37.703999
+  type: 'test'
+  ...
+# Subtest: courtyard-cottage-v1: same work contract describes material-ready construction on a real parcel
+ok 68 - courtyard-cottage-v1: same work contract describes material-ready construction on a real parcel
+  ---
+  duration_ms: 37.263726
+  type: 'test'
+  ...
+# Subtest: neighborhood-grocery-v1: same work contract describes material-ready construction on a real parcel
+ok 69 - neighborhood-grocery-v1: same work contract describes material-ready construction on a real parcel
+  ---
+  duration_ms: 39.197968
+  type: 'test'
+  ...
+# Subtest: idle worlds do not create work or even read the expensive work projection
+ok 70 - idle worlds do not create work or even read the expensive work projection
+  ---
+  duration_ms: 2.194132
+  type: 'test'
+  ...
+# Subtest: accepted order completes only six real, separately dated minutes; stock receipt is exact
+ok 71 - accepted order completes only six real, separately dated minutes; stock receipt is exact
+  ---
+  duration_ms: 15.970333
+  type: 'test'
+  ...
+# Subtest: urgent needs, care and other activities pause but never erase canonical work
+ok 72 - urgent needs, care and other activities pause but never erase canonical work
+  ---
+  duration_ms: 1.977426
+  type: 'test'
+  ...
+# Subtest: off-site workers are re-routed only when free and a physical route is available
+ok 73 - off-site workers are re-routed only when free and a physical route is available
+  ---
+  duration_ms: 2.947716
+  type: 'test'
+  ...
+# Subtest: restart-equivalent job state survives and continues from confirmed credited minutes
+ok 74 - restart-equivalent job state survives and continues from confirmed credited minutes
+  ---
+  duration_ms: 2.350487
+  type: 'test'
+  ...
+# Subtest: missing ingredients suspend work without creating stock or repeatedly moving workers
+ok 75 - missing ingredients suspend work without creating stock or repeatedly moving workers
+  ---
+  duration_ms: 0.921757
+  type: 'test'
+  ...
+# Subtest: one inherited workshop job may never be claimed by a second resident
+ok 76 - one inherited workshop job may never be claimed by a second resident
+  ---
+  duration_ms: 0.565621
+  type: 'test'
+  ...
+# Subtest: paid commission and renewal authority are separate, control receipts tied to current job
+ok 77 - paid commission and renewal authority are separate, control receipts tied to current job
+  ---
+  duration_ms: 2.599442
+  type: 'test'
+  ...
+# Subtest: garden workers may only collect a tool for their current garden phase; export is separate
+ok 78 - garden workers may only collect a tool for their current garden phase; export is separate
+  ---
+  duration_ms: 0.856109
+  type: 'test'
+  ...
+# Subtest: maintenance cannot complete another resident job or trigger general control or proposal
+ok 79 - maintenance cannot complete another resident job or trigger general control or proposal
+  ---
+  duration_ms: 0.708987
+  type: 'test'
+  ...
+# Subtest: workshop continuation is actor-owned and cannot start or acquire materials
+ok 80 - workshop continuation is actor-owned and cannot start or acquire materials
+  ---
+  duration_ms: 0.421184
+  type: 'test'
+  ...
+# Subtest: workshop input receipts bind actor, actual station, material and version; read snapshots detached
+ok 81 - workshop input receipts bind actor, actual station, material and version; read snapshots detached
+  ---
+  duration_ms: 2.314763
+  type: 'test'
+  ...
+# Subtest: paid work and garden moves are restricted to actual work, kitchen or tool stations
+ok 82 - paid work and garden moves are restricted to actual work, kitchen or tool stations
+  ---
+  duration_ms: 0.858252
+  type: 'test'
+  ...
+# Subtest: house workshop finished output returns only with its canonical actor-owned completion receipt
+ok 83 - house workshop finished output returns only with its canonical actor-owned completion receipt
+  ---
+  duration_ms: 0.714725
+  type: 'test'
+  ...
+# Subtest: maintenance dispatcher can make a voluntary repair-material vote using the resident personality
+ok 84 - maintenance dispatcher can make a voluntary repair-material vote using the resident personality
+  ---
+  duration_ms: 2.27926
+  type: 'test'
+  ...
+# Subtest: maintenance pickup is bound to the delivered order, not personal ownership of a communal repair kit
+ok 85 - maintenance pickup is bound to the delivered order, not personal ownership of a communal repair kit
+  ---
+  duration_ms: 0.669026
+  type: 'test'
+  ...
+# Subtest: workshop return cannot reclaim a delivered product or input after a new unrelated loan
+ok 86 - workshop return cannot reclaim a delivered product or input after a new unrelated loan
+  ---
+  duration_ms: 0.871251
+  type: 'test'
+  ...
+# Subtest: a material need becomes a physical, journalled supply before starting work
+ok 87 - a material need becomes a physical, journalled supply before starting work
+  ---
+  duration_ms: 50.147084
+  type: 'test'
+  ...
+# Subtest: carried material and unfinished work survive simulated cold reopen
+ok 88 - carried material and unfinished work survive simulated cold reopen
+  ---
+  duration_ms: 10.501613
+  type: 'test'
+  ...
+# Subtest: urgent needs block fresh elective supply and never create free stock
+ok 89 - urgent needs block fresh elective supply and never create free stock
+  ---
+  duration_ms: 0.909619
+  type: 'test'
+  ...
+# Subtest: existing output suppresses unnecessary work and no buildings means no work
+ok 90 - existing output suppresses unnecessary work and no buildings means no work
+  ---
+  duration_ms: 1.12328
+  type: 'test'
+  ...
+# Subtest: unrelated carried items are never treated as workshop supply
+ok 91 - unrelated carried items are never treated as workshop supply
+  ---
+  duration_ms: 0.656698
+  type: 'test'
+  ...
+# Subtest: two arbitrary workstations never steal or redirect one another's in-flight cargo
+ok 92 - two arbitrary workstations never steal or redirect one another's in-flight cargo
+  ---
+  duration_ms: 3.10971
+  type: 'test'
+  ...
+# Subtest: generic logistics rejects invalid partial quantities before domain execution
+ok 93 - generic logistics rejects invalid partial quantities before domain execution
+  ---
+  duration_ms: 0.732712
+  type: 'test'
+  ...
+# Subtest: practice mode does not collect material without own study; with evidence the existing logistics and completion run
+ok 94 - practice mode does not collect material without own study; with evidence the existing logistics and completion run
+  ---
+  duration_ms: 5.195349
+  type: 'test'
+  ...
+# Subtest: optional learning delays a voluntary retry but not the baseline or pending cargo delivery
+ok 95 - optional learning delays a voluntary retry but not the baseline or pending cargo delivery
+  ---
+  duration_ms: 3.909917
+  type: 'test'
+  ...
+# Subtest: canonical recipe experience can alter material-source worker selection but never urgent needs
+ok 96 - canonical recipe experience can alter material-source worker selection but never urgent needs
+  ---
+  duration_ms: 1.8472
+  type: 'test'
+  ...
+# Subtest: V2 initiative respects cooldown, completion cap and projects reduced duration through continuation
+ok 97 - V2 initiative respects cooldown, completion cap and projects reduced duration through continuation
+  ---
+  duration_ms: 36.607078
+  type: 'test'
+  ...
+# Subtest: a completed shipment cannot redirect a later unrelated loan of the same physical item
+ok 98 - a completed shipment cannot redirect a later unrelated loan of the same physical item
+  ---
+  duration_ms: 2.012788
+  type: 'test'
+  ...
+# Subtest: home practice only returns a newly produced set carried by its actual maker
+ok 99 - home practice only returns a newly produced set carried by its actual maker
+  ---
+  duration_ms: 0.908517
+  type: 'test'
+  ...
+# Subtest: workshop action requires a completed registered building, material and actual attendance
+ok 100 - workshop action requires a completed registered building, material and actual attendance
+  ---
+  duration_ms: 3.025263
+  type: 'test'
+  ...
+# Subtest: work order reserves materials and one workshop; no immediate goods appear
+ok 101 - work order reserves materials and one workshop; no immediate goods appear
+  ---
+  duration_ms: 9.172693
+  type: 'test'
+  ...
+# Subtest: an interrupted worker can release their order away from the station
+ok 102 - an interrupted worker can release their order away from the station
+  ---
+  duration_ms: 0.324839
+  type: 'test'
+  ...
+# Subtest: one actual work minute per minute; interruption and restart projection remain consistent
+ok 103 - one actual work minute per minute; interruption and restart projection remain consistent
+  ---
+  duration_ms: 0.99016
+  type: 'test'
+  ...
+# Subtest: real input consumption, created owned product, receipt and shared work projection
+ok 104 - real input consumption, created owned product, receipt and shared work projection
+  ---
+  duration_ms: 1.227758
+  type: 'test'
+  ...
+# Subtest: the same recipe contract applies to arbitrary production-site IDs
+ok 105 - the same recipe contract applies to arbitrary production-site IDs
+  ---
+  duration_ms: 0.473363
+  type: 'test'
+  ...
+# Subtest: one resident cannot reserve two built workshops at once
+ok 106 - one resident cannot reserve two built workshops at once
+  ---
+  duration_ms: 0.387713
+  type: 'test'
+  ...
+# Subtest: practice requires own confirmed structured study; no V3, report, foreign or expired evidence
+ok 107 - practice requires own confirmed structured study; no V3, report, foreign or expired evidence
+  ---
+  duration_ms: 0.795738
+  type: 'test'
+  ...
+# Subtest: practice is unpaid, uses the normal recipe and records the exact study cause once
+ok 108 - practice is unpaid, uses the normal recipe and records the exact study cause once
+  ---
+  duration_ms: 0.90399
+  type: 'test'
+  ...
+# Subtest: practice is not permission to use a non-built station or private material
+ok 109 - practice is not permission to use a non-built station or private material
+  ---
+  duration_ms: 0.459782
+  type: 'test'
+  ...
+# Subtest: practice cannot continue through urgent hunger; cancelling credits no product or wage
+ok 110 - practice cannot continue through urgent hunger; cancelling credits no product or wage
+  ---
+  duration_ms: 0.337117
+  type: 'test'
+  ...
+# Subtest: verified practice success and cancellation produce private actor-bound memories, legacy production does not
+ok 111 - verified practice success and cancellation produce private actor-bound memories, legacy production does not
+  ---
+  duration_ms: 1.644806
+  type: 'test'
+  ...
+# Subtest: V2 voluntary practice learns from actual completion, freezes duration and caps repetition
+ok 112 - V2 voluntary practice learns from actual completion, freezes duration and caps repetition
+  ---
+  duration_ms: 1.828982
+  type: 'test'
+  ...
+# Subtest: V2 can reuse a historical V1 voluntary completion without modifying it; ordinary work stays six minutes
+ok 113 - V2 can reuse a historical V1 voluntary completion without modifying it; ordinary work stays six minutes
+  ---
+  duration_ms: 0.505821
+  type: 'test'
+  ...
+# Subtest: home workbench requires V2 practice, actual attendance, and an exact owned community batch in actor hands
+ok 114 - home workbench requires V2 practice, actual attendance, and an exact owned community batch in actor hands
+  ---
+  duration_ms: 1.649782
+  type: 'test'
+  ...
+# Subtest: home practice cancellation leaves carried inputs untouched and produces no output
+ok 115 - home practice cancellation leaves carried inputs untouched and produces no output
+  ---
+  duration_ms: 0.510618
+  type: 'test'
+  ...
+# Subtest: QA7: an active workshop order excludes a new commission for that actor, not other actors
+ok 116 - QA7: an active workshop order excludes a new commission for that actor, not other actors
+  ---
+  duration_ms: 1.497734
+  type: 'test'
+  ...
+# Subtest: QA7: an office lease and paid commission are mutually exclusive in both acquisition orders
+ok 117 - QA7: an office lease and paid commission are mutually exclusive in both acquisition orders
+  ---
+  duration_ms: 1.440117
+  type: 'test'
+  ...
+# Subtest: QA7: an office lease and an ordinary workshop order are mutually exclusive in both acquisition orders
+ok 118 - QA7: an office lease and an ordinary workshop order are mutually exclusive in both acquisition orders
+  ---
+  duration_ms: 0.832423
+  type: 'test'
+  ...
+# Subtest: QA7: founder authorization does not override an existing work commitment and is not consumed by a rejection
+ok 119 - QA7: founder authorization does not override an existing work commitment and is not consumed by a rejection
+  ---
+  duration_ms: 0.671401
+  type: 'test'
+  ...
+1..119
+# tests 119
+# suites 0
+# pass 119
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 19113.758409

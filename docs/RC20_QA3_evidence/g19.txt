@@ -1,0 +1,176 @@
+TAP version 13
+# Subtest: rendered actions never invent eating, carrying, showering or conversation
+ok 1 - rendered actions never invent eating, carrying, showering or conversation
+  ---
+  duration_ms: 1.160924
+  type: 'test'
+  ...
+# Subtest: architecture uses only canonical footprints and wall coordinates
+ok 2 - architecture uses only canonical footprints and wall coordinates
+  ---
+  duration_ms: 1.323028
+  type: 'test'
+  ...
+# Subtest: figures and their selectable bodies scale with every map zoom level
+ok 3 - figures and their selectable bodies scale with every map zoom level
+  ---
+  duration_ms: 0.328103
+  type: 'test'
+  ...
+# Subtest: confirmed activity takes priority only when stationary; no invented actions
+ok 4 - confirmed activity takes priority only when stationary; no invented actions
+  ---
+  duration_ms: 0.191798
+  type: 'test'
+  ...
+# Subtest: each active pose has distinct gestures and freezes with reduced motion
+ok 5 - each active pose has distinct gestures and freezes with reduced motion
+  ---
+  duration_ms: 1.866775
+  type: 'test'
+  ...
+# Subtest: construction work gesture reflects confirmed visual phase and pose blends settle
+ok 6 - construction work gesture reflects confirmed visual phase and pose blends settle
+  ---
+  duration_ms: 0.464728
+  type: 'test'
+  ...
+# Subtest: work poses use distinct full-body silhouettes and articulated hand paths
+ok 7 - work poses use distinct full-body silhouettes and articulated hand paths
+  ---
+  duration_ms: 1.831953
+  type: 'test'
+  ...
+# Subtest: new activity designs are distinct and freeze; movement remains authoritative
+ok 8 - new activity designs are distinct and freeze; movement remains authoritative
+  ---
+  duration_ms: 0.453481
+  type: 'test'
+  ...
+# Subtest: adjacent confirmed step glides and arrives without overshoot
+ok 9 - adjacent confirmed step glides and arrives without overshoot
+  ---
+  duration_ms: 2.044643
+  type: 'test'
+  ...
+# Subtest: confirmed corner follows both orthogonal legs, never cuts diagonally
+ok 10 - confirmed corner follows both orthogonal legs, never cuts diagonally
+  ---
+  duration_ms: 0.369555
+  type: 'test'
+  ...
+# Subtest: unknown jumps and diagonals snap without invented walking
+ok 11 - unknown jumps and diagonals snap without invented walking
+  ---
+  duration_ms: 0.410637
+  type: 'test'
+  ...
+# Subtest: updates queue adjacent steps without resetting in-flight motion
+ok 12 - updates queue adjacent steps without resetting in-flight motion
+  ---
+  duration_ms: 0.38609
+  type: 'test'
+  ...
+# Subtest: closed doors and solid furniture block interpolation; changed geometry cancels queued step
+ok 13 - closed doors and solid furniture block interpolation; changed geometry cancels queued step
+  ---
+  duration_ms: 0.438138
+  type: 'test'
+  ...
+# Subtest: queues bounded, invalid and accessibility states safely snap
+ok 14 - queues bounded, invalid and accessibility states safely snap
+  ---
+  duration_ms: 0.324948
+  type: 'test'
+  ...
+# Subtest: construction stages use confirmed labour, never elapsed time
+ok 15 - construction stages use confirmed labour, never elapsed time
+  ---
+  duration_ms: 0.577117
+  type: 'test'
+  ...
+# Subtest: only assigned worker on actual work tile has construction pose
+ok 16 - only assigned worker on actual work tile has construction pose
+  ---
+  duration_ms: 0.243175
+  type: 'test'
+  ...
+# Subtest: all construction stages accumulate monotonically and distinguish public spaces
+ok 17 - all construction stages accumulate monotonically and distinguish public spaces
+  ---
+  duration_ms: 1.959835
+  type: 'test'
+  ...
+# (node:37132) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: actual world HTTP exposes animation module and canonical observed moves, no writes from renderer
+ok 18 - actual world HTTP exposes animation module and canonical observed moves, no writes from renderer
+  ---
+  duration_ms: 745.796039
+  type: 'test'
+  ...
+# (node:37168) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: sleep only at verified personal bed, reserved care not actual activity
+ok 19 - sleep only at verified personal bed, reserved care not actual activity
+  ---
+  duration_ms: 1.157169
+  type: 'test'
+  ...
+# Subtest: work only with confirmed current evidence, not assignment or stale evidence
+ok 20 - work only with confirmed current evidence, not assignment or stale evidence
+  ---
+  duration_ms: 0.237247
+  type: 'test'
+  ...
+# Subtest: transport is based on verified load; pumping requires station and present evidence
+ok 21 - transport is based on verified load; pumping requires station and present evidence
+  ---
+  duration_ms: 0.705691
+  type: 'test'
+  ...
+# Subtest: no arbitrary internal fields or private reasons exposed; actual contact pair required
+ok 22 - no arbitrary internal fields or private reasons exposed; actual contact pair required
+  ---
+  duration_ms: 0.228183
+  type: 'test'
+  ...
+# Subtest: sowing, harvesting and furnishing actions require current evidence and real parcels
+ok 23 - sowing, harvesting and furnishing actions require current evidence and real parcels
+  ---
+  duration_ms: 0.389325
+  type: 'test'
+  ...
+# Subtest: physical property sprites require a positive carried quantity and expose only a visual kind
+ok 24 - physical property sprites require a positive carried quantity and expose only a visual kind
+  ---
+  duration_ms: 0.207041
+  type: 'test'
+  ...
+# Subtest: a real property TAKE, HANDOVER and STORE updates the visible prop without inventing inventory
+ok 25 - a real property TAKE, HANDOVER and STORE updates the visible prop without inventing inventory
+  ---
+  duration_ms: 25.722795
+  type: 'test'
+  ...
+# Subtest: furniture pose requires fresh presence at the reserved target, never a reservation alone
+ok 26 - furniture pose requires fresh presence at the reserved target, never a reservation alone
+  ---
+  duration_ms: 0.260091
+  type: 'test'
+  ...
+# Subtest: cooking pose requires confirmed current work at the reserved position
+ok 27 - cooking pose requires confirmed current work at the reserved position
+  ---
+  duration_ms: 0.313531
+  type: 'test'
+  ...
+1..27
+# tests 27
+# suites 0
+# pass 27
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1251.851883

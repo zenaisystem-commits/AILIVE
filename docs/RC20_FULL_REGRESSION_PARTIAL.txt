@@ -1,0 +1,265 @@
+
+▶ Runtime-Fingerabdruck
+✓ PASS · 0.1 s
+
+▶ Architekturgrenzen
+✓ PASS · 0.2 s
+
+▶ Architektur-Kernvertrag und Gegenproben
+✓ PASS · 0.2 s · 19/19 Tests
+
+▶ Kanonische Regelbausteine und kompatible Exporte
+✓ PASS · 0.3 s · 26/26 Tests
+
+▶ Exklusive Entscheidungs-Einstiegspunkte
+✓ PASS · 0.2 s
+
+▶ Berechtigte und gesperrte Dispatcher-Imports
+✓ PASS · 0.2 s · 9/9 Tests
+
+▶ Aktivierungsrichtlinien und schreibfreie Schnittstellen
+✓ PASS · 0.1 s · 6/6 Tests
+
+▶ Gebundene Befugnisse, getrennte Weltports und verweigerte Fremdbefehle
+✓ PASS · 0.1 s · 7/7 Tests
+
+▶ Statische Zuständigkeitsgrenze und Missbrauchs-Gegenproben
+✓ PASS · 0.1 s · 4/4 Tests
+
+▶ Abgeschirmte Siedlungs- und Beschaffungszweige
+✓ PASS · 0.1 s · 7/7 Tests
+
+▶ Statische Siedlungs- und Beschaffungsgrenzen
+✓ PASS · 0.1 s · 4/4 Tests
+
+▶ Markt, Bauausfuehrung und Lieferanten: eingeschraenkte Befugnisse
+✓ PASS · 0.1 s · 12/12 Tests
+
+▶ Wasser, Eigentum, Lebensmittel und read-only Routenberater
+✓ PASS · 0.1 s · 5/5 Tests
+
+▶ Mahlzeiten, Kochen, soziale Hilfe und begrenzte Callbacks
+✓ PASS · 0.1 s · 6/6 Tests
+
+▶ Erwerbsarbeit, Garten, Wartung und Werkstatt
+✓ PASS · 0.1 s · 5/5 Tests
+
+▶ Einrichtung und Aufnahme: begrenzte Zuständigkeiten
+✓ PASS · 0.1 s · 5/5 Tests
+
+▶ Mind, Pflege, Wegunterbrechung und Planungskontext
+✓ PASS · 0.1 s · 6/6 Tests
+
+▶ Statische Grenzen der operativen Dispatcher
+✓ PASS · 0.2 s · 10/10 Tests
+
+▶ Welt: Bewegungen und Bauanimationen
+✓ PASS · 1.4 s · 27/27 Tests
+
+▶ Einrichtung: Kauf, Rechte, Lieferung und Replay
+✓ PASS · 34.2 s · 8/8 Tests
+
+▶ Einrichtung: Nutzung, Zeitnachweis und Unterbrechung
+✓ PASS · 1.3 s · 5/5 Tests
+
+▶ Einrichtung: Kollision, Raumzugang und sichere Platzierung
+✓ PASS · 0.9 s · 5/5 Tests
+
+▶ Nahrungsanbau: Sorten, Wachstum, Pflege und Ernte
+✓ PASS · 0.7 s · 14/14 Tests
+
+▶ Betriebssperre und historische Direktstarts
+✓ PASS · 2.1 s · 3/3 Tests
+
+▶ Einheitliche Weltbenennung und kompatible Einstiegspunkte
+✓ PASS · 0.0 s
+
+▶ Generische Orts-, Bau-, Lager-, Transport- und Arbeitsvertraege
+✓ PASS · 3.8 s · 137/137 Tests
+
+▶ Freiwillige Arbeit, Lohnreservierung und Geldbilanz
+✓ PASS · 0.1 s · 3/3 Tests
+
+▶ Gebaeude, Betrieb und realer Arbeitsvorrat
+✓ PASS · 0.6 s · 8/8 Tests
+
+▶ Stadtterrain: Anschluss, Navigationsgrenzen und SQLite-Replay
+✓ PASS · 0.9 s · 4/4 Tests
+
+▶ Stadtteil- und Grundstücksregister: Journal, Rechte, Manipulation und Neustart
+✓ PASS · 0.8 s · 2/2 Tests
+
+▶ Stadtgrundstücke: gültige Standorte, Identität und verweigerte Schreibrechte
+✓ PASS · 0.8 s · 4/4 Tests
+
+▶ Bewohnerinitiative für reale Stadtgrundstücke ohne vorgegebenen Bauvorschlag
+✓ PASS · 7.6 s · 1/1 Tests
+
+▶ Freiwillige Bauarbeit über lange Stadtwege ohne erfundene Routen
+✓ PASS · 0.3 s · 3/3 Tests
+
+▶ Öffentliche Freiflächen: Vermessung und Baurechte
+✓ PASS · 0.7 s · 2/2 Tests
+
+▶ Öffentliche Gestaltungsvarianten: Persönlichkeit, Ressourcen und weitere Parks
+✓ PASS · 0.3 s · 5/5 Tests
+
+▶ Öffentliche Pflanzungen: knappe Samen, belegte Arbeit, Pflege, Wachstum und Verwelken
+✓ PASS · 0.6 s · 7/7 Tests
+
+▶ Tests des Testläufers
+✓ PASS · 2.3 s · 9/9 Tests
+
+▶ Zielbeobachtung und Neustartsicherheit
+✓ PASS · 1.2 s · 1/1 Tests
+
+▶ AP06.5c: Aktivitaetskoordination, Wegursprung, Zweckbindung und Vergleich
+✓ PASS · 5.4 s · 39/39 Tests
+
+▶ DEV68f3b2: Adaptive Versorgung, Türabkürzungen, Aufgabenkontinuität und Reiseunterbrechung
+✓ PASS · 18.4 s · 167/167 Tests
+
+▶ AP06.6: beiläufige Sicht, private Belege und SQLite-Kaltstart
+✓ PASS · 4.3 s · 6/6 Tests
+
+▶ AP06.8: erfahrungsbasierte Interessen
+✓ PASS · 0.1 s · 5/5 Tests
+
+▶ AP06.7: freiwillige Erholung und bestätigte soziale Kontakte
+✓ PASS · 0.3 s · 7/7 Tests
+
+▶ AP06.4: Aktivitaetsbudget, schreibfreie Diagnostik und Abbruchbelege
+✓ PASS · 2.1 s · 5/5 Tests
+
+▶ DEV68f3d1: Finanzvorschau und bestehende Budgetregeln
+✓ PASS · 0.3 s · 26/26 Tests
+
+▶ DEV68f3d4: persönliche Einkommenspräferenz, kanonische Lohnaufteilung und Profilgrenzen
+✓ PASS · 1.4 s · 9/9 Tests
+
+▶ DEV68f4b2: isolierte Ressourcenknappheit und Koordinationsprofil
+✓ PASS · 0.8 s · 5/5 Tests
+
+▶ DEV68f4a: isolierte Lieferverzögerung und Interventionsgrenzen
+✓ PASS · 0.4 s · 2/2 Tests
+
+▶ DEV68f4c2: autonome Ausfallbeobachtung und Messgrenzen
+✓ PASS · 0.3 s · 5/5 Tests
+
+▶ DEV68f5b: kontextgebundene Reflexion, Gegenbelege und Zeitabwertung
+✓ PASS · 0.1 s · 8/8 Tests
+
+▶ DEV68f5b2: begrenzte eigene Reflexion bei freiwilliger Werkstattwahl
+✓ PASS · 2.6 s · 13/13 Tests
+
+▶ DEV68f5e2d: Zeitbudget, Versorgung und Wohlergehen im Vergleich
+✓ PASS · 0.1 s · 5/5 Tests
+
+▶ DEV68f5e3b: bestaetigte Lernabschluesse und Korbrueckgabe
+✓ PASS · 0.1 s · 3/3 Tests
+
+▶ DEV68f5e: lückenlose Zielplaner- und Aktivitätsbeobachtung
+✓ PASS · 1.4 s · 5/5 Tests
+
+▶ DEV68f5c2: individuelle Verlaufsbelege ohne Kausalbehauptung
+✓ PASS · 0.7 s · 4/4 Tests
+
+▶ DEV68f5d: tatsächliche Nahrungshilfe und private Empfängererinnerung
+✓ PASS · 10.9 s · 2/2 Tests
+
+▶ DEV68f5d2: kontextgebundene revidierbare Erwartungen
+✓ PASS · 0.5 s · 7/7 Tests
+
+▶ DEV68f5d3: private Behauptungsherkunft ohne falsche Bestätigung
+✓ PASS · 0.3 s · 6/6 Tests
+
+▶ DEV69a2c: lokale Hilfsanfragen, freiwillige Ruecknahme, Archiv und Neustart
+✓ PASS · 7.6 s · 10/10 Tests
+
+▶ DEV69a2b: befristete freiwillige Angebote, Belege und Neustart
+✓ PASS · 6.8 s · 2/2 Tests
+
+▶ DEV69a2: physische freiwillige Nahrungshilfe und Profilgrenzen
+✓ PASS · 3.7 s · 2/2 Tests
+
+▶ DEV69a: freiwillige autonome Vereinbarungen, Zustimmung und private Fristen
+✓ PASS · 0.4 s · 6/6 Tests
+
+▶ DEV68f5d4: private freiwillige Kontaktpraeferenz
+✓ PASS · 0.3 s · 6/6 Tests
+
+▶ DEV68f5d3b: private ereignisbezogene Meinungskorrektur
+✓ PASS · 0.6 s · 5/5 Tests
+
+▶ DEV68f5d: private soziale Belege, Rollen und Kontext
+✓ PASS · 0.3 s · 7/7 Tests
+
+▶ DEV68f5a: eigene bestätigte Erfahrungen und Beleggrenzen
+✓ PASS · 0.1 s · 6/6 Tests
+
+▶ DEV68f4d: kombinierte Krisen und Vergleichsgrenzen
+✓ PASS · 0.3 s · 6/6 Tests
+
+▶ DEV68f4c3: Wartungsvorschau und gemeinsame Verfügbarkeitsprüfung
+✓ PASS · 1.4 s · 8/8 Tests
+
+▶ DEV68f4c3: Wartungsdiagnostik
+✓ PASS · 0.2 s · 1/1 Tests
+
+▶ DEV68f3d3: isolierte Kaufpräferenz und kanonische Ausgabe
+✓ PASS · 0.7 s · 9/9 Tests
+
+▶ DEV68f3d2: kanonische Finanzbelege, Storno, Auszahlung und Replay
+✓ PASS · 4.2 s · 10/10 Tests
+
+▶ DEV68f3c3: Zeitliche Handlungsalternativen
+✓ PASS · 0.1 s · 10/10 Tests
+
+▶ DEV68f3c2: Aktivitaet und Erholungsbelege
+✓ PASS · 0.2 s · 9/9 Tests
+
+▶ Alpha: gemeinsames Profil und Spielstandvertrag
+✓ PASS · 0.2 s · 3/3 Tests
+
+▶ Basket research: isolierte Pilot- und Kontrollwelt
+✓ PASS · 2.1 s · 2/2 Tests
+
+▶ Alpha: Erststart, Agentengrenzen und Prozessabschluss
+✓ PASS · 0.5 s · 5/5 Tests
+
+▶ Alpha: lokales Gateway, Web-Bridge und Absturz/Neustart
+✓ PASS · 4.0 s · 4/4 Tests
+
+▶ Alpha: externer Lebenslauf-Waechter
+✓ PASS · 3.0 s · 10/10 Tests
+
+▶ Alpha: rotierende Beobachtung und Offline-Bericht
+✓ PASS · 0.1 s · 6/6 Tests
+
+▶ Alpha: datensparsamer Testbericht
+✓ PASS · 0.2 s · 6/6 Tests
+
+▶ Alpha: Gemini-Kosten, Datenisolation und Provider-Vertrag
+✓ PASS · 2.6 s · 19/19 Tests
+
+▶ Studio: sämtliche Forschungs-, Labor-, Provider- und Bedienungstests
+✓ PASS · 25.7 s · 122/122 Tests
+
+▶ Coding-Agent: sämtliche Sicherheits-, Budget- und Untersuchungstests
+✓ PASS · 6.0 s · 69/69 Tests
+
+▶ Alpha: Betriebsintegration, Einstellungen, Freigabe und Wiederherstellung
+✓ PASS · 6.9 s · 24/24 Tests
+
+▶ Alpha: echter Start, Inspector, Crash und Neustart
+✗ INTERRUPTED · 17.4 s
+TAP version 13
+# Subtest: real alpha launch, isolated persistent profile, authenticated inspector, crash after commit, restart and verified backup restore
+ok 1 - real alpha launch, isolated persistent profile, authenticated inspector, crash after commit, restart and verified backup restore
+  ---
+  duration_ms: 12273.011656
+  type: 'test'
+  ...
+
+
+Ergebnis: INTERRUPTED · 209.2 s · /mnt/data/rc20_work/AI_Living_World/test-reports/2026-11-26T18-50-01-881Z-24042-full.json

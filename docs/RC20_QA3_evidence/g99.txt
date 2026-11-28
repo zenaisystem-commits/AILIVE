@@ -1,0 +1,394 @@
+
+> @ai-living-world/simulation@2.0.0 test:regression
+> node --test --test-concurrency=1 tests/domain-memory.test.mjs tests/domain-learning.test.mjs tests/domain-relationships.test.mjs tests/domain-planning.test.mjs tests/domain-rule-boundaries.test.mjs
+
+TAP version 13
+# (node:38238) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: A0: production P16 need decisions are opt-in and not silently enabled by launcher
+ok 1 - A0: production P16 need decisions are opt-in and not silently enabled by launcher
+  ---
+  duration_ms: 1.337522
+  type: 'test'
+  ...
+# Subtest: A2: current P16 world can read the new projection with no simulation or inventory mutations
+ok 2 - A2: current P16 world can read the new projection with no simulation or inventory mutations
+  ---
+  duration_ms: 156.0007
+  type: 'test'
+  ...
+# Subtest: A2: one verified action yields actor-only, read-only claims with genuine effects
+ok 3 - A2: one verified action yields actor-only, read-only claims with genuine effects
+  ---
+  duration_ms: 14.284015
+  type: 'test'
+  ...
+# Subtest: A2: false inferred technique is REFUTED by owned direct evidence without editing historical beliefs
+ok 4 - A2: false inferred technique is REFUTED by owned direct evidence without editing historical beliefs
+  ---
+  duration_ms: 11.065652
+  type: 'test'
+  ...
+# Subtest: A2: conflicting second-hand reports remain DISPUTED, never verified truth
+ok 5 - A2: conflicting second-hand reports remain DISPUTED, never verified truth
+  ---
+  duration_ms: 9.053705
+  type: 'test'
+  ...
+# Subtest: A2: two real observations at different minutes are snapshots, not contradictions
+ok 6 - A2: two real observations at different minutes are snapshots, not contradictions
+  ---
+  duration_ms: 5.985137
+  type: 'test'
+  ...
+# Subtest: A2: a claim from a different context cannot leak into an otherwise same actor attribute
+ok 7 - A2: a claim from a different context cannot leak into an otherwise same actor attribute
+  ---
+  duration_ms: 7.189489
+  type: 'test'
+  ...
+# Subtest: A2: forged evidence ids, mismatched owners and fabricated direct values fail closed
+ok 8 - A2: forged evidence ids, mismatched owners and fabricated direct values fail closed
+  ---
+  duration_ms: 7.387867
+  type: 'test'
+  ...
+# Subtest: A2: repeated reports do not turn a rumor into a direct observation
+ok 9 - A2: repeated reports do not turn a rumor into a direct observation
+  ---
+  duration_ms: 6.699292
+  type: 'test'
+  ...
+# Subtest: A2: complete but forged canonical-looking proof chains and tampered direct effects are denied
+ok 10 - A2: complete but forged canonical-looking proof chains and tampered direct effects are denied
+  ---
+  duration_ms: 16.221531
+  type: 'test'
+  ...
+# Subtest: A2: SQLite reopen/replay retains historical memory and projects the same corrected claim
+ok 11 - A2: SQLite reopen/replay retains historical memory and projects the same corrected claim
+  ---
+  duration_ms: 18.281431
+  type: 'test'
+  ...
+# (node:38272) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: ALW-008: owner/perception/private-memory event chain is atomic; public observers never read private effects
+ok 12 - ALW-008: owner/perception/private-memory event chain is atomic; public observers never read private effects
+  ---
+  duration_ms: 48.002497
+  type: 'test'
+  ...
+# Subtest: ALW-008: a start is not completion; completed memory uses actual scheduled time and no new episodes arise from absence
+ok 13 - ALW-008: a start is not completion; completed memory uses actual scheduled time and no new episodes arise from absence
+  ---
+  duration_ms: 51.720422
+  type: 'test'
+  ...
+# Subtest: ALW-009: owned inferences, consenting reports and conflicting alternatives never become canonical world facts
+ok 14 - ALW-009: owned inferences, consenting reports and conflicting alternatives never become canonical world facts
+  ---
+  duration_ms: 17.227765
+  type: 'test'
+  ...
+# Subtest: ALW-009: consolidation retains source IDs and searchable entities; limits bound episodes, summaries and belief keys
+ok 15 - ALW-009: consolidation retains source IDs and searchable entities; limits bound episodes, summaries and belief keys
+  ---
+  duration_ms: 33.159892
+  type: 'test'
+  ...
+# Subtest: ALW-008/009: memory survives SQLite reopen, snapshot/import and deterministic continuation
+ok 16 - ALW-008/009: memory survives SQLite reopen, snapshot/import and deterministic continuation
+  ---
+  duration_ms: 37.630819
+  type: 'test'
+  ...
+# Subtest: ALW-008: source, perception and memory roll back together; omitted, reordered or fabricated records fail replay
+ok 17 - ALW-008: source, perception and memory roll back together; omitted, reordered or fabricated records fail replay
+  ---
+  duration_ms: 13.662491
+  type: 'test'
+  ...
+# Subtest: ALW-008/009: memory is explicit, versions/limits are validated, and disabled worlds are not backfilled
+ok 18 - ALW-008/009: memory is explicit, versions/limits are validated, and disabled worlds are not backfilled
+  ---
+  duration_ms: 5.501979
+  type: 'test'
+  ...
+# Subtest: Recall ranking keeps score, tie order, filters and detached top-k records
+ok 19 - Recall ranking keeps score, tie order, filters and detached top-k records
+  ---
+  duration_ms: 36.399106
+  type: 'test'
+  ...
+# (node:38306) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: ALW-012: numeric goal registry chooses differently in two data-only scenarios
+ok 20 - ALW-012: numeric goal registry chooses differently in two data-only scenarios
+  ---
+  duration_ms: 28.388501
+  type: 'test'
+  ...
+# Subtest: ALW-012: autonomous scheduler executes goal action via verified capability and replay
+ok 21 - ALW-012: autonomous scheduler executes goal action via verified capability and replay
+  ---
+  duration_ms: 37.682437
+  type: 'test'
+  ...
+# Subtest: ALW-012: replan on reserved target drops stale concurrent intent; next cycle resumes
+ok 22 - ALW-012: replan on reserved target drops stale concurrent intent; next cycle resumes
+  ---
+  duration_ms: 22.756054
+  type: 'test'
+  ...
+# Subtest: ALW-012: strict opt-in and schema limits reject invalid policies / budgets
+ok 23 - ALW-012: strict opt-in and schema limits reject invalid policies / budgets
+  ---
+  duration_ms: 10.549816
+  type: 'test'
+  ...
+# Subtest: ALW-012: hard blockers win, forged autonomous action cannot replay
+ok 24 - ALW-012: hard blockers win, forged autonomous action cannot replay
+  ---
+  duration_ms: 23.335568
+  type: 'test'
+  ...
+# Subtest: ALW-012: invalid autonomous candidate budget is rejected before scheduler start
+ok 25 - ALW-012: invalid autonomous candidate budget is rejected before scheduler start
+  ---
+  duration_ms: 0.31863
+  type: 'test'
+  ...
+# (node:38358) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: V2: shared meeting creates two unequal owner-directed relationships, never a friendship label
+ok 26 - V2: shared meeting creates two unequal owner-directed relationships, never a friendship label
+  ---
+  duration_ms: 67.796141
+  type: 'test'
+  ...
+# Subtest: V2: rejected invitation is asymmetric; recipient does not inherit inviter disappointment
+ok 27 - V2: rejected invitation is asymmetric; recipient does not inherit inviter disappointment
+  ---
+  duration_ms: 8.629713
+  type: 'test'
+  ...
+# Subtest: V2: time decay is derived, gradual, read-only, and never manufactures new events
+ok 28 - V2: time decay is derived, gradual, read-only, and never manufactures new events
+  ---
+  duration_ms: 350.873362
+  type: 'test'
+  ...
+# Subtest: V2: fresh completed contact refreshes decayed baseline, not historical undiminished values
+ok 29 - V2: fresh completed contact refreshes decayed baseline, not historical undiminished values
+  ---
+  duration_ms: 348.197762
+  type: 'test'
+  ...
+# Subtest: V2: differing first-hand outcomes produce different private relationship contributions
+ok 30 - V2: differing first-hand outcomes produce different private relationship contributions
+  ---
+  duration_ms: 13.916375
+  type: 'test'
+  ...
+# Subtest: V2: restart and full replay reproduce both private directed histories
+ok 31 - V2: restart and full replay reproduce both private directed histories
+  ---
+  duration_ms: 45.814863
+  type: 'test'
+  ...
+# Subtest: V1 remains byte-structure compatible and relationship port is opt-in
+ok 32 - V1 remains byte-structure compatible and relationship port is opt-in
+  ---
+  duration_ms: 18.249304
+  type: 'test'
+  ...
+# Subtest: V2 configuration strictly rejects malformed decay or unknown fields
+ok 33 - V2 configuration strictly rejects malformed decay or unknown fields
+  ---
+  duration_ms: 1.360256
+  type: 'test'
+  ...
+# Subtest: V2: bounded episodic memory does not erase already evidenced directed relationship
+ok 34 - V2: bounded episodic memory does not erase already evidenced directed relationship
+  ---
+  duration_ms: 100.291537
+  type: 'test'
+  ...
+# Subtest: V2: deterministic 30-model-day no-contact comparison preserves directional differences and decays
+ok 35 - V2: deterministic 30-model-day no-contact comparison preserves directional differences and decays
+  ---
+  duration_ms: 1305.632864
+  type: 'test'
+  ...
+# Subtest: V2: a verified past contact changes a later autonomous invitation, not just a reported score
+ok 36 - V2: a verified past contact changes a later autonomous invitation, not just a reported score
+  ---
+  duration_ms: 35.477888
+  type: 'test'
+  ...
+# Subtest: capabilities delegates previewRegisteredEffects to domain-action-rules
+ok 37 - capabilities delegates previewRegisteredEffects to domain-action-rules
+  ---
+  duration_ms: 31.95471
+  type: 'test'
+  ...
+# Subtest: capabilities delegates recentActionExecutions to domain-action-history
+ok 38 - capabilities delegates recentActionExecutions to domain-action-history
+  ---
+  duration_ms: 0.320192
+  type: 'test'
+  ...
+# Subtest: capabilities delegates activeExecutions, runningAction to domain-action-state
+ok 39 - capabilities delegates activeExecutions, runningAction to domain-action-state
+  ---
+  duration_ms: 0.239491
+  type: 'test'
+  ...
+# Subtest: city-construction delegates cityBuildProposal, parseCityBuildProposal to city-build-identity
+ok 40 - city-construction delegates cityBuildProposal, parseCityBuildProposal to city-build-identity
+  ---
+  duration_ms: 4.597708
+  type: 'test'
+  ...
+# Subtest: domain-construction delegates constructionOnDuty, constructionBlock to domain-construction-worker-policy
+ok 41 - domain-construction delegates constructionOnDuty, constructionBlock to domain-construction-worker-policy
+  ---
+  duration_ms: 10.426892
+  type: 'test'
+  ...
+# Subtest: domain-contacts delegates contactBusy to domain-contact-activity
+ok 42 - domain-contacts delegates contactBusy to domain-contact-activity
+  ---
+  duration_ms: 0.520815
+  type: 'test'
+  ...
+# Subtest: domain-cottage delegates COTTAGE_START_CENTS, cottageMember, cottageHouse, cottageEscrow to domain-cottage-state
+ok 43 - domain-cottage delegates COTTAGE_START_CENTS, cottageMember, cottageHouse, cottageEscrow to domain-cottage-state
+  ---
+  duration_ms: 0.231469
+  type: 'test'
+  ...
+# Subtest: domain-furnishings delegates furnishingSpent, communityReserve, earnedAllowance to domain-furnishing-finance
+ok 44 - domain-furnishings delegates furnishingSpent, communityReserve, earnedAllowance to domain-furnishing-finance
+  ---
+  duration_ms: 3.678433
+  type: 'test'
+  ...
+# Subtest: domain-garden delegates GARDEN_EXPORT_UNIT_CENTS_V1, gardenExportedUnits, gardenExportIncome, gardenJobs, gardenActorJob, gardenPlotJob to domain-garden-state
+ok 45 - domain-garden delegates GARDEN_EXPORT_UNIT_CENTS_V1, gardenExportedUnits, gardenExportIncome, gardenJobs, gardenActorJob, gardenPlotJob to domain-garden-state
+  ---
+  duration_ms: 3.969391
+  type: 'test'
+  ...
+# Subtest: domain-household delegates MARKET_CYCLE_MINUTES, MARKET_DAILY_OUTPUT to domain-market-supply-rules
+ok 46 - domain-household delegates MARKET_CYCLE_MINUTES, MARKET_DAILY_OUTPUT to domain-market-supply-rules
+  ---
+  duration_ms: 2.93996
+  type: 'test'
+  ...
+# Subtest: domain-household delegates UNIT_PRICES_CENTS, DELIVERY_MINUTES, activeDeliveryDelay to domain-household-rules
+ok 47 - domain-household delegates UNIT_PRICES_CENTS, DELIVERY_MINUTES, activeDeliveryDelay to domain-household-rules
+  ---
+  duration_ms: 0.23901
+  type: 'test'
+  ...
+# Subtest: domain-life delegates FOOD_RELIEF to domain-food-relief
+ok 48 - domain-life delegates FOOD_RELIEF to domain-food-relief
+  ---
+  duration_ms: 1.830719
+  type: 'test'
+  ...
+# Subtest: domain-life delegates HUNGER_POINT_MINUTES, lifeHunger to domain-life-needs
+ok 49 - domain-life delegates HUNGER_POINT_MINUTES, lifeHunger to domain-life-needs
+  ---
+  duration_ms: 0.162044
+  type: 'test'
+  ...
+# Subtest: domain-livelihood delegates COMMISSION_COUNT, WORKSTATIONS, workDeskForRevision, atSharedComputer, atPhysicalDesk to domain-workplace-state
+ok 50 - domain-livelihood delegates COMMISSION_COUNT, WORKSTATIONS, workDeskForRevision, atSharedComputer, atPhysicalDesk to domain-workplace-state
+  ---
+  duration_ms: 1.349654
+  type: 'test'
+  ...
+# Subtest: domain-local-market delegates openBuildingMarket to domain-market-opening
+ok 51 - domain-local-market delegates openBuildingMarket to domain-market-opening
+  ---
+  duration_ms: 1.811419
+  type: 'test'
+  ...
+# Subtest: domain-local-space delegates localPath to local-space-path
+ok 52 - domain-local-space delegates localPath to local-space-path
+  ---
+  duration_ms: 0.278169
+  type: 'test'
+  ...
+# Subtest: domain-local-space delegates directSight to local-space-geometry
+ok 53 - domain-local-space delegates directSight to local-space-geometry
+  ---
+  duration_ms: 0.114652
+  type: 'test'
+  ...
+# Subtest: domain-maintenance delegates TOOL_CATALOG, toolCapacity, EQUIPMENT_MAX, toolSpent, toolBusy, toolReserved, supplyBasketWear, toolTradeNet, activeToolContract, activeToolService, toolServiceNet, toolServiceEscrow, toolTradeLocked, equipmentState, registerMaintenanceDoor, doorCanClose, doorWear, equipmentAvailable, equipmentWear, applyToolWear, furnishingHammer to domain-tool-state
+ok 54 - domain-maintenance delegates TOOL_CATALOG, toolCapacity, EQUIPMENT_MAX, toolSpent, toolBusy, toolReserved, supplyBasketWear, toolTradeNet, activeToolContract, activeToolService, toolServiceNet, toolServiceEscrow, toolTradeLocked, equipmentState, registerMaintenanceDoor, doorCanClose, doorWear, equipmentAvailable, equipmentWear, applyToolWear, furnishingHammer to domain-tool-state
+  ---
+  duration_ms: 0.175153
+  type: 'test'
+  ...
+# Subtest: domain-memory delegates effectiveDomainProfile to domain-effective-profile
+ok 55 - domain-memory delegates effectiveDomainProfile to domain-effective-profile
+  ---
+  duration_ms: 4.842007
+  type: 'test'
+  ...
+# Subtest: domain-visits delegates hasWorkTasks, hasWorkChoice, hasMeasuredRest, hasWorkFairness, hasSingleFairRelease, hasTemporalConsistencyV8, hasIndividualBehaviorV9 to domain-visit-versions
+ok 56 - domain-visits delegates hasWorkTasks, hasWorkChoice, hasMeasuredRest, hasWorkFairness, hasSingleFairRelease, hasTemporalConsistencyV8, hasIndividualBehaviorV9 to domain-visit-versions
+  ---
+  duration_ms: 0.446723
+  type: 'test'
+  ...
+# Subtest: domain-water delegates WATER_CATCHMENT_SUMMARY, waterFlow to domain-water-rules
+ok 57 - domain-water delegates WATER_CATCHMENT_SUMMARY, waterFlow to domain-water-rules
+  ---
+  duration_ms: 1.59302
+  type: 'test'
+  ...
+# Subtest: domain-water delegates workingOnWaterCatchment, waterStationPresent to domain-water-state
+ok 58 - domain-water delegates workingOnWaterCatchment, waterStationPresent to domain-water-state
+  ---
+  duration_ms: 0.151999
+  type: 'test'
+  ...
+# Subtest: domain-workshop delegates workshopOnDuty to domain-workshop-state
+ok 59 - domain-workshop delegates workshopOnDuty to domain-workshop-state
+  ---
+  duration_ms: 7.185968
+  type: 'test'
+  ...
+# Subtest: domain-world-interactions delegates recordWorldObjectCompletion to domain-object-completion
+ok 60 - domain-world-interactions delegates recordWorldObjectCompletion to domain-object-completion
+  ---
+  duration_ms: 0.297038
+  type: 'test'
+  ...
+# Subtest: scheduler delegates route, travelMinutes to travel-routing
+ok 61 - scheduler delegates route, travelMinutes to travel-routing
+  ---
+  duration_ms: 23.557256
+  type: 'test'
+  ...
+# Subtest: social-opportunity delegates opportunityKinds to social-opportunity-kinds
+ok 62 - social-opportunity delegates opportunityKinds to social-opportunity-kinds
+  ---
+  duration_ms: 3.479453
+  type: 'test'
+  ...
+1..62
+# tests 62
+# suites 0
+# pass 62
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 3966.79359

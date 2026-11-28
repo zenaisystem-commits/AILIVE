@@ -1,0 +1,27 @@
+TAP version 13
+# (node:59989) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# {"seed":17,"personId":"nora","registeredAt":549,"arrivedAt":553,"target":{"x":42,"y":5},"evidenceVersion":648,"memory":"Ich war bei (42,5) im Bereich cafe. Sichtbare Orientierungspunkte: house-pantry.","source":"ai-living-world-main:649","restarted":true}
+# {"controlledDiscovery":true,"actor":"nora","arrival":637,"withoutDiscoveryGoal":"not EARN","withDiscoveryGoal":"EARN","workAccepted":638,"workCompleted":665,"creditedMinutes":25,"payCents":2400,"restarted":true}
+# Subtest: OPEN: six residents choose among real goals, curiosity walks and journalled arrival survive cold restart
+ok 1 - OPEN: six residents choose among real goals, curiosity walks and journalled arrival survive cold restart
+  ---
+  duration_ms: 9201.518261
+  type: 'test'
+  ...
+# {"actor":"nora","controlledDiscovery":true,"studyStart":638,"studyCompleted":641,"verifiedMinutes":3,"paidReceiptsUnchanged":true,"source":"ai-living-world-main:1112","restarted":true}
+# Subtest: controlled workshop sight changes an OPEN goal; automatic real commission completes and cold-replays (memory V3)
+ok 2 - controlled workshop sight changes an OPEN goal; automatic real commission completes and cold-replays (memory V3)
+  ---
+  duration_ms: 23209.496138
+  type: 'test'
+  ...
+1..2
+# tests 2
+# suites 0
+# pass 2
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 32935.418843

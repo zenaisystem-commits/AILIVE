@@ -1,0 +1,42 @@
+(node:74370) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+TAP version 13
+# Subtest: exclusive categories: motion, blocked route, actual care, reservations, rest and unknown wait
+ok 1 - exclusive categories: motion, blocked route, actual care, reservations, rest and unknown wait
+  ---
+  duration_ms: 0.800053
+  type: 'test'
+  ...
+# Subtest: minute budget is contiguous, exclusive, actor scoped and reconstructable
+ok 2 - minute budget is contiguous, exclusive, actor scoped and reconstructable
+  ---
+  duration_ms: 1.370502
+  type: 'test'
+  ...
+# Subtest: audit snapshots and buffer are read-only, opt-in and do not change canonical replay
+ok 3 - audit snapshots and buffer are read-only, opt-in and do not change canonical replay
+  ---
+  duration_ms: 1972.658489
+  type: 'test'
+  ...
+# Subtest: failure diagnostic captures prior canonical context, not later state; overflow explicit
+ok 4 - failure diagnostic captures prior canonical context, not later state; overflow explicit
+  ---
+  duration_ms: 0.470176
+  type: 'test'
+  ...
+# Subtest: offline baseline comparison rejects changed hashes, duplicate time and missing abort evidence
+ok 5 - offline baseline comparison rejects changed hashes, duplicate time and missing abort evidence
+  ---
+  duration_ms: 24.524961
+  type: 'test'
+  ...
+1..5
+# tests 5
+# suites 0
+# pass 5
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 2043.231417

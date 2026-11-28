@@ -1,0 +1,250 @@
+TAP version 13
+# Subtest: water, household loans and food transport cannot borrow each other’s objects
+ok 1 - water, household loans and food transport cannot borrow each other’s objects
+  ---
+  duration_ms: 3.743946
+  type: 'test'
+  ...
+# Subtest: water assignment, relay and control are isolated from catchment project authority
+ok 2 - water assignment, relay and control are isolated from catchment project authority
+  ---
+  duration_ms: 0.76121
+  type: 'test'
+  ...
+# Subtest: food transport is bound to the task actor and reads detached limited snapshots
+ok 3 - food transport is bound to the task actor and reads detached limited snapshots
+  ---
+  duration_ms: 0.746788
+  type: 'test'
+  ...
+# Subtest: verification adviser cannot obtain a writable port or mutate its input and snapshots
+ok 4 - verification adviser cannot obtain a writable port or mutate its input and snapshots
+  ---
+  duration_ms: 0.6007
+  type: 'test'
+  ...
+# Subtest: water source, tank, relay and catchment movement cannot target unrelated stations
+ok 5 - water source, tank, relay and catchment movement cannot target unrelated stations
+  ---
+  duration_ms: 0.771486
+  type: 'test'
+  ...
+# Subtest: cabinet journeys are bound to the current storage, including the historical P06 approach
+ok 6 - cabinet journeys are bound to the current storage, including the historical P06 approach
+  ---
+  duration_ms: 0.533309
+  type: 'test'
+  ...
+# Subtest: household return authority follows the current successful custody record
+ok 7 - household return authority follows the current successful custody record
+  ---
+  duration_ms: 0.409603
+  type: 'test'
+  ...
+# Subtest: garden worker tries a valid plot neighbor rather than illegally working from two tiles away
+ok 8 - garden worker tries a valid plot neighbor rather than illegally working from two tiles away
+  ---
+  duration_ms: 5.492795
+  type: 'test'
+  ...
+# Subtest: Mind and offline dispatch agree when a garden plot is occupied but a neighbor is reachable
+ok 9 - Mind and offline dispatch agree when a garden plot is occupied but a neighbor is reachable
+  ---
+  duration_ms: 8.085538
+  type: 'test'
+  ...
+# Subtest: station approach excludes another resident reserved destination
+ok 10 - station approach excludes another resident reserved destination
+  ---
+  duration_ms: 0.499598
+  type: 'test'
+  ...
+# Subtest: returning borrowed soap waits for the active job instead of pulling a worker off the P07 desk
+ok 11 - returning borrowed soap waits for the active job instead of pulling a worker off the P07 desk
+  ---
+  duration_ms: 4.119979
+  type: 'test'
+  ...
+# Subtest: water source that becomes empty produces authorized cancellation instead of repeated empty pumping
+ok 12 - water source that becomes empty produces authorized cancellation instead of repeated empty pumping
+  ---
+  duration_ms: 0.512678
+  type: 'test'
+  ...
+# Subtest: a paused full canister can physically change hands and resume delivery
+ok 13 - a paused full canister can physically change hands and resume delivery
+  ---
+  duration_ms: 1.674678
+  type: 'test'
+  ...
+# Subtest: household can try another valid food if the first purchase is rejected
+ok 14 - household can try another valid food if the first purchase is rejected
+  ---
+  duration_ms: 7.132119
+  type: 'test'
+  ...
+# Subtest: water failure reason is validated against the source and survives the canonical event
+ok 15 - water failure reason is validated against the source and survives the canonical event
+  ---
+  duration_ms: 0.483454
+  type: 'test'
+  ...
+# Subtest: garden releases a long-inaccessible elective job instead of holding it indefinitely
+ok 16 - garden releases a long-inaccessible elective job instead of holding it indefinitely
+  ---
+  duration_ms: 2.087336
+  type: 'test'
+  ...
+# Subtest: purpose-driven property dispatch suppresses speculative loans but preserves physical recovery
+ok 17 - purpose-driven property dispatch suppresses speculative loans but preserves physical recovery
+  ---
+  duration_ms: 10.457549
+  type: 'test'
+  ...
+# Subtest: normal water refill respects personal reservations, emergency and carried cargo do not
+ok 18 - normal water refill respects personal reservations, emergency and carried cargo do not
+  ---
+  duration_ms: 0.539989
+  type: 'test'
+  ...
+# Subtest: a completed legacy loan must not reclaim a newly borrowed workshop material
+ok 19 - a completed legacy loan must not reclaim a newly borrowed workshop material
+  ---
+  duration_ms: 1.985533
+  type: 'test'
+  ...
+# Subtest: paid commission and renewal authority are separate, control receipts tied to current job
+ok 20 - paid commission and renewal authority are separate, control receipts tied to current job
+  ---
+  duration_ms: 2.912081
+  type: 'test'
+  ...
+# Subtest: garden workers may only collect a tool for their current garden phase; export is separate
+ok 21 - garden workers may only collect a tool for their current garden phase; export is separate
+  ---
+  duration_ms: 1.049972
+  type: 'test'
+  ...
+# Subtest: maintenance cannot complete another resident job or trigger general control or proposal
+ok 22 - maintenance cannot complete another resident job or trigger general control or proposal
+  ---
+  duration_ms: 0.662772
+  type: 'test'
+  ...
+# Subtest: workshop continuation is actor-owned and cannot start or acquire materials
+ok 23 - workshop continuation is actor-owned and cannot start or acquire materials
+  ---
+  duration_ms: 0.448782
+  type: 'test'
+  ...
+# Subtest: workshop input receipts bind actor, actual station, material and version; read snapshots detached
+ok 24 - workshop input receipts bind actor, actual station, material and version; read snapshots detached
+  ---
+  duration_ms: 1.238124
+  type: 'test'
+  ...
+# Subtest: paid work and garden moves are restricted to actual work, kitchen or tool stations
+ok 25 - paid work and garden moves are restricted to actual work, kitchen or tool stations
+  ---
+  duration_ms: 0.816532
+  type: 'test'
+  ...
+# Subtest: house workshop finished output returns only with its canonical actor-owned completion receipt
+ok 26 - house workshop finished output returns only with its canonical actor-owned completion receipt
+  ---
+  duration_ms: 0.698566
+  type: 'test'
+  ...
+# Subtest: maintenance dispatcher can make a voluntary repair-material vote using the resident personality
+ok 27 - maintenance dispatcher can make a voluntary repair-material vote using the resident personality
+  ---
+  duration_ms: 2.211151
+  type: 'test'
+  ...
+# Subtest: maintenance pickup is bound to the delivered order, not personal ownership of a communal repair kit
+ok 28 - maintenance pickup is bound to the delivered order, not personal ownership of a communal repair kit
+  ---
+  duration_ms: 0.690073
+  type: 'test'
+  ...
+# Subtest: a material need becomes a physical, journalled supply before starting work
+ok 29 - a material need becomes a physical, journalled supply before starting work
+  ---
+  duration_ms: 38.304757
+  type: 'test'
+  ...
+# Subtest: carried material and unfinished work survive simulated cold reopen
+ok 30 - carried material and unfinished work survive simulated cold reopen
+  ---
+  duration_ms: 6.39736
+  type: 'test'
+  ...
+# Subtest: urgent needs block fresh elective supply and never create free stock
+ok 31 - urgent needs block fresh elective supply and never create free stock
+  ---
+  duration_ms: 0.63446
+  type: 'test'
+  ...
+# Subtest: existing output suppresses unnecessary work and no buildings means no work
+ok 32 - existing output suppresses unnecessary work and no buildings means no work
+  ---
+  duration_ms: 0.973388
+  type: 'test'
+  ...
+# Subtest: unrelated carried items are never treated as workshop supply
+ok 33 - unrelated carried items are never treated as workshop supply
+  ---
+  duration_ms: 0.411226
+  type: 'test'
+  ...
+# Subtest: two arbitrary workstations never steal or redirect one another's in-flight cargo
+ok 34 - two arbitrary workstations never steal or redirect one another's in-flight cargo
+  ---
+  duration_ms: 3.25246
+  type: 'test'
+  ...
+# Subtest: generic logistics rejects invalid partial quantities before domain execution
+ok 35 - generic logistics rejects invalid partial quantities before domain execution
+  ---
+  duration_ms: 0.566398
+  type: 'test'
+  ...
+# Subtest: practice mode does not collect material without own study; with evidence the existing logistics and completion run
+ok 36 - practice mode does not collect material without own study; with evidence the existing logistics and completion run
+  ---
+  duration_ms: 4.129103
+  type: 'test'
+  ...
+# Subtest: optional learning delays a voluntary retry but not the baseline or pending cargo delivery
+ok 37 - optional learning delays a voluntary retry but not the baseline or pending cargo delivery
+  ---
+  duration_ms: 1.928938
+  type: 'test'
+  ...
+# Subtest: canonical recipe experience can alter material-source worker selection but never urgent needs
+ok 38 - canonical recipe experience can alter material-source worker selection but never urgent needs
+  ---
+  duration_ms: 1.225294
+  type: 'test'
+  ...
+# Subtest: V2 initiative respects cooldown, completion cap and projects reduced duration through continuation
+ok 39 - V2 initiative respects cooldown, completion cap and projects reduced duration through continuation
+  ---
+  duration_ms: 21.164222
+  type: 'test'
+  ...
+# Subtest: a completed shipment cannot redirect a later unrelated loan of the same physical item
+ok 40 - a completed shipment cannot redirect a later unrelated loan of the same physical item
+  ---
+  duration_ms: 0.910714
+  type: 'test'
+  ...
+1..40
+# tests 40
+# suites 0
+# pass 40
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 328.882918

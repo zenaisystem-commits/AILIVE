@@ -1,0 +1,43 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {mkdtempSync,rmSync,copyFileSync} from 'node:fs';
+import {tmpdir} from 'node:os';
+import {join,dirname} from 'node:path';
+import {discretionaryPurchasePreference as preference} from './financial-foresight.mjs';
+import {choosePrivateDesign} from './furnishing-policy.mjs';
+import {UNIT_PRICES_CENTS as prices} from '../dist/core/domain-household.js';
+import {validBasketResearch,alphaHomeOptions,BASKET_RESEARCH_ID} from './alpha-home-profile.mjs';
+import {prepareBasketResearchSave,isBasketResearchDir,rejectAlphaSaveInLegacyLauncher} from './alpha-home-save.mjs';
+import {createSandboxServer} from './server.mjs';
+const product=(id,priceCents,style='loft')=>({id,priceCents,style,kind:'decoration',stock:1,affordanceActive:false});
+const expensive=product('decor-a',900),cheap=product('decor-b',200);
+const traits={curiosity:10,initiative:10,persistence:10};
+const fixture=({cash=1300,cottage=null,other=90000,items=[expensive,cheap],wallet=true,budget=cash}={})=>{
+ const design={orders:[],rooms:[{id:'r',ownerId:'lea',spots:[{x:1,y:1}]}],products:items,budgets:{lea:budget}};
+ const world={localMarketState:()=>({wallets:{...(wallet?{lea:{balanceCents:cash}}:{}),tim:{balanceCents:other}}}),householdState:()=>({pricesCents:prices}),cottageState:()=>cottage,npc:()=>({personality:()=>({traits})})};
+ return {design,world,choose:pilot=>choosePrivateDesign(world,design,[{id:'lea'}],{financialPilot:pilot})};
+};
+test('three-day scenario distinguishes affordable risky and safer decoration',()=>{assert.equal(preference({ownWallet:{balanceCents:1300},prices,product:expensive}).penalty,8);assert.equal(preference({ownWallet:{balanceCents:1300},prices,product:cheap}).penalty,0);});
+test('no effect on functional, unknown or unaffordable candidates',()=>{for(const p of [{...expensive,kind:'furniture'},{...expensive,affordanceActive:true},{...expensive,affordanceActive:undefined}])assert.equal(preference({ownWallet:{balanceCents:1300},prices,product:p}).penalty,0);assert.equal(preference({prices,product:expensive}).penalty,0);assert.equal(preference({ownWallet:{balanceCents:100},prices,product:expensive}).penalty,0);});
+test('pilot may choose cheaper option, old ranking unchanged, no mutation',()=>{const f=fixture();const before=structuredClone(f.design);assert.equal(f.choose(true).productId,cheap.id);assert.deepEqual(f.design,before);assert.deepEqual(f.choose(false),choosePrivateDesign(f.world,f.design,[{id:'lea'}]));});
+test('unrelated wallet balance cannot affect own choice',()=>{assert.deepEqual(fixture({other:0}).choose(true),fixture({other:900000}).choose(true));});
+test('no effect for cottage or missing wallet or inconsistent funding evidence',()=>{for(const f of [fixture({cottage:{residentId:'lea'}}),fixture({wallet:false}),fixture({budget:1250})])assert.deepEqual(f.choose(true),f.choose(false));});
+test('additional preference disappears with adequate funds',()=>{const f=fixture({cash:3000});assert.deepEqual(f.choose(true),f.choose(false));});
+test('existing hard budget remains and actual financial penalty cannot create funds',()=>{const f=fixture({cash:200});assert.equal(f.choose(true),null);});
+test('research profile isolated, offline only, rejects cross-profile marker',async()=>{const root=mkdtempSync(join(tmpdir(),'financial-profile-'));let app;try{assert.ok(validBasketResearch(73,'FINANCIAL'));const p=prepareBasketResearchSave(root,73,'PREDICTIVE'),f=prepareBasketResearchSave(root,73,'FINANCIAL');assert.notEqual(p.db,f.db);assert.ok(isBasketResearchDir(dirname(f.db)));assert.throws(()=>rejectAlphaSaveInLegacyLauncher(f.db),/ALPHA_SAVE_REQUIRES/);const options={databaseFile:f.db,port:0,seed:73,alphaHomeProfile:BASKET_RESEARCH_ID,basketResearchMode:'FINANCIAL',...alphaHomeOptions()};app=createSandboxServer(options);await assert.rejects(app.start(),/OFFLINE_ONLY/);const before=app.world.verify();await app.stop();app=createSandboxServer(options);assert.deepEqual(app.world.verify(),before);await app.stop();app=null;copyFileSync(join(dirname(p.db),'alpha-home-profile.json'),join(dirname(f.db),'alpha-home-profile.json'));assert.throws(()=>prepareBasketResearchSave(root,73,'FINANCIAL'),/PROFILE_MISMATCH/);}finally{await app?.stop();rmSync(root,{recursive:true,force:true});}});
+import {makeHouseSeed} from './house-fixture.mjs';
+import {initialDomainState} from '../dist/core/domain-v2.js';
+import {projectFurnishings,prepareFurnishingAction,applyFurnishingEvent,validateFurnishings} from '../dist/core/domain-furnishings.js';
+test('controlled real catalogue and canonical purchase: optional preference cannot substitute costlier functional item',()=>{
+ const run=financialPilot=>{
+  const s=initialDomainState(makeHouseSeed(17,'everyday',4,3,'P07'));
+  s.household={balanceCents:60000,pricesCents:prices};s.localMarket={wallets:{lea:{balanceCents:1500}}};
+  const w={localMarketState:()=>s.localMarket,householdState:()=>s.household,npc:()=>({personality:()=>({traits})})};
+  const design=projectFurnishings(s),action=choosePrivateDesign(w,design,[{id:'lea'}],{financialPilot});
+  const change=prepareFurnishingAction(s,action);assert.equal(change.type,'FurnishingOrderedV1');assert.equal(change.payload.order.fund,'PERSONAL');
+  applyFurnishingEvent(s,change.type,change.payload);s.version++;validateFurnishings(s);
+  assert.equal(s.household.balanceCents,60000);return {product:action.productId,price:change.payload.order.priceCents,balance:s.localMarket.wallets.lea.balanceCents};
+ };
+ assert.deepEqual(run(false),{product:'loft-radio',price:590,balance:910});
+ assert.deepEqual(run(true),{product:'loft-wire',price:370,balance:1130});
+});

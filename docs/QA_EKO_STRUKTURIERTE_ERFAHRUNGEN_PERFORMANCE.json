@@ -1,0 +1,3336 @@
+{
+  "status": "PASS",
+  "kind": "EXISTING_DECISION_GATES_ABLATION",
+  "limits": "Only the existing NOURISH/CULTIVATE pilot; no new motives, open-ended autonomy or social emergence demonstrated.",
+  "productionWorldUntouched": true,
+  "offline": true,
+  "comparisons": [
+    {
+      "seed": 17,
+      "arms": [
+        {
+          "mode": "CURRENT_AUTO",
+          "seed": 17,
+          "minutes": 3,
+          "initial": {
+            "simMinute": 480,
+            "worldVersion": 11,
+            "residents": [
+              "jonas",
+              "lea",
+              "mia",
+              "nora",
+              "sarah",
+              "tim"
+            ],
+            "governmentEstablished": true,
+            "constructionCount": 0,
+            "pantryStock": {
+              "apple": 4,
+              "bread": 4
+            },
+            "confirmedMeals": 0,
+            "pilotRegistered": 0,
+            "pilotCompleted": 0,
+            "activePilotIntents": 0,
+            "personalGoals": {
+              "jonas": [
+                {
+                  "id": "NOURISH",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                }
+              ],
+              "lea": [
+                {
+                  "id": "NOURISH",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                },
+                {
+                  "id": "IMPROVE",
+                  "status": "POSSIBLE",
+                  "availableActions": 4
+                },
+                {
+                  "id": "RECOVER",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                },
+                {
+                  "id": "CONNECT",
+                  "status": "POSSIBLE",
+                  "availableActions": 5
+                },
+                {
+                  "id": "CULTIVATE",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                },
+                {
+                  "id": "EXPLORE",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                }
+              ],
+              "mia": [
+                {
+                  "id": "NOURISH",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                },
+                {
+                  "id": "RECOVER",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                },
+                {
+                  "id": "IMPROVE",
+                  "status": "POSSIBLE",
+                  "availableActions": 4
+                },
+                {
+                  "id": "CULTIVATE",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                },
+                {
+                  "id": "EXPLORE",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                },
+                {
+                  "id": "CONNECT",
+                  "status": "POSSIBLE",
+                  "availableActions": 5
+                }
+              ],
+              "nora": [
+                {
+                  "id": "NOURISH",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                }
+              ],
+              "sarah": [
+                {
+                  "id": "NOURISH",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                }
+              ],
+              "tim": [
+                {
+                  "id": "NOURISH",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                },
+                {
+                  "id": "CULTIVATE",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                },
+                {
+                  "id": "IMPROVE",
+                  "status": "POSSIBLE",
+                  "availableActions": 4
+                },
+                {
+                  "id": "RECOVER",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                },
+                {
+                  "id": "EXPLORE",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                },
+                {
+                  "id": "CONNECT",
+                  "status": "POSSIBLE",
+                  "availableActions": 5
+                }
+              ]
+            }
+          },
+          "result": {
+            "simMinute": 483,
+            "worldVersion": 52,
+            "residents": [
+              "jonas",
+              "lea",
+              "mia",
+              "nora",
+              "sarah",
+              "tim"
+            ],
+            "governmentEstablished": true,
+            "constructionCount": 0,
+            "pantryStock": {
+              "apple": 4,
+              "bread": 4
+            },
+            "confirmedMeals": 0,
+            "pilotRegistered": 0,
+            "pilotCompleted": 0,
+            "activePilotIntents": 0,
+            "personalGoals": {
+              "jonas": [
+                {
+                  "id": "NOURISH",
+                  "status": "UNMET",
+                  "availableActions": 0
+                }
+              ],
+              "lea": [],
+              "mia": [
+                {
+                  "id": "NOURISH",
+                  "status": "UNMET",
+                  "availableActions": 0
+                }
+              ],
+              "nora": [
+                {
+                  "id": "NOURISH",
+                  "status": "UNMET",
+                  "availableActions": 0
+                }
+              ],
+              "sarah": [
+                {
+                  "id": "NOURISH",
+                  "status": "UNMET",
+                  "availableActions": 0
+                }
+              ],
+              "tim": []
+            }
+          },
+          "measurement": {
+            "wallMs": 228,
+            "cpuMs": 365,
+            "cpuMsPerSimMinute": 121.7,
+            "storageBeforeBytes": 927008,
+            "storageAfterBytes": 1330768,
+            "storageDeltaBytes": 403760,
+            "journalEventDelta": 41,
+            "dispatch": {
+              "advanceCalls": 1,
+              "requestedMinutes": 3,
+              "optionalTaskSelections": {
+                "GARDEN": 1,
+                "NONE": 2
+              },
+              "totalMs": 228,
+              "phases": [
+                {
+                  "name": "intentions",
+                  "calls": 3,
+                  "totalMs": 31,
+                  "avgMs": 10.2
+                },
+                {
+                  "name": "care",
+                  "calls": 3,
+                  "totalMs": 21,
+                  "avgMs": 7.03
+                },
+                {
+                  "name": "waterProperty",
+                  "calls": 3,
+                  "totalMs": 20,
+                  "avgMs": 6.75
+                },
+                {
+                  "name": "food",
+                  "calls": 3,
+                  "totalMs": 16,
+                  "avgMs": 5.34
+                },
+                {
+                  "name": "procurement",
+                  "calls": 3,
+                  "totalMs": 6,
+                  "avgMs": 2.14
+                },
+                {
+                  "name": "governance",
+                  "calls": 3,
+                  "totalMs": 2,
+                  "avgMs": 0.52
+                },
+                {
+                  "name": "settlement",
+                  "calls": 3,
+                  "totalMs": 2,
+                  "avgMs": 0.69
+                },
+                {
+                  "name": "foodSocial",
+                  "calls": 3,
+                  "totalMs": 1,
+                  "avgMs": 0.3
+                },
+                {
+                  "name": "foodSupply",
+                  "calls": 3,
+                  "totalMs": 1,
+                  "avgMs": 0.34
+                },
+                {
+                  "name": "travelInterruptions",
+                  "calls": 3,
+                  "totalMs": 1,
+                  "avgMs": 0.35
+                },
+                {
+                  "name": "visitorApproach",
+                  "calls": 3,
+                  "totalMs": 1,
+                  "avgMs": 0.18
+                },
+                {
+                  "name": "water",
+                  "calls": 3,
+                  "totalMs": 1,
+                  "avgMs": 0.22
+                },
+                {
+                  "name": "archive",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.11
+                },
+                {
+                  "name": "careObserve",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.06
+                },
+                {
+                  "name": "construction",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.15
+                },
+                {
+                  "name": "cottageSupply",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.04
+                },
+                {
+                  "name": "externalVisitor",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.04
+                },
+                {
+                  "name": "furnishings",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.09
+                },
+                {
+                  "name": "intentReconcile",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.06
+                },
+                {
+                  "name": "livelihoodOffers",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.07
+                },
+                {
+                  "name": "market",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.08
+                },
+                {
+                  "name": "prospectiveResidents",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.13
+                },
+                {
+                  "name": "supplier",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.04
+                },
+                {
+                  "name": "visitorInvitation",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.02
+                },
+                {
+                  "name": "workContinuation",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.14
+                }
+              ],
+              "otherMs": 123
+            }
+          },
+          "verified": true,
+          "restarted": true,
+          "stateHash": "1105f94576bbb6e6a6440520a475123356a6762dcca1916d42c4b24913cfc2aa"
+        },
+        {
+          "mode": "OPEN_NO_PILOT",
+          "seed": 17,
+          "minutes": 3,
+          "initial": {
+            "simMinute": 480,
+            "worldVersion": 10,
+            "residents": [
+              "jonas",
+              "lea",
+              "mia",
+              "nora",
+              "sarah",
+              "tim"
+            ],
+            "governmentEstablished": false,
+            "constructionCount": 0,
+            "pantryStock": {
+              "apple": 4,
+              "bread": 4
+            },
+            "confirmedMeals": 0,
+            "pilotRegistered": 0,
+            "pilotCompleted": 0,
+            "activePilotIntents": 0,
+            "personalGoals": {
+              "jonas": [
+                {
+                  "id": "NOURISH",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                }
+              ],
+              "lea": [
+                {
+                  "id": "NOURISH",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                },
+                {
+                  "id": "IMPROVE",
+                  "status": "POSSIBLE",
+                  "availableActions": 5
+                },
+                {
+                  "id": "RECOVER",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                },
+                {
+                  "id": "CONNECT",
+                  "status": "POSSIBLE",
+                  "availableActions": 5
+                },
+                {
+                  "id": "CULTIVATE",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                },
+                {
+                  "id": "EXPLORE",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                }
+              ],
+              "mia": [
+                {
+                  "id": "NOURISH",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                },
+                {
+                  "id": "RECOVER",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                },
+                {
+                  "id": "IMPROVE",
+                  "status": "POSSIBLE",
+                  "availableActions": 5
+                },
+                {
+                  "id": "CULTIVATE",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                },
+                {
+                  "id": "EXPLORE",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                },
+                {
+                  "id": "CONNECT",
+                  "status": "POSSIBLE",
+                  "availableActions": 5
+                }
+              ],
+              "nora": [
+                {
+                  "id": "NOURISH",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                }
+              ],
+              "sarah": [
+                {
+                  "id": "NOURISH",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                }
+              ],
+              "tim": [
+                {
+                  "id": "NOURISH",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                },
+                {
+                  "id": "CULTIVATE",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                },
+                {
+                  "id": "IMPROVE",
+                  "status": "POSSIBLE",
+                  "availableActions": 5
+                },
+                {
+                  "id": "RECOVER",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                },
+                {
+                  "id": "EXPLORE",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                },
+                {
+                  "id": "CONNECT",
+                  "status": "POSSIBLE",
+                  "availableActions": 5
+                }
+              ]
+            }
+          },
+          "result": {
+            "simMinute": 483,
+            "worldVersion": 51,
+            "residents": [
+              "jonas",
+              "lea",
+              "mia",
+              "nora",
+              "sarah",
+              "tim"
+            ],
+            "governmentEstablished": false,
+            "constructionCount": 0,
+            "pantryStock": {
+              "apple": 4,
+              "bread": 4
+            },
+            "confirmedMeals": 0,
+            "pilotRegistered": 0,
+            "pilotCompleted": 0,
+            "activePilotIntents": 0,
+            "personalGoals": {
+              "jonas": [
+                {
+                  "id": "NOURISH",
+                  "status": "UNMET",
+                  "availableActions": 0
+                }
+              ],
+              "lea": [],
+              "mia": [
+                {
+                  "id": "NOURISH",
+                  "status": "UNMET",
+                  "availableActions": 0
+                }
+              ],
+              "nora": [
+                {
+                  "id": "NOURISH",
+                  "status": "UNMET",
+                  "availableActions": 0
+                }
+              ],
+              "sarah": [
+                {
+                  "id": "NOURISH",
+                  "status": "UNMET",
+                  "availableActions": 0
+                }
+              ],
+              "tim": []
+            }
+          },
+          "measurement": {
+            "wallMs": 156,
+            "cpuMs": 162,
+            "cpuMsPerSimMinute": 54.11,
+            "storageBeforeBytes": 856968,
+            "storageAfterBytes": 1244248,
+            "storageDeltaBytes": 387280,
+            "journalEventDelta": 41,
+            "dispatch": {
+              "advanceCalls": 1,
+              "requestedMinutes": 3,
+              "optionalTaskSelections": {
+                "GARDEN": 1,
+                "NONE": 2
+              },
+              "totalMs": 156,
+              "phases": [
+                {
+                  "name": "intentions",
+                  "calls": 3,
+                  "totalMs": 24,
+                  "avgMs": 8.08
+                },
+                {
+                  "name": "care",
+                  "calls": 3,
+                  "totalMs": 19,
+                  "avgMs": 6.49
+                },
+                {
+                  "name": "waterProperty",
+                  "calls": 3,
+                  "totalMs": 11,
+                  "avgMs": 3.69
+                },
+                {
+                  "name": "food",
+                  "calls": 3,
+                  "totalMs": 7,
+                  "avgMs": 2.26
+                },
+                {
+                  "name": "procurement",
+                  "calls": 3,
+                  "totalMs": 5,
+                  "avgMs": 1.52
+                },
+                {
+                  "name": "travelInterruptions",
+                  "calls": 3,
+                  "totalMs": 2,
+                  "avgMs": 0.52
+                },
+                {
+                  "name": "construction",
+                  "calls": 3,
+                  "totalMs": 1,
+                  "avgMs": 0.17
+                },
+                {
+                  "name": "foodSocial",
+                  "calls": 3,
+                  "totalMs": 1,
+                  "avgMs": 0.23
+                },
+                {
+                  "name": "foodSupply",
+                  "calls": 3,
+                  "totalMs": 1,
+                  "avgMs": 0.21
+                },
+                {
+                  "name": "archive",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.05
+                },
+                {
+                  "name": "careObserve",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.07
+                },
+                {
+                  "name": "cottageSupply",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0
+                },
+                {
+                  "name": "externalVisitor",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.03
+                },
+                {
+                  "name": "furnishings",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.03
+                },
+                {
+                  "name": "intentReconcile",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.04
+                },
+                {
+                  "name": "livelihoodOffers",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.04
+                },
+                {
+                  "name": "market",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.02
+                },
+                {
+                  "name": "prospectiveResidents",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.07
+                },
+                {
+                  "name": "supplier",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.01
+                },
+                {
+                  "name": "visitorApproach",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.05
+                },
+                {
+                  "name": "visitorInvitation",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0
+                },
+                {
+                  "name": "water",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.16
+                },
+                {
+                  "name": "workContinuation",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.08
+                }
+              ],
+              "otherMs": 84
+            }
+          },
+          "verified": true,
+          "restarted": true,
+          "stateHash": "dd15d9eb48ff06a3a8099143a864710fe462fc20eda2eb44b32fa24b706cee87"
+        },
+        {
+          "mode": "OPEN_WITH_EXISTING_PILOT",
+          "seed": 17,
+          "minutes": 3,
+          "initial": {
+            "simMinute": 480,
+            "worldVersion": 10,
+            "residents": [
+              "jonas",
+              "lea",
+              "mia",
+              "nora",
+              "sarah",
+              "tim"
+            ],
+            "governmentEstablished": false,
+            "constructionCount": 0,
+            "pantryStock": {
+              "apple": 4,
+              "bread": 4
+            },
+            "confirmedMeals": 0,
+            "pilotRegistered": 0,
+            "pilotCompleted": 0,
+            "activePilotIntents": 0,
+            "personalGoals": {
+              "jonas": [
+                {
+                  "id": "NOURISH",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                }
+              ],
+              "lea": [
+                {
+                  "id": "NOURISH",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                },
+                {
+                  "id": "IMPROVE",
+                  "status": "POSSIBLE",
+                  "availableActions": 5
+                },
+                {
+                  "id": "RECOVER",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                },
+                {
+                  "id": "CONNECT",
+                  "status": "POSSIBLE",
+                  "availableActions": 5
+                },
+                {
+                  "id": "CULTIVATE",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                },
+                {
+                  "id": "EXPLORE",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                }
+              ],
+              "mia": [
+                {
+                  "id": "NOURISH",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                },
+                {
+                  "id": "RECOVER",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                },
+                {
+                  "id": "IMPROVE",
+                  "status": "POSSIBLE",
+                  "availableActions": 5
+                },
+                {
+                  "id": "CULTIVATE",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                },
+                {
+                  "id": "EXPLORE",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                },
+                {
+                  "id": "CONNECT",
+                  "status": "POSSIBLE",
+                  "availableActions": 5
+                }
+              ],
+              "nora": [
+                {
+                  "id": "NOURISH",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                }
+              ],
+              "sarah": [
+                {
+                  "id": "NOURISH",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                }
+              ],
+              "tim": [
+                {
+                  "id": "NOURISH",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                },
+                {
+                  "id": "CULTIVATE",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                },
+                {
+                  "id": "IMPROVE",
+                  "status": "POSSIBLE",
+                  "availableActions": 5
+                },
+                {
+                  "id": "RECOVER",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                },
+                {
+                  "id": "EXPLORE",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                },
+                {
+                  "id": "CONNECT",
+                  "status": "POSSIBLE",
+                  "availableActions": 5
+                }
+              ]
+            }
+          },
+          "result": {
+            "simMinute": 483,
+            "worldVersion": 55,
+            "residents": [
+              "jonas",
+              "lea",
+              "mia",
+              "nora",
+              "sarah",
+              "tim"
+            ],
+            "governmentEstablished": false,
+            "constructionCount": 0,
+            "pantryStock": {
+              "apple": 4,
+              "bread": 4
+            },
+            "confirmedMeals": 0,
+            "pilotRegistered": 2,
+            "pilotCompleted": 0,
+            "activePilotIntents": 2,
+            "personalGoals": {
+              "jonas": [
+                {
+                  "id": "NOURISH",
+                  "status": "UNMET",
+                  "availableActions": 0
+                }
+              ],
+              "lea": [],
+              "mia": [
+                {
+                  "id": "NOURISH",
+                  "status": "UNMET",
+                  "availableActions": 0
+                }
+              ],
+              "nora": [
+                {
+                  "id": "NOURISH",
+                  "status": "UNMET",
+                  "availableActions": 0
+                }
+              ],
+              "sarah": [
+                {
+                  "id": "NOURISH",
+                  "status": "UNMET",
+                  "availableActions": 0
+                }
+              ],
+              "tim": []
+            }
+          },
+          "measurement": {
+            "wallMs": 241,
+            "cpuMs": 317,
+            "cpuMsPerSimMinute": 105.77,
+            "storageBeforeBytes": 856968,
+            "storageAfterBytes": 1277208,
+            "storageDeltaBytes": 420240,
+            "journalEventDelta": 45,
+            "dispatch": {
+              "advanceCalls": 1,
+              "requestedMinutes": 3,
+              "optionalTaskSelections": {
+                "GARDEN": 1,
+                "NONE": 2
+              },
+              "totalMs": 241,
+              "phases": [
+                {
+                  "name": "intentions",
+                  "calls": 3,
+                  "totalMs": 70,
+                  "avgMs": 23.2
+                },
+                {
+                  "name": "goalPilot",
+                  "calls": 3,
+                  "totalMs": 43,
+                  "avgMs": 14.33
+                },
+                {
+                  "name": "care",
+                  "calls": 3,
+                  "totalMs": 16,
+                  "avgMs": 5.49
+                },
+                {
+                  "name": "food",
+                  "calls": 3,
+                  "totalMs": 6,
+                  "avgMs": 1.84
+                },
+                {
+                  "name": "procurement",
+                  "calls": 3,
+                  "totalMs": 4,
+                  "avgMs": 1.42
+                },
+                {
+                  "name": "foodSocial",
+                  "calls": 3,
+                  "totalMs": 1,
+                  "avgMs": 0.18
+                },
+                {
+                  "name": "foodSupply",
+                  "calls": 3,
+                  "totalMs": 1,
+                  "avgMs": 0.26
+                },
+                {
+                  "name": "travelInterruptions",
+                  "calls": 3,
+                  "totalMs": 1,
+                  "avgMs": 0.45
+                },
+                {
+                  "name": "water",
+                  "calls": 3,
+                  "totalMs": 1,
+                  "avgMs": 0.17
+                },
+                {
+                  "name": "waterProperty",
+                  "calls": 3,
+                  "totalMs": 1,
+                  "avgMs": 0.22
+                },
+                {
+                  "name": "archive",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.06
+                },
+                {
+                  "name": "careObserve",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.09
+                },
+                {
+                  "name": "construction",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.08
+                },
+                {
+                  "name": "cottageSupply",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0
+                },
+                {
+                  "name": "externalVisitor",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.03
+                },
+                {
+                  "name": "furnishings",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.04
+                },
+                {
+                  "name": "intentReconcile",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.12
+                },
+                {
+                  "name": "livelihoodOffers",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.1
+                },
+                {
+                  "name": "market",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.02
+                },
+                {
+                  "name": "prospectiveResidents",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.08
+                },
+                {
+                  "name": "supplier",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.03
+                },
+                {
+                  "name": "visitorApproach",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.07
+                },
+                {
+                  "name": "visitorInvitation",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0
+                },
+                {
+                  "name": "workContinuation",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.14
+                }
+              ],
+              "otherMs": 96
+            }
+          },
+          "verified": true,
+          "restarted": true,
+          "stateHash": "30c3cfb40afd6a444723dad71f4bac99a5037631211f59e47d0b5d80a386a133"
+        }
+      ]
+    },
+    {
+      "seed": 41,
+      "arms": [
+        {
+          "mode": "CURRENT_AUTO",
+          "seed": 41,
+          "minutes": 3,
+          "initial": {
+            "simMinute": 480,
+            "worldVersion": 11,
+            "residents": [
+              "jonas",
+              "lea",
+              "mia",
+              "nora",
+              "sarah",
+              "tim"
+            ],
+            "governmentEstablished": true,
+            "constructionCount": 0,
+            "pantryStock": {
+              "apple": 4,
+              "bread": 4
+            },
+            "confirmedMeals": 0,
+            "pilotRegistered": 0,
+            "pilotCompleted": 0,
+            "activePilotIntents": 0,
+            "personalGoals": {
+              "jonas": [
+                {
+                  "id": "NOURISH",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                }
+              ],
+              "lea": [
+                {
+                  "id": "NOURISH",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                },
+                {
+                  "id": "RECOVER",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                },
+                {
+                  "id": "IMPROVE",
+                  "status": "POSSIBLE",
+                  "availableActions": 4
+                },
+                {
+                  "id": "CULTIVATE",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                },
+                {
+                  "id": "CONNECT",
+                  "status": "POSSIBLE",
+                  "availableActions": 5
+                },
+                {
+                  "id": "EXPLORE",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                }
+              ],
+              "mia": [
+                {
+                  "id": "NOURISH",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                },
+                {
+                  "id": "IMPROVE",
+                  "status": "POSSIBLE",
+                  "availableActions": 4
+                },
+                {
+                  "id": "CONNECT",
+                  "status": "POSSIBLE",
+                  "availableActions": 5
+                },
+                {
+                  "id": "CULTIVATE",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                },
+                {
+                  "id": "EXPLORE",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                },
+                {
+                  "id": "RECOVER",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                }
+              ],
+              "nora": [
+                {
+                  "id": "NOURISH",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                }
+              ],
+              "sarah": [
+                {
+                  "id": "NOURISH",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                }
+              ],
+              "tim": [
+                {
+                  "id": "NOURISH",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                },
+                {
+                  "id": "IMPROVE",
+                  "status": "POSSIBLE",
+                  "availableActions": 4
+                },
+                {
+                  "id": "CULTIVATE",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                },
+                {
+                  "id": "CONNECT",
+                  "status": "POSSIBLE",
+                  "availableActions": 5
+                },
+                {
+                  "id": "EXPLORE",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                },
+                {
+                  "id": "RECOVER",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                }
+              ]
+            }
+          },
+          "result": {
+            "simMinute": 483,
+            "worldVersion": 52,
+            "residents": [
+              "jonas",
+              "lea",
+              "mia",
+              "nora",
+              "sarah",
+              "tim"
+            ],
+            "governmentEstablished": true,
+            "constructionCount": 0,
+            "pantryStock": {
+              "apple": 4,
+              "bread": 4
+            },
+            "confirmedMeals": 0,
+            "pilotRegistered": 0,
+            "pilotCompleted": 0,
+            "activePilotIntents": 0,
+            "personalGoals": {
+              "jonas": [
+                {
+                  "id": "NOURISH",
+                  "status": "UNMET",
+                  "availableActions": 0
+                }
+              ],
+              "lea": [],
+              "mia": [
+                {
+                  "id": "NOURISH",
+                  "status": "UNMET",
+                  "availableActions": 0
+                }
+              ],
+              "nora": [
+                {
+                  "id": "NOURISH",
+                  "status": "UNMET",
+                  "availableActions": 0
+                }
+              ],
+              "sarah": [
+                {
+                  "id": "NOURISH",
+                  "status": "UNMET",
+                  "availableActions": 0
+                }
+              ],
+              "tim": []
+            }
+          },
+          "measurement": {
+            "wallMs": 187,
+            "cpuMs": 259,
+            "cpuMsPerSimMinute": 86.38,
+            "storageBeforeBytes": 927008,
+            "storageAfterBytes": 1330768,
+            "storageDeltaBytes": 403760,
+            "journalEventDelta": 41,
+            "dispatch": {
+              "advanceCalls": 1,
+              "requestedMinutes": 3,
+              "optionalTaskSelections": {
+                "GARDEN": 1,
+                "NONE": 2
+              },
+              "totalMs": 187,
+              "phases": [
+                {
+                  "name": "intentions",
+                  "calls": 3,
+                  "totalMs": 28,
+                  "avgMs": 9.48
+                },
+                {
+                  "name": "care",
+                  "calls": 3,
+                  "totalMs": 22,
+                  "avgMs": 7.21
+                },
+                {
+                  "name": "waterProperty",
+                  "calls": 3,
+                  "totalMs": 17,
+                  "avgMs": 5.51
+                },
+                {
+                  "name": "food",
+                  "calls": 3,
+                  "totalMs": 6,
+                  "avgMs": 1.92
+                },
+                {
+                  "name": "procurement",
+                  "calls": 3,
+                  "totalMs": 4,
+                  "avgMs": 1.44
+                },
+                {
+                  "name": "foodSocial",
+                  "calls": 3,
+                  "totalMs": 1,
+                  "avgMs": 0.2
+                },
+                {
+                  "name": "foodSupply",
+                  "calls": 3,
+                  "totalMs": 1,
+                  "avgMs": 0.21
+                },
+                {
+                  "name": "governance",
+                  "calls": 3,
+                  "totalMs": 1,
+                  "avgMs": 0.42
+                },
+                {
+                  "name": "settlement",
+                  "calls": 3,
+                  "totalMs": 1,
+                  "avgMs": 0.42
+                },
+                {
+                  "name": "travelInterruptions",
+                  "calls": 3,
+                  "totalMs": 1,
+                  "avgMs": 0.24
+                },
+                {
+                  "name": "water",
+                  "calls": 3,
+                  "totalMs": 1,
+                  "avgMs": 0.17
+                },
+                {
+                  "name": "archive",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.07
+                },
+                {
+                  "name": "careObserve",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.04
+                },
+                {
+                  "name": "construction",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.1
+                },
+                {
+                  "name": "cottageSupply",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0
+                },
+                {
+                  "name": "externalVisitor",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.04
+                },
+                {
+                  "name": "furnishings",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.04
+                },
+                {
+                  "name": "intentReconcile",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.06
+                },
+                {
+                  "name": "livelihoodOffers",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.04
+                },
+                {
+                  "name": "market",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.02
+                },
+                {
+                  "name": "prospectiveResidents",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.08
+                },
+                {
+                  "name": "supplier",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.01
+                },
+                {
+                  "name": "visitorApproach",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.06
+                },
+                {
+                  "name": "visitorInvitation",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0
+                },
+                {
+                  "name": "workContinuation",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.12
+                }
+              ],
+              "otherMs": 104
+            }
+          },
+          "verified": true,
+          "restarted": true,
+          "stateHash": "734a4b3949e08c6f2b6c4f0ce426ebf77462537674bf85269b05297618cb93c0"
+        },
+        {
+          "mode": "OPEN_NO_PILOT",
+          "seed": 41,
+          "minutes": 3,
+          "initial": {
+            "simMinute": 480,
+            "worldVersion": 10,
+            "residents": [
+              "jonas",
+              "lea",
+              "mia",
+              "nora",
+              "sarah",
+              "tim"
+            ],
+            "governmentEstablished": false,
+            "constructionCount": 0,
+            "pantryStock": {
+              "apple": 4,
+              "bread": 4
+            },
+            "confirmedMeals": 0,
+            "pilotRegistered": 0,
+            "pilotCompleted": 0,
+            "activePilotIntents": 0,
+            "personalGoals": {
+              "jonas": [
+                {
+                  "id": "NOURISH",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                }
+              ],
+              "lea": [
+                {
+                  "id": "NOURISH",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                },
+                {
+                  "id": "RECOVER",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                },
+                {
+                  "id": "IMPROVE",
+                  "status": "POSSIBLE",
+                  "availableActions": 5
+                },
+                {
+                  "id": "CULTIVATE",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                },
+                {
+                  "id": "CONNECT",
+                  "status": "POSSIBLE",
+                  "availableActions": 5
+                },
+                {
+                  "id": "EXPLORE",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                }
+              ],
+              "mia": [
+                {
+                  "id": "NOURISH",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                },
+                {
+                  "id": "IMPROVE",
+                  "status": "POSSIBLE",
+                  "availableActions": 5
+                },
+                {
+                  "id": "CONNECT",
+                  "status": "POSSIBLE",
+                  "availableActions": 5
+                },
+                {
+                  "id": "CULTIVATE",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                },
+                {
+                  "id": "EXPLORE",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                },
+                {
+                  "id": "RECOVER",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                }
+              ],
+              "nora": [
+                {
+                  "id": "NOURISH",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                }
+              ],
+              "sarah": [
+                {
+                  "id": "NOURISH",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                }
+              ],
+              "tim": [
+                {
+                  "id": "NOURISH",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                },
+                {
+                  "id": "IMPROVE",
+                  "status": "POSSIBLE",
+                  "availableActions": 5
+                },
+                {
+                  "id": "CULTIVATE",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                },
+                {
+                  "id": "CONNECT",
+                  "status": "POSSIBLE",
+                  "availableActions": 5
+                },
+                {
+                  "id": "EXPLORE",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                },
+                {
+                  "id": "RECOVER",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                }
+              ]
+            }
+          },
+          "result": {
+            "simMinute": 483,
+            "worldVersion": 51,
+            "residents": [
+              "jonas",
+              "lea",
+              "mia",
+              "nora",
+              "sarah",
+              "tim"
+            ],
+            "governmentEstablished": false,
+            "constructionCount": 0,
+            "pantryStock": {
+              "apple": 4,
+              "bread": 4
+            },
+            "confirmedMeals": 0,
+            "pilotRegistered": 0,
+            "pilotCompleted": 0,
+            "activePilotIntents": 0,
+            "personalGoals": {
+              "jonas": [
+                {
+                  "id": "NOURISH",
+                  "status": "UNMET",
+                  "availableActions": 0
+                }
+              ],
+              "lea": [],
+              "mia": [
+                {
+                  "id": "NOURISH",
+                  "status": "UNMET",
+                  "availableActions": 0
+                }
+              ],
+              "nora": [
+                {
+                  "id": "NOURISH",
+                  "status": "UNMET",
+                  "availableActions": 0
+                }
+              ],
+              "sarah": [
+                {
+                  "id": "NOURISH",
+                  "status": "UNMET",
+                  "availableActions": 0
+                }
+              ],
+              "tim": []
+            }
+          },
+          "measurement": {
+            "wallMs": 159,
+            "cpuMs": 176,
+            "cpuMsPerSimMinute": 58.57,
+            "storageBeforeBytes": 856968,
+            "storageAfterBytes": 1244248,
+            "storageDeltaBytes": 387280,
+            "journalEventDelta": 41,
+            "dispatch": {
+              "advanceCalls": 1,
+              "requestedMinutes": 3,
+              "optionalTaskSelections": {
+                "GARDEN": 1,
+                "NONE": 2
+              },
+              "totalMs": 158,
+              "phases": [
+                {
+                  "name": "intentions",
+                  "calls": 3,
+                  "totalMs": 26,
+                  "avgMs": 8.53
+                },
+                {
+                  "name": "care",
+                  "calls": 3,
+                  "totalMs": 17,
+                  "avgMs": 5.64
+                },
+                {
+                  "name": "waterProperty",
+                  "calls": 3,
+                  "totalMs": 13,
+                  "avgMs": 4.44
+                },
+                {
+                  "name": "food",
+                  "calls": 3,
+                  "totalMs": 7,
+                  "avgMs": 2.25
+                },
+                {
+                  "name": "procurement",
+                  "calls": 3,
+                  "totalMs": 4,
+                  "avgMs": 1.5
+                },
+                {
+                  "name": "construction",
+                  "calls": 3,
+                  "totalMs": 1,
+                  "avgMs": 0.22
+                },
+                {
+                  "name": "foodSocial",
+                  "calls": 3,
+                  "totalMs": 1,
+                  "avgMs": 0.2
+                },
+                {
+                  "name": "foodSupply",
+                  "calls": 3,
+                  "totalMs": 1,
+                  "avgMs": 0.18
+                },
+                {
+                  "name": "travelInterruptions",
+                  "calls": 3,
+                  "totalMs": 1,
+                  "avgMs": 0.42
+                },
+                {
+                  "name": "archive",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.06
+                },
+                {
+                  "name": "careObserve",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.06
+                },
+                {
+                  "name": "cottageSupply",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0
+                },
+                {
+                  "name": "externalVisitor",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.04
+                },
+                {
+                  "name": "furnishings",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.05
+                },
+                {
+                  "name": "intentReconcile",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.04
+                },
+                {
+                  "name": "livelihoodOffers",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.04
+                },
+                {
+                  "name": "market",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.01
+                },
+                {
+                  "name": "prospectiveResidents",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.07
+                },
+                {
+                  "name": "supplier",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.01
+                },
+                {
+                  "name": "visitorApproach",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.05
+                },
+                {
+                  "name": "visitorInvitation",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0
+                },
+                {
+                  "name": "water",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.13
+                },
+                {
+                  "name": "workContinuation",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.09
+                }
+              ],
+              "otherMs": 86
+            }
+          },
+          "verified": true,
+          "restarted": true,
+          "stateHash": "5a2643ac777f1cccf4291feb1277aafee60cbe9348d517e6269f9afcf80b4518"
+        },
+        {
+          "mode": "OPEN_WITH_EXISTING_PILOT",
+          "seed": 41,
+          "minutes": 3,
+          "initial": {
+            "simMinute": 480,
+            "worldVersion": 10,
+            "residents": [
+              "jonas",
+              "lea",
+              "mia",
+              "nora",
+              "sarah",
+              "tim"
+            ],
+            "governmentEstablished": false,
+            "constructionCount": 0,
+            "pantryStock": {
+              "apple": 4,
+              "bread": 4
+            },
+            "confirmedMeals": 0,
+            "pilotRegistered": 0,
+            "pilotCompleted": 0,
+            "activePilotIntents": 0,
+            "personalGoals": {
+              "jonas": [
+                {
+                  "id": "NOURISH",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                }
+              ],
+              "lea": [
+                {
+                  "id": "NOURISH",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                },
+                {
+                  "id": "RECOVER",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                },
+                {
+                  "id": "IMPROVE",
+                  "status": "POSSIBLE",
+                  "availableActions": 5
+                },
+                {
+                  "id": "CULTIVATE",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                },
+                {
+                  "id": "CONNECT",
+                  "status": "POSSIBLE",
+                  "availableActions": 5
+                },
+                {
+                  "id": "EXPLORE",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                }
+              ],
+              "mia": [
+                {
+                  "id": "NOURISH",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                },
+                {
+                  "id": "IMPROVE",
+                  "status": "POSSIBLE",
+                  "availableActions": 5
+                },
+                {
+                  "id": "CONNECT",
+                  "status": "POSSIBLE",
+                  "availableActions": 5
+                },
+                {
+                  "id": "CULTIVATE",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                },
+                {
+                  "id": "EXPLORE",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                },
+                {
+                  "id": "RECOVER",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                }
+              ],
+              "nora": [
+                {
+                  "id": "NOURISH",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                }
+              ],
+              "sarah": [
+                {
+                  "id": "NOURISH",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                }
+              ],
+              "tim": [
+                {
+                  "id": "NOURISH",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                },
+                {
+                  "id": "IMPROVE",
+                  "status": "POSSIBLE",
+                  "availableActions": 5
+                },
+                {
+                  "id": "CULTIVATE",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                },
+                {
+                  "id": "CONNECT",
+                  "status": "POSSIBLE",
+                  "availableActions": 5
+                },
+                {
+                  "id": "EXPLORE",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                },
+                {
+                  "id": "RECOVER",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                }
+              ]
+            }
+          },
+          "result": {
+            "simMinute": 483,
+            "worldVersion": 55,
+            "residents": [
+              "jonas",
+              "lea",
+              "mia",
+              "nora",
+              "sarah",
+              "tim"
+            ],
+            "governmentEstablished": false,
+            "constructionCount": 0,
+            "pantryStock": {
+              "apple": 4,
+              "bread": 4
+            },
+            "confirmedMeals": 0,
+            "pilotRegistered": 2,
+            "pilotCompleted": 0,
+            "activePilotIntents": 2,
+            "personalGoals": {
+              "jonas": [
+                {
+                  "id": "NOURISH",
+                  "status": "UNMET",
+                  "availableActions": 0
+                }
+              ],
+              "lea": [],
+              "mia": [
+                {
+                  "id": "NOURISH",
+                  "status": "UNMET",
+                  "availableActions": 0
+                }
+              ],
+              "nora": [
+                {
+                  "id": "NOURISH",
+                  "status": "UNMET",
+                  "availableActions": 0
+                }
+              ],
+              "sarah": [
+                {
+                  "id": "NOURISH",
+                  "status": "UNMET",
+                  "availableActions": 0
+                }
+              ],
+              "tim": []
+            }
+          },
+          "measurement": {
+            "wallMs": 276,
+            "cpuMs": 296,
+            "cpuMsPerSimMinute": 98.78,
+            "storageBeforeBytes": 856968,
+            "storageAfterBytes": 1277208,
+            "storageDeltaBytes": 420240,
+            "journalEventDelta": 45,
+            "dispatch": {
+              "advanceCalls": 1,
+              "requestedMinutes": 3,
+              "optionalTaskSelections": {
+                "GARDEN": 1,
+                "NONE": 2
+              },
+              "totalMs": 276,
+              "phases": [
+                {
+                  "name": "intentions",
+                  "calls": 3,
+                  "totalMs": 90,
+                  "avgMs": 29.87
+                },
+                {
+                  "name": "goalPilot",
+                  "calls": 3,
+                  "totalMs": 50,
+                  "avgMs": 16.8
+                },
+                {
+                  "name": "care",
+                  "calls": 3,
+                  "totalMs": 20,
+                  "avgMs": 6.63
+                },
+                {
+                  "name": "food",
+                  "calls": 3,
+                  "totalMs": 9,
+                  "avgMs": 2.92
+                },
+                {
+                  "name": "procurement",
+                  "calls": 3,
+                  "totalMs": 6,
+                  "avgMs": 2.08
+                },
+                {
+                  "name": "travelInterruptions",
+                  "calls": 3,
+                  "totalMs": 2,
+                  "avgMs": 0.51
+                },
+                {
+                  "name": "foodSocial",
+                  "calls": 3,
+                  "totalMs": 1,
+                  "avgMs": 0.24
+                },
+                {
+                  "name": "foodSupply",
+                  "calls": 3,
+                  "totalMs": 1,
+                  "avgMs": 0.25
+                },
+                {
+                  "name": "waterProperty",
+                  "calls": 3,
+                  "totalMs": 1,
+                  "avgMs": 0.31
+                },
+                {
+                  "name": "archive",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.11
+                },
+                {
+                  "name": "careObserve",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.08
+                },
+                {
+                  "name": "construction",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.09
+                },
+                {
+                  "name": "cottageSupply",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0
+                },
+                {
+                  "name": "externalVisitor",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.04
+                },
+                {
+                  "name": "furnishings",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.04
+                },
+                {
+                  "name": "intentReconcile",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.1
+                },
+                {
+                  "name": "livelihoodOffers",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.04
+                },
+                {
+                  "name": "market",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.02
+                },
+                {
+                  "name": "prospectiveResidents",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.09
+                },
+                {
+                  "name": "supplier",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.01
+                },
+                {
+                  "name": "visitorApproach",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.06
+                },
+                {
+                  "name": "visitorInvitation",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0
+                },
+                {
+                  "name": "water",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.16
+                },
+                {
+                  "name": "workContinuation",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.09
+                }
+              ],
+              "otherMs": 95
+            }
+          },
+          "verified": true,
+          "restarted": true,
+          "stateHash": "d5c9948e361574eed5fe33cdd3f53a4b162373a6426990687bf667a71fd09e99"
+        }
+      ]
+    },
+    {
+      "seed": 73,
+      "arms": [
+        {
+          "mode": "CURRENT_AUTO",
+          "seed": 73,
+          "minutes": 3,
+          "initial": {
+            "simMinute": 480,
+            "worldVersion": 11,
+            "residents": [
+              "jonas",
+              "lea",
+              "mia",
+              "nora",
+              "sarah",
+              "tim"
+            ],
+            "governmentEstablished": true,
+            "constructionCount": 0,
+            "pantryStock": {
+              "apple": 4,
+              "bread": 4
+            },
+            "confirmedMeals": 0,
+            "pilotRegistered": 0,
+            "pilotCompleted": 0,
+            "activePilotIntents": 0,
+            "personalGoals": {
+              "jonas": [
+                {
+                  "id": "NOURISH",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                }
+              ],
+              "lea": [
+                {
+                  "id": "NOURISH",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                },
+                {
+                  "id": "IMPROVE",
+                  "status": "POSSIBLE",
+                  "availableActions": 4
+                },
+                {
+                  "id": "RECOVER",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                },
+                {
+                  "id": "CULTIVATE",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                },
+                {
+                  "id": "CONNECT",
+                  "status": "POSSIBLE",
+                  "availableActions": 5
+                },
+                {
+                  "id": "EXPLORE",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                }
+              ],
+              "mia": [
+                {
+                  "id": "NOURISH",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                },
+                {
+                  "id": "CONNECT",
+                  "status": "POSSIBLE",
+                  "availableActions": 5
+                },
+                {
+                  "id": "IMPROVE",
+                  "status": "POSSIBLE",
+                  "availableActions": 4
+                },
+                {
+                  "id": "CULTIVATE",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                },
+                {
+                  "id": "EXPLORE",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                },
+                {
+                  "id": "RECOVER",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                }
+              ],
+              "nora": [
+                {
+                  "id": "NOURISH",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                }
+              ],
+              "sarah": [
+                {
+                  "id": "NOURISH",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                }
+              ],
+              "tim": [
+                {
+                  "id": "NOURISH",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                },
+                {
+                  "id": "CULTIVATE",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                },
+                {
+                  "id": "CONNECT",
+                  "status": "POSSIBLE",
+                  "availableActions": 5
+                },
+                {
+                  "id": "IMPROVE",
+                  "status": "POSSIBLE",
+                  "availableActions": 4
+                },
+                {
+                  "id": "RECOVER",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                },
+                {
+                  "id": "EXPLORE",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                }
+              ]
+            }
+          },
+          "result": {
+            "simMinute": 483,
+            "worldVersion": 52,
+            "residents": [
+              "jonas",
+              "lea",
+              "mia",
+              "nora",
+              "sarah",
+              "tim"
+            ],
+            "governmentEstablished": true,
+            "constructionCount": 0,
+            "pantryStock": {
+              "apple": 4,
+              "bread": 4
+            },
+            "confirmedMeals": 0,
+            "pilotRegistered": 0,
+            "pilotCompleted": 0,
+            "activePilotIntents": 0,
+            "personalGoals": {
+              "jonas": [
+                {
+                  "id": "NOURISH",
+                  "status": "UNMET",
+                  "availableActions": 0
+                }
+              ],
+              "lea": [],
+              "mia": [
+                {
+                  "id": "NOURISH",
+                  "status": "UNMET",
+                  "availableActions": 0
+                }
+              ],
+              "nora": [
+                {
+                  "id": "NOURISH",
+                  "status": "UNMET",
+                  "availableActions": 0
+                }
+              ],
+              "sarah": [
+                {
+                  "id": "NOURISH",
+                  "status": "UNMET",
+                  "availableActions": 0
+                }
+              ],
+              "tim": []
+            }
+          },
+          "measurement": {
+            "wallMs": 147,
+            "cpuMs": 149,
+            "cpuMsPerSimMinute": 49.83,
+            "storageBeforeBytes": 927008,
+            "storageAfterBytes": 1330768,
+            "storageDeltaBytes": 403760,
+            "journalEventDelta": 41,
+            "dispatch": {
+              "advanceCalls": 1,
+              "requestedMinutes": 3,
+              "optionalTaskSelections": {
+                "GARDEN": 1,
+                "NONE": 2
+              },
+              "totalMs": 147,
+              "phases": [
+                {
+                  "name": "intentions",
+                  "calls": 3,
+                  "totalMs": 23,
+                  "avgMs": 7.8
+                },
+                {
+                  "name": "care",
+                  "calls": 3,
+                  "totalMs": 16,
+                  "avgMs": 5.17
+                },
+                {
+                  "name": "waterProperty",
+                  "calls": 3,
+                  "totalMs": 11,
+                  "avgMs": 3.76
+                },
+                {
+                  "name": "food",
+                  "calls": 3,
+                  "totalMs": 6,
+                  "avgMs": 1.93
+                },
+                {
+                  "name": "procurement",
+                  "calls": 3,
+                  "totalMs": 6,
+                  "avgMs": 1.85
+                },
+                {
+                  "name": "foodSocial",
+                  "calls": 3,
+                  "totalMs": 1,
+                  "avgMs": 0.19
+                },
+                {
+                  "name": "foodSupply",
+                  "calls": 3,
+                  "totalMs": 1,
+                  "avgMs": 0.2
+                },
+                {
+                  "name": "governance",
+                  "calls": 3,
+                  "totalMs": 1,
+                  "avgMs": 0.36
+                },
+                {
+                  "name": "settlement",
+                  "calls": 3,
+                  "totalMs": 1,
+                  "avgMs": 0.33
+                },
+                {
+                  "name": "archive",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.05
+                },
+                {
+                  "name": "careObserve",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.03
+                },
+                {
+                  "name": "construction",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.11
+                },
+                {
+                  "name": "cottageSupply",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0
+                },
+                {
+                  "name": "externalVisitor",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.03
+                },
+                {
+                  "name": "furnishings",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.03
+                },
+                {
+                  "name": "intentReconcile",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.04
+                },
+                {
+                  "name": "livelihoodOffers",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.03
+                },
+                {
+                  "name": "market",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.01
+                },
+                {
+                  "name": "prospectiveResidents",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.06
+                },
+                {
+                  "name": "supplier",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.01
+                },
+                {
+                  "name": "travelInterruptions",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.16
+                },
+                {
+                  "name": "visitorApproach",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.05
+                },
+                {
+                  "name": "visitorInvitation",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0
+                },
+                {
+                  "name": "water",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.13
+                },
+                {
+                  "name": "workContinuation",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.08
+                }
+              ],
+              "otherMs": 79
+            }
+          },
+          "verified": true,
+          "restarted": true,
+          "stateHash": "4b332a0d60743b3cf052a1f18c0c1eb068f92afdb509ab9da3b40ced9e5bcbd5"
+        },
+        {
+          "mode": "OPEN_NO_PILOT",
+          "seed": 73,
+          "minutes": 3,
+          "initial": {
+            "simMinute": 480,
+            "worldVersion": 10,
+            "residents": [
+              "jonas",
+              "lea",
+              "mia",
+              "nora",
+              "sarah",
+              "tim"
+            ],
+            "governmentEstablished": false,
+            "constructionCount": 0,
+            "pantryStock": {
+              "apple": 4,
+              "bread": 4
+            },
+            "confirmedMeals": 0,
+            "pilotRegistered": 0,
+            "pilotCompleted": 0,
+            "activePilotIntents": 0,
+            "personalGoals": {
+              "jonas": [
+                {
+                  "id": "NOURISH",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                }
+              ],
+              "lea": [
+                {
+                  "id": "NOURISH",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                },
+                {
+                  "id": "IMPROVE",
+                  "status": "POSSIBLE",
+                  "availableActions": 5
+                },
+                {
+                  "id": "RECOVER",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                },
+                {
+                  "id": "CULTIVATE",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                },
+                {
+                  "id": "CONNECT",
+                  "status": "POSSIBLE",
+                  "availableActions": 5
+                },
+                {
+                  "id": "EXPLORE",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                }
+              ],
+              "mia": [
+                {
+                  "id": "NOURISH",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                },
+                {
+                  "id": "CONNECT",
+                  "status": "POSSIBLE",
+                  "availableActions": 5
+                },
+                {
+                  "id": "IMPROVE",
+                  "status": "POSSIBLE",
+                  "availableActions": 5
+                },
+                {
+                  "id": "CULTIVATE",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                },
+                {
+                  "id": "EXPLORE",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                },
+                {
+                  "id": "RECOVER",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                }
+              ],
+              "nora": [
+                {
+                  "id": "NOURISH",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                }
+              ],
+              "sarah": [
+                {
+                  "id": "NOURISH",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                }
+              ],
+              "tim": [
+                {
+                  "id": "NOURISH",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                },
+                {
+                  "id": "CULTIVATE",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                },
+                {
+                  "id": "CONNECT",
+                  "status": "POSSIBLE",
+                  "availableActions": 5
+                },
+                {
+                  "id": "IMPROVE",
+                  "status": "POSSIBLE",
+                  "availableActions": 5
+                },
+                {
+                  "id": "RECOVER",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                },
+                {
+                  "id": "EXPLORE",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                }
+              ]
+            }
+          },
+          "result": {
+            "simMinute": 483,
+            "worldVersion": 51,
+            "residents": [
+              "jonas",
+              "lea",
+              "mia",
+              "nora",
+              "sarah",
+              "tim"
+            ],
+            "governmentEstablished": false,
+            "constructionCount": 0,
+            "pantryStock": {
+              "apple": 4,
+              "bread": 4
+            },
+            "confirmedMeals": 0,
+            "pilotRegistered": 0,
+            "pilotCompleted": 0,
+            "activePilotIntents": 0,
+            "personalGoals": {
+              "jonas": [
+                {
+                  "id": "NOURISH",
+                  "status": "UNMET",
+                  "availableActions": 0
+                }
+              ],
+              "lea": [],
+              "mia": [
+                {
+                  "id": "NOURISH",
+                  "status": "UNMET",
+                  "availableActions": 0
+                }
+              ],
+              "nora": [
+                {
+                  "id": "NOURISH",
+                  "status": "UNMET",
+                  "availableActions": 0
+                }
+              ],
+              "sarah": [
+                {
+                  "id": "NOURISH",
+                  "status": "UNMET",
+                  "availableActions": 0
+                }
+              ],
+              "tim": []
+            }
+          },
+          "measurement": {
+            "wallMs": 153,
+            "cpuMs": 157,
+            "cpuMsPerSimMinute": 52.4,
+            "storageBeforeBytes": 856968,
+            "storageAfterBytes": 1244248,
+            "storageDeltaBytes": 387280,
+            "journalEventDelta": 41,
+            "dispatch": {
+              "advanceCalls": 1,
+              "requestedMinutes": 3,
+              "optionalTaskSelections": {
+                "GARDEN": 1,
+                "NONE": 2
+              },
+              "totalMs": 152,
+              "phases": [
+                {
+                  "name": "intentions",
+                  "calls": 3,
+                  "totalMs": 28,
+                  "avgMs": 9.49
+                },
+                {
+                  "name": "care",
+                  "calls": 3,
+                  "totalMs": 16,
+                  "avgMs": 5.41
+                },
+                {
+                  "name": "waterProperty",
+                  "calls": 3,
+                  "totalMs": 10,
+                  "avgMs": 3.44
+                },
+                {
+                  "name": "food",
+                  "calls": 3,
+                  "totalMs": 7,
+                  "avgMs": 2.3
+                },
+                {
+                  "name": "procurement",
+                  "calls": 3,
+                  "totalMs": 5,
+                  "avgMs": 1.64
+                },
+                {
+                  "name": "foodSocial",
+                  "calls": 3,
+                  "totalMs": 1,
+                  "avgMs": 0.19
+                },
+                {
+                  "name": "foodSupply",
+                  "calls": 3,
+                  "totalMs": 1,
+                  "avgMs": 0.19
+                },
+                {
+                  "name": "travelInterruptions",
+                  "calls": 3,
+                  "totalMs": 1,
+                  "avgMs": 0.45
+                },
+                {
+                  "name": "archive",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.07
+                },
+                {
+                  "name": "careObserve",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.06
+                },
+                {
+                  "name": "construction",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.16
+                },
+                {
+                  "name": "cottageSupply",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0
+                },
+                {
+                  "name": "externalVisitor",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.04
+                },
+                {
+                  "name": "furnishings",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.04
+                },
+                {
+                  "name": "intentReconcile",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.04
+                },
+                {
+                  "name": "livelihoodOffers",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.04
+                },
+                {
+                  "name": "market",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.02
+                },
+                {
+                  "name": "prospectiveResidents",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.07
+                },
+                {
+                  "name": "supplier",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.01
+                },
+                {
+                  "name": "visitorApproach",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.07
+                },
+                {
+                  "name": "visitorInvitation",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0
+                },
+                {
+                  "name": "water",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.16
+                },
+                {
+                  "name": "workContinuation",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.09
+                }
+              ],
+              "otherMs": 80
+            }
+          },
+          "verified": true,
+          "restarted": true,
+          "stateHash": "cc0ec6de3ceb727bf869924f0a5ccff680926f0d6ff37d5e45c6621b450d88c4"
+        },
+        {
+          "mode": "OPEN_WITH_EXISTING_PILOT",
+          "seed": 73,
+          "minutes": 3,
+          "initial": {
+            "simMinute": 480,
+            "worldVersion": 10,
+            "residents": [
+              "jonas",
+              "lea",
+              "mia",
+              "nora",
+              "sarah",
+              "tim"
+            ],
+            "governmentEstablished": false,
+            "constructionCount": 0,
+            "pantryStock": {
+              "apple": 4,
+              "bread": 4
+            },
+            "confirmedMeals": 0,
+            "pilotRegistered": 0,
+            "pilotCompleted": 0,
+            "activePilotIntents": 0,
+            "personalGoals": {
+              "jonas": [
+                {
+                  "id": "NOURISH",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                }
+              ],
+              "lea": [
+                {
+                  "id": "NOURISH",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                },
+                {
+                  "id": "IMPROVE",
+                  "status": "POSSIBLE",
+                  "availableActions": 5
+                },
+                {
+                  "id": "RECOVER",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                },
+                {
+                  "id": "CULTIVATE",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                },
+                {
+                  "id": "CONNECT",
+                  "status": "POSSIBLE",
+                  "availableActions": 5
+                },
+                {
+                  "id": "EXPLORE",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                }
+              ],
+              "mia": [
+                {
+                  "id": "NOURISH",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                },
+                {
+                  "id": "CONNECT",
+                  "status": "POSSIBLE",
+                  "availableActions": 5
+                },
+                {
+                  "id": "IMPROVE",
+                  "status": "POSSIBLE",
+                  "availableActions": 5
+                },
+                {
+                  "id": "CULTIVATE",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                },
+                {
+                  "id": "EXPLORE",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                },
+                {
+                  "id": "RECOVER",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                }
+              ],
+              "nora": [
+                {
+                  "id": "NOURISH",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                }
+              ],
+              "sarah": [
+                {
+                  "id": "NOURISH",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                }
+              ],
+              "tim": [
+                {
+                  "id": "NOURISH",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                },
+                {
+                  "id": "CULTIVATE",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                },
+                {
+                  "id": "CONNECT",
+                  "status": "POSSIBLE",
+                  "availableActions": 5
+                },
+                {
+                  "id": "IMPROVE",
+                  "status": "POSSIBLE",
+                  "availableActions": 5
+                },
+                {
+                  "id": "RECOVER",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                },
+                {
+                  "id": "EXPLORE",
+                  "status": "POSSIBLE",
+                  "availableActions": 1
+                }
+              ]
+            }
+          },
+          "result": {
+            "simMinute": 483,
+            "worldVersion": 55,
+            "residents": [
+              "jonas",
+              "lea",
+              "mia",
+              "nora",
+              "sarah",
+              "tim"
+            ],
+            "governmentEstablished": false,
+            "constructionCount": 0,
+            "pantryStock": {
+              "apple": 4,
+              "bread": 4
+            },
+            "confirmedMeals": 0,
+            "pilotRegistered": 2,
+            "pilotCompleted": 0,
+            "activePilotIntents": 2,
+            "personalGoals": {
+              "jonas": [
+                {
+                  "id": "NOURISH",
+                  "status": "UNMET",
+                  "availableActions": 0
+                }
+              ],
+              "lea": [],
+              "mia": [
+                {
+                  "id": "NOURISH",
+                  "status": "UNMET",
+                  "availableActions": 0
+                }
+              ],
+              "nora": [
+                {
+                  "id": "NOURISH",
+                  "status": "UNMET",
+                  "availableActions": 0
+                }
+              ],
+              "sarah": [
+                {
+                  "id": "NOURISH",
+                  "status": "UNMET",
+                  "availableActions": 0
+                }
+              ],
+              "tim": []
+            }
+          },
+          "measurement": {
+            "wallMs": 212,
+            "cpuMs": 231,
+            "cpuMsPerSimMinute": 77.05,
+            "storageBeforeBytes": 856968,
+            "storageAfterBytes": 1277208,
+            "storageDeltaBytes": 420240,
+            "journalEventDelta": 45,
+            "dispatch": {
+              "advanceCalls": 1,
+              "requestedMinutes": 3,
+              "optionalTaskSelections": {
+                "GARDEN": 1,
+                "NONE": 2
+              },
+              "totalMs": 212,
+              "phases": [
+                {
+                  "name": "intentions",
+                  "calls": 3,
+                  "totalMs": 64,
+                  "avgMs": 21.4
+                },
+                {
+                  "name": "goalPilot",
+                  "calls": 3,
+                  "totalMs": 34,
+                  "avgMs": 11.33
+                },
+                {
+                  "name": "care",
+                  "calls": 3,
+                  "totalMs": 18,
+                  "avgMs": 6.13
+                },
+                {
+                  "name": "food",
+                  "calls": 3,
+                  "totalMs": 6,
+                  "avgMs": 1.94
+                },
+                {
+                  "name": "procurement",
+                  "calls": 3,
+                  "totalMs": 5,
+                  "avgMs": 1.51
+                },
+                {
+                  "name": "foodSocial",
+                  "calls": 3,
+                  "totalMs": 1,
+                  "avgMs": 0.17
+                },
+                {
+                  "name": "foodSupply",
+                  "calls": 3,
+                  "totalMs": 1,
+                  "avgMs": 0.2
+                },
+                {
+                  "name": "travelInterruptions",
+                  "calls": 3,
+                  "totalMs": 1,
+                  "avgMs": 0.42
+                },
+                {
+                  "name": "waterProperty",
+                  "calls": 3,
+                  "totalMs": 1,
+                  "avgMs": 0.18
+                },
+                {
+                  "name": "archive",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.06
+                },
+                {
+                  "name": "careObserve",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.06
+                },
+                {
+                  "name": "construction",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.08
+                },
+                {
+                  "name": "cottageSupply",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0
+                },
+                {
+                  "name": "externalVisitor",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.03
+                },
+                {
+                  "name": "furnishings",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.03
+                },
+                {
+                  "name": "intentReconcile",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.1
+                },
+                {
+                  "name": "livelihoodOffers",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.04
+                },
+                {
+                  "name": "market",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.01
+                },
+                {
+                  "name": "prospectiveResidents",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.05
+                },
+                {
+                  "name": "supplier",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.01
+                },
+                {
+                  "name": "visitorApproach",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.05
+                },
+                {
+                  "name": "visitorInvitation",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0
+                },
+                {
+                  "name": "water",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.14
+                },
+                {
+                  "name": "workContinuation",
+                  "calls": 3,
+                  "totalMs": 0,
+                  "avgMs": 0.07
+                }
+              ],
+              "otherMs": 80
+            }
+          },
+          "verified": true,
+          "restarted": true,
+          "stateHash": "85614f4a95f4e8384604625ea8a01eb1087fed33aeb2e405b65235bb0aad1e7a"
+        }
+      ]
+    }
+  ]
+}

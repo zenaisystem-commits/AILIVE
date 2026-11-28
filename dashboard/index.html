@@ -1,0 +1,659 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0f120f">
+  <link rel="icon" href="data:,">
+  <title>AI Living World · First Home</title>
+  <link rel="stylesheet" href="editor.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4.5v15l12-7.5z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-step" viewBox="0 0 24 24"><path d="M5 5v14l10-7zM18 5v14"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+    <symbol id="i-fit" viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></symbol>
+    <symbol id="i-left" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M9 4v16"/></symbol>
+    <symbol id="i-right" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M15 4v16"/></symbol>
+    <symbol id="i-bottom" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 14h18"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.6"/><path d="M4.5 20c.8-4 3.8-6 7.5-6s6.700 2 7.500 6"/></symbol>
+    <symbol id="i-room" viewBox="0 0 24 24"><path d="M4 20V5h16v15M4 20h5m4 0h7M9 20v-5h4v5"/></symbol>
+    <symbol id="i-box" viewBox="0 0 24 24"><path d="M12 3l8 4.500v9L12 21l-8-4.500v-9zM4 7.500l8 4.500 8-4.500M12 12v9"/></symbol>
+    <symbol id="i-building" viewBox="0 0 24 24"><path d="M3 20h18M5 20V9l7-5 7 5v11M10 20v-6h4v6"/></symbol>
+    <symbol id="i-guest" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.200"/><path d="M3 20c.6-3.600 3-5.500 6-5.500s5.400 1.900 6 5.500M17 8v6M14 11h6"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></symbol>
+    <symbol id="i-follow" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4"/></symbol>
+    <symbol id="i-keys" viewBox="0 0 24 24"><rect x="2.500" y="6" width="19" height="12" rx="2"/><path d="M6 10h.01M10 10h.01M14 10h.01M18 10h.01M7 14h10"/></symbol>
+    <symbol id="i-key" viewBox="0 0 24 24"><circle cx="8" cy="14" r="4"/><path d="M11 11l9-9M16 6l3 3"/></symbol>
+    <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s3.600-6.500 10-6.500S22 12 22 12s-3.600 6.500-10 6.500S2 12 2 12z"/><circle cx="12" cy="12" r="2.800"/></symbol>
+    <symbol id="i-list" viewBox="0 0 24 24"><path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4M4 20h16M8 16l4-5 3 3 5-7"/></symbol>
+    <symbol id="i-bars" viewBox="0 0 24 24"><path d="M5 20V10M12 20V4M19 20v-7"/></symbol>
+    <symbol id="i-city" viewBox="0 0 24 24"><path d="M3 20h18M5 20V8h6v12M11 20V4h8v16M8 11h.01M8 15h.01M15 8h.01M15 12h.01M15 16h.01"/></symbol>
+    <symbol id="i-ops" viewBox="0 0 24 24"><path d="M3 12h4l2-6 4 12 2-6h6"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.500"/><path d="M12 7v5l3.500 2"/></symbol>
+    <symbol id="i-coins" viewBox="0 0 24 24"><ellipse cx="12" cy="7" rx="7" ry="3"/><path d="M5 7v5c0 1.700 3.100 3 7 3s7-1.300 7-3V7M5 12v5c0 1.700 3.100 3 7 3s7-1.300 7-3v-5"/></symbol>
+    <symbol id="i-task" viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 9h6M9 13h6M9 17h3"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5zM3 13l9 5 9-5"/></symbol>
+    <symbol id="i-map" viewBox="0 0 24 24"><path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2V6zm6-2v14m6-12v14"/></symbol>
+  </defs>
+</svg>
+
+<div id="app" class="app">
+  <header class="topbar" data-testid="topbar">
+    <a class="brand" href="./" aria-label="AI Living World – Weltübersicht" data-testid="brand-link">
+      <span class="brand-mark" aria-hidden="true"><i></i></span>
+      <span class="brand-text"><strong id="worldTitle" data-testid="world-title">AI Living World</strong><small id="worldContext" data-testid="world-context">Weltansicht</small></span>
+    </a>
+
+    <div id="clockControls" class="toolbar transport" aria-label="Simulationssteuerung" role="group">
+      <button id="pause" class="primary transport-main" type="button" disabled data-tip="Simulation anhalten oder fortsetzen · Leertaste" data-testid="pause">Pause</button>
+      <div class="speed-group" role="group" aria-label="Geschwindigkeit">
+        <button type="button" data-speed="1" class="speed selected" aria-pressed="true" disabled data-tip="Normale Geschwindigkeit · Taste 1" data-testid="speed-1x">1×</button>
+        <button type="button" data-speed="2" class="speed" aria-pressed="false" disabled data-tip="Doppelte Geschwindigkeit · Taste 2" data-testid="speed-2x">2×</button>
+        <button type="button" data-speed="4" class="speed" aria-pressed="false" disabled data-tip="Vierfache Geschwindigkeit · Taste 3" data-testid="speed-4x">4×</button>
+      </div>
+      <button id="step" class="ghost icon-text" type="button" disabled data-tip="Eine Simulationsminute vorrücken · Taste N" data-testid="step"><svg class="ico"><use href="#i-step"/></svg><span>+ 1 Min</span></button>
+    </div>
+
+    <section id="worldMetrics" class="metrics" aria-label="Weltstatus">
+      <div class="metric" data-label="Zeit" data-tip="Aktuelle Weltzeit und Tag der Simulation">
+        <svg class="ico"><use href="#i-clock"/></svg>
+        <span class="metric-body"><strong id="time" data-testid="metric-time">–</strong><span class="metric-meta">Tag <span id="day" data-testid="metric-day">–</span></span></span>
+      </div>
+      <div class="metric" data-label="Bewohner" data-tip="Bewohner und freie Zimmer">
+        <svg class="ico"><use href="#i-user"/></svg>
+        <span class="metric-body"><strong id="people" data-testid="metric-people">–</strong><span id="residentSummary" class="metric-meta" data-testid="metric-rooms">Belegung wird geladen …</span></span>
+      </div>
+      <div class="metric" data-label="Kasse" data-tip="Gemeinschaftskasse und reservierte Mittel">
+        <svg class="ico"><use href="#i-coins"/></svg>
+        <span class="metric-body"><strong id="funds" data-testid="metric-funds">–</strong><span id="reservedFunds" class="metric-meta" data-testid="metric-reserved">Vorräte werden geladen …</span><span id="resourceAwareness" class="metric-meta" hidden title="Nominale Versorgungstage nach Sättigungswerten, keine garantierte Reichweite; Vorrat enthält Depot und Transport."></span></span>
+      </div>
+      <div class="metric" data-label="Aufträge" data-tip="Offene Aufträge für Erwerbsarbeit">
+        <svg class="ico"><use href="#i-task"/></svg>
+        <span class="metric-body"><strong id="offers" data-testid="metric-offers">–</strong><span class="metric-meta">Offene Aufträge</span></span>
+      </div>
+    </section>
+
+    <div class="topright">
+      <a id="studioMenuLink" class="ghost studio-menu-return" hidden rel="noreferrer" aria-label="Zum Studio-Hauptmenü zurück">← Hauptmenü</a>
+      <span id="connection" class="status" role="status" data-testid="connection-status">Verbinde …</span>
+      <span id="mind" class="status" data-testid="mind-status">KI-Status ausstehend</span>
+      <button id="ambientAudioToggle" class="ghost icon-text" type="button" aria-pressed="false" data-tip="Dezente Weltklänge ein-/ausschalten" data-testid="ambientAudioToggle"><span>Audio: Aus</span></button>
+      <button id="alphaViewToggle" class="ghost icon-text" type="button" aria-pressed="false" hidden data-tip="Zwischen Lebensansicht und Entwickleransicht mit allen Werkzeugen wechseln · Taste D" data-testid="alphaViewToggle">Entwickleransicht</button>
+      <button id="resetLayout" class="icon-btn" type="button" aria-label="Ansicht zurücksetzen" data-tip="Standardlayout wiederherstellen"><svg class="ico"><use href="#i-fit"/></svg></button>
+      <button id="shortcutsBtn" class="ghost icon-text help-button" type="button" aria-haspopup="dialog" aria-label="Bedienhilfe und Tastenkürzel" data-tip="Bedienhilfe · Taste ?" data-testid="shortcuts-button"><svg class="ico"><use href="#i-keys"/></svg><span>Hilfe</span></button>
+      <button id="settingsBtn" class="icon-btn" type="button" aria-haspopup="dialog" aria-label="Lokalen Zugriff verwalten" data-tip="Lokalen Zugriff verwalten" data-testid="settingsBtn"><svg class="ico"><use href="#i-key"/></svg></button>
+    </div>
+  </header>
+
+  <nav class="world-nav" aria-label="Arbeitsbereiche">
+    <button id="mapOnly" type="button" class="world-nav-button" aria-pressed="false" aria-label="Nur Karte anzeigen"><svg class="ico" aria-hidden="true"><use href="#i-fit"/></svg><span>Karte</span></button>
+    <button id="toggleLeft" class="world-nav-button" type="button" aria-controls="dockLeft" aria-pressed="true" data-testid="toggle-left-dock"><svg class="ico" aria-hidden="true"><use href="#i-user"/></svg><span>Bewohner &amp; Welt</span></button>
+    <button id="toggleRight" class="world-nav-button" type="button" aria-controls="dockRight" aria-pressed="true" data-testid="toggle-right-dock"><svg class="ico" aria-hidden="true"><use href="#i-right"/></svg><span>Details</span></button>
+    <button id="toggleBottom" class="world-nav-button" type="button" aria-controls="dockBottom" aria-pressed="true" data-testid="toggle-bottom-dock"><svg class="ico" aria-hidden="true"><use href="#i-chart"/></svg><span>Auswertung</span></button>
+    <p id="alphaObservationNotice" class="world-mode-note" hidden data-testid="observation-notice"></p>
+    <span id="workspaceHint" class="subtext workspace-hint">Wähle einen Bewohner oder Gegenstand auf der Karte.</span>
+  </nav>
+  <div class="workspace" id="workspace">
+    <!-- LEFT DOCK: world outline -->
+    <aside class="dock dock-left" id="dockLeft" aria-label="Weltübersicht" data-testid="dock-left">
+      <header class="dock-head">
+        <span class="dock-title"><svg class="ico"><use href="#i-layers"/></svg>Welt</span>
+        <button class="icon-btn small" type="button" data-collapse="left" data-tip="Leiste einklappen · Taste L" data-testid="collapse-left-dock"><svg class="ico"><use href="#i-x"/></svg></button>
+      </header>
+      <label class="search" data-tip="Bewohner, Räume und Objekte filtern · Taste /">
+        <svg class="ico"><use href="#i-search"/></svg>
+        <input id="treeSearch" type="search" placeholder="Suchen oder filtern …" autocomplete="off" spellcheck="false" data-testid="tree-search">
+      </label>
+      <div class="dock-body tree" id="tree">
+        <details class="tree-group" open data-group="residents">
+          <summary data-testid="tree-group-residents"><svg class="ico chev"><use href="#i-chevron"/></svg><svg class="ico"><use href="#i-user"/></svg><span id="rosterTitle">Bewohner</span><span id="npcCount" class="count" data-testid="resident-count">–</span></summary>
+          <div id="residents" class="tree-items" data-testid="resident-list"></div>
+          <p id="residentEmpty" class="subtext tree-empty">Bewohner werden geladen …</p>
+        </details>
+        <details class="tree-group" open data-group="guests">
+          <summary data-testid="tree-group-guests"><svg class="ico chev"><use href="#i-chevron"/></svg><svg class="ico"><use href="#i-guest"/></svg><span>Gäste</span><span class="count" id="guestCount">0</span></summary>
+          <div id="treeGuests" class="tree-items"></div>
+        </details>
+        <details class="tree-group" open data-group="rooms">
+          <summary data-testid="tree-group-rooms"><svg class="ico chev"><use href="#i-chevron"/></svg><svg class="ico"><use href="#i-room"/></svg><span>Räume</span><span class="count" id="roomCount">0</span></summary>
+          <div id="treeRooms" class="tree-items"></div>
+        </details>
+        <details class="tree-group" data-group="buildings">
+          <summary data-testid="tree-group-buildings"><svg class="ico chev"><use href="#i-chevron"/></svg><svg class="ico"><use href="#i-building"/></svg><span>Gebäude im Hof</span><span class="count" id="buildingCount">0</span></summary>
+          <div id="treeBuildings" class="tree-items"></div>
+        </details>
+        <details class="tree-group" data-group="objects">
+          <summary data-testid="tree-group-objects"><svg class="ico chev"><use href="#i-chevron"/></svg><svg class="ico"><use href="#i-box"/></svg><span>Einrichtung &amp; Objekte</span><span class="count" id="objectCount">0</span></summary>
+          <div id="treeObjects" class="tree-items"></div>
+        </details>
+        <p id="treeNoMatch" class="subtext tree-empty" hidden>Keine Treffer für diesen Filter.</p>
+      </div>
+    </aside>
+    <div class="splitter splitter-v" data-split="left" role="separator" aria-orientation="vertical" data-tip="Ziehen, um die Breite zu ändern · Doppelklick setzt zurück" data-testid="splitter-left"></div>
+
+    <!-- CENTER -->
+    <div class="center">
+      <section class="viewport scene" id="viewport" aria-labelledby="mapTitle" data-testid="world-viewport">
+        <canvas id="world" width="1200" height="675" tabindex="0" aria-label="Karte der Siedlung" aria-describedby="mapHelp" data-testid="world"></canvas>
+
+        <div class="hud hud-tl">
+          <h2 id="mapTitle">Siedlungskarte</h2>
+          <span id="visitorStatus" class="pill" data-testid="visitor-status">–</span>
+          <span id="weatherStatus" class="pill" data-testid="weather-status" hidden>–</span>
+        </div>
+        <div class="hud hud-tr map-actions" role="group" aria-label="Kartenansicht">
+          <button id="zoomOut" type="button" class="icon-btn zoom-button" aria-label="Karte verkleinern" data-tip="Verkleinern · Taste −" data-testid="zoomOut"><svg class="ico"><use href="#i-minus"/></svg></button>
+          <span id="zoomLevel" class="zoom-level" data-testid="zoom-level">100 %</span>
+          <button id="zoomIn" type="button" class="icon-btn zoom-button" aria-label="Karte vergrößern" data-tip="Vergrößern · Taste +" data-testid="zoomIn"><svg class="ico"><use href="#i-plus"/></svg></button>
+          <span class="sep"></span>
+          <button id="resetCamera" type="button" class="icon-btn" aria-label="Gesamtkarte" data-tip="Gesamtkarte anzeigen · Taste 0" data-testid="resetCamera"><svg class="ico"><use href="#i-fit"/></svg></button>
+          <button id="centerSelection" type="button" class="icon-btn" aria-label="Auf Auswahl zentrieren" data-tip="Ansicht auf die Auswahl zentrieren · Taste C" data-testid="center-selection"><svg class="ico"><use href="#i-follow"/></svg></button>
+          <button id="toggleHeatmap" type="button" class="icon-btn" aria-label="Laufweg-Heatmap umschalten" aria-pressed="false" data-tip="Laufweg- und Engpass-Heatmap ein-/ausblenden · Taste H" data-testid="toggle-heatmap"><svg class="ico"><use href="#i-layers"/></svg></button>
+          <button id="toggleMinimap" type="button" class="icon-btn" aria-label="Minimap umschalten" aria-pressed="false" data-tip="Übersichtskarte (Minimap) ein-/ausblenden" data-testid="toggle-minimap"><svg class="ico"><use href="#i-map"/></svg></button>
+        </div>
+        <div id="minimapWrap" class="hud hud-minimap" hidden>
+          <canvas id="minimapCanvas" width="220" height="124" aria-label="Siedlungs-Minimap mit Chunks" data-testid="minimapCanvas"></canvas>
+        </div>
+        <details class="hud hud-bl legend" id="legend">
+          <summary data-tip="Farben der Zustände erklären" data-testid="legend-toggle">Legende</summary>
+          <p>Der Farbpunkt kennzeichnet die Person. Zeige auf eine Figur oder tippe sie an, um ihren Namen zu sehen.</p>
+          <p>Farben der Aktivitätssymbole</p>
+          <ul>
+            <li><i style="background:#9aa08a"></i>wartet</li>
+            <li><i style="background:#6fa8c9"></i>unterwegs</li>
+            <li><i style="background:#e0a84a"></i>Aktion</li>
+            <li><i style="background:#c9803f"></i>arbeitet</li>
+            <li><i style="background:#8f86c4"></i>ruht</li>
+            <li><i style="background:#7fb46a"></i>Freizeit</li>
+            <li><i style="background:#c4a26a"></i>Projekt</li>
+          </ul>
+          <a href="/sprites/Katalog.html" target="_blank" rel="noopener noreferrer">Grafikbibliothek öffnen ↗</a>
+        </details>
+        <p id="mapHelp" class="hud hud-br map-help">Ziehen zum Verschieben · Mausrad zum Zoomen · Klick wählt aus · Doppelklick zoomt heran</p>
+
+        <div class="banners" aria-live="polite">
+          <p id="connectionNotice" class="notice warn" role="status" hidden data-testid="connection-notice"></p>
+          <p id="controlStatus" class="notice warn" role="status" hidden data-testid="control-status"></p>
+          <p id="deliveryScenario" class="notice" role="status" hidden></p>
+        </div>
+
+        <button class="edge-handle edge-left" type="button" data-open="left" data-tip="Weltübersicht öffnen · Taste L" data-testid="open-left-dock"><svg class="ico"><use href="#i-chevron"/></svg></button>
+        <button class="edge-handle edge-right" type="button" data-open="right" data-tip="Inspektor öffnen · Taste R" data-testid="open-right-dock"><svg class="ico"><use href="#i-chevron"/></svg></button>
+        <button class="edge-handle edge-bottom" type="button" data-open="bottom" data-tip="Untere Leiste öffnen · Taste U" data-testid="open-bottom-dock"><svg class="ico"><use href="#i-chevron"/></svg></button>
+      </section>
+
+      <div class="splitter splitter-h" data-split="bottom" role="separator" aria-orientation="horizontal" data-tip="Ziehen, um die Höhe zu ändern · Doppelklick setzt zurück" data-testid="splitter-bottom"></div>
+
+      <!-- BOTTOM DOCK -->
+      <section class="dock dock-bottom" id="dockBottom" aria-label="Protokoll und Statistiken" data-testid="dock-bottom">
+        <header class="dock-head">
+          <div class="btabs" role="group" aria-label="Untere Leiste">
+            <button type="button" class="btab" data-btab="home" aria-pressed="true" data-testid="btab-home"><svg class="ico"><use href="#i-building"/></svg>Haushalt</button>
+            <button type="button" class="btab" data-btab="journal" aria-pressed="false" data-testid="btab-journal"><svg class="ico"><use href="#i-list"/></svg>Chronik</button>
+            <button type="button" class="btab" data-btab="research" aria-pressed="false" data-testid="btab-research"><svg class="ico"><use href="#i-search"/></svg>Analyse</button>
+            <button type="button" class="btab" data-btab="stats" aria-pressed="false" data-testid="btab-stats"><svg class="ico"><use href="#i-bars"/></svg>Statistik</button>
+            <button type="button" class="btab" data-btab="history" aria-pressed="false" data-testid="btab-history"><svg class="ico"><use href="#i-chart"/></svg>Verlauf</button>
+            <button type="button" class="btab" data-btab="city" aria-pressed="false" data-alpha-advanced data-testid="btab-city"><svg class="ico"><use href="#i-city"/></svg>Stadtatelier</button>
+            <button type="button" class="btab" data-btab="ops" aria-pressed="false" data-testid="btab-ops"><svg class="ico"><use href="#i-ops"/></svg>Betrieb</button>
+          </div>
+          <button class="icon-btn small" type="button" data-collapse="bottom" data-tip="Leiste einklappen · Taste U" data-testid="collapse-bottom-dock"><svg class="ico"><use href="#i-x"/></svg></button>
+        </header>
+
+        <div class="bpane home-overview" data-bpane="home">
+          <div class="home-overview-head"><h2>Gemeinschaft · Live-Übersicht</h2><span id="homeFreshness" class="subtext">Warte auf Weltzustand …</span></div>
+          <div class="home-metrics">
+            <article class="home-metric"><span class="eyebrow">Brot &amp; Obst · Küche</span><strong id="homeFood">–</strong><small id="homeFoodDetail">Noch keine Daten</small></article>
+            <article class="home-metric"><span class="eyebrow">Brauchwasser · Einh.</span><strong id="homeWater">–</strong><small id="homeWaterDetail">Noch keine Daten</small></article>
+            <article class="home-metric"><span class="eyebrow">Haushaltskasse</span><strong id="homeCash">–</strong><small id="homeCashDetail">Noch keine Daten</small></article>
+            <article class="home-metric"><span class="eyebrow">Gemüse · Portionen</span><strong id="homeProduce">–</strong><small id="homeProduceDetail">Noch keine Daten</small></article>
+          </div>
+          <div class="home-work-grid">
+            <section class="home-section"><h3>Erwerbsarbeit</h3><div id="homeWork"></div></section>
+            <section class="home-section"><h3>Versorgung &amp; Transport</h3><div id="homeSupply"></div></section>
+            <section class="home-section"><h3>Gartenbeete</h3><div id="homeGarden"></div></section>
+          </div>
+          <p class="home-note">Bestätigte Momentaufnahme aus dem Weltzustand. Rechnerische Reichweiten sind keine Garantie; leere Vorräte bedeuten nicht automatisch einen technischen Fehler.</p>
+        </div>
+        <div class="bpane journal" data-bpane="journal" hidden aria-labelledby="journalTitle">
+          <div class="pane-tools">
+            <h2 id="journalTitle" class="sr-only">Chronik</h2>
+            <div class="event-filters" id="eventFilters" role="group" aria-label="Ereignisse filtern">
+              <button type="button" class="selected" data-filter="ALL" aria-pressed="true" data-testid="filter-all">Alle</button>
+              <button type="button" data-filter="BUILD" aria-pressed="false" data-testid="filter-build">Bau</button>
+              <button type="button" data-filter="SUPPLY" aria-pressed="false" data-testid="filter-supply">Versorgung</button>
+              <button type="button" data-filter="MARKET" aria-pressed="false" data-testid="filter-market">Handel</button>
+              <button type="button" data-filter="SOCIAL" aria-pressed="false" data-testid="filter-social">Soziales</button>
+              <button type="button" data-filter="ACTIVITY" aria-pressed="false" data-testid="filter-activity">Aktivitäten</button>
+            </div>
+            <label class="journal-resident-wrap"><span class="sr-only">Bewohner</span><select id="eventResident" data-testid="eventResident"><option value="">Alle Bewohner</option></select></label>
+            <input id="eventSearch" class="journal-search" type="search" placeholder="Chronik filtern …" autocomplete="off" spellcheck="false" data-testid="eventSearch">
+            <button id="routineToggle" type="button" class="ghost" aria-pressed="false" data-tip="Auch alltägliche Routine-Ereignisse einblenden" data-testid="routineToggle">Routinen zeigen</button>
+          </div>
+          <div id="events" class="event-list" data-testid="event-list"></div>
+          <p id="journalStatus" class="notice" role="status" hidden></p>
+        </div>
+
+        <div class="bpane research-pane" data-bpane="research" hidden>
+          <div class="research-head"><div><span class="eyebrow">Live · Beobachtung</span><h2>Was passiert in der Welt?</h2></div><span id="researchFreshness" class="subtext">Warte auf Weltzustand …</span></div>
+          <div id="researchHandoff" class="research-handoff-bar" hidden><button type="button" class="ghost" id="researchNewNote">Beobachtung festhalten</button><span class="subtext">Öffnet einen Entwurf im lokalen Studio; kein automatischer Agentenstart.</span></div><p id="researchHandoffStatus" class="subtext" role="status"></p>
+          <div class="research-grid">
+            <section class="research-section"><h3>Beobachtete Hinweise</h3><p class="subtext">Momentaufnahme, keine Fehlerdiagnose.</p><div id="researchSignals"></div><button id="researchTrends" type="button" class="ghost">Zeitverlauf ansehen</button></section>
+            <section class="research-section"><h3>Öffentliche Journalbelege</h3><p id="researchCoverage" class="subtext">Chronik wird geladen …</p><p id="researchJournalStatus" class="notice" role="status" hidden></p><div class="research-filters"><label>Bewohner<select id="researchPerson"><option value="">Alle Bewohner</option></select></label><label>Bereich<select id="researchCategory"><option value="ALL">Alle Bereiche</option><option value="SUPPLY">Versorgung</option><option value="MARKET">Handel</option><option value="BUILD">Bau</option><option value="SOCIAL">Soziales</option><option value="ACTIVITY">Aktivitäten</option></select></label><label class="research-routine"><input type="checkbox" id="researchRoutine"> Routinen</label></div><div id="researchEvidence"></div></section>
+          </div><p class="home-note">Journalbelege sind Ausschnitte des öffentlichen Feeds, nicht das vollständige Weltjournal. Fehlende Einträge beweisen keine fehlende Handlung. Zeitliche Nähe ist kein Nachweis einer Ursache.</p>
+        </div>
+
+        <div class="bpane" data-bpane="stats" hidden>
+          <div class="stat-grid" id="statGrid" data-testid="stats-grid">
+            <section class="stat-card"><h3>Aktivitäten</h3><div id="statActivities" class="bars"></div></section>
+            <section class="stat-card"><h3>Hunger je Bewohner</h3><div id="statHunger" class="bars"></div></section>
+            <section class="stat-card"><h3>Vorräte &amp; Kasse</h3><dl id="statSupply" class="key-values"></dl></section>
+            <section class="stat-card"><h3>Welt &amp; Journal</h3><dl id="statWorld" class="key-values"></dl></section>
+          </div>
+        </div>
+
+        <div class="bpane" data-bpane="history" hidden>
+          <div class="pane-tools">
+            <div class="event-filters" id="chartSeries" role="group" aria-label="Verlauf auswählen">
+              <button type="button" class="selected" data-series="hunger" aria-pressed="true" data-testid="series-hunger">Hunger</button>
+              <button type="button" data-series="resident" aria-pressed="false" data-testid="series-resident">Person: Hunger</button>
+              <button type="button" data-series="funds" aria-pressed="false" data-testid="series-funds">Gemeinschaftskasse</button>
+              <button type="button" data-series="activity" aria-pressed="false" data-testid="series-activity">Aktivität</button>
+              <button type="button" data-series="food" aria-pressed="false">Nahrung</button>
+              <button type="button" data-series="water" aria-pressed="false">Wasser</button>
+              <button type="button" data-series="work" aria-pressed="false">Einnahmen</button>
+            </div>
+            <span id="chartCaption" class="subtext" data-testid="chart-caption">Messung beginnt beim Öffnen der Weltansicht.</span>
+          </div>
+          <div id="chartLegend" class="chart-legend" aria-label="Messreihen"></div><div class="chart-wrap"><canvas id="historyChart" role="img" aria-label="Zeitverlauf der ausgewählten Messreihen" data-testid="history-chart"></canvas></div>
+        </div>
+
+        <div class="bpane" data-bpane="city" hidden>
+          <details class="city-design-panel" id="cityStudio" data-alpha-advanced>
+            <summary>Stadtatelier <span class="city-design-kicker">Neue Stadtteile entwerfen · Vorschau</span></summary>
+            <div class="city-design-content">
+              <p class="subtext">Frei variierende Gebäude, Straßenzüge und Grünflächen. Entwürfe verändern weder Weltstand noch Bauaufträge.</p>
+              <div class="city-design-actions">
+                <label for="cityStyle" data-tip="Architektonischer Charakter des Entwurfs">Charakter <select id="cityStyle" data-testid="cityStyle">
+                  <option value="mixed">Gewachsen &amp; gemischt</option>
+                  <option value="garden">Grünes Wohnviertel</option>
+                  <option value="brick">Ziegel &amp; Altbau</option>
+                  <option value="modern">Modern &amp; urban</option>
+                </select></label>
+                <label for="cityDensity" data-tip="Wie dicht das Viertel bebaut wird">Bebauung <select id="cityDensity" data-testid="cityDensity">
+                  <option value="0.45">Locker</option><option value="0.65" selected>Gemischt</option><option value="0.85">Dichter</option>
+                </select></label>
+                <button type="button" id="cityGenerate" class="ghost" data-tip="Neuen Zufallsentwurf erzeugen" data-testid="cityGenerate">Neu entwerfen</button>
+                <button type="button" id="cityAddDistrict" class="ghost" data-tip="Weiteren Stadtteil an die Übersicht anfügen" data-testid="cityAddDistrict">Stadtteil hinzufügen</button>
+                <button type="button" id="cityBomCheck" class="ghost" data-tip="Unverbindliche Stückliste (Holz, Stein, Arbeit) berechnen" data-testid="cityBomCheck">Stückliste berechnen</button>
+                <button type="button" id="cityExportPlan" class="ghost" data-tip="Entwurf als JSON-Datei herunterladen" data-testid="cityExportPlan">Entwurf als JSON</button>
+              </div>
+              <p id="cityBomStatus" class="city-design-caption" role="status"></p>
+              <div class="city-columns">
+                <div>
+                  <canvas id="cityPreview" width="960" height="690" aria-label="Unverbindlicher Stadtentwurf mit Häusern, Grünflächen und Straßen"></canvas>
+                  <p id="cityStats" class="city-design-caption" role="status"></p>
+                </div>
+                <div>
+                  <div class="city-atlas-heading">Stadtübersicht – mehrere frei angrenzende Viertel</div>
+                  <canvas id="cityAtlasPreview" width="900" height="400" aria-label="Übersicht aller geplanten Stadtviertel mit Straßenverbindungen"></canvas>
+                  <p id="cityAtlasStats" class="city-design-caption" role="status"></p>
+                  <div class="city-atlas-heading">Anschluss an die laufende Welt</div>
+                  <p class="subtext">Prüfe einen technisch erreichbaren Geländestreifen am tatsächlichen Kartenrand. Hier wird nur geprüft und gezeichnet: keine Freigabe, kein Bauauftrag und kein automatischer Stadtteil.</p>
+                  <div class="city-design-actions">
+                    <label for="cityTerrainDirection">Richtung <select id="cityTerrainDirection" data-testid="cityTerrainDirection">
+                      <option value="east">Osten</option><option value="south">Süden</option>
+                    </select></label>
+                    <button type="button" id="cityTerrainCheck" class="ghost" data-testid="cityTerrainCheck">Weltanschluss prüfen</button>
+                  </div>
+                  <canvas id="cityTerrainPreview" width="900" height="440" aria-label="Vorschau einer möglichen Gelände-Erweiterung am bestehenden Weltkartenrand" hidden></canvas>
+                  <p id="cityTerrainStatus" class="city-design-caption" role="status">Noch nicht geprüft · keine Veränderung an der Welt</p>
+                  <div class="city-atlas-heading">Öffentliche Gestaltung durch Bewohner</div>
+                  <p id="cityCivicStatus" class="city-design-caption" role="status">Die möglichen Bauvarianten werden aus der aktiven Welt geladen. Ein Entwurf ist keine Genehmigung.</p>
+                  <p id="citySurveyStatus" class="city-design-caption" role="status">Vermessene Stadtteile werden aus dem Weltjournal geladen.</p>
+                  <canvas id="citySurveyPreview" width="900" height="240" aria-label="Tatsächlich journalisierte Grundstücksvermessungen (keine fertigen Häuser)" hidden></canvas>
+                </div>
+              </div>
+            </div>
+          </details>
+        </div>
+
+        <div class="bpane" data-bpane="ops" hidden>
+          <p id="opsInactive" class="subtext ops-inactive">Betriebsdaten (Wächter, Coding-Agent, Gemini-Verbrauch) stehen nur im überwachten Beobachtungslauf zur Verfügung. Diese Welt läuft mit lokalen Regeln und freier Zeitsteuerung.</p>
+          <nav id="operationsNav" class="operations-nav" aria-label="Alpha Betriebsbereiche" hidden>
+            <button type="button" data-ops-view="world" aria-pressed="true" data-testid="ops-view-world">Welt &amp; Bewohner</button>
+            <button type="button" data-ops-view="development" aria-pressed="false" data-testid="ops-view-development">Entwicklung</button>
+            <button type="button" data-ops-view="diagnostics" aria-pressed="false" data-testid="ops-view-diagnostics">Diagnose</button>
+            <button type="button" data-ops-view="system" aria-pressed="false" data-testid="ops-view-system">System</button>
+          </nav>
+          <section id="operationsSummary" class="operations-summary" aria-label="Betriebsstatus" hidden>
+            <div><span>Wächter</span><strong id="opsWatch">Warte auf Daten</strong></div>
+            <div><span>Coding-Agent</span><strong id="opsAgent">–</strong></div>
+            <div><span>Gemini · heute</span><strong id="opsSpend">–</strong></div>
+            <div><span>Hinweise im Lauf</span><strong id="opsWarnings">–</strong></div>
+            <p id="opsConnection" role="status">Betriebsdaten werden geladen …</p>
+          </section>
+          <section id="opsDevelopment" class="operations-page" hidden aria-labelledby="opsDevelopmentTitle">
+            <h2 id="opsDevelopmentTitle">Entwicklung</h2><p class="subtext">Der Coding-Agent untersucht technische Auffälligkeiten. Lebenskrisen sind Beobachtungen, keine automatischen Reparaturaufträge.</p>
+            <div class="ops-columns"><section class="panel"><h3>Agent &amp; Qualitätssicherung</h3><dl id="opsAgentDetails" class="key-values"></dl></section><section class="panel"><h3>Untersuchungen und Änderungsvorschläge</h3><div id="opsIncidents" class="ops-list"></div></section></div>
+            <p class="subtext">Patches bleiben separate Dateien. Keine automatische Übernahme; ein Vergleichstest beweist noch keine Fehlerbehebung.</p>
+          </section>
+          <section id="opsDiagnostics" class="operations-page" hidden aria-labelledby="opsDiagnosticsTitle">
+            <h2 id="opsDiagnosticsTitle">Diagnose</h2><p class="subtext">Letzte 40 Hinweise aus dem aktuellen überwachten Lauf, keine vollständige Ereignishistorie.</p>
+            <div class="ops-columns"><section class="panel"><h3>Technischer Zustand</h3><dl id="opsWatchDetails" class="key-values"></dl></section><section class="panel"><h3>Beobachtete Auffälligkeiten</h3><div id="opsWarningList" class="ops-list"></div></section></div>
+          </section>
+          <section id="opsSystem" class="operations-page" hidden aria-labelledby="opsSystemTitle">
+            <h2 id="opsSystemTitle">System</h2><p class="subtext">Lokale Verbrauchsschätzung in USD, kein garantiertes Abrechnungslimit. Gemini-Tagesgrenze nach US-Pacific-Zeit.</p>
+            <div class="ops-columns"><section class="panel"><h3>Gemini · Bewohner</h3><dl id="opsGeminiDetails" class="key-values"></dl></section><section class="panel"><h3>Betriebsprofil</h3><dl id="opsSystemDetails" class="key-values"></dl></section></div>
+          </section>
+        </div>
+      </section>
+    </div>
+
+    <div class="splitter splitter-v" data-split="right" role="separator" aria-orientation="vertical" data-tip="Ziehen, um die Breite zu ändern · Doppelklick setzt zurück" data-testid="splitter-right"></div>
+    <!-- RIGHT DOCK: inspector -->
+    <aside class="dock dock-right details-rail" id="dockRight" aria-label="Inspektor" data-testid="dock-right">
+      <header class="dock-head">
+        <div class="rail-tabs" role="tablist" aria-label="Inspektor">
+          <button id="residentTab" type="button" role="tab" aria-selected="true" aria-controls="residentView" data-testid="residentTab">Details</button>
+          <button id="settlementTab" type="button" role="tab" aria-selected="false" aria-controls="settlementView" tabindex="-1" data-testid="settlementTab">Siedlung</button>
+          <button id="socialTab" type="button" role="tab" aria-selected="false" aria-controls="socialView" tabindex="-1" data-testid="socialTab">Soziales</button>
+        </div>
+        <button class="icon-btn small" type="button" data-collapse="right" data-tip="Leiste einklappen · Taste R" data-testid="collapse-right-dock"><svg class="ico"><use href="#i-x"/></svg></button>
+      </header>
+
+      <div class="dock-body">
+        <div id="residentView" class="rail-view" role="tabpanel" aria-labelledby="residentTab">
+          <section class="insp-head person-panel" data-testid="inspector-head">
+            <canvas id="inspPortrait" class="insp-portrait" width="112" height="112" aria-hidden="true"></canvas>
+            <div class="insp-title">
+              <span id="inspKind" class="eyebrow">Keine Auswahl</span>
+              <h2 id="inspectorTitle" data-testid="inspector-title">Personendetails</h2>
+              <div id="inspector" class="subtext" data-testid="inspector-summary">Wähle eine Person auf der Karte oder in der Liste.</div>
+            </div>
+          </section>
+
+          <details class="section" id="secState" open hidden>
+            <summary data-testid="section-state"><svg class="ico chev"><use href="#i-chevron"/></svg>Zustand</summary>
+            <div class="section-body"><div id="inspNeeds" class="bars"></div><dl id="inspFacts" class="key-values"></dl></div>
+          </details>
+
+          <details class="section" id="secActions" open hidden>
+            <summary data-testid="section-actions"><svg class="ico chev"><use href="#i-chevron"/></svg>Aktionen</summary>
+            <div class="section-body">
+              <div id="personActions" class="buttons" hidden>
+                <button class="ghost" id="followPerson" type="button" aria-pressed="false" data-tip="Kamera folgt dieser Person · Taste F" data-testid="followPerson">Person folgen</button>
+                <button class="ghost" id="inspectInventory" type="button" aria-haspopup="dialog" data-tip="Besitz und Bestellungen der Person anzeigen · Taste I" data-testid="inspectInventory">Inventar ansehen</button>
+                <button class="ghost" id="accompanyToggle" type="button" aria-pressed="false" hidden data-tip="Person im Handlungsrahmen begleiten" data-testid="accompanyToggle">Begleiten</button>
+              </div>
+              <div id="accompanyPanel" class="accompany-panel" hidden data-testid="accompanyPanel">
+                <p id="accompanyStatus" class="subtext">Begleitmodus bereit.</p>
+                <div id="accompanyChoices" class="chip-list accompany-choices"></div>
+                <p id="accompanyError" class="notice warn" role="status" hidden></p>
+              </div>
+            </div>
+          </details>
+
+          <details class="section" id="secPersonalChronicle" open hidden>
+            <summary><svg class="ico chev"><use href="#i-chevron"/></svg>Persönliche Chronik</summary>
+            <div class="section-body">
+              <p id="personalCoverage" class="subtext"></p>
+              <ol id="personalChronicle" class="dossier-timeline"></ol>
+              <button id="personalTrend" type="button" class="ghost">Hunger im Zeitverlauf</button>
+            </div>
+          </details>
+          <details class="section" id="secEvidence" hidden>
+            <summary data-testid="section-development"><svg class="ico chev"><use href="#i-chevron"/></svg>Dossier: Entscheidungen &amp; Entwicklung</summary>
+            <div class="section-body">
+              <section id="alphaEvidence" hidden aria-label="Persönliche Entwicklung">
+                <button type="button" class="ghost" id="alphaEvidenceRefresh" data-tip="Bestätigte Erfahrungen, Absichten und Beziehungen laden" data-testid="alphaEvidenceRefresh">Dossier laden / aktualisieren</button>
+                <p id="alphaEvidenceStatus" class="subtext" role="status">Noch nicht abgerufen.</p>
+                <div id="alphaEvidenceDetails" class="dossier-groups"></div>
+              </section>
+            </div>
+          </details>
+
+          <details id="personEvidence" class="section" hidden>
+            <summary data-testid="section-evidence"><svg class="ico chev"><use href="#i-chevron"/></svg>Weitere Details &amp; Nachweise</summary>
+            <div class="section-body"><dl id="inspectorDetails" class="key-values stacked"></dl></div>
+          </details>
+
+          <details class="section" id="secObject" open hidden>
+            <summary data-testid="section-object"><svg class="ico chev"><use href="#i-chevron"/></svg>Eigenschaften</summary>
+            <div class="section-body"><dl id="objectDetails" class="key-values"></dl><div id="objectLinks" class="chip-list"></div></div>
+          </details>
+        </div>
+
+        <div id="settlementView" class="rail-view" role="tabpanel" aria-labelledby="settlementTab" hidden>
+          <details class="section construction" id="construction" data-alpha-advanced open>
+            <summary><svg class="ico chev"><use href="#i-chevron"/></svg><span id="constructionTitle">Bauvorhaben</span></summary>
+            <div class="section-body">
+              <button id="constructionFocus" type="button" class="ghost" aria-pressed="false" hidden data-testid="constructionFocus">Bauplatz zeigen</button>
+              <p id="constructionStatus" class="construction-status">Bauvorhaben werden geladen …</p>
+              <div id="constructionDetail" class="construction-detail" hidden>
+                <p id="constructionMaterials"></p>
+                <label for="constructionProgress" id="constructionWork"></label>
+                <progress id="constructionProgress" value="0" max="1"></progress>
+                <ul id="constructionCrew" class="construction-crew"></ul>
+              </div>
+              <p id="constructionNeed" class="subtext" hidden></p>
+              <div id="settlementBuildings" class="settlement-buildings" hidden>
+                <h3>Gebäude im Hof</h3>
+                <ul id="settlementBuildingList"></ul>
+              </div>
+            </div>
+          </details>
+
+          <details class="section local-market" id="localMarket" open hidden>
+            <summary><svg class="ico chev"><use href="#i-chevron"/></svg><span id="marketTitle">Handel im Hof</span></summary>
+            <div class="section-body">
+              <div id="marketStands"></div>
+              <ul id="marketSales" class="market-sales" aria-label="Letzte Verkäufe"></ul>
+            </div>
+          </details>
+
+          <details class="section" id="settlement" open hidden>
+            <summary id="settlementTitle"><svg class="ico chev"><use href="#i-chevron"/></svg>Wasser &amp; Versorgung</summary>
+            <div class="section-body">
+              <p id="settlementCapacity" class="subtext"></p>
+              <p id="settlementAdmission" class="subtext"></p>
+              <p id="governanceStatus" class="subtext" hidden></p>
+              <p id="cottageStatus" class="subtext" hidden></p>
+              <p id="catchmentStatus" class="subtext"></p>
+              <form id="catchmentActions" data-alpha-advanced class="form-stack" hidden>
+                <label>Bewohner <select id="catchmentActor" data-testid="catchmentActor"></select></label>
+                <div class="buttons">
+                  <button id="catchmentPropose" type="submit" value="PROPOSE" data-testid="catchmentPropose">Zulauf vorschlagen</button>
+                  <button id="catchmentYes" type="submit" value="YES" data-testid="catchmentYes">Zustimmen</button>
+                  <button id="catchmentNo" type="submit" value="NO" data-testid="catchmentNo">Ablehnen</button>
+                </div>
+              </form>
+              <p id="catchmentError" class="notice" role="status" hidden></p>
+            </div>
+          </details>
+
+          <details class="section" id="furnishingPanel" hidden>
+            <summary><svg class="ico chev"><use href="#i-chevron"/></svg><span id="furnishingTitle">Einrichtung &amp; Gestaltung</span></summary>
+            <div class="section-body">
+              <p id="furnishingArchitect" class="subtext"></p>
+              <p id="furnishingObservation" class="subtext" hidden></p>
+              <details class="sub" id="furnishingRoomOverview"><summary>Persönliche Zimmer</summary><div id="furnishingRoomCollections" class="subtext"></div></details>
+              <details class="sub" id="furnishingShop" open>
+                <summary>Einkaufen und einrichten</summary>
+                <p id="furnishingMerchants" class="subtext"></p>
+                <div class="furnishing-fields">
+                  <label>Figur <select id="furnishingActor" data-testid="furnishingActor"></select></label>
+                  <label>Raum <select id="furnishingRoom" data-testid="furnishingRoom"></select></label>
+                  <label>Kategorie <select id="furnishingCategory"><option value="">Alle Artikel</option></select></label>
+                  <label>Stil <select id="furnishingStyle"><option value="urban">Urban / Modern</option><option value="">Alle Stile</option></select></label>
+                  <label>Sortiment <select id="furnishingProduct" data-testid="furnishingProduct"></select></label>
+                  <label>Platz im Raum <select id="furnishingSpot" data-testid="furnishingSpot"></select></label>
+                </div>
+                <div style="display:flex;align-items:center;gap:10px"><canvas id="furnishingPreview" width="80" height="80" aria-hidden="true"></canvas><p id="furnishingPreviewLabel" class="subtext"></p></div>
+                <p class="subtext">Raum ansehen oder Stellplatz aus der Liste wählen. Markierungen nur bei Bedarf einschalten.</p>
+                <p id="furnishingFunds" class="subtext"></p>
+                <div class="buttons">
+                  <label><input type="checkbox" id="furnishingShowSpots"> Stellplätze markieren</label>
+                  <button id="furnishingFocus" type="button" class="ghost" data-testid="furnishingFocus">Raum zeigen</button>
+                  <button id="furnishingAction" type="button" data-testid="furnishingAction">Bestellen</button>
+                </div>
+                <p id="furnishingWork" class="subtext"></p>
+                <details id="furnishingRelocation" class="sub" hidden>
+                  <summary>Eigene Einrichtung umstellen</summary>
+                  <div class="form-stack">
+                    <label>Gegenstand <select id="furnishingOwned" data-testid="furnishingOwned"></select></label>
+                    <label>Nachbarplatz <select id="furnishingDestination" data-testid="furnishingDestination"></select></label>
+                    <button id="furnishingMove" type="button" data-testid="furnishingMove">Zum Platz gehen</button>
+                  </div>
+                </details>
+              </details>
+              <details class="sub" id="furnishingGovernance">
+                <summary>Absprachen und Stadtarchitektur</summary>
+                <div class="form-stack">
+                  <label>Vorhaben <select id="furnishingProposal" data-testid="furnishingProposal"></select></label>
+                  <p id="furnishingVotes" class="subtext"></p>
+                  <div class="buttons">
+                    <button id="furnishingYes" type="button" data-testid="furnishingYes">Zustimmen</button>
+                    <button id="furnishingNo" type="button" data-testid="furnishingNo">Ablehnen</button>
+                    <button id="furnishingApproved" type="button" hidden data-testid="furnishingApproved">Genehmigten Plan bestellen</button>
+                    <button id="furnishingNominate" type="button" hidden data-testid="furnishingNominate">Kandidatur vorschlagen</button>
+                  </div>
+                </div>
+                <ul id="furnishingExperience" class="furnishing-list" aria-label="Gestaltungserfahrung"></ul>
+              </details>
+              <p id="furnishingMessage" class="notice" role="status"></p>
+            </div>
+          </details>
+          <p id="settlementLifeHint" class="subtext life-hint">Weitere Werkzeuge (Bauvorhaben, Einrichtung, Stadtatelier) erscheinen in der Entwickleransicht.</p>
+        </div>
+
+        <div id="socialView" class="rail-view" role="tabpanel" aria-labelledby="socialTab" hidden>
+          <details class="section" id="socialNetworkPanel" open>
+            <summary><svg class="ico chev"><use href="#i-chevron"/></svg>Beziehungsnetz</summary>
+            <div class="section-body">
+              <p id="socialNetworkAccess" class="subtext">Geschützte, einseitige Beziehungseinschätzungen. Nur im lokalen Alpha-Dossier.</p>
+              <div id="socialNetworkControls" class="form-stack" hidden>
+                <label for="socialNetworkResident">Perspektive eines Bewohners</label><select id="socialNetworkResident"></select>
+                <button id="openSocialNetwork" type="button">Beziehungsnetz öffnen</button>
+              </div>
+            </div>
+          </details>
+          <details class="section" id="externalVisitorPanel" open>
+            <summary><svg class="ico chev"><use href="#i-chevron"/></svg><span id="visitorTitle">Besuche von außerhalb</span></summary>
+            <div class="section-body">
+              <p class="subtext" id="visitorOverview">Noch keine bestätigten Besuche.</p>
+              <details class="sub" data-alpha-advanced>
+                <summary>Einladung auslösen</summary>
+                <div class="form-stack">
+                  <label for="visitorContact">Bekannter Kontakt</label>
+                  <select id="visitorContact" data-testid="visitorContact"></select>
+                  <button type="button" id="visitorInvite" data-testid="visitorInvite">Einladung senden</button>
+                  <p id="visitorInviteError" class="notice" role="status" hidden></p>
+                </div>
+              </details>
+            </div>
+          </details>
+
+          <details class="section" id="prospectsPanel" data-alpha-advanced open>
+            <summary><svg class="ico chev"><use href="#i-chevron"/></svg><span id="prospectsTitle">Zuzug</span></summary>
+            <div class="section-body">
+              <p id="prospectOverview" class="subtext">Noch keine Zuzugsgespräche nach bestätigten Begegnungen.</p>
+              <p id="housingOverview" class="subtext">Noch kein Zimmerangebot.</p>
+              <details class="sub">
+                <summary>Kandidatur, Zustimmung und Zimmer</summary>
+                <div class="form-stack">
+                  <label>Bestätigter Besuch <select id="prospectVisit" data-testid="prospectVisit"></select></label>
+                  <button id="prospectOpen" type="button" data-testid="prospectOpen">Zuzug ansprechen</button>
+                  <label>Kandidatur <select id="prospectSelect" data-testid="prospectSelect"></select></label>
+                  <label>Bewohner <select id="prospectVoter" data-testid="prospectVoter"></select></label>
+                  <div class="buttons">
+                    <button id="prospectYes" type="button" data-testid="prospectYes">Zustimmen</button>
+                    <button id="prospectNo" type="button" data-testid="prospectNo">Ablehnen</button>
+                  </div>
+                  <label>Unterstützte Kandidatur <select id="housingProspect" data-testid="housingProspect"></select></label>
+                  <div class="buttons">
+                    <button id="housingOffer" type="button" data-testid="housingOffer">Freies Zimmer anbieten</button>
+                    <button id="housingRelease" type="button" class="ghost" data-testid="housingRelease">Angebot zurücknehmen</button>
+                  </div>
+                  <p id="prospectError" class="notice" role="status" hidden></p>
+                </div>
+              </details>
+            </div>
+          </details>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <footer class="statusbar" data-testid="statusbar">
+    <span data-tip="Journalversion der Welt">Version <b id="version" data-testid="status-version">–</b></span>
+    <span data-tip="Vergangene Simulationsminuten">Sim-Minute <b id="minute" data-testid="status-minute">–</b></span>
+    <span data-tip="Aufgezeichnete KI-Entscheidungen">KI-Entscheidungen <b id="decisionCount" data-testid="status-decisions">–</b></span>
+    <span id="cursorTile" data-tip="Kachel unter dem Mauszeiger" data-testid="status-cursor">Kachel –</span>
+    <span class="grow"></span>
+    <span id="selectionStatus" data-testid="status-selection">Keine Auswahl</span>
+    <span class="saved" data-tip="Die Welt verwendet ein persistentes Journal. Diese Anzeige ist kein eigener Integritätsnachweis."><i></i>Persistentes Weltjournal</span>
+  </footer>
+</div>
+
+<div id="worldContent" hidden></div>
+<div id="tooltip" class="tooltip" role="tooltip" hidden></div>
+
+<dialog id="inventoryDialog" aria-labelledby="inventoryTitle">
+  <form method="dialog">
+    <h2 id="inventoryTitle">Inventar</h2>
+    <p id="inventoryTime" role="status"></p>
+    <ul id="inventoryEntries"></ul>
+    <div class="modal-actions"><button autofocus data-testid="inventory-close">Schließen</button></div>
+  </form>
+</dialog>
+<dialog id="shortcuts" aria-labelledby="shortcutsTitle">
+  <form method="dialog">
+    <h2 id="shortcutsTitle">Bedienhilfe</h2>
+    <div class="help-overview"><p><strong>Karte:</strong> Bewohner oder Gegenstände anklicken, ziehen zum Verschieben. Mit „Karte“ alle Leisten schließen.</p><p><strong>Bewohner &amp; Welt:</strong> Namen, Räume und Objekte suchen. <strong>Details:</strong> ausgewählte Person oder Objekt ansehen.</p><p><strong>Auswertung:</strong> Haushalt, Chronik, Analyse und Zeitverlauf. Forschungsnotizen sind nur im berechtigten lokalen Modus verfügbar.</p><p><strong>Hauptmenü:</strong> zurück zum Studio, ohne den laufenden Weltprozess zu beenden.</p></div><h3>Tastenkürzel</h3>
+    <p class="subtext" id="shortcutsAccessNotice" data-testid="shortcuts-access-notice" hidden></p>
+    <dl class="shortcut-list">
+      <div data-clock-shortcut><dt><kbd>Leertaste</kbd></dt><dd>Pause / Fortsetzen</dd></div>
+      <div data-clock-shortcut><dt><kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd></dt><dd>Geschwindigkeit 1× / 2× / 4×</dd></div>
+      <div data-clock-shortcut><dt><kbd>N</kbd></dt><dd>Eine Minute vorrücken</dd></div>
+      <div><dt><kbd>+</kbd> <kbd>−</kbd></dt><dd>Zoomen</dd></div>
+      <div><dt><kbd>0</kbd></dt><dd>Gesamtkarte</dd></div>
+      <div><dt><kbd>←</kbd> <kbd>↑</kbd> <kbd>→</kbd> <kbd>↓</kbd></dt><dd>Karte verschieben</dd></div>
+      <div><dt><kbd>J</kbd> <kbd>K</kbd></dt><dd>Nächster / vorheriger Bewohner</dd></div>
+      <div><dt><kbd>C</kbd></dt><dd>Auf Auswahl zentrieren</dd></div>
+      <div><dt><kbd>F</kbd></dt><dd>Ausgewählter Person folgen</dd></div>
+      <div><dt><kbd>I</kbd></dt><dd>Inventar der Person</dd></div>
+      <div><dt><kbd>Esc</kbd></dt><dd>Auswahl aufheben</dd></div>
+      <div><dt><kbd>/</kbd></dt><dd>Suche in der Weltübersicht</dd></div>
+      <div><dt><kbd>L</kbd> <kbd>R</kbd> <kbd>U</kbd></dt><dd>Linke / rechte / untere Leiste</dd></div>
+      <div><dt><kbd>D</kbd></dt><dd>Entwickleransicht umschalten</dd></div>
+      <div><dt><kbd>?</kbd></dt><dd>Diese Übersicht</dd></div>
+    </dl>
+    <div class="modal-actions"><button autofocus data-testid="shortcuts-close">Schließen</button></div>
+  </form>
+</dialog>
+<dialog id="settings" aria-labelledby="settingsTitle">
+  <form method="dialog">
+    <h2 id="settingsTitle">Operator-Zugriff</h2>
+    <p data-testid="operator-access-notice">Nur für den lokalen Betrieb: Verwende den Operator-Token aus deinem Startterminal. Er bleibt in diesem Tab. Die öffentliche Web-Vorschau vergibt keine Operatorrechte.</p>
+    <label for="token">Operator-Token</label>
+    <input id="token" type="password" autocomplete="off" spellcheck="false" autofocus data-testid="token">
+    <p id="tokenStatus" class="notice" role="status" hidden></p>
+    <div class="modal-actions">
+      <button id="clearToken" type="button" class="ghost" hidden data-testid="clearToken">Zugriff entfernen</button>
+      <button id="cancelSettings" type="submit" value="cancel" class="ghost" formnovalidate data-testid="cancelSettings">Schließen</button>
+      <button id="saveToken" type="submit" value="ok" class="primary" data-testid="saveToken">Übernehmen</button>
+    </div>
+  </form>
+</dialog>
+<script type="module" src="dashboard.js"></script>
+<script type="module" src="editor.js"></script>
+</body>
+</html>

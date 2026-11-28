@@ -1,0 +1,4135 @@
+{
+  "status": "PARTIAL",
+  "plannedGroups": 125,
+  "passedGroups": 118,
+  "openGroups": 7,
+  "reportedPassedTests": 1583,
+  "note": "Combined evidence for same production runtime; test-only P07 correction; not a single uninterrupted full run. Test counts may overlap or omit intermediate TAP summaries. Failed and interrupted attempts retained.",
+  "groups": [
+    {
+      "number": 1,
+      "id": "fingerprint",
+      "label": "Runtime-Fingerabdruck",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "fingerprint",
+        "label": "Runtime-Fingerabdruck",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 137,
+        "tests": null,
+        "passed": null,
+        "failed": null,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+      },
+      "attempts": [
+        {
+          "id": "fingerprint",
+          "label": "Runtime-Fingerabdruck",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 137,
+          "tests": null,
+          "passed": null,
+          "failed": null,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "id": "architecture",
+      "label": "Architekturgrenzen",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "architecture",
+        "label": "Architekturgrenzen",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 241,
+        "tests": null,
+        "passed": null,
+        "failed": null,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+      },
+      "attempts": [
+        {
+          "id": "architecture",
+          "label": "Architekturgrenzen",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 241,
+          "tests": null,
+          "passed": null,
+          "failed": null,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "id": "architecture-contract-tests",
+      "label": "Architektur-Kernvertrag und Gegenproben",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "architecture-contract-tests",
+        "label": "Architektur-Kernvertrag und Gegenproben",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 235,
+        "tests": 19,
+        "passed": 19,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+      },
+      "attempts": [
+        {
+          "id": "architecture-contract-tests",
+          "label": "Architektur-Kernvertrag und Gegenproben",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 235,
+          "tests": 19,
+          "passed": 19,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "id": "domain-rule-boundaries",
+      "label": "Kanonische Regelbausteine und kompatible Exporte",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "domain-rule-boundaries",
+        "label": "Kanonische Regelbausteine und kompatible Exporte",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 297,
+        "tests": 26,
+        "passed": 26,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+      },
+      "attempts": [
+        {
+          "id": "domain-rule-boundaries",
+          "label": "Kanonische Regelbausteine und kompatible Exporte",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 297,
+          "tests": 26,
+          "passed": 26,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "id": "dispatcher-ownership",
+      "label": "Exklusive Entscheidungs-Einstiegspunkte",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "dispatcher-ownership",
+        "label": "Exklusive Entscheidungs-Einstiegspunkte",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 193,
+        "tests": null,
+        "passed": null,
+        "failed": null,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+      },
+      "attempts": [
+        {
+          "id": "dispatcher-ownership",
+          "label": "Exklusive Entscheidungs-Einstiegspunkte",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 193,
+          "tests": null,
+          "passed": null,
+          "failed": null,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "id": "dispatcher-ownership-tests",
+      "label": "Berechtigte und gesperrte Dispatcher-Imports",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "dispatcher-ownership-tests",
+        "label": "Berechtigte und gesperrte Dispatcher-Imports",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 190,
+        "tests": 9,
+        "passed": 9,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+      },
+      "attempts": [
+        {
+          "id": "dispatcher-ownership-tests",
+          "label": "Berechtigte und gesperrte Dispatcher-Imports",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 190,
+          "tests": 9,
+          "passed": 9,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "id": "dispatch-gates",
+      "label": "Aktivierungsrichtlinien und schreibfreie Schnittstellen",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "dispatch-gates",
+        "label": "Aktivierungsrichtlinien und schreibfreie Schnittstellen",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 83,
+        "tests": 6,
+        "passed": 6,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+      },
+      "attempts": [
+        {
+          "id": "dispatch-gates",
+          "label": "Aktivierungsrichtlinien und schreibfreie Schnittstellen",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 83,
+          "tests": 6,
+          "passed": 6,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "id": "scoped-authority",
+      "label": "Gebundene Befugnisse, getrennte Weltports und verweigerte Fremdbefehle",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "scoped-authority",
+        "label": "Gebundene Befugnisse, getrennte Weltports und verweigerte Fremdbefehle",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 90,
+        "tests": 7,
+        "passed": 7,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+      },
+      "attempts": [
+        {
+          "id": "scoped-authority",
+          "label": "Gebundene Befugnisse, getrennte Weltports und verweigerte Fremdbefehle",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 90,
+          "tests": 7,
+          "passed": 7,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "id": "scoped-authority-check",
+      "label": "Statische Zuständigkeitsgrenze und Missbrauchs-Gegenproben",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "scoped-authority-check",
+        "label": "Statische Zuständigkeitsgrenze und Missbrauchs-Gegenproben",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 76,
+        "tests": 4,
+        "passed": 4,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+      },
+      "attempts": [
+        {
+          "id": "scoped-authority-check",
+          "label": "Statische Zuständigkeitsgrenze und Missbrauchs-Gegenproben",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 76,
+          "tests": 4,
+          "passed": 4,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "id": "decision-world-ports",
+      "label": "Abgeschirmte Siedlungs- und Beschaffungszweige",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "decision-world-ports",
+        "label": "Abgeschirmte Siedlungs- und Beschaffungszweige",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 101,
+        "tests": 7,
+        "passed": 7,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+      },
+      "attempts": [
+        {
+          "id": "decision-world-ports",
+          "label": "Abgeschirmte Siedlungs- und Beschaffungszweige",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 101,
+          "tests": 7,
+          "passed": 7,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "id": "decision-port-check",
+      "label": "Statische Siedlungs- und Beschaffungsgrenzen",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "decision-port-check",
+        "label": "Statische Siedlungs- und Beschaffungsgrenzen",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 80,
+        "tests": 4,
+        "passed": 4,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+      },
+      "attempts": [
+        {
+          "id": "decision-port-check",
+          "label": "Statische Siedlungs- und Beschaffungsgrenzen",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 80,
+          "tests": 4,
+          "passed": 4,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+        }
+      ]
+    },
+    {
+      "number": 12,
+      "id": "operational-ports",
+      "label": "Markt, Bauausfuehrung und Lieferanten: eingeschraenkte Befugnisse",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "operational-ports",
+        "label": "Markt, Bauausfuehrung und Lieferanten: eingeschraenkte Befugnisse",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 108,
+        "tests": 12,
+        "passed": 12,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+      },
+      "attempts": [
+        {
+          "id": "operational-ports",
+          "label": "Markt, Bauausfuehrung und Lieferanten: eingeschraenkte Befugnisse",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 108,
+          "tests": 12,
+          "passed": 12,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+        }
+      ]
+    },
+    {
+      "number": 13,
+      "id": "supply-world-ports",
+      "label": "Wasser, Eigentum, Lebensmittel und read-only Routenberater",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "supply-world-ports",
+        "label": "Wasser, Eigentum, Lebensmittel und read-only Routenberater",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 124,
+        "tests": 5,
+        "passed": 5,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+      },
+      "attempts": [
+        {
+          "id": "supply-world-ports",
+          "label": "Wasser, Eigentum, Lebensmittel und read-only Routenberater",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 124,
+          "tests": 5,
+          "passed": 5,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+        }
+      ]
+    },
+    {
+      "number": 14,
+      "id": "meal-world-ports",
+      "label": "Mahlzeiten, Kochen, soziale Hilfe und begrenzte Callbacks",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "meal-world-ports",
+        "label": "Mahlzeiten, Kochen, soziale Hilfe und begrenzte Callbacks",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 131,
+        "tests": 6,
+        "passed": 6,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+      },
+      "attempts": [
+        {
+          "id": "meal-world-ports",
+          "label": "Mahlzeiten, Kochen, soziale Hilfe und begrenzte Callbacks",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 131,
+          "tests": 6,
+          "passed": 6,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+        }
+      ]
+    },
+    {
+      "number": 15,
+      "id": "work-world-ports",
+      "label": "Erwerbsarbeit, Garten, Wartung und Werkstatt",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "work-world-ports",
+        "label": "Erwerbsarbeit, Garten, Wartung und Werkstatt",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 108,
+        "tests": 5,
+        "passed": 5,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+      },
+      "attempts": [
+        {
+          "id": "work-world-ports",
+          "label": "Erwerbsarbeit, Garten, Wartung und Werkstatt",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 108,
+          "tests": 5,
+          "passed": 5,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+        }
+      ]
+    },
+    {
+      "number": 16,
+      "id": "housing-world-ports",
+      "label": "Einrichtung und Aufnahme: begrenzte Zuständigkeiten",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "housing-world-ports",
+        "label": "Einrichtung und Aufnahme: begrenzte Zuständigkeiten",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 137,
+        "tests": 5,
+        "passed": 5,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+      },
+      "attempts": [
+        {
+          "id": "housing-world-ports",
+          "label": "Einrichtung und Aufnahme: begrenzte Zuständigkeiten",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 137,
+          "tests": 5,
+          "passed": 5,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+        }
+      ]
+    },
+    {
+      "number": 17,
+      "id": "host-action-boundaries",
+      "label": "Mind, Pflege, Wegunterbrechung und Planungskontext",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "host-action-boundaries",
+        "label": "Mind, Pflege, Wegunterbrechung und Planungskontext",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 144,
+        "tests": 6,
+        "passed": 6,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+      },
+      "attempts": [
+        {
+          "id": "host-action-boundaries",
+          "label": "Mind, Pflege, Wegunterbrechung und Planungskontext",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 144,
+          "tests": 6,
+          "passed": 6,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+        }
+      ]
+    },
+    {
+      "number": 18,
+      "id": "operational-check",
+      "label": "Statische Grenzen der operativen Dispatcher",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "operational-check",
+        "label": "Statische Grenzen der operativen Dispatcher",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 183,
+        "tests": 10,
+        "passed": 10,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+      },
+      "attempts": [
+        {
+          "id": "operational-check",
+          "label": "Statische Grenzen der operativen Dispatcher",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 183,
+          "tests": 10,
+          "passed": 10,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+        }
+      ]
+    },
+    {
+      "number": 19,
+      "id": "world-animation",
+      "label": "Welt: Bewegungen und Bauanimationen",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "world-animation",
+        "label": "Welt: Bewegungen und Bauanimationen",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 1353,
+        "tests": 27,
+        "passed": 27,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+      },
+      "attempts": [
+        {
+          "id": "world-animation",
+          "label": "Welt: Bewegungen und Bauanimationen",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 1353,
+          "tests": 27,
+          "passed": 27,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+        }
+      ]
+    },
+    {
+      "number": 20,
+      "id": "furnishings",
+      "label": "Einrichtung: Kauf, Rechte, Lieferung und Replay",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "furnishings",
+        "label": "Einrichtung: Kauf, Rechte, Lieferung und Replay",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 34194,
+        "tests": 8,
+        "passed": 8,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+      },
+      "attempts": [
+        {
+          "id": "furnishings",
+          "label": "Einrichtung: Kauf, Rechte, Lieferung und Replay",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 34194,
+          "tests": 8,
+          "passed": 8,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+        }
+      ]
+    },
+    {
+      "number": 21,
+      "id": "furnishing-use",
+      "label": "Einrichtung: Nutzung, Zeitnachweis und Unterbrechung",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "furnishing-use",
+        "label": "Einrichtung: Nutzung, Zeitnachweis und Unterbrechung",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 1349,
+        "tests": 5,
+        "passed": 5,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+      },
+      "attempts": [
+        {
+          "id": "furnishing-use",
+          "label": "Einrichtung: Nutzung, Zeitnachweis und Unterbrechung",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 1349,
+          "tests": 5,
+          "passed": 5,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+        }
+      ]
+    },
+    {
+      "number": 22,
+      "id": "furnishing-physics",
+      "label": "Einrichtung: Kollision, Raumzugang und sichere Platzierung",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "furnishing-physics",
+        "label": "Einrichtung: Kollision, Raumzugang und sichere Platzierung",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 892,
+        "tests": 5,
+        "passed": 5,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+      },
+      "attempts": [
+        {
+          "id": "furnishing-physics",
+          "label": "Einrichtung: Kollision, Raumzugang und sichere Platzierung",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 892,
+          "tests": 5,
+          "passed": 5,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+        }
+      ]
+    },
+    {
+      "number": 23,
+      "id": "crop-varieties",
+      "label": "Nahrungsanbau: Sorten, Wachstum, Pflege und Ernte",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "crop-varieties",
+        "label": "Nahrungsanbau: Sorten, Wachstum, Pflege und Ernte",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 725,
+        "tests": 14,
+        "passed": 14,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+      },
+      "attempts": [
+        {
+          "id": "crop-varieties",
+          "label": "Nahrungsanbau: Sorten, Wachstum, Pflege und Ernte",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 725,
+          "tests": 14,
+          "passed": 14,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+        }
+      ]
+    },
+    {
+      "number": 24,
+      "id": "operation-lease",
+      "label": "Betriebssperre und historische Direktstarts",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "operation-lease",
+        "label": "Betriebssperre und historische Direktstarts",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 2061,
+        "tests": 3,
+        "passed": 3,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+      },
+      "attempts": [
+        {
+          "id": "operation-lease",
+          "label": "Betriebssperre und historische Direktstarts",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 2061,
+          "tests": 3,
+          "passed": 3,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+        }
+      ]
+    },
+    {
+      "number": 25,
+      "id": "project-contract",
+      "label": "Einheitliche Weltbenennung und kompatible Einstiegspunkte",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "project-contract",
+        "label": "Einheitliche Weltbenennung und kompatible Einstiegspunkte",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 38,
+        "tests": null,
+        "passed": null,
+        "failed": null,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+      },
+      "attempts": [
+        {
+          "id": "project-contract",
+          "label": "Einheitliche Weltbenennung und kompatible Einstiegspunkte",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 38,
+          "tests": null,
+          "passed": null,
+          "failed": null,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+        }
+      ]
+    },
+    {
+      "number": 26,
+      "id": "world-contracts",
+      "label": "Generische Orts-, Bau-, Lager-, Transport- und Arbeitsvertraege",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "world-contracts",
+        "label": "Generische Orts-, Bau-, Lager-, Transport- und Arbeitsvertraege",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 3803,
+        "tests": 137,
+        "passed": 137,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+      },
+      "attempts": [
+        {
+          "id": "world-contracts",
+          "label": "Generische Orts-, Bau-, Lager-, Transport- und Arbeitsvertraege",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 3803,
+          "tests": 137,
+          "passed": 137,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+        }
+      ]
+    },
+    {
+      "number": 27,
+      "id": "retail-employment",
+      "label": "Freiwillige Arbeit, Lohnreservierung und Geldbilanz",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "retail-employment",
+        "label": "Freiwillige Arbeit, Lohnreservierung und Geldbilanz",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 70,
+        "tests": 3,
+        "passed": 3,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+      },
+      "attempts": [
+        {
+          "id": "retail-employment",
+          "label": "Freiwillige Arbeit, Lohnreservierung und Geldbilanz",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 70,
+          "tests": 3,
+          "passed": 3,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+        }
+      ]
+    },
+    {
+      "number": 28,
+      "id": "settlement-operations",
+      "label": "Gebaeude, Betrieb und realer Arbeitsvorrat",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "settlement-operations",
+        "label": "Gebaeude, Betrieb und realer Arbeitsvorrat",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 632,
+        "tests": 8,
+        "passed": 8,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+      },
+      "attempts": [
+        {
+          "id": "settlement-operations",
+          "label": "Gebaeude, Betrieb und realer Arbeitsvorrat",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 632,
+          "tests": 8,
+          "passed": 8,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+        }
+      ]
+    },
+    {
+      "number": 29,
+      "id": "city-terrain",
+      "label": "Stadtterrain: Anschluss, Navigationsgrenzen und SQLite-Replay",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "city-terrain",
+        "label": "Stadtterrain: Anschluss, Navigationsgrenzen und SQLite-Replay",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 939,
+        "tests": 4,
+        "passed": 4,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+      },
+      "attempts": [
+        {
+          "id": "city-terrain",
+          "label": "Stadtterrain: Anschluss, Navigationsgrenzen und SQLite-Replay",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 939,
+          "tests": 4,
+          "passed": 4,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+        }
+      ]
+    },
+    {
+      "number": 30,
+      "id": "city-survey",
+      "label": "Stadtteil- und Grundstücksregister: Journal, Rechte, Manipulation und Neustart",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "city-survey",
+        "label": "Stadtteil- und Grundstücksregister: Journal, Rechte, Manipulation und Neustart",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 834,
+        "tests": 2,
+        "passed": 2,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+      },
+      "attempts": [
+        {
+          "id": "city-survey",
+          "label": "Stadtteil- und Grundstücksregister: Journal, Rechte, Manipulation und Neustart",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 834,
+          "tests": 2,
+          "passed": 2,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+        }
+      ]
+    },
+    {
+      "number": 31,
+      "id": "city-construction-contracts",
+      "label": "Stadtgrundstücke: gültige Standorte, Identität und verweigerte Schreibrechte",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "city-construction-contracts",
+        "label": "Stadtgrundstücke: gültige Standorte, Identität und verweigerte Schreibrechte",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 835,
+        "tests": 4,
+        "passed": 4,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+      },
+      "attempts": [
+        {
+          "id": "city-construction-contracts",
+          "label": "Stadtgrundstücke: gültige Standorte, Identität und verweigerte Schreibrechte",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 835,
+          "tests": 4,
+          "passed": 4,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+        }
+      ]
+    },
+    {
+      "number": 32,
+      "id": "city-autonomy-initiative",
+      "label": "Bewohnerinitiative für reale Stadtgrundstücke ohne vorgegebenen Bauvorschlag",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "city-autonomy-initiative",
+        "label": "Bewohnerinitiative für reale Stadtgrundstücke ohne vorgegebenen Bauvorschlag",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 7577,
+        "tests": 1,
+        "passed": 1,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+      },
+      "attempts": [
+        {
+          "id": "city-autonomy-initiative",
+          "label": "Bewohnerinitiative für reale Stadtgrundstücke ohne vorgegebenen Bauvorschlag",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 7577,
+          "tests": 1,
+          "passed": 1,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+        }
+      ]
+    },
+    {
+      "number": 33,
+      "id": "city-volunteer",
+      "label": "Freiwillige Bauarbeit über lange Stadtwege ohne erfundene Routen",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "city-volunteer",
+        "label": "Freiwillige Bauarbeit über lange Stadtwege ohne erfundene Routen",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 320,
+        "tests": 3,
+        "passed": 3,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+      },
+      "attempts": [
+        {
+          "id": "city-volunteer",
+          "label": "Freiwillige Bauarbeit über lange Stadtwege ohne erfundene Routen",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 320,
+          "tests": 3,
+          "passed": 3,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+        }
+      ]
+    },
+    {
+      "number": 34,
+      "id": "civic-contracts",
+      "label": "Öffentliche Freiflächen: Vermessung und Baurechte",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "civic-contracts",
+        "label": "Öffentliche Freiflächen: Vermessung und Baurechte",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 658,
+        "tests": 2,
+        "passed": 2,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+      },
+      "attempts": [
+        {
+          "id": "civic-contracts",
+          "label": "Öffentliche Freiflächen: Vermessung und Baurechte",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 658,
+          "tests": 2,
+          "passed": 2,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+        }
+      ]
+    },
+    {
+      "number": 35,
+      "id": "civic-design",
+      "label": "Öffentliche Gestaltungsvarianten: Persönlichkeit, Ressourcen und weitere Parks",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "civic-design",
+        "label": "Öffentliche Gestaltungsvarianten: Persönlichkeit, Ressourcen und weitere Parks",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 280,
+        "tests": 5,
+        "passed": 5,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+      },
+      "attempts": [
+        {
+          "id": "civic-design",
+          "label": "Öffentliche Gestaltungsvarianten: Persönlichkeit, Ressourcen und weitere Parks",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 280,
+          "tests": 5,
+          "passed": 5,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+        }
+      ]
+    },
+    {
+      "number": 36,
+      "id": "city-green",
+      "label": "Öffentliche Pflanzungen: knappe Samen, belegte Arbeit, Pflege, Wachstum und Verwelken",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "city-green",
+        "label": "Öffentliche Pflanzungen: knappe Samen, belegte Arbeit, Pflege, Wachstum und Verwelken",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 587,
+        "tests": 7,
+        "passed": 7,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+      },
+      "attempts": [
+        {
+          "id": "city-green",
+          "label": "Öffentliche Pflanzungen: knappe Samen, belegte Arbeit, Pflege, Wachstum und Verwelken",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 587,
+          "tests": 7,
+          "passed": 7,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+        }
+      ]
+    },
+    {
+      "number": 37,
+      "id": "test-runner",
+      "label": "Tests des Testläufers",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "test-runner",
+        "label": "Tests des Testläufers",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 2349,
+        "tests": 9,
+        "passed": 9,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+      },
+      "attempts": [
+        {
+          "id": "test-runner",
+          "label": "Tests des Testläufers",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 2349,
+          "tests": 9,
+          "passed": 9,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+        }
+      ]
+    },
+    {
+      "number": 38,
+      "id": "goal-shadow-contract",
+      "label": "Zielbeobachtung und Neustartsicherheit",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "goal-shadow-contract",
+        "label": "Zielbeobachtung und Neustartsicherheit",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 1238,
+        "tests": 1,
+        "passed": 1,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+      },
+      "attempts": [
+        {
+          "id": "goal-shadow-contract",
+          "label": "Zielbeobachtung und Neustartsicherheit",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 1238,
+          "tests": 1,
+          "passed": 1,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+        }
+      ]
+    },
+    {
+      "number": 39,
+      "id": "activity-coordination",
+      "label": "AP06.5c: Aktivitaetskoordination, Wegursprung, Zweckbindung und Vergleich",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "activity-coordination",
+        "label": "AP06.5c: Aktivitaetskoordination, Wegursprung, Zweckbindung und Vergleich",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 5382,
+        "tests": 39,
+        "passed": 39,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+      },
+      "attempts": [
+        {
+          "id": "activity-coordination",
+          "label": "AP06.5c: Aktivitaetskoordination, Wegursprung, Zweckbindung und Vergleich",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 5382,
+          "tests": 39,
+          "passed": 39,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+        }
+      ]
+    },
+    {
+      "number": 40,
+      "id": "adaptive-supply-policy",
+      "label": "DEV68f3b2: Adaptive Versorgung, Türabkürzungen, Aufgabenkontinuität und Reiseunterbrechung",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "adaptive-supply-policy",
+        "label": "DEV68f3b2: Adaptive Versorgung, Türabkürzungen, Aufgabenkontinuität und Reiseunterbrechung",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 18353,
+        "tests": 167,
+        "passed": 167,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+      },
+      "attempts": [
+        {
+          "id": "adaptive-supply-policy",
+          "label": "DEV68f3b2: Adaptive Versorgung, Türabkürzungen, Aufgabenkontinuität und Reiseunterbrechung",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 18353,
+          "tests": 167,
+          "passed": 167,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+        }
+      ]
+    },
+    {
+      "number": 41,
+      "id": "incidental-perception",
+      "label": "AP06.6: beiläufige Sicht, private Belege und SQLite-Kaltstart",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "incidental-perception",
+        "label": "AP06.6: beiläufige Sicht, private Belege und SQLite-Kaltstart",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 4341,
+        "tests": 6,
+        "passed": 6,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+      },
+      "attempts": [
+        {
+          "id": "incidental-perception",
+          "label": "AP06.6: beiläufige Sicht, private Belege und SQLite-Kaltstart",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 4341,
+          "tests": 6,
+          "passed": 6,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+        }
+      ]
+    },
+    {
+      "number": 42,
+      "id": "resident-interests",
+      "label": "AP06.8: erfahrungsbasierte Interessen",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "resident-interests",
+        "label": "AP06.8: erfahrungsbasierte Interessen",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 63,
+        "tests": 5,
+        "passed": 5,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+      },
+      "attempts": [
+        {
+          "id": "resident-interests",
+          "label": "AP06.8: erfahrungsbasierte Interessen",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 63,
+          "tests": 5,
+          "passed": 5,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+        }
+      ]
+    },
+    {
+      "number": 43,
+      "id": "leisure-goals",
+      "label": "AP06.7: freiwillige Erholung und bestätigte soziale Kontakte",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "leisure-goals",
+        "label": "AP06.7: freiwillige Erholung und bestätigte soziale Kontakte",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 287,
+        "tests": 7,
+        "passed": 7,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+      },
+      "attempts": [
+        {
+          "id": "leisure-goals",
+          "label": "AP06.7: freiwillige Erholung und bestätigte soziale Kontakte",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 287,
+          "tests": 7,
+          "passed": 7,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+        }
+      ]
+    },
+    {
+      "number": 44,
+      "id": "activity-budget",
+      "label": "AP06.4: Aktivitaetsbudget, schreibfreie Diagnostik und Abbruchbelege",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "activity-budget",
+        "label": "AP06.4: Aktivitaetsbudget, schreibfreie Diagnostik und Abbruchbelege",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 2113,
+        "tests": 5,
+        "passed": 5,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+      },
+      "attempts": [
+        {
+          "id": "activity-budget",
+          "label": "AP06.4: Aktivitaetsbudget, schreibfreie Diagnostik und Abbruchbelege",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 2113,
+          "tests": 5,
+          "passed": 5,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+        }
+      ]
+    },
+    {
+      "number": 45,
+      "id": "financial-foresight",
+      "label": "DEV68f3d1: Finanzvorschau und bestehende Budgetregeln",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "financial-foresight",
+        "label": "DEV68f3d1: Finanzvorschau und bestehende Budgetregeln",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 256,
+        "tests": 26,
+        "passed": 26,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+      },
+      "attempts": [
+        {
+          "id": "financial-foresight",
+          "label": "DEV68f3d1: Finanzvorschau und bestehende Budgetregeln",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 256,
+          "tests": 26,
+          "passed": 26,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+        }
+      ]
+    },
+    {
+      "number": 46,
+      "id": "income-preference-pilot",
+      "label": "DEV68f3d4: persönliche Einkommenspräferenz, kanonische Lohnaufteilung und Profilgrenzen",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "income-preference-pilot",
+        "label": "DEV68f3d4: persönliche Einkommenspräferenz, kanonische Lohnaufteilung und Profilgrenzen",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 1411,
+        "tests": 9,
+        "passed": 9,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+      },
+      "attempts": [
+        {
+          "id": "income-preference-pilot",
+          "label": "DEV68f3d4: persönliche Einkommenspräferenz, kanonische Lohnaufteilung und Profilgrenzen",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 1411,
+          "tests": 9,
+          "passed": 9,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+        }
+      ]
+    },
+    {
+      "number": 47,
+      "id": "resource-scarcity-contract",
+      "label": "DEV68f4b2: isolierte Ressourcenknappheit und Koordinationsprofil",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "resource-scarcity-contract",
+        "label": "DEV68f4b2: isolierte Ressourcenknappheit und Koordinationsprofil",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 826,
+        "tests": 5,
+        "passed": 5,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+      },
+      "attempts": [
+        {
+          "id": "resource-scarcity-contract",
+          "label": "DEV68f4b2: isolierte Ressourcenknappheit und Koordinationsprofil",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 826,
+          "tests": 5,
+          "passed": 5,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+        }
+      ]
+    },
+    {
+      "number": 48,
+      "id": "crisis-adaptation-contract",
+      "label": "DEV68f4a: isolierte Lieferverzögerung und Interventionsgrenzen",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "crisis-adaptation-contract",
+        "label": "DEV68f4a: isolierte Lieferverzögerung und Interventionsgrenzen",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 354,
+        "tests": 2,
+        "passed": 2,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+      },
+      "attempts": [
+        {
+          "id": "crisis-adaptation-contract",
+          "label": "DEV68f4a: isolierte Lieferverzögerung und Interventionsgrenzen",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 354,
+          "tests": 2,
+          "passed": 2,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+        }
+      ]
+    },
+    {
+      "number": 49,
+      "id": "autonomous-outage-contract",
+      "label": "DEV68f4c2: autonome Ausfallbeobachtung und Messgrenzen",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "autonomous-outage-contract",
+        "label": "DEV68f4c2: autonome Ausfallbeobachtung und Messgrenzen",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 344,
+        "tests": 5,
+        "passed": 5,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+      },
+      "attempts": [
+        {
+          "id": "autonomous-outage-contract",
+          "label": "DEV68f4c2: autonome Ausfallbeobachtung und Messgrenzen",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 344,
+          "tests": 5,
+          "passed": 5,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+        }
+      ]
+    },
+    {
+      "number": 50,
+      "id": "practice-reflection",
+      "label": "DEV68f5b: kontextgebundene Reflexion, Gegenbelege und Zeitabwertung",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "practice-reflection",
+        "label": "DEV68f5b: kontextgebundene Reflexion, Gegenbelege und Zeitabwertung",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 61,
+        "tests": 8,
+        "passed": 8,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+      },
+      "attempts": [
+        {
+          "id": "practice-reflection",
+          "label": "DEV68f5b: kontextgebundene Reflexion, Gegenbelege und Zeitabwertung",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 61,
+          "tests": 8,
+          "passed": 8,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+        }
+      ]
+    },
+    {
+      "number": 51,
+      "id": "reflective-practice-pilot",
+      "label": "DEV68f5b2: begrenzte eigene Reflexion bei freiwilliger Werkstattwahl",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "reflective-practice-pilot",
+        "label": "DEV68f5b2: begrenzte eigene Reflexion bei freiwilliger Werkstattwahl",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 2601,
+        "tests": 13,
+        "passed": 13,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+      },
+      "attempts": [
+        {
+          "id": "reflective-practice-pilot",
+          "label": "DEV68f5b2: begrenzte eigene Reflexion bei freiwilliger Werkstattwahl",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 2601,
+          "tests": 13,
+          "passed": 13,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+        }
+      ]
+    },
+    {
+      "number": 52,
+      "id": "infrastructure-life-comparison",
+      "label": "DEV68f5e2d: Zeitbudget, Versorgung und Wohlergehen im Vergleich",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "infrastructure-life-comparison",
+        "label": "DEV68f5e2d: Zeitbudget, Versorgung und Wohlergehen im Vergleich",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 85,
+        "tests": 5,
+        "passed": 5,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+      },
+      "attempts": [
+        {
+          "id": "infrastructure-life-comparison",
+          "label": "DEV68f5e2d: Zeitbudget, Versorgung und Wohlergehen im Vergleich",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 85,
+          "tests": 5,
+          "passed": 5,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+        }
+      ]
+    },
+    {
+      "number": 53,
+      "id": "personal-supply-evidence",
+      "label": "DEV68f5e3b: bestaetigte Lernabschluesse und Korbrueckgabe",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "personal-supply-evidence",
+        "label": "DEV68f5e3b: bestaetigte Lernabschluesse und Korbrueckgabe",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 80,
+        "tests": 3,
+        "passed": 3,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+      },
+      "attempts": [
+        {
+          "id": "personal-supply-evidence",
+          "label": "DEV68f5e3b: bestaetigte Lernabschluesse und Korbrueckgabe",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 80,
+          "tests": 3,
+          "passed": 3,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+        }
+      ]
+    },
+    {
+      "number": 54,
+      "id": "integrated-life-evidence",
+      "label": "DEV68f5e: lückenlose Zielplaner- und Aktivitätsbeobachtung",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "integrated-life-evidence",
+        "label": "DEV68f5e: lückenlose Zielplaner- und Aktivitätsbeobachtung",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 1397,
+        "tests": 5,
+        "passed": 5,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+      },
+      "attempts": [
+        {
+          "id": "integrated-life-evidence",
+          "label": "DEV68f5e: lückenlose Zielplaner- und Aktivitätsbeobachtung",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 1397,
+          "tests": 5,
+          "passed": 5,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+        }
+      ]
+    },
+    {
+      "number": 55,
+      "id": "practice-longitudinal-evidence",
+      "label": "DEV68f5c2: individuelle Verlaufsbelege ohne Kausalbehauptung",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "practice-longitudinal-evidence",
+        "label": "DEV68f5c2: individuelle Verlaufsbelege ohne Kausalbehauptung",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 652,
+        "tests": 4,
+        "passed": 4,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+      },
+      "attempts": [
+        {
+          "id": "practice-longitudinal-evidence",
+          "label": "DEV68f5c2: individuelle Verlaufsbelege ohne Kausalbehauptung",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 652,
+          "tests": 4,
+          "passed": 4,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+        }
+      ]
+    },
+    {
+      "number": 56,
+      "id": "social-food-aid-evidence",
+      "label": "DEV68f5d: tatsächliche Nahrungshilfe und private Empfängererinnerung",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "social-food-aid-evidence",
+        "label": "DEV68f5d: tatsächliche Nahrungshilfe und private Empfängererinnerung",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 10942,
+        "tests": 2,
+        "passed": 2,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+      },
+      "attempts": [
+        {
+          "id": "social-food-aid-evidence",
+          "label": "DEV68f5d: tatsächliche Nahrungshilfe und private Empfängererinnerung",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 10942,
+          "tests": 2,
+          "passed": 2,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+        }
+      ]
+    },
+    {
+      "number": 57,
+      "id": "contextual-social-reflection",
+      "label": "DEV68f5d2: kontextgebundene revidierbare Erwartungen",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "contextual-social-reflection",
+        "label": "DEV68f5d2: kontextgebundene revidierbare Erwartungen",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 478,
+        "tests": 7,
+        "passed": 7,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+      },
+      "attempts": [
+        {
+          "id": "contextual-social-reflection",
+          "label": "DEV68f5d2: kontextgebundene revidierbare Erwartungen",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 478,
+          "tests": 7,
+          "passed": 7,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+        }
+      ]
+    },
+    {
+      "number": 58,
+      "id": "social-claim-credibility",
+      "label": "DEV68f5d3: private Behauptungsherkunft ohne falsche Bestätigung",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "social-claim-credibility",
+        "label": "DEV68f5d3: private Behauptungsherkunft ohne falsche Bestätigung",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 297,
+        "tests": 6,
+        "passed": 6,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+      },
+      "attempts": [
+        {
+          "id": "social-claim-credibility",
+          "label": "DEV68f5d3: private Behauptungsherkunft ohne falsche Bestätigung",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 297,
+          "tests": 6,
+          "passed": 6,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+        }
+      ]
+    },
+    {
+      "number": 59,
+      "id": "local-food-request",
+      "label": "DEV69a2c: lokale Hilfsanfragen, freiwillige Ruecknahme, Archiv und Neustart",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "local-food-request",
+        "label": "DEV69a2c: lokale Hilfsanfragen, freiwillige Ruecknahme, Archiv und Neustart",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 7629,
+        "tests": 10,
+        "passed": 10,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+      },
+      "attempts": [
+        {
+          "id": "local-food-request",
+          "label": "DEV69a2c: lokale Hilfsanfragen, freiwillige Ruecknahme, Archiv und Neustart",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 7629,
+          "tests": 10,
+          "passed": 10,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+        }
+      ]
+    },
+    {
+      "number": 60,
+      "id": "timed-food-offer",
+      "label": "DEV69a2b: befristete freiwillige Angebote, Belege und Neustart",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "timed-food-offer",
+        "label": "DEV69a2b: befristete freiwillige Angebote, Belege und Neustart",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 6815,
+        "tests": 2,
+        "passed": 2,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+      },
+      "attempts": [
+        {
+          "id": "timed-food-offer",
+          "label": "DEV69a2b: befristete freiwillige Angebote, Belege und Neustart",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 6815,
+          "tests": 2,
+          "passed": 2,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+        }
+      ]
+    },
+    {
+      "number": 61,
+      "id": "physical-cooperation",
+      "label": "DEV69a2: physische freiwillige Nahrungshilfe und Profilgrenzen",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "physical-cooperation",
+        "label": "DEV69a2: physische freiwillige Nahrungshilfe und Profilgrenzen",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 3694,
+        "tests": 2,
+        "passed": 2,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+      },
+      "attempts": [
+        {
+          "id": "physical-cooperation",
+          "label": "DEV69a2: physische freiwillige Nahrungshilfe und Profilgrenzen",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 3694,
+          "tests": 2,
+          "passed": 2,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+        }
+      ]
+    },
+    {
+      "number": 62,
+      "id": "voluntary-coordination",
+      "label": "DEV69a: freiwillige autonome Vereinbarungen, Zustimmung und private Fristen",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "voluntary-coordination",
+        "label": "DEV69a: freiwillige autonome Vereinbarungen, Zustimmung und private Fristen",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 351,
+        "tests": 6,
+        "passed": 6,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+      },
+      "attempts": [
+        {
+          "id": "voluntary-coordination",
+          "label": "DEV69a: freiwillige autonome Vereinbarungen, Zustimmung und private Fristen",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 351,
+          "tests": 6,
+          "passed": 6,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+        }
+      ]
+    },
+    {
+      "number": 63,
+      "id": "social-contact-preference",
+      "label": "DEV68f5d4: private freiwillige Kontaktpraeferenz",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "social-contact-preference",
+        "label": "DEV68f5d4: private freiwillige Kontaktpraeferenz",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 310,
+        "tests": 6,
+        "passed": 6,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+      },
+      "attempts": [
+        {
+          "id": "social-contact-preference",
+          "label": "DEV68f5d4: private freiwillige Kontaktpraeferenz",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 310,
+          "tests": 6,
+          "passed": 6,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+        }
+      ]
+    },
+    {
+      "number": 64,
+      "id": "social-belief-correction",
+      "label": "DEV68f5d3b: private ereignisbezogene Meinungskorrektur",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "social-belief-correction",
+        "label": "DEV68f5d3b: private ereignisbezogene Meinungskorrektur",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 616,
+        "tests": 5,
+        "passed": 5,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+      },
+      "attempts": [
+        {
+          "id": "social-belief-correction",
+          "label": "DEV68f5d3b: private ereignisbezogene Meinungskorrektur",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 616,
+          "tests": 5,
+          "passed": 5,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+        }
+      ]
+    },
+    {
+      "number": 65,
+      "id": "social-experience-evidence",
+      "label": "DEV68f5d: private soziale Belege, Rollen und Kontext",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "social-experience-evidence",
+        "label": "DEV68f5d: private soziale Belege, Rollen und Kontext",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 314,
+        "tests": 7,
+        "passed": 7,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+      },
+      "attempts": [
+        {
+          "id": "social-experience-evidence",
+          "label": "DEV68f5d: private soziale Belege, Rollen und Kontext",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 314,
+          "tests": 7,
+          "passed": 7,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+        }
+      ]
+    },
+    {
+      "number": 66,
+      "id": "individual-experience-evidence",
+      "label": "DEV68f5a: eigene bestätigte Erfahrungen und Beleggrenzen",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "individual-experience-evidence",
+        "label": "DEV68f5a: eigene bestätigte Erfahrungen und Beleggrenzen",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 79,
+        "tests": 6,
+        "passed": 6,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+      },
+      "attempts": [
+        {
+          "id": "individual-experience-evidence",
+          "label": "DEV68f5a: eigene bestätigte Erfahrungen und Beleggrenzen",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 79,
+          "tests": 6,
+          "passed": 6,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+        }
+      ]
+    },
+    {
+      "number": 67,
+      "id": "combined-crisis-contract",
+      "label": "DEV68f4d: kombinierte Krisen und Vergleichsgrenzen",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "combined-crisis-contract",
+        "label": "DEV68f4d: kombinierte Krisen und Vergleichsgrenzen",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 325,
+        "tests": 6,
+        "passed": 6,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+      },
+      "attempts": [
+        {
+          "id": "combined-crisis-contract",
+          "label": "DEV68f4d: kombinierte Krisen und Vergleichsgrenzen",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 325,
+          "tests": 6,
+          "passed": 6,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+        }
+      ]
+    },
+    {
+      "number": 68,
+      "id": "maintenance-foresight",
+      "label": "DEV68f4c3: Wartungsvorschau und gemeinsame Verfügbarkeitsprüfung",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "maintenance-foresight",
+        "label": "DEV68f4c3: Wartungsvorschau und gemeinsame Verfügbarkeitsprüfung",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 1401,
+        "tests": 8,
+        "passed": 8,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+      },
+      "attempts": [
+        {
+          "id": "maintenance-foresight",
+          "label": "DEV68f4c3: Wartungsvorschau und gemeinsame Verfügbarkeitsprüfung",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 1401,
+          "tests": 8,
+          "passed": 8,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+        }
+      ]
+    },
+    {
+      "number": 69,
+      "id": "maintenance-trace",
+      "label": "DEV68f4c3: Wartungsdiagnostik",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "maintenance-trace",
+        "label": "DEV68f4c3: Wartungsdiagnostik",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 242,
+        "tests": 1,
+        "passed": 1,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+      },
+      "attempts": [
+        {
+          "id": "maintenance-trace",
+          "label": "DEV68f4c3: Wartungsdiagnostik",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 242,
+          "tests": 1,
+          "passed": 1,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+        }
+      ]
+    },
+    {
+      "number": 70,
+      "id": "financial-purchase-pilot",
+      "label": "DEV68f3d3: isolierte Kaufpräferenz und kanonische Ausgabe",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "financial-purchase-pilot",
+        "label": "DEV68f3d3: isolierte Kaufpräferenz und kanonische Ausgabe",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 673,
+        "tests": 9,
+        "passed": 9,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+      },
+      "attempts": [
+        {
+          "id": "financial-purchase-pilot",
+          "label": "DEV68f3d3: isolierte Kaufpräferenz und kanonische Ausgabe",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 673,
+          "tests": 9,
+          "passed": 9,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+        }
+      ]
+    },
+    {
+      "number": 71,
+      "id": "cashflow-evidence",
+      "label": "DEV68f3d2: kanonische Finanzbelege, Storno, Auszahlung und Replay",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "cashflow-evidence",
+        "label": "DEV68f3d2: kanonische Finanzbelege, Storno, Auszahlung und Replay",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 4197,
+        "tests": 10,
+        "passed": 10,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+      },
+      "attempts": [
+        {
+          "id": "cashflow-evidence",
+          "label": "DEV68f3d2: kanonische Finanzbelege, Storno, Auszahlung und Replay",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 4197,
+          "tests": 10,
+          "passed": 10,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+        }
+      ]
+    },
+    {
+      "number": 72,
+      "id": "daily-task-planning",
+      "label": "DEV68f3c3: Zeitliche Handlungsalternativen",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "daily-task-planning",
+        "label": "DEV68f3c3: Zeitliche Handlungsalternativen",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 68,
+        "tests": 10,
+        "passed": 10,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+      },
+      "attempts": [
+        {
+          "id": "daily-task-planning",
+          "label": "DEV68f3c3: Zeitliche Handlungsalternativen",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 68,
+          "tests": 10,
+          "passed": 10,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+        }
+      ]
+    },
+    {
+      "number": 73,
+      "id": "activity-recovery-evidence",
+      "label": "DEV68f3c2: Aktivitaet und Erholungsbelege",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "activity-recovery-evidence",
+        "label": "DEV68f3c2: Aktivitaet und Erholungsbelege",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 204,
+        "tests": 9,
+        "passed": 9,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+      },
+      "attempts": [
+        {
+          "id": "activity-recovery-evidence",
+          "label": "DEV68f3c2: Aktivitaet und Erholungsbelege",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 204,
+          "tests": 9,
+          "passed": 9,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+        }
+      ]
+    },
+    {
+      "number": 74,
+      "id": "alpha-profile",
+      "label": "Alpha: gemeinsames Profil und Spielstandvertrag",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "alpha-profile",
+        "label": "Alpha: gemeinsames Profil und Spielstandvertrag",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 229,
+        "tests": 3,
+        "passed": 3,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+      },
+      "attempts": [
+        {
+          "id": "alpha-profile",
+          "label": "Alpha: gemeinsames Profil und Spielstandvertrag",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 229,
+          "tests": 3,
+          "passed": 3,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+        }
+      ]
+    },
+    {
+      "number": 75,
+      "id": "basket-research-profile",
+      "label": "Basket research: isolierte Pilot- und Kontrollwelt",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "basket-research-profile",
+        "label": "Basket research: isolierte Pilot- und Kontrollwelt",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 2051,
+        "tests": 2,
+        "passed": 2,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+      },
+      "attempts": [
+        {
+          "id": "basket-research-profile",
+          "label": "Basket research: isolierte Pilot- und Kontrollwelt",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 2051,
+          "tests": 2,
+          "passed": 2,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+        }
+      ]
+    },
+    {
+      "number": 76,
+      "id": "alpha-hardening",
+      "label": "Alpha: Erststart, Agentengrenzen und Prozessabschluss",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "alpha-hardening",
+        "label": "Alpha: Erststart, Agentengrenzen und Prozessabschluss",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 502,
+        "tests": 5,
+        "passed": 5,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+      },
+      "attempts": [
+        {
+          "id": "alpha-hardening",
+          "label": "Alpha: Erststart, Agentengrenzen und Prozessabschluss",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 502,
+          "tests": 5,
+          "passed": 5,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+        }
+      ]
+    },
+    {
+      "number": 77,
+      "id": "alpha-gateway",
+      "label": "Alpha: lokales Gateway, Web-Bridge und Absturz/Neustart",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "alpha-gateway",
+        "label": "Alpha: lokales Gateway, Web-Bridge und Absturz/Neustart",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 3982,
+        "tests": 4,
+        "passed": 4,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+      },
+      "attempts": [
+        {
+          "id": "alpha-gateway",
+          "label": "Alpha: lokales Gateway, Web-Bridge und Absturz/Neustart",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 3982,
+          "tests": 4,
+          "passed": 4,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+        }
+      ]
+    },
+    {
+      "number": 78,
+      "id": "alpha-watchdog",
+      "label": "Alpha: externer Lebenslauf-Waechter",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "alpha-watchdog",
+        "label": "Alpha: externer Lebenslauf-Waechter",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 3014,
+        "tests": 10,
+        "passed": 10,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+      },
+      "attempts": [
+        {
+          "id": "alpha-watchdog",
+          "label": "Alpha: externer Lebenslauf-Waechter",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 3014,
+          "tests": 10,
+          "passed": 10,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+        }
+      ]
+    },
+    {
+      "number": 79,
+      "id": "alpha-observation",
+      "label": "Alpha: rotierende Beobachtung und Offline-Bericht",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "alpha-observation",
+        "label": "Alpha: rotierende Beobachtung und Offline-Bericht",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 122,
+        "tests": 6,
+        "passed": 6,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+      },
+      "attempts": [
+        {
+          "id": "alpha-observation",
+          "label": "Alpha: rotierende Beobachtung und Offline-Bericht",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 122,
+          "tests": 6,
+          "passed": 6,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+        }
+      ]
+    },
+    {
+      "number": 80,
+      "id": "alpha-share-report",
+      "label": "Alpha: datensparsamer Testbericht",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "alpha-share-report",
+        "label": "Alpha: datensparsamer Testbericht",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 182,
+        "tests": 6,
+        "passed": 6,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+      },
+      "attempts": [
+        {
+          "id": "alpha-share-report",
+          "label": "Alpha: datensparsamer Testbericht",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 182,
+          "tests": 6,
+          "passed": 6,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+        }
+      ]
+    },
+    {
+      "number": 81,
+      "id": "alpha-gemini-cost",
+      "label": "Alpha: Gemini-Kosten, Datenisolation und Provider-Vertrag",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "alpha-gemini-cost",
+        "label": "Alpha: Gemini-Kosten, Datenisolation und Provider-Vertrag",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 2576,
+        "tests": 19,
+        "passed": 19,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+      },
+      "attempts": [
+        {
+          "id": "alpha-gemini-cost",
+          "label": "Alpha: Gemini-Kosten, Datenisolation und Provider-Vertrag",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 2576,
+          "tests": 19,
+          "passed": 19,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+        }
+      ]
+    },
+    {
+      "number": 82,
+      "id": "studio-suite",
+      "label": "Studio: sämtliche Forschungs-, Labor-, Provider- und Bedienungstests",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "studio-suite",
+        "label": "Studio: sämtliche Forschungs-, Labor-, Provider- und Bedienungstests",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 25689,
+        "tests": 122,
+        "passed": 122,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+      },
+      "attempts": [
+        {
+          "id": "studio-suite",
+          "label": "Studio: sämtliche Forschungs-, Labor-, Provider- und Bedienungstests",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 25689,
+          "tests": 122,
+          "passed": 122,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+        }
+      ]
+    },
+    {
+      "number": 83,
+      "id": "developer-suite",
+      "label": "Coding-Agent: sämtliche Sicherheits-, Budget- und Untersuchungstests",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "developer-suite",
+        "label": "Coding-Agent: sämtliche Sicherheits-, Budget- und Untersuchungstests",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 5959,
+        "tests": 69,
+        "passed": 69,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+      },
+      "attempts": [
+        {
+          "id": "developer-suite",
+          "label": "Coding-Agent: sämtliche Sicherheits-, Budget- und Untersuchungstests",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 5959,
+          "tests": 69,
+          "passed": 69,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+        }
+      ]
+    },
+    {
+      "number": 84,
+      "id": "alpha-operations",
+      "label": "Alpha: Betriebsintegration, Einstellungen, Freigabe und Wiederherstellung",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "alpha-operations",
+        "label": "Alpha: Betriebsintegration, Einstellungen, Freigabe und Wiederherstellung",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 6893,
+        "tests": 24,
+        "passed": 24,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+      },
+      "attempts": [
+        {
+          "id": "alpha-operations",
+          "label": "Alpha: Betriebsintegration, Einstellungen, Freigabe und Wiederherstellung",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 6893,
+          "tests": 24,
+          "passed": 24,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+        }
+      ]
+    },
+    {
+      "number": 85,
+      "id": "alpha-launch",
+      "label": "Alpha: echter Start, Inspector, Crash und Neustart",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "alpha-launch",
+        "label": "Alpha: echter Start, Inspector, Crash und Neustart",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 38544,
+        "tests": 3,
+        "passed": 3,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_QA1_continuation.json"
+      },
+      "attempts": [
+        {
+          "id": "alpha-launch",
+          "label": "Alpha: echter Start, Inspector, Crash und Neustart",
+          "status": "INTERRUPTED",
+          "exitCode": 130,
+          "durationMs": 17354,
+          "tests": null,
+          "passed": null,
+          "failed": null,
+          "timedOut": false,
+          "interrupted": true,
+          "evidence": "RC20_FULL_REGRESSION_PARTIAL.json"
+        },
+        {
+          "id": "alpha-launch",
+          "label": "Alpha: echter Start, Inspector, Crash und Neustart",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 38544,
+          "tests": 3,
+          "passed": 3,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_QA1_continuation.json"
+        }
+      ]
+    },
+    {
+      "number": 86,
+      "id": "checkpoint-suffix",
+      "label": "AP06.9e: signiertes Suffix, Bündelgrenzen und Manipulationsschutz",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "checkpoint-suffix",
+        "label": "AP06.9e: signiertes Suffix, Bündelgrenzen und Manipulationsschutz",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 2394,
+        "tests": 1,
+        "passed": 1,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_QA1_continuation.json"
+      },
+      "attempts": [
+        {
+          "id": "checkpoint-suffix",
+          "label": "AP06.9e: signiertes Suffix, Bündelgrenzen und Manipulationsschutz",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 2394,
+          "tests": 1,
+          "passed": 1,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_QA1_continuation.json"
+        }
+      ]
+    },
+    {
+      "number": 87,
+      "id": "local-validation-index",
+      "label": "AP06.9c: Validierungsindizes, dynamische Hindernisse und exakte Task-Zuordnung",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "local-validation-index",
+        "label": "AP06.9c: Validierungsindizes, dynamische Hindernisse und exakte Task-Zuordnung",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 206,
+        "tests": 5,
+        "passed": 5,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_QA1_continuation.json"
+      },
+      "attempts": [
+        {
+          "id": "local-validation-index",
+          "label": "AP06.9c: Validierungsindizes, dynamische Hindernisse und exakte Task-Zuordnung",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 206,
+          "tests": 5,
+          "passed": 5,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_QA1_continuation.json"
+        }
+      ]
+    },
+    {
+      "number": 88,
+      "id": "free-practice-smoke",
+      "label": "AP06: freier Weltlauf, Diagnostik und Kaltstart",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "free-practice-smoke",
+        "label": "AP06: freier Weltlauf, Diagnostik und Kaltstart",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 16090,
+        "tests": 9,
+        "passed": 9,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_QA1_continuation.json"
+      },
+      "attempts": [
+        {
+          "id": "free-practice-smoke",
+          "label": "AP06: freier Weltlauf, Diagnostik und Kaltstart",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 16090,
+          "tests": 9,
+          "passed": 9,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_QA1_continuation.json"
+        }
+      ]
+    },
+    {
+      "number": 89,
+      "id": "agency-ablation",
+      "label": "Abgleich echter Entscheidungs-Gates, isolierte Welt, SQLite-Kaltstart",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "agency-ablation",
+        "label": "Abgleich echter Entscheidungs-Gates, isolierte Welt, SQLite-Kaltstart",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 3755,
+        "tests": 1,
+        "passed": 1,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_QA1_continuation.json"
+      },
+      "attempts": [
+        {
+          "id": "agency-ablation",
+          "label": "Abgleich echter Entscheidungs-Gates, isolierte Welt, SQLite-Kaltstart",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 3755,
+          "tests": 1,
+          "passed": 1,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_QA1_continuation.json"
+        }
+      ]
+    },
+    {
+      "number": 90,
+      "id": "resident-exploration-unit",
+      "label": "Eko: Neugier, eigene Ankunftsbelege und sichere Zielwahl",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "resident-exploration-unit",
+        "label": "Eko: Neugier, eigene Ankunftsbelege und sichere Zielwahl",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 318,
+        "tests": 14,
+        "passed": 14,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_QA1_continuation.json"
+      },
+      "attempts": [
+        {
+          "id": "resident-exploration-unit",
+          "label": "Eko: Neugier, eigene Ankunftsbelege und sichere Zielwahl",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 318,
+          "tests": 14,
+          "passed": 14,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_QA1_continuation.json"
+        }
+      ]
+    },
+    {
+      "number": 91,
+      "id": "resident-exploration-e2e",
+      "label": "Eko: freiwillige Erkundung und SQLite-Kaltstart (historische Regel V3)",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "resident-exploration-e2e",
+        "label": "Eko: freiwillige Erkundung und SQLite-Kaltstart (historische Regel V3)",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 42662,
+        "tests": 2,
+        "passed": 2,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_QA1_continuation.json"
+      },
+      "attempts": [
+        {
+          "id": "resident-exploration-e2e",
+          "label": "Eko: freiwillige Erkundung und SQLite-Kaltstart (historische Regel V3)",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 42662,
+          "tests": 2,
+          "passed": 2,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_QA1_continuation.json"
+        }
+      ]
+    },
+    {
+      "number": 92,
+      "id": "resident-exploration-v4",
+      "label": "Eko: strukturierte Entdeckung, bezahlte und unbezahlte Handlung, Replay V4",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "resident-exploration-v4",
+        "label": "Eko: strukturierte Entdeckung, bezahlte und unbezahlte Handlung, Replay V4",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 37497,
+        "tests": 2,
+        "passed": 2,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_QA1_continuation.json"
+      },
+      "attempts": [
+        {
+          "id": "resident-exploration-v4",
+          "label": "Eko: strukturierte Entdeckung, bezahlte und unbezahlte Handlung, Replay V4",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 37497,
+          "tests": 2,
+          "passed": 2,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_QA1_continuation.json"
+        }
+      ]
+    },
+    {
+      "number": 93,
+      "id": "meal-experience-e2e",
+      "label": "Eko: reale Mahlzeiten, kausaler A/B-Vergleich und SQLite-Kaltstart",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "meal-experience-e2e",
+        "label": "Eko: reale Mahlzeiten, kausaler A/B-Vergleich und SQLite-Kaltstart",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 7242,
+        "tests": 1,
+        "passed": 1,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_QA1_continuation.json"
+      },
+      "attempts": [
+        {
+          "id": "meal-experience-e2e",
+          "label": "Eko: reale Mahlzeiten, kausaler A/B-Vergleich und SQLite-Kaltstart",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 7242,
+          "tests": 1,
+          "passed": 1,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_QA1_continuation.json"
+        }
+      ]
+    },
+    {
+      "number": 94,
+      "id": "controller-unit",
+      "label": "Controller und Mind: reine Regeln und kurze Tests",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "controller-unit",
+        "label": "Controller und Mind: reine Regeln und kurze Tests",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 11013,
+        "tests": 91,
+        "passed": 91,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_QA1_continuation.json"
+      },
+      "attempts": [
+        {
+          "id": "controller-unit",
+          "label": "Controller und Mind: reine Regeln und kurze Tests",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 11013,
+          "tests": 91,
+          "passed": 91,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_QA1_continuation.json"
+        }
+      ]
+    },
+    {
+      "number": 95,
+      "id": "controller-goals",
+      "label": "Controller: reale persönliche Zielketten und SQLite-Replay",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "controller-goals",
+        "label": "Controller: reale persönliche Zielketten und SQLite-Replay",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 17787,
+        "tests": 7,
+        "passed": 7,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_QA1_continuation.json"
+      },
+      "attempts": [
+        {
+          "id": "controller-goals",
+          "label": "Controller: reale persönliche Zielketten und SQLite-Replay",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 17787,
+          "tests": 7,
+          "passed": 7,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_QA1_continuation.json"
+        }
+      ]
+    },
+    {
+      "number": 96,
+      "id": "controller-experiences",
+      "label": "Controller: Mehrpersonenziele, Garten und Wahrnehmung",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "controller-experiences",
+        "label": "Controller: Mehrpersonenziele, Garten und Wahrnehmung",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 27458,
+        "tests": 12,
+        "passed": 12,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_QA1_continuation.json"
+      },
+      "attempts": [
+        {
+          "id": "controller-experiences",
+          "label": "Controller: Mehrpersonenziele, Garten und Wahrnehmung",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 27458,
+          "tests": 12,
+          "passed": 12,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_QA1_continuation.json"
+        }
+      ]
+    },
+    {
+      "number": 97,
+      "id": "needs",
+      "label": "Bedarfsentscheidungen für Essen und Wohnraum",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "needs",
+        "label": "Bedarfsentscheidungen für Essen und Wohnraum",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 11388,
+        "tests": 25,
+        "passed": 25,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_QA1_continuation.json"
+      },
+      "attempts": [
+        {
+          "id": "needs",
+          "label": "Bedarfsentscheidungen für Essen und Wohnraum",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 11388,
+          "tests": 25,
+          "passed": 25,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_QA1_continuation.json"
+        }
+      ]
+    },
+    {
+      "number": 98,
+      "id": "foundations",
+      "label": "Grundlagen und soziale Versorgung",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "foundations",
+        "label": "Grundlagen und soziale Versorgung",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 756,
+        "tests": 8,
+        "passed": 8,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_QA1_continuation.json"
+      },
+      "attempts": [
+        {
+          "id": "foundations",
+          "label": "Grundlagen und soziale Versorgung",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 756,
+          "tests": 8,
+          "passed": 8,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_QA1_continuation.json"
+        }
+      ]
+    },
+    {
+      "number": 99,
+      "id": "regression",
+      "label": "Gedächtnis, Beziehungen und Planung",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "regression",
+        "label": "Gedächtnis, Beziehungen und Planung",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 4452,
+        "tests": 62,
+        "passed": 62,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_QA1_continuation.json"
+      },
+      "attempts": [
+        {
+          "id": "regression",
+          "label": "Gedächtnis, Beziehungen und Planung",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 4452,
+          "tests": 62,
+          "passed": 62,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_QA1_continuation.json"
+        }
+      ]
+    },
+    {
+      "number": 100,
+      "id": "boundary",
+      "label": "Domänengrenzen",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "boundary",
+        "label": "Domänengrenzen",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 289,
+        "tests": null,
+        "passed": null,
+        "failed": null,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_QA1_continuation.json"
+      },
+      "attempts": [
+        {
+          "id": "boundary",
+          "label": "Domänengrenzen",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 289,
+          "tests": null,
+          "passed": null,
+          "failed": null,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_QA1_continuation.json"
+        }
+      ]
+    },
+    {
+      "number": 101,
+      "id": "world-shape",
+      "label": "Weltidentität und Konfiguration",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "world-shape",
+        "label": "Weltidentität und Konfiguration",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 558,
+        "tests": null,
+        "passed": null,
+        "failed": null,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_QA1_continuation.json"
+      },
+      "attempts": [
+        {
+          "id": "world-shape",
+          "label": "Weltidentität und Konfiguration",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 558,
+          "tests": null,
+          "passed": null,
+          "failed": null,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_QA1_continuation.json"
+        }
+      ]
+    },
+    {
+      "number": 102,
+      "id": "typescript-build",
+      "label": "TypeScript-Laufzeitbuild",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "typescript-build",
+        "label": "TypeScript-Laufzeitbuild",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 14384,
+        "tests": null,
+        "passed": null,
+        "failed": null,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_QA1_continuation.json"
+      },
+      "attempts": [
+        {
+          "id": "typescript-build",
+          "label": "TypeScript-Laufzeitbuild",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 14384,
+          "tests": null,
+          "passed": null,
+          "failed": null,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_QA1_continuation.json"
+        }
+      ]
+    },
+    {
+      "number": 103,
+      "id": "built-fingerprint",
+      "label": "Build-Fingerabdruck nach Kompilierung",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "built-fingerprint",
+        "label": "Build-Fingerabdruck nach Kompilierung",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 148,
+        "tests": null,
+        "passed": null,
+        "failed": null,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_QA1_continuation.json"
+      },
+      "attempts": [
+        {
+          "id": "built-fingerprint",
+          "label": "Build-Fingerabdruck nach Kompilierung",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 148,
+          "tests": null,
+          "passed": null,
+          "failed": null,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_QA1_continuation.json"
+        }
+      ]
+    },
+    {
+      "number": 104,
+      "id": "world",
+      "label": "Komplette Weltsuite (kontrolliert parallel)",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "world",
+        "label": "Komplette Weltsuite (kontrolliert parallel)",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 69551,
+        "tests": 170,
+        "passed": 170,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_QA1_middle.json"
+      },
+      "attempts": [
+        {
+          "id": "world",
+          "label": "Komplette Weltsuite (kontrolliert parallel)",
+          "status": "INTERRUPTED",
+          "exitCode": 130,
+          "durationMs": 12906,
+          "tests": null,
+          "passed": null,
+          "failed": null,
+          "timedOut": false,
+          "interrupted": true,
+          "evidence": "RC20_QA1_continuation.json"
+        },
+        {
+          "id": "world",
+          "label": "Komplette Weltsuite (kontrolliert parallel)",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 69551,
+          "tests": 170,
+          "passed": 170,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_QA1_middle.json"
+        }
+      ]
+    },
+    {
+      "number": 105,
+      "id": "initial-world",
+      "label": "Aktive Welt: Integration und Welttakt",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "initial-world",
+        "status": "PASS",
+        "tests": 8,
+        "passed": 8,
+        "failed": 0,
+        "evidence": "RC20_QA1_initial_retest.txt"
+      },
+      "attempts": [
+        {
+          "id": "initial-world",
+          "label": "Aktive Welt: Integration und Welttakt",
+          "status": "FAIL",
+          "exitCode": 1,
+          "durationMs": 16213,
+          "tests": 7,
+          "passed": 6,
+          "failed": 1,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_QA1_middle.json"
+        },
+        {
+          "id": "initial-world",
+          "status": "PASS",
+          "tests": 8,
+          "passed": 8,
+          "failed": 0,
+          "evidence": "RC20_QA1_initial_retest.txt"
+        }
+      ]
+    },
+    {
+      "number": 106,
+      "id": "map-expansion",
+      "label": "Kartengrenzen, Navigation und Neustart",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "map-expansion",
+        "label": "Kartengrenzen, Navigation und Neustart",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 2477,
+        "tests": 1,
+        "passed": 1,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_QA1_middle2.json"
+      },
+      "attempts": [
+        {
+          "id": "map-expansion",
+          "label": "Kartengrenzen, Navigation und Neustart",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 2477,
+          "tests": 1,
+          "passed": 1,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_QA1_middle2.json"
+        }
+      ]
+    },
+    {
+      "number": 107,
+      "id": "city-construction-integration",
+      "label": "Echter Stadtbau mit Zustimmung, Lieferungen, Arbeit und Replay",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "city-construction-integration",
+        "label": "Echter Stadtbau mit Zustimmung, Lieferungen, Arbeit und Replay",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 83356,
+        "tests": 1,
+        "passed": 1,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_QA1_middle2.json"
+      },
+      "attempts": [
+        {
+          "id": "city-construction-integration",
+          "label": "Echter Stadtbau mit Zustimmung, Lieferungen, Arbeit und Replay",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 83356,
+          "tests": 1,
+          "passed": 1,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_QA1_middle2.json"
+        }
+      ]
+    },
+    {
+      "number": 108,
+      "id": "grocery-construction",
+      "label": "Lebensmittelladen: bezahlte Baustoffe, Bauarbeit und Kaltstart",
+      "status": "OPEN",
+      "acceptedEvidence": null,
+      "attempts": [
+        {
+          "id": "grocery-construction",
+          "label": "Lebensmittelladen: bezahlte Baustoffe, Bauarbeit und Kaltstart",
+          "status": "INTERRUPTED",
+          "exitCode": 130,
+          "durationMs": 18137,
+          "tests": null,
+          "passed": null,
+          "failed": null,
+          "timedOut": false,
+          "interrupted": true,
+          "evidence": "RC20_QA1_middle2.json"
+        }
+      ]
+    },
+    {
+      "number": 109,
+      "id": "city-autonomy-freerun",
+      "label": "Autonome Stadt: freier Bauzyklus vom Bedarf bis Fertigstellung mit Kaltstart",
+      "status": "OPEN",
+      "acceptedEvidence": null,
+      "attempts": []
+    },
+    {
+      "number": 110,
+      "id": "civic-freerun",
+      "label": "Autonomer Stadtplatz: zwei freie Bauzyklen, Zustimmungen, Kosten und Kaltstart",
+      "status": "OPEN",
+      "acceptedEvidence": null,
+      "attempts": []
+    },
+    {
+      "number": 111,
+      "id": "workshop-p15",
+      "label": "Autonomer Werkstatt-Produktionszyklus inkl. SQLite-Neustart",
+      "status": "OPEN",
+      "acceptedEvidence": null,
+      "attempts": []
+    },
+    {
+      "number": 112,
+      "id": "workshop-practice-v4",
+      "label": "V4: persönliche Praxis, realer Bau, V1/V2-Lernvergleich und Kaltstart",
+      "status": "OPEN",
+      "acceptedEvidence": null,
+      "attempts": []
+    },
+    {
+      "number": 113,
+      "id": "house-practice-v4",
+      "label": "V4: Haus-Werkbank, reale Logistik ohne Neubau und Kaltstart",
+      "status": "OPEN",
+      "acceptedEvidence": null,
+      "attempts": []
+    },
+    {
+      "number": 114,
+      "id": "goal-shadow",
+      "label": "Zielvergleich ohne KI-Steuerung",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "goal-shadow",
+        "label": "Zielvergleich ohne KI-Steuerung",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 10817,
+        "tests": 1,
+        "passed": 1,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_QA1_tail.json"
+      },
+      "attempts": [
+        {
+          "id": "goal-shadow",
+          "label": "Zielvergleich ohne KI-Steuerung",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 10817,
+          "tests": 1,
+          "passed": 1,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_QA1_tail.json"
+        }
+      ]
+    },
+    {
+      "number": 115,
+      "id": "goal-pilot",
+      "label": "Zielsteuerung: echte Mahlzeit gegen Offline-Basis",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "goal-pilot",
+        "label": "Zielsteuerung: echte Mahlzeit gegen Offline-Basis",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 13210,
+        "tests": null,
+        "passed": null,
+        "failed": null,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_QA1_tail.json"
+      },
+      "attempts": [
+        {
+          "id": "goal-pilot",
+          "label": "Zielsteuerung: echte Mahlzeit gegen Offline-Basis",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 13210,
+          "tests": null,
+          "passed": null,
+          "failed": null,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_QA1_tail.json"
+        }
+      ]
+    },
+    {
+      "number": 116,
+      "id": "garden-goal-pilot",
+      "label": "Gartenziel mit echter Beetarbeit gegen Offline-Basis",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "garden-goal-pilot",
+        "label": "Gartenziel mit echter Beetarbeit gegen Offline-Basis",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 33773,
+        "tests": null,
+        "passed": null,
+        "failed": null,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_QA1_tail.json"
+      },
+      "attempts": [
+        {
+          "id": "garden-goal-pilot",
+          "label": "Gartenziel mit echter Beetarbeit gegen Offline-Basis",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 33773,
+          "tests": null,
+          "passed": null,
+          "failed": null,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_QA1_tail.json"
+        }
+      ]
+    },
+    {
+      "number": 117,
+      "id": "multi-goal-pilot",
+      "label": "Mehrpersonen-Ziele: belegte Handlungen gegen Offline-Basis",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "multi-goal-pilot",
+        "label": "Mehrpersonen-Ziele: belegte Handlungen gegen Offline-Basis",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 42027,
+        "tests": null,
+        "passed": null,
+        "failed": null,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_QA1_tail.json"
+      },
+      "attempts": [
+        {
+          "id": "multi-goal-pilot",
+          "label": "Mehrpersonen-Ziele: belegte Handlungen gegen Offline-Basis",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 42027,
+          "tests": null,
+          "passed": null,
+          "failed": null,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_QA1_tail.json"
+        }
+      ]
+    },
+    {
+      "number": 118,
+      "id": "garden-cycle-resume",
+      "label": "Gartenzyklus: Resume, Partial und unveraenderter Weltstand",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "garden-cycle-resume",
+        "label": "Gartenzyklus: Resume, Partial und unveraenderter Weltstand",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 2833,
+        "tests": 2,
+        "passed": 2,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_QA1_tail.json"
+      },
+      "attempts": [
+        {
+          "id": "garden-cycle-resume",
+          "label": "Gartenzyklus: Resume, Partial und unveraenderter Weltstand",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 2833,
+          "tests": 2,
+          "passed": 2,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_QA1_tail.json"
+        }
+      ]
+    },
+    {
+      "number": 119,
+      "id": "market",
+      "label": "Markt und freiwillige Aufgaben",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "market",
+        "label": "Markt und freiwillige Aufgaben",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 503,
+        "tests": 22,
+        "passed": 22,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_QA1_tail.json"
+      },
+      "attempts": [
+        {
+          "id": "market",
+          "label": "Markt und freiwillige Aufgaben",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 503,
+          "tests": 22,
+          "passed": 22,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_QA1_tail.json"
+        }
+      ]
+    },
+    {
+      "number": 120,
+      "id": "market-integration",
+      "label": "Echter lokaler Marktverkauf: Bau, Waren, Geld, Essen und SQLite-Kaltstart",
+      "status": "OPEN",
+      "acceptedEvidence": null,
+      "attempts": [
+        {
+          "id": "market-integration",
+          "label": "Echter lokaler Marktverkauf: Bau, Waren, Geld, Essen und SQLite-Kaltstart",
+          "status": "INTERRUPTED",
+          "exitCode": 130,
+          "durationMs": 151111,
+          "tests": null,
+          "passed": null,
+          "failed": null,
+          "timedOut": false,
+          "interrupted": true,
+          "evidence": "RC20_QA1_tail.json"
+        }
+      ]
+    },
+    {
+      "number": 121,
+      "id": "runtime",
+      "label": "Laufzeit- und Frame-Regressionen",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "runtime",
+        "label": "Laufzeit- und Frame-Regressionen",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 1348,
+        "tests": 28,
+        "passed": 28,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_QA1_tail2.json"
+      },
+      "attempts": [
+        {
+          "id": "runtime",
+          "label": "Laufzeit- und Frame-Regressionen",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 1348,
+          "tests": 28,
+          "passed": 28,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_QA1_tail2.json"
+        }
+      ]
+    },
+    {
+      "number": 122,
+      "id": "recovery",
+      "label": "Aufgabenunterbrechung und Wiederaufnahme",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "recovery",
+        "label": "Aufgabenunterbrechung und Wiederaufnahme",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 309,
+        "tests": 11,
+        "passed": 11,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_QA1_tail2.json"
+      },
+      "attempts": [
+        {
+          "id": "recovery",
+          "label": "Aufgabenunterbrechung und Wiederaufnahme",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 309,
+          "tests": 11,
+          "passed": 11,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_QA1_tail2.json"
+        }
+      ]
+    },
+    {
+      "number": 123,
+      "id": "visits",
+      "label": "Externe Besuchskontrakte",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "visits",
+        "label": "Externe Besuchskontrakte",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 1349,
+        "tests": 1,
+        "passed": 1,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_QA1_tail2.json"
+      },
+      "attempts": [
+        {
+          "id": "visits",
+          "label": "Externe Besuchskontrakte",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 1349,
+          "tests": 1,
+          "passed": 1,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_QA1_tail2.json"
+        }
+      ]
+    },
+    {
+      "number": 124,
+      "id": "residency",
+      "label": "Aufnahme und Kandidaten",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "residency",
+        "label": "Aufnahme und Kandidaten",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 624,
+        "tests": 12,
+        "passed": 12,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_QA1_tail2.json"
+      },
+      "attempts": [
+        {
+          "id": "residency",
+          "label": "Aufnahme und Kandidaten",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 624,
+          "tests": 12,
+          "passed": 12,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_QA1_tail2.json"
+        }
+      ]
+    },
+    {
+      "number": 125,
+      "id": "housing",
+      "label": "Wohneinheiten",
+      "status": "PASS",
+      "acceptedEvidence": {
+        "id": "housing",
+        "label": "Wohneinheiten",
+        "status": "PASS",
+        "exitCode": 0,
+        "durationMs": 633,
+        "tests": 8,
+        "passed": 8,
+        "failed": 0,
+        "timedOut": false,
+        "interrupted": false,
+        "evidence": "RC20_QA1_tail2.json"
+      },
+      "attempts": [
+        {
+          "id": "housing",
+          "label": "Wohneinheiten",
+          "status": "PASS",
+          "exitCode": 0,
+          "durationMs": 633,
+          "tests": 8,
+          "passed": 8,
+          "failed": 0,
+          "timedOut": false,
+          "interrupted": false,
+          "evidence": "RC20_QA1_tail2.json"
+        }
+      ]
+    }
+  ]
+}

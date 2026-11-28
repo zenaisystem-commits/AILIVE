@@ -1,0 +1,207 @@
+{
+  "scope": "Read-only projection of verified isolated fixture; not a separate replay",
+  "elapsedMinutes": 2400,
+  "proof": {
+    "stateHash": "5b796903507f6d857a8c9137074d36f2824ddc65de36c2f2120078bd681edf11",
+    "version": 16067,
+    "events": 16067
+  },
+  "garden": {
+    "harvested": 7,
+    "stored": 7,
+    "consumed": 0,
+    "produce": {
+      "lettuce": 3,
+      "radish": 4
+    },
+    "records": [
+      {
+        "type": "PLANTED",
+        "actorId": "mia",
+        "minute": 697,
+        "plotId": "y-garden-2",
+        "quantity": 1,
+        "cropId": "lettuce"
+      },
+      {
+        "type": "PLANTED",
+        "actorId": "nora",
+        "minute": 748,
+        "plotId": "y-garden-1",
+        "quantity": 1,
+        "cropId": "radish"
+      },
+      {
+        "type": "TENDED",
+        "actorId": "sarah",
+        "minute": 880,
+        "plotId": "y-garden-1",
+        "quantity": 0,
+        "cropId": "radish"
+      },
+      {
+        "type": "TENDED",
+        "actorId": "tim",
+        "minute": 1024,
+        "plotId": "y-garden-2",
+        "quantity": 0,
+        "cropId": "lettuce"
+      },
+      {
+        "type": "PICKED",
+        "actorId": "tim",
+        "minute": 2165,
+        "plotId": "y-garden-2",
+        "quantity": 3,
+        "cropId": "lettuce"
+      },
+      {
+        "type": "STORED",
+        "actorId": "tim",
+        "minute": 2226,
+        "plotId": "y-garden-2",
+        "quantity": 3,
+        "cropId": "lettuce"
+      },
+      {
+        "type": "PLANTED",
+        "actorId": "tim",
+        "minute": 2481,
+        "plotId": "y-garden-2",
+        "quantity": 1,
+        "cropId": "carrot"
+      },
+      {
+        "type": "TENDED",
+        "actorId": "jonas",
+        "minute": 2610,
+        "plotId": "y-garden-2",
+        "quantity": 0,
+        "cropId": "carrot"
+      },
+      {
+        "type": "PICKED",
+        "actorId": "lea",
+        "minute": 2649,
+        "plotId": "y-garden-1",
+        "quantity": 4,
+        "cropId": "radish"
+      },
+      {
+        "type": "STORED",
+        "actorId": "lea",
+        "minute": 2735,
+        "plotId": "y-garden-1",
+        "quantity": 4,
+        "cropId": "radish"
+      }
+    ]
+  },
+  "livelihood": {
+    "availableOffers": 0,
+    "active": {
+      "acceptedAt": 2880,
+      "actorId": "sarah",
+      "creditedMinutes": 0,
+      "id": "commission-16067",
+      "lastCreditedAt": 2880
+    },
+    "earnedCents": 16800,
+    "recurring": {
+      "archivedCompleted": 0,
+      "day": 2
+    },
+    "completed": [
+      {
+        "acceptedAt": 562,
+        "actorId": "lea",
+        "completedAt": 860,
+        "creditedMinutes": 25,
+        "id": "commission-723",
+        "lastCreditedAt": 860,
+        "payCents": 2400
+      },
+      {
+        "acceptedAt": 885,
+        "actorId": "mia",
+        "completedAt": 972,
+        "creditedMinutes": 25,
+        "id": "commission-2912",
+        "lastCreditedAt": 972,
+        "payCents": 2400
+      },
+      {
+        "acceptedAt": 1028,
+        "actorId": "sarah",
+        "completedAt": 1105,
+        "creditedMinutes": 25,
+        "id": "commission-3880",
+        "lastCreditedAt": 1105,
+        "payCents": 2400
+      },
+      {
+        "acceptedAt": 1143,
+        "actorId": "nora",
+        "completedAt": 1240,
+        "creditedMinutes": 25,
+        "id": "commission-4862",
+        "lastCreditedAt": 1240,
+        "payCents": 2400
+      },
+      {
+        "acceptedAt": 1242,
+        "actorId": "jonas",
+        "completedAt": 1331,
+        "creditedMinutes": 25,
+        "id": "commission-5641",
+        "lastCreditedAt": 1331,
+        "payCents": 2400
+      },
+      {
+        "acceptedAt": 1394,
+        "actorId": "tim",
+        "completedAt": 1438,
+        "creditedMinutes": 25,
+        "id": "commission-6739",
+        "lastCreditedAt": 1438,
+        "payCents": 2400
+      },
+      {
+        "acceptedAt": 1441,
+        "actorId": "lea",
+        "completedAt": 1580,
+        "creditedMinutes": 25,
+        "id": "commission-7066",
+        "lastCreditedAt": 1580,
+        "payCents": 2400
+      }
+    ]
+  },
+  "newEvents": [
+    {
+      "seq": 16066,
+      "type": "LivelihoodOffersRenewedV1",
+      "simMinute": 2880,
+      "actorId": null,
+      "payload": {
+        "day": 2,
+        "expiredCommissionId": null
+      }
+    },
+    {
+      "seq": 16067,
+      "type": "LivelihoodAcceptedV1",
+      "simMinute": 2880,
+      "actorId": "sarah",
+      "payload": {
+        "commission": {
+          "acceptedAt": 2880,
+          "actorId": "sarah",
+          "creditedMinutes": 0,
+          "id": "commission-16067",
+          "lastCreditedAt": 2880
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+TAP version 13
+# (node:45091) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: QA7 SQLite: active garden job rejects competing paid claim without changing the journal or consuming the offer
+not ok 1 - QA7 SQLite: active garden job rejects competing paid claim without changing the journal or consuming the offer
+  ---
+  duration_ms: 157.015745
+  type: 'test'
+  location: '/mnt/data/rc20_qa7_work/AI_Living_World/simulation/sandbox-web/founder-external-work.test.mjs:110:1'
+  failureType: 'testCodeFailure'
+  error: 'Missing expected exception.'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+    code: 'ACTION_BUSY'
+  operator: 'throws'
+  stack: |-
+    TestContext.<anonymous> (file:///mnt/data/rc20_qa7_work/AI_Living_World/simulation/sandbox-web/founder-external-work.test.mjs:123:10)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.start (node:internal/test_runner/test:944:17)
+    startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17)
+  ...
+1..1
+# tests 1
+# suites 0
+# pass 0
+# fail 1
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 390.617706

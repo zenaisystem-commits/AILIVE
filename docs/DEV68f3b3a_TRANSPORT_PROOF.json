@@ -1,0 +1,98 @@
+{
+  "profile": "ALPHA_HOME_V1",
+  "seed": 17,
+  "requestedMinutes": 360,
+  "status": "PASS_INVARIANTS",
+  "elapsedMinutes": 360,
+  "wallSeconds": 53.83,
+  "verifiedCheckpoints": [
+    {
+      "elapsedMinutes": 240,
+      "proof": {
+        "stateHash": "84e4ec1f1733812ea8456905f3adc555d7df3e0645b2b728cea53f8c2b5b9502",
+        "version": 1737,
+        "events": 1737
+      },
+      "coldReopen": true
+    },
+    {
+      "elapsedMinutes": 360,
+      "proof": {
+        "stateHash": "67edbe3aa0b19cee6dc046989fc7ad233e5f26f49dffe39442a0b7d11f4aeccb",
+        "version": 2635,
+        "events": 2635
+      },
+      "coldReopen": true
+    }
+  ],
+  "transportEvidence": {
+    "schemaVersion": 1,
+    "method": "consecutive snapshots; signals overlap; unchanged tile is not proven waiting; phase attributed to interval start",
+    "completed": [
+      {
+        "actorId": "jonas",
+        "food": "bread",
+        "startedAt": 600,
+        "marketId": null,
+        "observedFrom": 600,
+        "intervals": 166,
+        "collect": {
+          "tileChanged": 66,
+          "tileUnchanged": 9,
+          "unknown": 2
+        },
+        "deliver": {
+          "tileChanged": 76,
+          "tileUnchanged": 11,
+          "unknown": 2
+        },
+        "signals": {
+          "care": 0,
+          "food": 0,
+          "recovery": 0,
+          "route": 165
+        },
+        "pickedAt": 677,
+        "quantity": 4,
+        "observedUntil": 766,
+        "outcome": "DELIVERED",
+        "receiptId": "food-supply-2101",
+        "deliveredQuantity": 4
+      }
+    ],
+    "active": {
+      "actorId": "jonas",
+      "food": "apple",
+      "startedAt": 769,
+      "marketId": null,
+      "observedFrom": 769,
+      "intervals": 71,
+      "collect": {
+        "tileChanged": 51,
+        "tileUnchanged": 18,
+        "unknown": 2
+      },
+      "deliver": {
+        "tileChanged": 0,
+        "tileUnchanged": 0,
+        "unknown": 0
+      },
+      "signals": {
+        "care": 0,
+        "food": 0,
+        "recovery": 0,
+        "route": 71
+      },
+      "pickedAt": null,
+      "quantity": 0
+    }
+  },
+  "archivedReferenceFinalFieldsEqual": [
+    "minute",
+    "events",
+    "food",
+    "foodSupply",
+    "gardenLiveness",
+    "plots"
+  ]
+}

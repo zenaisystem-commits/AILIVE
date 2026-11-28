@@ -1,0 +1,1295 @@
+{
+  "schemaVersion": 1,
+  "status": "PASS_INVARIANTS",
+  "seed": 17,
+  "horizon": 60,
+  "fixture": "Matched seed/time; different preparation histories (confirmed work/cancellations vs idle). No manual actions after preparation; not a single-variable causal A/B.",
+  "crisis": {
+    "worn": true,
+    "initial": {
+      "stateHash": "9c92dda40bf6cbc90c1e37d6ef76512beb7da2a0afa6701769cf45616ff4cd6b",
+      "version": 22,
+      "events": 22
+    },
+    "pre": {
+      "stateHash": "be7e5f6920fa3bc6eada4c0187166c7da26ac0cad0e72ac33a291667ea86069e",
+      "version": 854,
+      "events": 854
+    },
+    "first": {
+      "minute": 690,
+      "version": 854,
+      "condition": 0,
+      "job": null,
+      "completedRepairs": 0,
+      "earnedCents": 0,
+      "activeWork": null,
+      "alternatives": [
+        {
+          "id": "jonas",
+          "desk": false
+        },
+        {
+          "id": "lea",
+          "desk": false
+        },
+        {
+          "id": "mia",
+          "desk": false
+        },
+        {
+          "id": "nora",
+          "desk": false
+        },
+        {
+          "id": "sarah",
+          "desk": false
+        },
+        {
+          "id": "tim",
+          "desk": false
+        }
+      ],
+      "resources": {
+        "minute": 690,
+        "version": 854,
+        "opening": {
+          "apple": 48,
+          "bread": 48
+        },
+        "fridge": {
+          "apple": 4,
+          "bread": 4
+        },
+        "depot": {
+          "apple": 48,
+          "bread": 48
+        },
+        "transported": {
+          "apple": 0,
+          "bread": 0
+        },
+        "consumed": {
+          "apple": 0,
+          "bread": 0
+        },
+        "externalDelivered": {
+          "apple": 0,
+          "bread": 0
+        },
+        "account": {
+          "availableCents": 60000,
+          "foodEscrowCents": 0,
+          "foodSpentCents": 0,
+          "projectEscrowCents": 0,
+          "projectSpentCents": 0
+        },
+        "pending": null,
+        "history": [],
+        "task": null
+      }
+    },
+    "last": {
+      "minute": 750,
+      "version": 1313,
+      "condition": 0,
+      "job": null,
+      "completedRepairs": 0,
+      "earnedCents": 0,
+      "activeWork": null,
+      "alternatives": [
+        {
+          "id": "jonas",
+          "desk": false
+        },
+        {
+          "id": "lea",
+          "desk": false
+        },
+        {
+          "id": "mia",
+          "desk": false
+        },
+        {
+          "id": "nora",
+          "desk": false
+        },
+        {
+          "id": "sarah",
+          "desk": false
+        },
+        {
+          "id": "tim",
+          "desk": false
+        }
+      ],
+      "resources": {
+        "minute": 750,
+        "version": 1313,
+        "opening": {
+          "apple": 48,
+          "bread": 48
+        },
+        "fridge": {
+          "apple": 4,
+          "bread": 4
+        },
+        "depot": {
+          "apple": 48,
+          "bread": 48
+        },
+        "transported": {
+          "apple": 0,
+          "bread": 0
+        },
+        "consumed": {
+          "apple": 0,
+          "bread": 0
+        },
+        "externalDelivered": {
+          "apple": 0,
+          "bread": 0
+        },
+        "account": {
+          "availableCents": 60000,
+          "foodEscrowCents": 0,
+          "foodSpentCents": 0,
+          "projectEscrowCents": 0,
+          "projectSpentCents": 0
+        },
+        "pending": null,
+        "history": [],
+        "task": null
+      }
+    },
+    "summary": {
+      "observedMinutes": 60,
+      "unavailableAtIntervalStartMinutes": 60,
+      "firstRepair": null,
+      "firstRestored": null,
+      "observedRepairAttempts": 0,
+      "earnedDeltaCents": 0
+    },
+    "welfare": {
+      "initialMinute": 690,
+      "throughMinute": 750,
+      "observedMinutes": 60,
+      "thresholds": {
+        "foodPolicy": 78,
+        "highHunger": 85,
+        "bladder": 85,
+        "lowHygiene": 43,
+        "lowEnergy": 30,
+        "highStress": 85
+      },
+      "actorMinutes": {
+        "foodPolicy": 301,
+        "highHunger": 181,
+        "bladder": 219,
+        "lowHygiene": 141,
+        "lowEnergy": 0,
+        "highStress": 0,
+        "recovery": 0,
+        "anyCritical": 316
+      },
+      "perActor": {
+        "jonas": {
+          "foodPolicy": 60,
+          "highHunger": 60,
+          "bladder": 46,
+          "lowHygiene": 0,
+          "lowEnergy": 0,
+          "highStress": 0,
+          "recovery": 0,
+          "anyCritical": 60
+        },
+        "lea": {
+          "foodPolicy": 1,
+          "highHunger": 0,
+          "bladder": 1,
+          "lowHygiene": 60,
+          "lowEnergy": 0,
+          "highStress": 0,
+          "recovery": 0,
+          "anyCritical": 60
+        },
+        "mia": {
+          "foodPolicy": 60,
+          "highHunger": 1,
+          "bladder": 60,
+          "lowHygiene": 21,
+          "lowEnergy": 0,
+          "highStress": 0,
+          "recovery": 0,
+          "anyCritical": 60
+        },
+        "nora": {
+          "foodPolicy": 60,
+          "highHunger": 60,
+          "bladder": 36,
+          "lowHygiene": 0,
+          "lowEnergy": 0,
+          "highStress": 0,
+          "recovery": 0,
+          "anyCritical": 60
+        },
+        "sarah": {
+          "foodPolicy": 60,
+          "highHunger": 60,
+          "bladder": 60,
+          "lowHygiene": 60,
+          "lowEnergy": 0,
+          "highStress": 0,
+          "recovery": 0,
+          "anyCritical": 60
+        },
+        "tim": {
+          "foodPolicy": 60,
+          "highHunger": 0,
+          "bladder": 16,
+          "lowHygiene": 0,
+          "lowEnergy": 0,
+          "highStress": 0,
+          "recovery": 0,
+          "anyCritical": 16
+        }
+      },
+      "emptyFridgeMinutes": 0,
+      "basketUnavailableMinutes": 0,
+      "missingBasketMinutes": 0,
+      "returnEligibleMinutes": 0,
+      "maxReturnEligibleStreak": 0
+    },
+    "checkpoints": [
+      {
+        "elapsed": 30,
+        "proof": {
+          "stateHash": "ba575b29ae389394a6e9a2d1c0f1e6f06bb17e27cae4596d7a19f255b3111b76",
+          "version": 1088,
+          "events": 1088
+        },
+        "coldReopen": true
+      },
+      {
+        "elapsed": 60,
+        "proof": {
+          "stateHash": "6a6afeb8b5166780e9533d14a21714f9e967cd13a5ff7d38d090e333c729deba",
+          "version": 1313,
+          "events": 1313
+        },
+        "coldReopen": true
+      }
+    ],
+    "samples": [
+      {
+        "minute": 690,
+        "version": 854,
+        "condition": 0,
+        "job": null,
+        "completedRepairs": 0,
+        "earnedCents": 0,
+        "activeWork": null,
+        "alternatives": [
+          {
+            "id": "jonas",
+            "desk": false
+          },
+          {
+            "id": "lea",
+            "desk": false
+          },
+          {
+            "id": "mia",
+            "desk": false
+          },
+          {
+            "id": "nora",
+            "desk": false
+          },
+          {
+            "id": "sarah",
+            "desk": false
+          },
+          {
+            "id": "tim",
+            "desk": false
+          }
+        ],
+        "resources": {
+          "minute": 690,
+          "version": 854,
+          "opening": {
+            "apple": 48,
+            "bread": 48
+          },
+          "fridge": {
+            "apple": 4,
+            "bread": 4
+          },
+          "depot": {
+            "apple": 48,
+            "bread": 48
+          },
+          "transported": {
+            "apple": 0,
+            "bread": 0
+          },
+          "consumed": {
+            "apple": 0,
+            "bread": 0
+          },
+          "externalDelivered": {
+            "apple": 0,
+            "bread": 0
+          },
+          "account": {
+            "availableCents": 60000,
+            "foodEscrowCents": 0,
+            "foodSpentCents": 0,
+            "projectEscrowCents": 0,
+            "projectSpentCents": 0
+          },
+          "pending": null,
+          "history": [],
+          "task": null
+        }
+      },
+      {
+        "minute": 705,
+        "version": 970,
+        "condition": 0,
+        "job": null,
+        "completedRepairs": 0,
+        "earnedCents": 0,
+        "activeWork": null,
+        "alternatives": [
+          {
+            "id": "jonas",
+            "desk": false
+          },
+          {
+            "id": "lea",
+            "desk": false
+          },
+          {
+            "id": "mia",
+            "desk": false
+          },
+          {
+            "id": "nora",
+            "desk": false
+          },
+          {
+            "id": "sarah",
+            "desk": false
+          },
+          {
+            "id": "tim",
+            "desk": false
+          }
+        ],
+        "resources": {
+          "minute": 705,
+          "version": 970,
+          "opening": {
+            "apple": 48,
+            "bread": 48
+          },
+          "fridge": {
+            "apple": 4,
+            "bread": 4
+          },
+          "depot": {
+            "apple": 48,
+            "bread": 48
+          },
+          "transported": {
+            "apple": 0,
+            "bread": 0
+          },
+          "consumed": {
+            "apple": 0,
+            "bread": 0
+          },
+          "externalDelivered": {
+            "apple": 0,
+            "bread": 0
+          },
+          "account": {
+            "availableCents": 60000,
+            "foodEscrowCents": 0,
+            "foodSpentCents": 0,
+            "projectEscrowCents": 0,
+            "projectSpentCents": 0
+          },
+          "pending": null,
+          "history": [],
+          "task": null
+        }
+      },
+      {
+        "minute": 720,
+        "version": 1088,
+        "condition": 0,
+        "job": null,
+        "completedRepairs": 0,
+        "earnedCents": 0,
+        "activeWork": null,
+        "alternatives": [
+          {
+            "id": "jonas",
+            "desk": false
+          },
+          {
+            "id": "lea",
+            "desk": false
+          },
+          {
+            "id": "mia",
+            "desk": false
+          },
+          {
+            "id": "nora",
+            "desk": false
+          },
+          {
+            "id": "sarah",
+            "desk": false
+          },
+          {
+            "id": "tim",
+            "desk": false
+          }
+        ],
+        "resources": {
+          "minute": 720,
+          "version": 1088,
+          "opening": {
+            "apple": 48,
+            "bread": 48
+          },
+          "fridge": {
+            "apple": 4,
+            "bread": 4
+          },
+          "depot": {
+            "apple": 48,
+            "bread": 48
+          },
+          "transported": {
+            "apple": 0,
+            "bread": 0
+          },
+          "consumed": {
+            "apple": 0,
+            "bread": 0
+          },
+          "externalDelivered": {
+            "apple": 0,
+            "bread": 0
+          },
+          "account": {
+            "availableCents": 60000,
+            "foodEscrowCents": 0,
+            "foodSpentCents": 0,
+            "projectEscrowCents": 0,
+            "projectSpentCents": 0
+          },
+          "pending": null,
+          "history": [],
+          "task": null
+        }
+      },
+      {
+        "minute": 735,
+        "version": 1202,
+        "condition": 0,
+        "job": null,
+        "completedRepairs": 0,
+        "earnedCents": 0,
+        "activeWork": null,
+        "alternatives": [
+          {
+            "id": "jonas",
+            "desk": false
+          },
+          {
+            "id": "lea",
+            "desk": false
+          },
+          {
+            "id": "mia",
+            "desk": false
+          },
+          {
+            "id": "nora",
+            "desk": false
+          },
+          {
+            "id": "sarah",
+            "desk": false
+          },
+          {
+            "id": "tim",
+            "desk": false
+          }
+        ],
+        "resources": {
+          "minute": 735,
+          "version": 1202,
+          "opening": {
+            "apple": 48,
+            "bread": 48
+          },
+          "fridge": {
+            "apple": 4,
+            "bread": 4
+          },
+          "depot": {
+            "apple": 48,
+            "bread": 48
+          },
+          "transported": {
+            "apple": 0,
+            "bread": 0
+          },
+          "consumed": {
+            "apple": 0,
+            "bread": 0
+          },
+          "externalDelivered": {
+            "apple": 0,
+            "bread": 0
+          },
+          "account": {
+            "availableCents": 60000,
+            "foodEscrowCents": 0,
+            "foodSpentCents": 0,
+            "projectEscrowCents": 0,
+            "projectSpentCents": 0
+          },
+          "pending": null,
+          "history": [],
+          "task": null
+        }
+      },
+      {
+        "minute": 750,
+        "version": 1313,
+        "condition": 0,
+        "job": null,
+        "completedRepairs": 0,
+        "earnedCents": 0,
+        "activeWork": null,
+        "alternatives": [
+          {
+            "id": "jonas",
+            "desk": false
+          },
+          {
+            "id": "lea",
+            "desk": false
+          },
+          {
+            "id": "mia",
+            "desk": false
+          },
+          {
+            "id": "nora",
+            "desk": false
+          },
+          {
+            "id": "sarah",
+            "desk": false
+          },
+          {
+            "id": "tim",
+            "desk": false
+          }
+        ],
+        "resources": {
+          "minute": 750,
+          "version": 1313,
+          "opening": {
+            "apple": 48,
+            "bread": 48
+          },
+          "fridge": {
+            "apple": 4,
+            "bread": 4
+          },
+          "depot": {
+            "apple": 48,
+            "bread": 48
+          },
+          "transported": {
+            "apple": 0,
+            "bread": 0
+          },
+          "consumed": {
+            "apple": 0,
+            "bread": 0
+          },
+          "externalDelivered": {
+            "apple": 0,
+            "bread": 0
+          },
+          "account": {
+            "availableCents": 60000,
+            "foodEscrowCents": 0,
+            "foodSpentCents": 0,
+            "projectEscrowCents": 0,
+            "projectSpentCents": 0
+          },
+          "pending": null,
+          "history": [],
+          "task": null
+        }
+      }
+    ]
+  },
+  "reference": {
+    "worn": false,
+    "initial": {
+      "stateHash": "9c92dda40bf6cbc90c1e37d6ef76512beb7da2a0afa6701769cf45616ff4cd6b",
+      "version": 22,
+      "events": 22
+    },
+    "pre": {
+      "stateHash": "4dd6eed9c596d40658d47a75f2ca6c270e27b773ee030d5e80bb2f39a28bcfb6",
+      "version": 714,
+      "events": 714
+    },
+    "first": {
+      "minute": 690,
+      "version": 714,
+      "condition": 120,
+      "job": null,
+      "completedRepairs": 0,
+      "earnedCents": 0,
+      "activeWork": null,
+      "alternatives": [
+        {
+          "id": "jonas",
+          "desk": false
+        },
+        {
+          "id": "lea",
+          "desk": false
+        },
+        {
+          "id": "mia",
+          "desk": false
+        },
+        {
+          "id": "nora",
+          "desk": false
+        },
+        {
+          "id": "sarah",
+          "desk": false
+        },
+        {
+          "id": "tim",
+          "desk": false
+        }
+      ],
+      "resources": {
+        "minute": 690,
+        "version": 714,
+        "opening": {
+          "apple": 48,
+          "bread": 48
+        },
+        "fridge": {
+          "apple": 4,
+          "bread": 4
+        },
+        "depot": {
+          "apple": 48,
+          "bread": 48
+        },
+        "transported": {
+          "apple": 0,
+          "bread": 0
+        },
+        "consumed": {
+          "apple": 0,
+          "bread": 0
+        },
+        "externalDelivered": {
+          "apple": 0,
+          "bread": 0
+        },
+        "account": {
+          "availableCents": 60000,
+          "foodEscrowCents": 0,
+          "foodSpentCents": 0,
+          "projectEscrowCents": 0,
+          "projectSpentCents": 0
+        },
+        "pending": null,
+        "history": [],
+        "task": null
+      }
+    },
+    "last": {
+      "minute": 750,
+      "version": 1155,
+      "condition": 120,
+      "job": null,
+      "completedRepairs": 0,
+      "earnedCents": 0,
+      "activeWork": null,
+      "alternatives": [
+        {
+          "id": "jonas",
+          "desk": false
+        },
+        {
+          "id": "lea",
+          "desk": false
+        },
+        {
+          "id": "mia",
+          "desk": false
+        },
+        {
+          "id": "nora",
+          "desk": false
+        },
+        {
+          "id": "sarah",
+          "desk": false
+        },
+        {
+          "id": "tim",
+          "desk": false
+        }
+      ],
+      "resources": {
+        "minute": 750,
+        "version": 1155,
+        "opening": {
+          "apple": 48,
+          "bread": 48
+        },
+        "fridge": {
+          "apple": 4,
+          "bread": 4
+        },
+        "depot": {
+          "apple": 48,
+          "bread": 48
+        },
+        "transported": {
+          "apple": 0,
+          "bread": 0
+        },
+        "consumed": {
+          "apple": 0,
+          "bread": 0
+        },
+        "externalDelivered": {
+          "apple": 0,
+          "bread": 0
+        },
+        "account": {
+          "availableCents": 60000,
+          "foodEscrowCents": 0,
+          "foodSpentCents": 0,
+          "projectEscrowCents": 0,
+          "projectSpentCents": 0
+        },
+        "pending": null,
+        "history": [],
+        "task": null
+      }
+    },
+    "summary": {
+      "observedMinutes": 60,
+      "unavailableAtIntervalStartMinutes": 0,
+      "firstRepair": null,
+      "firstRestored": null,
+      "observedRepairAttempts": 0,
+      "earnedDeltaCents": 0
+    },
+    "welfare": {
+      "initialMinute": 690,
+      "throughMinute": 750,
+      "observedMinutes": 60,
+      "thresholds": {
+        "foodPolicy": 78,
+        "highHunger": 85,
+        "bladder": 85,
+        "lowHygiene": 43,
+        "lowEnergy": 30,
+        "highStress": 85
+      },
+      "actorMinutes": {
+        "foodPolicy": 301,
+        "highHunger": 181,
+        "bladder": 219,
+        "lowHygiene": 141,
+        "lowEnergy": 0,
+        "highStress": 0,
+        "recovery": 0,
+        "anyCritical": 316
+      },
+      "perActor": {
+        "jonas": {
+          "foodPolicy": 60,
+          "highHunger": 60,
+          "bladder": 46,
+          "lowHygiene": 0,
+          "lowEnergy": 0,
+          "highStress": 0,
+          "recovery": 0,
+          "anyCritical": 60
+        },
+        "lea": {
+          "foodPolicy": 1,
+          "highHunger": 0,
+          "bladder": 1,
+          "lowHygiene": 60,
+          "lowEnergy": 0,
+          "highStress": 0,
+          "recovery": 0,
+          "anyCritical": 60
+        },
+        "mia": {
+          "foodPolicy": 60,
+          "highHunger": 1,
+          "bladder": 60,
+          "lowHygiene": 21,
+          "lowEnergy": 0,
+          "highStress": 0,
+          "recovery": 0,
+          "anyCritical": 60
+        },
+        "nora": {
+          "foodPolicy": 60,
+          "highHunger": 60,
+          "bladder": 36,
+          "lowHygiene": 0,
+          "lowEnergy": 0,
+          "highStress": 0,
+          "recovery": 0,
+          "anyCritical": 60
+        },
+        "sarah": {
+          "foodPolicy": 60,
+          "highHunger": 60,
+          "bladder": 60,
+          "lowHygiene": 60,
+          "lowEnergy": 0,
+          "highStress": 0,
+          "recovery": 0,
+          "anyCritical": 60
+        },
+        "tim": {
+          "foodPolicy": 60,
+          "highHunger": 0,
+          "bladder": 16,
+          "lowHygiene": 0,
+          "lowEnergy": 0,
+          "highStress": 0,
+          "recovery": 0,
+          "anyCritical": 16
+        }
+      },
+      "emptyFridgeMinutes": 0,
+      "basketUnavailableMinutes": 0,
+      "missingBasketMinutes": 0,
+      "returnEligibleMinutes": 0,
+      "maxReturnEligibleStreak": 0
+    },
+    "checkpoints": [
+      {
+        "elapsed": 30,
+        "proof": {
+          "stateHash": "d62ea6642bf3c6f203335db5200bf3ad9089b911dd799acf5e1af5a90544803c",
+          "version": 930,
+          "events": 930
+        },
+        "coldReopen": true
+      },
+      {
+        "elapsed": 60,
+        "proof": {
+          "stateHash": "aca0fcb9cebd62a1474d2cf87234ede311c5ba4a061b961b5db578f36ec7b9e5",
+          "version": 1155,
+          "events": 1155
+        },
+        "coldReopen": true
+      }
+    ],
+    "samples": [
+      {
+        "minute": 690,
+        "version": 714,
+        "condition": 120,
+        "job": null,
+        "completedRepairs": 0,
+        "earnedCents": 0,
+        "activeWork": null,
+        "alternatives": [
+          {
+            "id": "jonas",
+            "desk": false
+          },
+          {
+            "id": "lea",
+            "desk": false
+          },
+          {
+            "id": "mia",
+            "desk": false
+          },
+          {
+            "id": "nora",
+            "desk": false
+          },
+          {
+            "id": "sarah",
+            "desk": false
+          },
+          {
+            "id": "tim",
+            "desk": false
+          }
+        ],
+        "resources": {
+          "minute": 690,
+          "version": 714,
+          "opening": {
+            "apple": 48,
+            "bread": 48
+          },
+          "fridge": {
+            "apple": 4,
+            "bread": 4
+          },
+          "depot": {
+            "apple": 48,
+            "bread": 48
+          },
+          "transported": {
+            "apple": 0,
+            "bread": 0
+          },
+          "consumed": {
+            "apple": 0,
+            "bread": 0
+          },
+          "externalDelivered": {
+            "apple": 0,
+            "bread": 0
+          },
+          "account": {
+            "availableCents": 60000,
+            "foodEscrowCents": 0,
+            "foodSpentCents": 0,
+            "projectEscrowCents": 0,
+            "projectSpentCents": 0
+          },
+          "pending": null,
+          "history": [],
+          "task": null
+        }
+      },
+      {
+        "minute": 705,
+        "version": 826,
+        "condition": 120,
+        "job": null,
+        "completedRepairs": 0,
+        "earnedCents": 0,
+        "activeWork": null,
+        "alternatives": [
+          {
+            "id": "jonas",
+            "desk": false
+          },
+          {
+            "id": "lea",
+            "desk": false
+          },
+          {
+            "id": "mia",
+            "desk": false
+          },
+          {
+            "id": "nora",
+            "desk": false
+          },
+          {
+            "id": "sarah",
+            "desk": false
+          },
+          {
+            "id": "tim",
+            "desk": false
+          }
+        ],
+        "resources": {
+          "minute": 705,
+          "version": 826,
+          "opening": {
+            "apple": 48,
+            "bread": 48
+          },
+          "fridge": {
+            "apple": 4,
+            "bread": 4
+          },
+          "depot": {
+            "apple": 48,
+            "bread": 48
+          },
+          "transported": {
+            "apple": 0,
+            "bread": 0
+          },
+          "consumed": {
+            "apple": 0,
+            "bread": 0
+          },
+          "externalDelivered": {
+            "apple": 0,
+            "bread": 0
+          },
+          "account": {
+            "availableCents": 60000,
+            "foodEscrowCents": 0,
+            "foodSpentCents": 0,
+            "projectEscrowCents": 0,
+            "projectSpentCents": 0
+          },
+          "pending": null,
+          "history": [],
+          "task": null
+        }
+      },
+      {
+        "minute": 720,
+        "version": 930,
+        "condition": 120,
+        "job": null,
+        "completedRepairs": 0,
+        "earnedCents": 0,
+        "activeWork": null,
+        "alternatives": [
+          {
+            "id": "jonas",
+            "desk": false
+          },
+          {
+            "id": "lea",
+            "desk": false
+          },
+          {
+            "id": "mia",
+            "desk": false
+          },
+          {
+            "id": "nora",
+            "desk": false
+          },
+          {
+            "id": "sarah",
+            "desk": false
+          },
+          {
+            "id": "tim",
+            "desk": false
+          }
+        ],
+        "resources": {
+          "minute": 720,
+          "version": 930,
+          "opening": {
+            "apple": 48,
+            "bread": 48
+          },
+          "fridge": {
+            "apple": 4,
+            "bread": 4
+          },
+          "depot": {
+            "apple": 48,
+            "bread": 48
+          },
+          "transported": {
+            "apple": 0,
+            "bread": 0
+          },
+          "consumed": {
+            "apple": 0,
+            "bread": 0
+          },
+          "externalDelivered": {
+            "apple": 0,
+            "bread": 0
+          },
+          "account": {
+            "availableCents": 60000,
+            "foodEscrowCents": 0,
+            "foodSpentCents": 0,
+            "projectEscrowCents": 0,
+            "projectSpentCents": 0
+          },
+          "pending": null,
+          "history": [],
+          "task": null
+        }
+      },
+      {
+        "minute": 735,
+        "version": 1044,
+        "condition": 120,
+        "job": null,
+        "completedRepairs": 0,
+        "earnedCents": 0,
+        "activeWork": null,
+        "alternatives": [
+          {
+            "id": "jonas",
+            "desk": false
+          },
+          {
+            "id": "lea",
+            "desk": false
+          },
+          {
+            "id": "mia",
+            "desk": false
+          },
+          {
+            "id": "nora",
+            "desk": false
+          },
+          {
+            "id": "sarah",
+            "desk": false
+          },
+          {
+            "id": "tim",
+            "desk": false
+          }
+        ],
+        "resources": {
+          "minute": 735,
+          "version": 1044,
+          "opening": {
+            "apple": 48,
+            "bread": 48
+          },
+          "fridge": {
+            "apple": 4,
+            "bread": 4
+          },
+          "depot": {
+            "apple": 48,
+            "bread": 48
+          },
+          "transported": {
+            "apple": 0,
+            "bread": 0
+          },
+          "consumed": {
+            "apple": 0,
+            "bread": 0
+          },
+          "externalDelivered": {
+            "apple": 0,
+            "bread": 0
+          },
+          "account": {
+            "availableCents": 60000,
+            "foodEscrowCents": 0,
+            "foodSpentCents": 0,
+            "projectEscrowCents": 0,
+            "projectSpentCents": 0
+          },
+          "pending": null,
+          "history": [],
+          "task": null
+        }
+      },
+      {
+        "minute": 750,
+        "version": 1155,
+        "condition": 120,
+        "job": null,
+        "completedRepairs": 0,
+        "earnedCents": 0,
+        "activeWork": null,
+        "alternatives": [
+          {
+            "id": "jonas",
+            "desk": false
+          },
+          {
+            "id": "lea",
+            "desk": false
+          },
+          {
+            "id": "mia",
+            "desk": false
+          },
+          {
+            "id": "nora",
+            "desk": false
+          },
+          {
+            "id": "sarah",
+            "desk": false
+          },
+          {
+            "id": "tim",
+            "desk": false
+          }
+        ],
+        "resources": {
+          "minute": 750,
+          "version": 1155,
+          "opening": {
+            "apple": 48,
+            "bread": 48
+          },
+          "fridge": {
+            "apple": 4,
+            "bread": 4
+          },
+          "depot": {
+            "apple": 48,
+            "bread": 48
+          },
+          "transported": {
+            "apple": 0,
+            "bread": 0
+          },
+          "consumed": {
+            "apple": 0,
+            "bread": 0
+          },
+          "externalDelivered": {
+            "apple": 0,
+            "bread": 0
+          },
+          "account": {
+            "availableCents": 60000,
+            "foodEscrowCents": 0,
+            "foodSpentCents": 0,
+            "projectEscrowCents": 0,
+            "projectSpentCents": 0
+          },
+          "pending": null,
+          "history": [],
+          "task": null
+        }
+      }
+    ]
+  }
+}

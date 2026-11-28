@@ -1,0 +1,100 @@
+TAP version 13
+# Subtest: share export uses numeric allowlist, preserves source and separates incomplete runs
+ok 1 - share export uses numeric allowlist, preserves source and separates incomplete runs
+  ---
+  duration_ms: 49.052601
+  type: 'test'
+  ...
+# Subtest: no observations gives explicit error; malformed and symlink parts are marked partial without exporting paths
+ok 2 - no observations gives explicit error; malformed and symlink parts are marked partial without exporting paths
+  ---
+  duration_ms: 42.171608
+  type: 'test'
+  ...
+# Subtest: unknown or injected fields are not copied
+ok 3 - unknown or injected fields are not copied
+  ---
+  duration_ms: 0.611991
+  type: 'test'
+  ...
+# Testbericht: /tmp/alw-share-yrHEE5/logs/alpha-share/export-qbbcKw/ALPHA_TESTBERICHT.json
+# Status: CLOSED · 1 Lauf/Läufe. Nur diese JSON-Datei nach eigener Prüfung teilen.
+# Testbericht: /tmp/alw-share-yrHEE5/logs/alpha-share/export-FOqrxD/ALPHA_TESTBERICHT.json
+# Status: PARTIAL_OR_ERROR · 2 Lauf/Läufe. Nur diese JSON-Datei nach eigener Prüfung teilen.
+# Subtest: operation refuses concurrent world and unlocks after successful or partial export
+ok 4 - operation refuses concurrent world and unlocks after successful or partial export
+  ---
+  duration_ms: 28.083733
+  type: 'test'
+  ...
+# Subtest: public help lists test report mode
+ok 5 - public help lists test report mode
+  ---
+  duration_ms: 211.861486
+  type: 'test'
+  ...
+# Subtest: release candidate label is exported without suffix or malformed markup
+ok 6 - release candidate label is exported without suffix or malformed markup
+  ---
+  duration_ms: 19.873731
+  type: 'test'
+  ...
+# Subtest: one public launcher; help and invalid options
+ok 7 - one public launcher; help and invalid options
+  ---
+  duration_ms: 462.348698
+  type: 'test'
+  ...
+# Subtest: public launcher starts and resumes supervised Alpha with local developer sidecar
+ok 8 - public launcher starts and resumes supervised Alpha with local developer sidecar
+  ---
+  duration_ms: 8420.099269
+  type: 'test'
+  ...
+# Subtest: default routing uses saved choices, environment keys override, explicit offline bypasses all; no remote calls
+ok 9 - default routing uses saved choices, environment keys override, explicit offline bypasses all; no remote calls
+  ---
+  duration_ms: 3605.101529
+  type: 'test'
+  ...
+# (node:83665) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: Studio displays the current project release and rejects malformed version markup
+ok 10 - Studio displays the current project release and rejects malformed version markup
+  ---
+  duration_ms: 128.100356
+  type: 'test'
+  ...
+# Subtest: local menu: authentication, origin and host checks, fixed commands, settings and operating lock
+ok 11 - local menu: authentication, origin and host checks, fixed commands, settings and operating lock
+  ---
+  duration_ms: 132.646111
+  type: 'test'
+  ...
+# Subtest: real starter: idle, offline Alpha, safe stop, isolated sandbox, diagnosis, backup, report, exit
+ok 12 - real starter: idle, offline Alpha, safe stop, isolated sandbox, diagnosis, backup, report, exit
+  ---
+  duration_ms: 23153.554674
+  type: 'test'
+  ...
+# Subtest: project credentials persist across menu restarts, migration is explicit, project isolation and no disclosure
+ok 13 - project credentials persist across menu restarts, migration is explicit, project isolation and no disclosure
+  ---
+  duration_ms: 29.750215
+  type: 'test'
+  ...
+# Subtest: provider probe is a visible busy operation and cannot be interrupted by menu exit
+ok 14 - provider probe is a visible busy operation and cannot be interrupted by menu exit
+  ---
+  duration_ms: 14.71687
+  type: 'test'
+  ...
+1..14
+# tests 14
+# suites 0
+# pass 14
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 23738.750178

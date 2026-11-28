@@ -1,0 +1,17 @@
+# Alpha 0.1 DEV.3 – Freier Lebenslauf (25.11.2026)
+
+Testbare Beobachtungs-Alpha, formale Freigabe PARTIAL. Basis DEV.2. Das Ziel ist ein langfristiger, unbeeinflusster Lebenslauf mit dem normalen ALPHA_HOME_V1-Profil, keine neue Simulationsengine und kein künstlicher Erfolgszwang.
+
+## Umsetzung
+- `Alpha_Beobachten.command` verwendet denselben bestehenden Alpha-Spielstand und dieselbe Runtime wie `Alpha_Starten.command`. Kein Reset. Kein fixes Simulationsende. HTTP-Schreibaktionen einschließlich Uhr und Agentensteuerung werden abgewiesen, Browser-Lesezugriff bleibt möglich. Beobachtung verändert keine kanonischen Regeln. Die normalen Starter bleiben verwendbar.
+- Rotierende, lokal synchronisierte JSONL-Dateien zeichnen Stichproben von Zuständen, Absichten, Bedarf, Ressourcen, Host-Performance und Warnungen auf. Das SQLite-Journal bleibt die vollständige kanonische Historie; nicht alle internen verworfenen Entscheidungen werden darin erfasst. Die Schwellen und Stichproben sind heuristisch und nicht als fachliche Ursachenbeweise zu werten. Keine automatische Ressourcen-/Verhaltenskorrektur.
+- Stop bei beobachtetem Takt- oder Aufzeichnungsfehler; geordneter Schluss erst nach Serverabschluss. Stillstand und langsame Entwicklung sind Warnungen. Ein eingefrorener Prozess benötigt externe Diagnose. Offline-Report erkennt Sequenzlücken und unvollständige Zeilen; CLOSED bedeutet geschlossenes Protokoll, keine fachliche Freigabe.
+
+## Prüfungen
+- Finale Launcher-/Beobachtungsprüfung 4/4: echter Start, Crash/Backup/Restore, automatischer beobachteter Vorschub, abgewiesene HTTP-Schreibzugriffe, Kaltstart und identischer strikter Proof im A/B-Vergleich mit normaler Referenzwelt gleicher Dauer; Rotation, Rest-/Hungerwarnung, inkonsistenter Zustand und unvollständiges Protokoll. Neun weitere Clock-, Semantik- und Profiltests PASS; keine Addition doppelt ausgeführter Beobachtungstests. 9/9 Architektur-/Vertragsgates PASS. Node 22.16.0 Linux, 127 Runtime-Module unverändert.
+- Frischer automatischer Beobachtungslauf, beschleunigter Takt 100 ms, 65 reale Sekunden bis absichtlichem Stoppsignal (Serverabschluss weitere Zeit): Minute 480→1086 (606 Minuten), Version 10→4210 (4200 neue Ereignisse); 14 Stichproben, keine Sequenzlücken/ungültigen Zeilen, normaler Prozessabschluss Exit 0. Zwei beobachtete gescheiterte Absichten mit PANTRY_EMPTY. Keine Warnschwelle in den Stichproben erreicht, kein Nachweis lückenloser Bedarfserfüllung. Dieser Lauf begann vor der finalen Korrektur des Zählerfelds `ledger.counters`; die kumulativen Intent-Zähler fehlen im historischen Report. Die Korrektur ist in der finalen Testgruppe geprüft. Keine Testwelt/Schlüssel in der Distribution.
+
+- Separater SQLite-Kaltstart und strikter Replay: Minute 1086, Version 4210, 4210 Ereignisse, stateHash c2e83a928d58728594c6aa87ee5715f91ec838d429d7898d70bf8a537a6923a8, identischer Endzeitpunkt. PASS.
+
+## Offen
+Formale Alpha-Abnahme weiterhin offen: tatsächliches Browser-E2E und Mac-Laufzeit, erneutes vollständiges QUICK/FULL, 24h Seeds 41/73, 72h×3, belegte Ursache der früheren Erholungsfehler, Build mit Lockfile-Compiler. Kein unbegrenzter Dauertest und keine absichtliche Live-Disk-I/O-Fehlerinjektion ausgeführt. Sampling kann kurzfristige Zustände übersehen, insbesondere bei beschleunigtem Takt. Log- und Datenbankwachstum müssen überwacht werden. Keine Aussage, dass alle Bewohnertätigkeiten oder Versorgung langfristig fehlerfrei sind.

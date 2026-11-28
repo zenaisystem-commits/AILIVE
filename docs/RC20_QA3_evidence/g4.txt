@@ -1,0 +1,166 @@
+TAP version 13
+# Subtest: capabilities delegates previewRegisteredEffects to domain-action-rules
+ok 1 - capabilities delegates previewRegisteredEffects to domain-action-rules
+  ---
+  duration_ms: 49.553483
+  type: 'test'
+  ...
+# Subtest: capabilities delegates recentActionExecutions to domain-action-history
+ok 2 - capabilities delegates recentActionExecutions to domain-action-history
+  ---
+  duration_ms: 0.648316
+  type: 'test'
+  ...
+# Subtest: capabilities delegates activeExecutions, runningAction to domain-action-state
+ok 3 - capabilities delegates activeExecutions, runningAction to domain-action-state
+  ---
+  duration_ms: 0.351049
+  type: 'test'
+  ...
+# Subtest: city-construction delegates cityBuildProposal, parseCityBuildProposal to city-build-identity
+ok 4 - city-construction delegates cityBuildProposal, parseCityBuildProposal to city-build-identity
+  ---
+  duration_ms: 8.435533
+  type: 'test'
+  ...
+# Subtest: domain-construction delegates constructionOnDuty, constructionBlock to domain-construction-worker-policy
+ok 5 - domain-construction delegates constructionOnDuty, constructionBlock to domain-construction-worker-policy
+  ---
+  duration_ms: 12.701912
+  type: 'test'
+  ...
+# Subtest: domain-contacts delegates contactBusy to domain-contact-activity
+ok 6 - domain-contacts delegates contactBusy to domain-contact-activity
+  ---
+  duration_ms: 0.477488
+  type: 'test'
+  ...
+# Subtest: domain-cottage delegates COTTAGE_START_CENTS, cottageMember, cottageHouse, cottageEscrow to domain-cottage-state
+ok 7 - domain-cottage delegates COTTAGE_START_CENTS, cottageMember, cottageHouse, cottageEscrow to domain-cottage-state
+  ---
+  duration_ms: 0.23238
+  type: 'test'
+  ...
+# Subtest: domain-furnishings delegates furnishingSpent, communityReserve, earnedAllowance to domain-furnishing-finance
+ok 8 - domain-furnishings delegates furnishingSpent, communityReserve, earnedAllowance to domain-furnishing-finance
+  ---
+  duration_ms: 3.96117
+  type: 'test'
+  ...
+# Subtest: domain-garden delegates GARDEN_EXPORT_UNIT_CENTS_V1, gardenExportedUnits, gardenExportIncome, gardenJobs, gardenActorJob, gardenPlotJob to domain-garden-state
+ok 9 - domain-garden delegates GARDEN_EXPORT_UNIT_CENTS_V1, gardenExportedUnits, gardenExportIncome, gardenJobs, gardenActorJob, gardenPlotJob to domain-garden-state
+  ---
+  duration_ms: 8.292758
+  type: 'test'
+  ...
+# Subtest: domain-household delegates MARKET_CYCLE_MINUTES, MARKET_DAILY_OUTPUT to domain-market-supply-rules
+ok 10 - domain-household delegates MARKET_CYCLE_MINUTES, MARKET_DAILY_OUTPUT to domain-market-supply-rules
+  ---
+  duration_ms: 5.426175
+  type: 'test'
+  ...
+# Subtest: domain-household delegates UNIT_PRICES_CENTS, DELIVERY_MINUTES, activeDeliveryDelay to domain-household-rules
+ok 11 - domain-household delegates UNIT_PRICES_CENTS, DELIVERY_MINUTES, activeDeliveryDelay to domain-household-rules
+  ---
+  duration_ms: 0.320903
+  type: 'test'
+  ...
+# Subtest: domain-life delegates FOOD_RELIEF to domain-food-relief
+ok 12 - domain-life delegates FOOD_RELIEF to domain-food-relief
+  ---
+  duration_ms: 1.928242
+  type: 'test'
+  ...
+# Subtest: domain-life delegates HUNGER_POINT_MINUTES, lifeHunger to domain-life-needs
+ok 13 - domain-life delegates HUNGER_POINT_MINUTES, lifeHunger to domain-life-needs
+  ---
+  duration_ms: 0.165459
+  type: 'test'
+  ...
+# Subtest: domain-livelihood delegates COMMISSION_COUNT, WORKSTATIONS, workDeskForRevision, atSharedComputer, atPhysicalDesk to domain-workplace-state
+ok 14 - domain-livelihood delegates COMMISSION_COUNT, WORKSTATIONS, workDeskForRevision, atSharedComputer, atPhysicalDesk to domain-workplace-state
+  ---
+  duration_ms: 1.316461
+  type: 'test'
+  ...
+# Subtest: domain-local-market delegates openBuildingMarket to domain-market-opening
+ok 15 - domain-local-market delegates openBuildingMarket to domain-market-opening
+  ---
+  duration_ms: 1.819217
+  type: 'test'
+  ...
+# Subtest: domain-local-space delegates localPath to local-space-path
+ok 16 - domain-local-space delegates localPath to local-space-path
+  ---
+  duration_ms: 0.317688
+  type: 'test'
+  ...
+# Subtest: domain-local-space delegates directSight to local-space-geometry
+ok 17 - domain-local-space delegates directSight to local-space-geometry
+  ---
+  duration_ms: 0.124868
+  type: 'test'
+  ...
+# Subtest: domain-maintenance delegates TOOL_CATALOG, toolCapacity, EQUIPMENT_MAX, toolSpent, toolBusy, toolReserved, supplyBasketWear, toolTradeNet, activeToolContract, activeToolService, toolServiceNet, toolServiceEscrow, toolTradeLocked, equipmentState, registerMaintenanceDoor, doorCanClose, doorWear, equipmentAvailable, equipmentWear, applyToolWear, furnishingHammer to domain-tool-state
+ok 18 - domain-maintenance delegates TOOL_CATALOG, toolCapacity, EQUIPMENT_MAX, toolSpent, toolBusy, toolReserved, supplyBasketWear, toolTradeNet, activeToolContract, activeToolService, toolServiceNet, toolServiceEscrow, toolTradeLocked, equipmentState, registerMaintenanceDoor, doorCanClose, doorWear, equipmentAvailable, equipmentWear, applyToolWear, furnishingHammer to domain-tool-state
+  ---
+  duration_ms: 0.237747
+  type: 'test'
+  ...
+# Subtest: domain-memory delegates effectiveDomainProfile to domain-effective-profile
+ok 19 - domain-memory delegates effectiveDomainProfile to domain-effective-profile
+  ---
+  duration_ms: 5.370742
+  type: 'test'
+  ...
+# Subtest: domain-visits delegates hasWorkTasks, hasWorkChoice, hasMeasuredRest, hasWorkFairness, hasSingleFairRelease, hasTemporalConsistencyV8, hasIndividualBehaviorV9 to domain-visit-versions
+ok 20 - domain-visits delegates hasWorkTasks, hasWorkChoice, hasMeasuredRest, hasWorkFairness, hasSingleFairRelease, hasTemporalConsistencyV8, hasIndividualBehaviorV9 to domain-visit-versions
+  ---
+  duration_ms: 0.208894
+  type: 'test'
+  ...
+# Subtest: domain-water delegates WATER_CATCHMENT_SUMMARY, waterFlow to domain-water-rules
+ok 21 - domain-water delegates WATER_CATCHMENT_SUMMARY, waterFlow to domain-water-rules
+  ---
+  duration_ms: 1.424133
+  type: 'test'
+  ...
+# Subtest: domain-water delegates workingOnWaterCatchment, waterStationPresent to domain-water-state
+ok 22 - domain-water delegates workingOnWaterCatchment, waterStationPresent to domain-water-state
+  ---
+  duration_ms: 0.200232
+  type: 'test'
+  ...
+# Subtest: domain-workshop delegates workshopOnDuty to domain-workshop-state
+ok 23 - domain-workshop delegates workshopOnDuty to domain-workshop-state
+  ---
+  duration_ms: 2.451449
+  type: 'test'
+  ...
+# Subtest: domain-world-interactions delegates recordWorldObjectCompletion to domain-object-completion
+ok 24 - domain-world-interactions delegates recordWorldObjectCompletion to domain-object-completion
+  ---
+  duration_ms: 0.437238
+  type: 'test'
+  ...
+# Subtest: scheduler delegates route, travelMinutes to travel-routing
+ok 25 - scheduler delegates route, travelMinutes to travel-routing
+  ---
+  duration_ms: 30.979254
+  type: 'test'
+  ...
+# Subtest: social-opportunity delegates opportunityKinds to social-opportunity-kinds
+ok 26 - social-opportunity delegates opportunityKinds to social-opportunity-kinds
+  ---
+  duration_ms: 4.384116
+  type: 'test'
+  ...
+1..26
+# tests 26
+# suites 0
+# pass 26
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 152.106341

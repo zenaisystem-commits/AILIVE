@@ -1,0 +1,45 @@
+[Coding-Agent] HEARTBEAT_TIMEOUT: REQUEST_RESERVED
+[Coding-Agent] HEARTBEAT_TIMEOUT: INVESTIGATION_FAILED
+Externer Beobachtungswächter: /tmp/alw-hardening-tkMPRJ/logs/alpha-watchdog/run-hvprDa
+TAP version 13
+# Subtest: empty directory and marker-only initialization can recover without deleting data
+ok 1 - empty directory and marker-only initialization can recover without deleting data
+  ---
+  duration_ms: 6.133431
+  type: 'test'
+  ...
+# Subtest: ambiguous partial database, missing marker and symlink fail closed
+ok 2 - ambiguous partial database, missing marker and symlink fail closed
+  ---
+  duration_ms: 2.131698
+  type: 'test'
+  ...
+# Subtest: large JS and TypeScript are bounded read-only evidence, never patch targets
+ok 3 - large JS and TypeScript are bounded read-only evidence, never patch targets
+  ---
+  duration_ms: 34.431316
+  type: 'test'
+  ...
+Coding-Agent: Abschlussfrist überschritten; Prozess beendet.
+Externer Beobachtungswächter: /tmp/alw-hardening-F5pogo/logs/alpha-watchdog/run-D7cK4b
+# Subtest: stuck sidecar cannot keep supervisor alive indefinitely
+ok 4 - stuck sidecar cannot keep supervisor alive indefinitely
+  ---
+  duration_ms: 285.065039
+  type: 'test'
+  ...
+# Subtest: claimed clean exit with contradictory final checkpoint is rejected
+ok 5 - claimed clean exit with contradictory final checkpoint is rejected
+  ---
+  duration_ms: 121.150313
+  type: 'test'
+  ...
+1..5
+# tests 5
+# suites 0
+# pass 5
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 453.750489

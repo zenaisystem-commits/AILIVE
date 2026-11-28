@@ -1,0 +1,179 @@
+TAP version 13
+# (node:38282) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: all public launcher modes reject unsupported Node before launching any operation
+ok 1 - all public launcher modes reject unsupported Node before launching any operation
+  ---
+  duration_ms: 73.099301
+  type: 'test'
+  ...
+# Subtest: browser failure reports manual fallback once and never repeats private URL
+ok 2 - browser failure reports manual fallback once and never repeats private URL
+  ---
+  duration_ms: 1.397843
+  type: 'test'
+  ...
+# Subtest: summarizes real Alpha Home fixture without claiming welfare
+ok 3 - summarizes real Alpha Home fixture without claiming welfare
+  ---
+  duration_ms: 4.030795
+  type: 'test'
+  ...
+# Subtest: missing final cold reopen never passes
+ok 4 - missing final cold reopen never passes
+  ---
+  duration_ms: 2.493373
+  type: 'test'
+  ...
+# Subtest: partial and failed status never pass
+ok 5 - partial and failed status never pass
+  ---
+  duration_ms: 1.473567
+  type: 'test'
+  ...
+# Subtest: rejects inconsistent time, event count and other profile
+ok 6 - rejects inconsistent time, event count and other profile
+  ---
+  duration_ms: 10.672861
+  type: 'test'
+  ...
+# Subtest: missing intermediate checkpoint never passes
+ok 7 - missing intermediate checkpoint never passes
+  ---
+  duration_ms: 1.425134
+  type: 'test'
+  ...
+# Subtest: daily summary distinguishes completed days, partial day and reported verified prefix
+ok 8 - daily summary distinguishes completed days, partial day and reported verified prefix
+  ---
+  duration_ms: 6.535966
+  type: 'test'
+  ...
+# Subtest: distinguishes isolated observations from consecutive shortage episodes
+ok 9 - distinguishes isolated observations from consecutive shortage episodes
+  ---
+  duration_ms: 1.514437
+  type: 'test'
+  ...
+# Subtest: a missing sample breaks shortage episode and no shortage has null longest
+ok 10 - a missing sample breaks shortage episode and no shortage has null longest
+  ---
+  duration_ms: 1.305524
+  type: 'test'
+  ...
+# Subtest: separates depot stock, household delivery and consumption using actual counters
+ok 11 - separates depot stock, household delivery and consumption using actual counters
+  ---
+  duration_ms: 4.451856
+  type: 'test'
+  ...
+# Subtest: does not classify empty household and empty depot as transport backlog
+ok 12 - does not classify empty household and empty depot as transport backlog
+  ---
+  duration_ms: 1.641488
+  type: 'test'
+  ...
+# Subtest: share export uses numeric allowlist, preserves source and separates incomplete runs
+ok 13 - share export uses numeric allowlist, preserves source and separates incomplete runs
+  ---
+  duration_ms: 30.6621
+  type: 'test'
+  ...
+# Subtest: no observations gives explicit error; malformed and symlink parts are marked partial without exporting paths
+ok 14 - no observations gives explicit error; malformed and symlink parts are marked partial without exporting paths
+  ---
+  duration_ms: 5.119886
+  type: 'test'
+  ...
+# Subtest: unknown or injected fields are not copied
+ok 15 - unknown or injected fields are not copied
+  ---
+  duration_ms: 0.294952
+  type: 'test'
+  ...
+# Testbericht: /tmp/alw-share-kABWHn/logs/alpha-share/export-VQSWJG/ALPHA_TESTBERICHT.json
+# Status: CLOSED · 1 Lauf/Läufe. Nur diese JSON-Datei nach eigener Prüfung teilen.
+# Testbericht: /tmp/alw-share-kABWHn/logs/alpha-share/export-xP3hMT/ALPHA_TESTBERICHT.json
+# Status: PARTIAL_OR_ERROR · 2 Lauf/Läufe. Nur diese JSON-Datei nach eigener Prüfung teilen.
+# Subtest: operation refuses concurrent world and unlocks after successful or partial export
+ok 16 - operation refuses concurrent world and unlocks after successful or partial export
+  ---
+  duration_ms: 14.900691
+  type: 'test'
+  ...
+# Subtest: public help lists test report mode
+ok 17 - public help lists test report mode
+  ---
+  duration_ms: 91.028436
+  type: 'test'
+  ...
+# Subtest: release candidate label is exported without suffix or malformed markup
+ok 18 - release candidate label is exported without suffix or malformed markup
+  ---
+  duration_ms: 16.585674
+  type: 'test'
+  ...
+# (node:38372) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: Studio displays the current project release and rejects malformed version markup
+ok 19 - Studio displays the current project release and rejects malformed version markup
+  ---
+  duration_ms: 34.932274
+  type: 'test'
+  ...
+# Subtest: local menu: authentication, origin and host checks, fixed commands, settings and operating lock
+ok 20 - local menu: authentication, origin and host checks, fixed commands, settings and operating lock
+  ---
+  duration_ms: 46.394356
+  type: 'test'
+  ...
+# Subtest: real starter: idle, offline Alpha, safe stop, isolated sandbox, diagnosis, backup, report, exit
+ok 21 - real starter: idle, offline Alpha, safe stop, isolated sandbox, diagnosis, backup, report, exit
+  ---
+  duration_ms: 15541.945145
+  type: 'test'
+  ...
+# Subtest: project credentials persist across menu restarts, migration is explicit, project isolation and no disclosure
+ok 22 - project credentials persist across menu restarts, migration is explicit, project isolation and no disclosure
+  ---
+  duration_ms: 25.62797
+  type: 'test'
+  ...
+# Subtest: provider probe is a visible busy operation and cannot be interrupted by menu exit
+ok 23 - provider probe is a visible busy operation and cannot be interrupted by menu exit
+  ---
+  duration_ms: 12.40676
+  type: 'test'
+  ...
+1..23
+# tests 23
+# suites 0
+# pass 23
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 15963.291637
+
+--- Static gates ---
+Architecture: 411 production source files checked, 29 permitted dependency edges, no boundary violations.
+Project contract OK: one world, stable layout schemas, clean entrypoints, active status and explicit open gates.
+Dispatcher ownership OK: 10 named action entrypoints, 670 source files scanned; no alternate production owners.
+Scoped authority OK: governance leaf limited to constructionState, frame, governanceControl, governanceState, livelihoodState, npc; host connection verified.
+Decision port boundaries OK: settlement + procurement have scoped world views.
+Operational ports OK: market, construction and supplier dispatchers are scoped.
+Build fingerprint OK (129 modules)
+
+--- Week continuation ---
+(node:38167) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+minute=2880/10080 events=18515 food={"apple":5,"bread":1} hunger=67,59,42,50,33,40 elapsed=174s
+Test fixture retained: /tmp/alw-alpha-week-dev70d23-final
+
+--- Packer unit tests ---
+...
+----------------------------------------------------------------------
+Ran 3 tests in 0.011s
+
+OK
+Wrote /tmp/tmpcvkrk4la/release.zip (9 verified files; 2002 bytes)

@@ -1,0 +1,54 @@
+TAP version 13
+# (node:70752) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: construction: active phase only permits the canonical destination
+ok 1 - construction: active phase only permits the canonical destination
+  ---
+  duration_ms: 44.011981
+  type: 'test'
+  ...
+# Subtest: visitor: active phase only permits the canonical destination
+ok 2 - visitor: active phase only permits the canonical destination
+  ---
+  duration_ms: 31.949752
+  type: 'test'
+  ...
+# Subtest: work continuation: active phase only permits the canonical destination
+ok 3 - work continuation: active phase only permits the canonical destination
+  ---
+  duration_ms: 49.42116
+  type: 'test'
+  ...
+# Subtest: furnishing collection: active phase only permits the canonical destination
+ok 4 - furnishing collection: active phase only permits the canonical destination
+  ---
+  duration_ms: 46.916827
+  type: 'test'
+  ...
+# Subtest: furnishing placement: active phase only permits the canonical destination
+ok 5 - furnishing placement: active phase only permits the canonical destination
+  ---
+  duration_ms: 27.997957
+  type: 'test'
+  ...
+# Subtest: furnishing use: active phase only permits the canonical destination
+ok 6 - furnishing use: active phase only permits the canonical destination
+  ---
+  duration_ms: 26.86374
+  type: 'test'
+  ...
+# Subtest: maintenance active repair or equipment job does not authorize travel
+ok 7 - maintenance active repair or equipment job does not authorize travel
+  ---
+  duration_ms: 28.357337
+  type: 'test'
+  ...
+1..7
+# tests 7
+# suites 0
+# pass 7
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 445.536523

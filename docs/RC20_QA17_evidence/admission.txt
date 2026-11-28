@@ -1,0 +1,7 @@
+(node:68308) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+{"stage":"admitted","personId":"emil","admittedAt":3395,"sequence":20332,"arrival":{"x":77,"y":39},"bed":"vacant-bed","voters":["jonas","lea","mia","nora","sarah","tim"],"water":{"dailyDemand":48,"renewableLimit":60,"rechargePerDay":60,"extractionPerDay":60,"readyInHouse":67,"atSource":90,"dailyDeficit":0}}
+{"stage":"resident-life","simMinute":6259,"version":41495,"minutes":240,"seconds":70.58,"rssMiB":408,"heapMiB":79}
+{"stage":"resident-life","simMinute":6275,"version":41603,"minutes":256,"seconds":75.82,"rssMiB":401,"heapMiB":64}
+{"stage":"daily-evidence","personId":"emil","days":[{"meals":1,"toilet":2,"rest":13},{"meals":2,"toilet":1,"rest":22}],"showers":2,"completedContacts":1,"relationships":3,"hunger":52,"worldVersion":41603}
+{"stage":"verified","personId":"emil","coldSeconds":176.7,"strictReplayThroughVersion":41603,"continuedThrough":6335}

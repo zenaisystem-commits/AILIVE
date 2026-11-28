@@ -1,0 +1,7 @@
+# DEV70d28 — First Home: second cultivation cycle
+
+Feature freeze: no production runtime changes, no dependencies, no user-world changes. Continued the same isolated ALPHA_HOME_V1 seed 17 fixture at 1920 minutes. Clean PARTIAL_TIME_BUDGET pause at 2160/10080 minutes, 14740 events, 145 samples, 12 cold reopens in total. All 129 previous samples and checkpoint proofs match DEV70d27. Ten report tests and seven architecture/build gates passed. No active process; fixture remains outside distribution.
+
+Garden: 3 harvested, 3 stored, 0 consumed; produce {'lettuce': 3}; plots [{'id': 'y-garden-1', 'crop': 'radish', 'plantedAt': 748, 'tendedAt': 880}, {'id': 'y-garden-2', 'crop': 'carrot', 'plantedAt': 2481, 'tendedAt': 2610}]. See records for actual planting vs intentions. Livelihood: 168.00 EUR cumulative earnings, 0 available offers, recurring state {'archivedCompleted': 0, 'day': 1}. Next possible calendar renewal at elapsed 2400 minutes / 40h; no artificial offers. Household balance 755.60 EUR; food 9, depot 76, tank 58. Summary sampling interval 15 minutes. Full week, macOS/browser and live LLM remain open.
+
+Files: DEV70d28_WEEK_PROGRESS.json, DEV70d28_WEEK_SUMMARY.json, DEV70d28_GARDEN_WORK_EVIDENCE.json. Use existing DEV70d23_WEEK_RUN.md command locally with longer soft time budget (e.g. 600s) and retain full checks. No requirement to complete seven days before starting the user alpha.

@@ -1,0 +1,66 @@
+(node:38086) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+TAP version 13
+# Subtest: three-day scenario distinguishes affordable risky and safer decoration
+ok 1 - three-day scenario distinguishes affordable risky and safer decoration
+  ---
+  duration_ms: 1.137021
+  type: 'test'
+  ...
+# Subtest: no effect on functional, unknown or unaffordable candidates
+ok 2 - no effect on functional, unknown or unaffordable candidates
+  ---
+  duration_ms: 0.197697
+  type: 'test'
+  ...
+# Subtest: pilot may choose cheaper option, old ranking unchanged, no mutation
+ok 3 - pilot may choose cheaper option, old ranking unchanged, no mutation
+  ---
+  duration_ms: 1.57523
+  type: 'test'
+  ...
+# Subtest: unrelated wallet balance cannot affect own choice
+ok 4 - unrelated wallet balance cannot affect own choice
+  ---
+  duration_ms: 0.436567
+  type: 'test'
+  ...
+# Subtest: no effect for cottage or missing wallet or inconsistent funding evidence
+ok 5 - no effect for cottage or missing wallet or inconsistent funding evidence
+  ---
+  duration_ms: 0.422556
+  type: 'test'
+  ...
+# Subtest: additional preference disappears with adequate funds
+ok 6 - additional preference disappears with adequate funds
+  ---
+  duration_ms: 0.205289
+  type: 'test'
+  ...
+# Subtest: existing hard budget remains and actual financial penalty cannot create funds
+ok 7 - existing hard budget remains and actual financial penalty cannot create funds
+  ---
+  duration_ms: 0.162996
+  type: 'test'
+  ...
+# Subtest: research profile isolated, offline only, rejects cross-profile marker
+ok 8 - research profile isolated, offline only, rejects cross-profile marker
+  ---
+  duration_ms: 382.562005
+  type: 'test'
+  ...
+# Subtest: controlled real catalogue and canonical purchase: optional preference cannot substitute costlier functional item
+ok 9 - controlled real catalogue and canonical purchase: optional preference cannot substitute costlier functional item
+  ---
+  duration_ms: 20.729786
+  type: 'test'
+  ...
+1..9
+# tests 9
+# suites 0
+# pass 9
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 422.37001

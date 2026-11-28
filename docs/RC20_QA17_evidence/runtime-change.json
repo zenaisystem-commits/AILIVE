@@ -1,0 +1,19 @@
+{
+  "priorVerifiedManifestEntries": 2221,
+  "changedBeforeDocumentation": [
+    "AI_Living_World/simulation/package.json",
+    "AI_Living_World/simulation/sandbox-web/local-market-policy.test.mjs",
+    "AI_Living_World/simulation/sandbox-web/operational-world-ports.mjs",
+    "AI_Living_World/simulation/sandbox-web/operational-world-ports.test.mjs",
+    "AI_Living_World/simulation/sandbox-web/workshop-initiative.test.mjs",
+    "AI_Living_World/tools/test-runner.mjs"
+  ],
+  "newTest": "simulation/sandbox-web/purpose-route-ports.test.mjs",
+  "oldRuntimeFingerprint": "7403cb82d0b7965d14963547f5b19fbbf4b6f3986192d51cfb886d8947c38ec4",
+  "newRuntimeFingerprint": "cd816b19130d5af5608860380be71f6325055ecda660b15f8cab17a40c18eadb",
+  "runtimeDomainChanged": false,
+  "runtimeHostChanged": true,
+  "compiledDomainArtifactFingerprintChanged": false,
+  "comparisonSamples": 49,
+  "matchingStateHashes": 3
+}

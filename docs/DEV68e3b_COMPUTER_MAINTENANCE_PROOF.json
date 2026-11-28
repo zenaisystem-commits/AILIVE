@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "initial": 120,
+  "interruptedWorkMinutes": 60,
+  "beforeMaintenance": 60,
+  "afterMaintenance": 120,
+  "afterCommission": 95,
+  "afterOrder": 94,
+  "driverRemaining": 34,
+  "earnedCents": 2400,
+  "orderPrice": 650,
+  "midwayJournal": {
+    "stateHash": "b6a821eb8b2a99ca7690e20d679ce808b83b8f382c54f9f51afb9579c8f5f842",
+    "version": 809,
+    "events": 809
+  },
+  "journal": {
+    "stateHash": "58f5199a041a79b3bb5744387bad1c7b379e9abe47dc712707cad2de0db010cd",
+    "version": 907,
+    "events": 907
+  },
+  "simMinute": 875
+}

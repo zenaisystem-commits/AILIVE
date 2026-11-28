@@ -1,0 +1,23 @@
+TAP version 13
+# (node:71539) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# CITY-BUILD: material ready at minute 662
+# CITY-BUILD progress 0 MATERIALS_READY 0 662
+# CITY-BUILD progress 100 WORKING 0 762
+# CITY-BUILD progress 200 ASSIGNED 27 862
+# CITY-BUILD progress 300 WORKING 87 962
+# Subtest: surveyed town lot: voluntary proposal, unanimous consent, sourced planks, real work, published building and strict restart
+ok 1 - surveyed town lot: voluntary proposal, unanimous consent, sourced planks, real work, published building and strict restart
+  ---
+  duration_ms: 60581.257879
+  type: 'test'
+  ...
+1..1
+# tests 1
+# suites 0
+# pass 1
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 61079.722788

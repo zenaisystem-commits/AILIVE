@@ -1,0 +1,318 @@
+{
+  "profile": "P07 isolated in-memory, initial state",
+  "scope": "probe of valid local movement without existing domain commitment; not a public API attack or normal dispatcher action",
+  "rows": [
+    {
+      "port": "Market",
+      "actor": "mia",
+      "origin": {
+        "x": 19,
+        "y": 9
+      },
+      "target": {
+        "x": 20,
+        "y": 9
+      },
+      "outcome": {
+        "status": "COMMITTED",
+        "version": 11
+      },
+      "before": 10,
+      "after": 11,
+      "goal": {
+        "blockedSteps": 0,
+        "x": 20,
+        "y": 9
+      },
+      "context": {
+        "market": false,
+        "project": false,
+        "visitors": 0,
+        "supply": false,
+        "maintenanceJob": false,
+        "workshopJobs": 0,
+        "furnishingOrders": 0,
+        "furnishingLeases": 0
+      }
+    },
+    {
+      "port": "Construction",
+      "actor": "mia",
+      "origin": {
+        "x": 19,
+        "y": 9
+      },
+      "target": {
+        "x": 20,
+        "y": 9
+      },
+      "outcome": {
+        "status": "REJECTED",
+        "code": "OPERATIONAL_COMMAND_INVALID",
+        "message": "OPERATIONAL_COMMAND_INVALID"
+      },
+      "before": 10,
+      "after": 10,
+      "goal": null,
+      "context": {
+        "market": false,
+        "project": false,
+        "visitors": 0,
+        "supply": false,
+        "maintenanceJob": false,
+        "workshopJobs": 0,
+        "furnishingOrders": 0,
+        "furnishingLeases": 0
+      }
+    },
+    {
+      "port": "Visitor",
+      "actor": "mia",
+      "origin": {
+        "x": 19,
+        "y": 9
+      },
+      "target": {
+        "x": 20,
+        "y": 9
+      },
+      "outcome": {
+        "status": "REJECTED",
+        "code": "OPERATIONAL_COMMAND_INVALID",
+        "message": "OPERATIONAL_COMMAND_INVALID"
+      },
+      "before": 10,
+      "after": 10,
+      "goal": null,
+      "context": {
+        "market": false,
+        "project": false,
+        "visitors": 0,
+        "supply": false,
+        "maintenanceJob": false,
+        "workshopJobs": 0,
+        "furnishingOrders": 0,
+        "furnishingLeases": 0
+      }
+    },
+    {
+      "port": "FoodSupply",
+      "actor": "mia",
+      "origin": {
+        "x": 19,
+        "y": 9
+      },
+      "target": {
+        "x": 20,
+        "y": 9
+      },
+      "outcome": {
+        "status": "COMMITTED",
+        "version": 11
+      },
+      "before": 10,
+      "after": 11,
+      "goal": {
+        "blockedSteps": 0,
+        "x": 20,
+        "y": 9
+      },
+      "context": {
+        "market": false,
+        "project": false,
+        "visitors": 0,
+        "supply": false,
+        "maintenanceJob": false,
+        "workshopJobs": 0,
+        "furnishingOrders": 0,
+        "furnishingLeases": 0
+      }
+    },
+    {
+      "port": "FoodNeeds",
+      "actor": "mia",
+      "origin": {
+        "x": 19,
+        "y": 9
+      },
+      "target": {
+        "x": 20,
+        "y": 9
+      },
+      "outcome": {
+        "status": "COMMITTED",
+        "version": 11
+      },
+      "before": 10,
+      "after": 11,
+      "goal": {
+        "blockedSteps": 0,
+        "x": 20,
+        "y": 9
+      },
+      "context": {
+        "market": false,
+        "project": false,
+        "visitors": 0,
+        "supply": false,
+        "maintenanceJob": false,
+        "workshopJobs": 0,
+        "furnishingOrders": 0,
+        "furnishingLeases": 0
+      }
+    },
+    {
+      "port": "Maintenance",
+      "actor": "mia",
+      "origin": {
+        "x": 19,
+        "y": 9
+      },
+      "target": {
+        "x": 20,
+        "y": 9
+      },
+      "outcome": {
+        "status": "REJECTED",
+        "code": "OPERATIONAL_COMMAND_INVALID",
+        "message": "OPERATIONAL_COMMAND_INVALID"
+      },
+      "before": 10,
+      "after": 10,
+      "goal": null,
+      "context": {
+        "market": false,
+        "project": false,
+        "visitors": 0,
+        "supply": false,
+        "maintenanceJob": false,
+        "workshopJobs": 0,
+        "furnishingOrders": 0,
+        "furnishingLeases": 0
+      }
+    },
+    {
+      "port": "WorkContinuation",
+      "actor": "mia",
+      "origin": {
+        "x": 19,
+        "y": 9
+      },
+      "target": {
+        "x": 20,
+        "y": 9
+      },
+      "outcome": {
+        "status": "REJECTED",
+        "code": "OPERATIONAL_COMMAND_INVALID",
+        "message": "OPERATIONAL_COMMAND_INVALID"
+      },
+      "before": 10,
+      "after": 10,
+      "goal": null,
+      "context": {
+        "market": false,
+        "project": false,
+        "visitors": 0,
+        "supply": false,
+        "maintenanceJob": false,
+        "workshopJobs": 0,
+        "furnishingOrders": 0,
+        "furnishingLeases": 0
+      }
+    },
+    {
+      "port": "Workshop",
+      "actor": "mia",
+      "origin": {
+        "x": 19,
+        "y": 9
+      },
+      "target": {
+        "x": 20,
+        "y": 9
+      },
+      "outcome": {
+        "status": "COMMITTED",
+        "version": 11
+      },
+      "before": 10,
+      "after": 11,
+      "goal": {
+        "blockedSteps": 0,
+        "x": 20,
+        "y": 9
+      },
+      "context": {
+        "market": false,
+        "project": false,
+        "visitors": 0,
+        "supply": false,
+        "maintenanceJob": false,
+        "workshopJobs": 0,
+        "furnishingOrders": 0,
+        "furnishingLeases": 0
+      }
+    },
+    {
+      "port": "Furnishing",
+      "actor": "mia",
+      "origin": {
+        "x": 19,
+        "y": 9
+      },
+      "target": {
+        "x": 20,
+        "y": 9
+      },
+      "outcome": {
+        "status": "REJECTED",
+        "code": "OPERATIONAL_COMMAND_INVALID",
+        "message": "OPERATIONAL_COMMAND_INVALID"
+      },
+      "before": 10,
+      "after": 10,
+      "goal": null,
+      "context": {
+        "market": false,
+        "project": false,
+        "visitors": 0,
+        "supply": false,
+        "maintenanceJob": false,
+        "workshopJobs": 0,
+        "furnishingOrders": 0,
+        "furnishingLeases": 0
+      }
+    },
+    {
+      "port": "FurnishingUse",
+      "actor": "mia",
+      "origin": {
+        "x": 19,
+        "y": 9
+      },
+      "target": {
+        "x": 20,
+        "y": 9
+      },
+      "outcome": {
+        "status": "REJECTED",
+        "code": "OPERATIONAL_COMMAND_INVALID",
+        "message": "OPERATIONAL_COMMAND_INVALID"
+      },
+      "before": 10,
+      "after": 10,
+      "goal": null,
+      "context": {
+        "market": false,
+        "project": false,
+        "visitors": 0,
+        "supply": false,
+        "maintenanceJob": false,
+        "workshopJobs": 0,
+        "furnishingOrders": 0,
+        "furnishingLeases": 0
+      }
+    }
+  ]
+}

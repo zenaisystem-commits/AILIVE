@@ -1,0 +1,9 @@
+{
+  "priorReleaseManifestEntries": 2194,
+  "changedBeforeDocumentation": [
+    "AI_Living_World/tools/studio-ui-offline-smoke.py"
+  ],
+  "runtimeFingerprint": "7403cb82d0b7965d14963547f5b19fbbf4b6f3986192d51cfb886d8947c38ec4",
+  "preservedSamples": 161,
+  "preservedCheckpoints": 10
+}

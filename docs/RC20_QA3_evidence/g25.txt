@@ -1,0 +1,1 @@
+Project contract OK: one world, stable layout schemas, clean entrypoints, active status and explicit open gates.

@@ -1,0 +1,66 @@
+TAP version 13
+# Subtest: protected endpoints record net observed recovery; no WAIT scenario
+ok 1 - protected endpoints record net observed recovery; no WAIT scenario
+  ---
+  duration_ms: 1.566154
+  type: 'test'
+  ...
+# Subtest: rest starts at boundary, not proof of prior protected minute
+ok 2 - rest starts at boundary, not proof of prior protected minute
+  ---
+  duration_ms: 0.320434
+  type: 'test'
+  ...
+# Subtest: movement is occupation not canonical TRAVEL, and excludes protected classification
+ok 3 - movement is occupation not canonical TRAVEL, and excludes protected classification
+  ---
+  duration_ms: 0.223948
+  type: 'test'
+  ...
+# Subtest: exact phase comparison uses canonical reducer
+ok 4 - exact phase comparison uses canonical reducer
+  ---
+  duration_ms: 0.730082
+  type: 'test'
+  ...
+# Subtest: unexpected changes are evidence, not forced match
+ok 5 - unexpected changes are evidence, not forced match
+  ---
+  duration_ms: 0.756923
+  type: 'test'
+  ...
+# Subtest: changing labels and unaligned clocks not comparable
+ok 6 - changing labels and unaligned clocks not comparable
+  ---
+  duration_ms: 0.266302
+  type: 'test'
+  ...
+# Subtest: reject invalid input atomically, output detached, count conservation
+ok 7 - reject invalid input atomically, output detached, count conservation
+  ---
+  duration_ms: 1.604643
+  type: 'test'
+  ...
+# Subtest: clock reversal and missing actors rejected
+ok 8 - clock reversal and missing actors rejected
+  ---
+  duration_ms: 0.227393
+  type: 'test'
+  ...
+(node:74790) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: canonical domain recovery fixture: day and night gains, outside bed not protected
+ok 9 - canonical domain recovery fixture: day and night gains, outside bed not protected
+  ---
+  duration_ms: 214.723043
+  type: 'test'
+  ...
+1..9
+# tests 9
+# suites 0
+# pass 9
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 225.693906

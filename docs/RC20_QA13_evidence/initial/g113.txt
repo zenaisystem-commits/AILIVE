@@ -1,0 +1,7 @@
+
+> @ai-living-world/simulation@2.0.0 test:workshop-initiative:p07
+> node --test sandbox-web/workshop-initiative.integration.test.mjs
+
+TAP version 13
+# (node:61969) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)

@@ -1,0 +1,5652 @@
+{
+  "profile": "ALPHA_HOME_V1",
+  "seed": 17,
+  "requestedMinutes": 1440,
+  "status": "PARTIAL_TIME_BUDGET",
+  "samples": [
+    {
+      "minute": 480,
+      "events": 22,
+      "actors": [
+        {
+          "id": "jonas",
+          "hunger": 78,
+          "tile": {
+            "x": 19,
+            "y": 28
+          },
+          "goal": null,
+          "energy": null
+        },
+        {
+          "id": "lea",
+          "hunger": 69,
+          "tile": {
+            "x": 8,
+            "y": 9
+          },
+          "goal": null,
+          "energy": null
+        },
+        {
+          "id": "mia",
+          "hunger": 76,
+          "tile": {
+            "x": 19,
+            "y": 9
+          },
+          "goal": null,
+          "energy": null
+        },
+        {
+          "id": "nora",
+          "hunger": 83,
+          "tile": {
+            "x": 73,
+            "y": 29
+          },
+          "goal": null,
+          "energy": null
+        },
+        {
+          "id": "sarah",
+          "hunger": 80,
+          "tile": {
+            "x": 65,
+            "y": 29
+          },
+          "goal": null,
+          "energy": null
+        },
+        {
+          "id": "tim",
+          "hunger": 73,
+          "tile": {
+            "x": 8,
+            "y": 28
+          },
+          "goal": null,
+          "energy": null
+        }
+      ],
+      "food": {
+        "apple": 4,
+        "bread": 4
+      },
+      "consumed": {
+        "apple": 0,
+        "bread": 0
+      },
+      "produce": {},
+      "water": {
+        "source": 60,
+        "canister": 0,
+        "tank": 80,
+        "task": null
+      },
+      "cashCents": 60000,
+      "earnedCents": 0,
+      "condition": {
+        "computer": 120,
+        "door:entrance-hall-door": 120,
+        "door:front-door": 120,
+        "door:living-workshop-threshold": 120,
+        "door:room-door-jonas": 120,
+        "door:room-door-lea": 120,
+        "door:room-door-mia": 120,
+        "door:room-door-nora": 120,
+        "door:room-door-sarah": 120,
+        "door:room-door-tim": 120,
+        "door:shared-bath-door": 120,
+        "door:shared-living-door": 120,
+        "door:shared-pantry-door": 120,
+        "door:shared-utility-door": 120,
+        "door:shared-wc-door": 120,
+        "door:shared-workshop-door": 120,
+        "door:vacant-door": 120,
+        "door:vacant-kitchen-threshold": 120,
+        "pump": 120,
+        "stove": 120,
+        "workbench": 120
+      },
+      "toolDurability": {
+        "tool-start-0": 24,
+        "tool-start-1": 30,
+        "tool-start-2": 36,
+        "tool-start-3": 40,
+        "tool-start-4": 40
+      },
+      "equipmentJob": null,
+      "toolJob": null,
+      "orders": 0,
+      "services": 0,
+      "trade": 0,
+      "proposals": 0,
+      "gardenJobs": [],
+      "plots": [
+        {
+          "id": "y-garden-1",
+          "plantedAt": null,
+          "tendedAt": null
+        },
+        {
+          "id": "y-garden-2",
+          "plantedAt": null,
+          "tendedAt": null
+        }
+      ]
+    },
+    {
+      "minute": 495,
+      "events": 182,
+      "actors": [
+        {
+          "id": "jonas",
+          "hunger": 78,
+          "tile": {
+            "x": 27,
+            "y": 22
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 39,
+            "y": 6
+          },
+          "energy": null
+        },
+        {
+          "id": "lea",
+          "hunger": 69,
+          "tile": {
+            "x": 12,
+            "y": 16
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 39,
+            "y": 5
+          },
+          "energy": null
+        },
+        {
+          "id": "mia",
+          "hunger": 76,
+          "tile": {
+            "x": 24,
+            "y": 17
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 38,
+            "y": 6
+          },
+          "energy": null
+        },
+        {
+          "id": "nora",
+          "hunger": 83,
+          "tile": {
+            "x": 64,
+            "y": 24
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 38,
+            "y": 5
+          },
+          "energy": null
+        },
+        {
+          "id": "sarah",
+          "hunger": 80,
+          "tile": {
+            "x": 56,
+            "y": 24
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 37,
+            "y": 6
+          },
+          "energy": null
+        },
+        {
+          "id": "tim",
+          "hunger": 73,
+          "tile": {
+            "x": 14,
+            "y": 21
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 37,
+            "y": 5
+          },
+          "energy": null
+        }
+      ],
+      "food": {
+        "apple": 4,
+        "bread": 4
+      },
+      "consumed": {
+        "apple": 0,
+        "bread": 0
+      },
+      "produce": {},
+      "water": {
+        "source": 60,
+        "canister": 0,
+        "tank": 80,
+        "task": null
+      },
+      "cashCents": 58560,
+      "earnedCents": 0,
+      "condition": {
+        "computer": 120,
+        "door:entrance-hall-door": 120,
+        "door:front-door": 120,
+        "door:living-workshop-threshold": 120,
+        "door:room-door-jonas": 120,
+        "door:room-door-lea": 120,
+        "door:room-door-mia": 120,
+        "door:room-door-nora": 120,
+        "door:room-door-sarah": 120,
+        "door:room-door-tim": 120,
+        "door:shared-bath-door": 120,
+        "door:shared-living-door": 120,
+        "door:shared-pantry-door": 120,
+        "door:shared-utility-door": 120,
+        "door:shared-wc-door": 120,
+        "door:shared-workshop-door": 120,
+        "door:vacant-door": 120,
+        "door:vacant-kitchen-threshold": 120,
+        "pump": 120,
+        "stove": 120,
+        "workbench": 120
+      },
+      "toolDurability": {
+        "tool-start-0": 24,
+        "tool-start-1": 30,
+        "tool-start-2": 36,
+        "tool-start-3": 40,
+        "tool-start-4": 40
+      },
+      "equipmentJob": null,
+      "toolJob": null,
+      "orders": 0,
+      "services": 0,
+      "trade": 0,
+      "proposals": 0,
+      "gardenJobs": [],
+      "plots": [
+        {
+          "id": "y-garden-1",
+          "plantedAt": null,
+          "tendedAt": null
+        },
+        {
+          "id": "y-garden-2",
+          "plantedAt": null,
+          "tendedAt": null
+        }
+      ]
+    },
+    {
+      "minute": 510,
+      "events": 298,
+      "actors": [
+        {
+          "id": "jonas",
+          "hunger": 79,
+          "tile": {
+            "x": 42,
+            "y": 22
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 39,
+            "y": 6
+          },
+          "energy": null
+        },
+        {
+          "id": "lea",
+          "hunger": 70,
+          "tile": {
+            "x": 23,
+            "y": 16
+          },
+          "goal": {
+            "blockedSteps": 1,
+            "x": 39,
+            "y": 5
+          },
+          "energy": null
+        },
+        {
+          "id": "mia",
+          "hunger": 77,
+          "tile": {
+            "x": 34,
+            "y": 22
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 38,
+            "y": 6
+          },
+          "energy": null
+        },
+        {
+          "id": "nora",
+          "hunger": 84,
+          "tile": {
+            "x": 49,
+            "y": 24
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 38,
+            "y": 5
+          },
+          "energy": null
+        },
+        {
+          "id": "sarah",
+          "hunger": 81,
+          "tile": {
+            "x": 43,
+            "y": 24
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 37,
+            "y": 6
+          },
+          "energy": null
+        },
+        {
+          "id": "tim",
+          "hunger": 74,
+          "tile": {
+            "x": 25,
+            "y": 22
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 37,
+            "y": 5
+          },
+          "energy": null
+        }
+      ],
+      "food": {
+        "apple": 4,
+        "bread": 4
+      },
+      "consumed": {
+        "apple": 0,
+        "bread": 0
+      },
+      "produce": {},
+      "water": {
+        "source": 60,
+        "canister": 0,
+        "tank": 80,
+        "task": null
+      },
+      "cashCents": 58560,
+      "earnedCents": 0,
+      "condition": {
+        "computer": 120,
+        "door:entrance-hall-door": 120,
+        "door:front-door": 120,
+        "door:living-workshop-threshold": 120,
+        "door:room-door-jonas": 120,
+        "door:room-door-lea": 120,
+        "door:room-door-mia": 120,
+        "door:room-door-nora": 120,
+        "door:room-door-sarah": 120,
+        "door:room-door-tim": 120,
+        "door:shared-bath-door": 120,
+        "door:shared-living-door": 120,
+        "door:shared-pantry-door": 120,
+        "door:shared-utility-door": 120,
+        "door:shared-wc-door": 120,
+        "door:shared-workshop-door": 120,
+        "door:vacant-door": 120,
+        "door:vacant-kitchen-threshold": 120,
+        "pump": 120,
+        "stove": 120,
+        "workbench": 120
+      },
+      "toolDurability": {
+        "tool-start-0": 24,
+        "tool-start-1": 30,
+        "tool-start-2": 36,
+        "tool-start-3": 40,
+        "tool-start-4": 40
+      },
+      "equipmentJob": null,
+      "toolJob": null,
+      "orders": 0,
+      "services": 0,
+      "trade": 0,
+      "proposals": 0,
+      "gardenJobs": [],
+      "plots": [
+        {
+          "id": "y-garden-1",
+          "plantedAt": null,
+          "tendedAt": null
+        },
+        {
+          "id": "y-garden-2",
+          "plantedAt": null,
+          "tendedAt": null
+        }
+      ]
+    },
+    {
+      "minute": 525,
+      "events": 422,
+      "actors": [
+        {
+          "id": "jonas",
+          "hunger": 79,
+          "tile": {
+            "x": 39,
+            "y": 10
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 39,
+            "y": 6
+          },
+          "energy": null
+        },
+        {
+          "id": "lea",
+          "hunger": 70,
+          "tile": {
+            "x": 30,
+            "y": 22
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 39,
+            "y": 5
+          },
+          "energy": null
+        },
+        {
+          "id": "mia",
+          "hunger": 77,
+          "tile": {
+            "x": 38,
+            "y": 19
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 38,
+            "y": 6
+          },
+          "energy": null
+        },
+        {
+          "id": "nora",
+          "hunger": 84,
+          "tile": {
+            "x": 40,
+            "y": 20
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 38,
+            "y": 5
+          },
+          "energy": null
+        },
+        {
+          "id": "sarah",
+          "hunger": 81,
+          "tile": {
+            "x": 37,
+            "y": 15
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 37,
+            "y": 6
+          },
+          "energy": null
+        },
+        {
+          "id": "tim",
+          "hunger": 74,
+          "tile": {
+            "x": 40,
+            "y": 22
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 37,
+            "y": 5
+          },
+          "energy": null
+        }
+      ],
+      "food": {
+        "apple": 4,
+        "bread": 4
+      },
+      "consumed": {
+        "apple": 0,
+        "bread": 0
+      },
+      "produce": {},
+      "water": {
+        "source": 60,
+        "canister": 0,
+        "tank": 80,
+        "task": null
+      },
+      "cashCents": 58560,
+      "earnedCents": 0,
+      "condition": {
+        "computer": 120,
+        "door:entrance-hall-door": 120,
+        "door:front-door": 120,
+        "door:living-workshop-threshold": 120,
+        "door:room-door-jonas": 120,
+        "door:room-door-lea": 120,
+        "door:room-door-mia": 120,
+        "door:room-door-nora": 120,
+        "door:room-door-sarah": 120,
+        "door:room-door-tim": 120,
+        "door:shared-bath-door": 120,
+        "door:shared-living-door": 120,
+        "door:shared-pantry-door": 120,
+        "door:shared-utility-door": 120,
+        "door:shared-wc-door": 120,
+        "door:shared-workshop-door": 120,
+        "door:vacant-door": 120,
+        "door:vacant-kitchen-threshold": 120,
+        "pump": 120,
+        "stove": 120,
+        "workbench": 120
+      },
+      "toolDurability": {
+        "tool-start-0": 24,
+        "tool-start-1": 30,
+        "tool-start-2": 36,
+        "tool-start-3": 40,
+        "tool-start-4": 40
+      },
+      "equipmentJob": null,
+      "toolJob": null,
+      "orders": 0,
+      "services": 0,
+      "trade": 0,
+      "proposals": 0,
+      "gardenJobs": [],
+      "plots": [
+        {
+          "id": "y-garden-1",
+          "plantedAt": null,
+          "tendedAt": null
+        },
+        {
+          "id": "y-garden-2",
+          "plantedAt": null,
+          "tendedAt": null
+        }
+      ]
+    },
+    {
+      "minute": 540,
+      "events": 570,
+      "actors": [
+        {
+          "id": "jonas",
+          "hunger": 44,
+          "tile": {
+            "x": 39,
+            "y": 9
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 40,
+            "y": 28
+          },
+          "energy": null
+        },
+        {
+          "id": "lea",
+          "hunger": 71,
+          "tile": {
+            "x": 41,
+            "y": 20
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 39,
+            "y": 5
+          },
+          "energy": null
+        },
+        {
+          "id": "mia",
+          "hunger": 42,
+          "tile": {
+            "x": 38,
+            "y": 6
+          },
+          "goal": null,
+          "energy": null
+        },
+        {
+          "id": "nora",
+          "hunger": 85,
+          "tile": {
+            "x": 39,
+            "y": 10
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 38,
+            "y": 5
+          },
+          "energy": null
+        },
+        {
+          "id": "sarah",
+          "hunger": 46,
+          "tile": {
+            "x": 42,
+            "y": 6
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 27,
+            "y": 28
+          },
+          "energy": null
+        },
+        {
+          "id": "tim",
+          "hunger": 75,
+          "tile": {
+            "x": 37,
+            "y": 16
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 37,
+            "y": 5
+          },
+          "energy": null
+        }
+      ],
+      "food": {
+        "apple": 4,
+        "bread": 1
+      },
+      "consumed": {
+        "apple": 0,
+        "bread": 3
+      },
+      "produce": {},
+      "water": {
+        "source": 60,
+        "canister": 0,
+        "tank": 80,
+        "task": null
+      },
+      "cashCents": 58560,
+      "earnedCents": 0,
+      "condition": {
+        "computer": 120,
+        "door:entrance-hall-door": 120,
+        "door:front-door": 120,
+        "door:living-workshop-threshold": 120,
+        "door:room-door-jonas": 120,
+        "door:room-door-lea": 120,
+        "door:room-door-mia": 120,
+        "door:room-door-nora": 120,
+        "door:room-door-sarah": 120,
+        "door:room-door-tim": 120,
+        "door:shared-bath-door": 120,
+        "door:shared-living-door": 120,
+        "door:shared-pantry-door": 120,
+        "door:shared-utility-door": 120,
+        "door:shared-wc-door": 120,
+        "door:shared-workshop-door": 120,
+        "door:vacant-door": 120,
+        "door:vacant-kitchen-threshold": 120,
+        "pump": 120,
+        "stove": 120,
+        "workbench": 120
+      },
+      "toolDurability": {
+        "tool-start-0": 24,
+        "tool-start-1": 30,
+        "tool-start-2": 36,
+        "tool-start-3": 40,
+        "tool-start-4": 40
+      },
+      "equipmentJob": null,
+      "toolJob": null,
+      "orders": 0,
+      "services": 0,
+      "trade": 0,
+      "proposals": 0,
+      "gardenJobs": [
+        {
+          "actorId": "mia",
+          "assignedAt": 540,
+          "carried": 0,
+          "observedAt": null,
+          "phase": "PLANT",
+          "plotId": "y-garden-2",
+          "seedKind": "typed",
+          "selectedCrop": "lettuce",
+          "workedMinutes": 0
+        }
+      ],
+      "plots": [
+        {
+          "id": "y-garden-1",
+          "plantedAt": null,
+          "tendedAt": null
+        },
+        {
+          "id": "y-garden-2",
+          "crop": "lettuce",
+          "plantedAt": null,
+          "tendedAt": null
+        }
+      ]
+    },
+    {
+      "minute": 555,
+      "events": 686,
+      "actors": [
+        {
+          "id": "jonas",
+          "hunger": 44,
+          "tile": {
+            "x": 42,
+            "y": 19
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 40,
+            "y": 28
+          },
+          "energy": null
+        },
+        {
+          "id": "lea",
+          "hunger": 71,
+          "tile": {
+            "x": 40,
+            "y": 13
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 39,
+            "y": 5
+          },
+          "energy": null
+        },
+        {
+          "id": "mia",
+          "hunger": 42,
+          "tile": {
+            "x": 42,
+            "y": 6
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 45,
+            "y": 12
+          },
+          "energy": null
+        },
+        {
+          "id": "nora",
+          "hunger": 50,
+          "tile": {
+            "x": 39,
+            "y": 5
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 41,
+            "y": 5
+          },
+          "energy": null
+        },
+        {
+          "id": "sarah",
+          "hunger": 46,
+          "tile": {
+            "x": 42,
+            "y": 21
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 27,
+            "y": 28
+          },
+          "energy": null
+        },
+        {
+          "id": "tim",
+          "hunger": 75,
+          "tile": {
+            "x": 40,
+            "y": 6
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 66,
+            "y": 18
+          },
+          "energy": null
+        }
+      ],
+      "food": {
+        "apple": 4,
+        "bread": 0
+      },
+      "consumed": {
+        "apple": 0,
+        "bread": 4
+      },
+      "produce": {},
+      "water": {
+        "source": 60,
+        "canister": 0,
+        "tank": 80,
+        "task": null
+      },
+      "cashCents": 58560,
+      "earnedCents": 0,
+      "condition": {
+        "computer": 120,
+        "door:entrance-hall-door": 120,
+        "door:front-door": 120,
+        "door:living-workshop-threshold": 120,
+        "door:room-door-jonas": 120,
+        "door:room-door-lea": 120,
+        "door:room-door-mia": 120,
+        "door:room-door-nora": 120,
+        "door:room-door-sarah": 120,
+        "door:room-door-tim": 120,
+        "door:shared-bath-door": 120,
+        "door:shared-living-door": 120,
+        "door:shared-pantry-door": 120,
+        "door:shared-utility-door": 120,
+        "door:shared-wc-door": 120,
+        "door:shared-workshop-door": 120,
+        "door:vacant-door": 120,
+        "door:vacant-kitchen-threshold": 120,
+        "pump": 120,
+        "stove": 120,
+        "workbench": 120
+      },
+      "toolDurability": {
+        "tool-start-0": 24,
+        "tool-start-1": 30,
+        "tool-start-2": 36,
+        "tool-start-3": 40,
+        "tool-start-4": 40
+      },
+      "equipmentJob": null,
+      "toolJob": null,
+      "orders": 0,
+      "services": 0,
+      "trade": 0,
+      "proposals": 0,
+      "gardenJobs": [
+        {
+          "actorId": "nora",
+          "assignedAt": 549,
+          "carried": 0,
+          "observedAt": null,
+          "phase": "PLANT",
+          "plotId": "y-garden-1",
+          "seedKind": "typed",
+          "selectedCrop": "radish",
+          "workedMinutes": 0
+        },
+        {
+          "actorId": "mia",
+          "assignedAt": 540,
+          "carried": 0,
+          "observedAt": null,
+          "phase": "PLANT",
+          "plotId": "y-garden-2",
+          "seedKind": "typed",
+          "selectedCrop": "lettuce",
+          "workedMinutes": 0
+        }
+      ],
+      "plots": [
+        {
+          "id": "y-garden-1",
+          "crop": "radish",
+          "plantedAt": null,
+          "tendedAt": null
+        },
+        {
+          "id": "y-garden-2",
+          "crop": "lettuce",
+          "plantedAt": null,
+          "tendedAt": null
+        }
+      ]
+    },
+    {
+      "minute": 570,
+      "events": 792,
+      "actors": [
+        {
+          "id": "jonas",
+          "hunger": 45,
+          "tile": {
+            "x": 40,
+            "y": 28
+          },
+          "goal": null,
+          "energy": null
+        },
+        {
+          "id": "lea",
+          "hunger": 72,
+          "tile": {
+            "x": 42,
+            "y": 6
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 71,
+            "y": 9
+          },
+          "energy": null
+        },
+        {
+          "id": "mia",
+          "hunger": 43,
+          "tile": {
+            "x": 45,
+            "y": 12
+          },
+          "goal": null,
+          "energy": null
+        },
+        {
+          "id": "nora",
+          "hunger": 50,
+          "tile": {
+            "x": 40,
+            "y": 5
+          },
+          "goal": null,
+          "energy": null
+        },
+        {
+          "id": "sarah",
+          "hunger": 47,
+          "tile": {
+            "x": 31,
+            "y": 25
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 27,
+            "y": 28
+          },
+          "energy": null
+        },
+        {
+          "id": "tim",
+          "hunger": 76,
+          "tile": {
+            "x": 55,
+            "y": 6
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 66,
+            "y": 18
+          },
+          "energy": null
+        }
+      ],
+      "food": {
+        "apple": 4,
+        "bread": 0
+      },
+      "consumed": {
+        "apple": 0,
+        "bread": 4
+      },
+      "produce": {},
+      "water": {
+        "source": 60,
+        "canister": 0,
+        "tank": 80,
+        "task": null
+      },
+      "cashCents": 58560,
+      "earnedCents": 0,
+      "condition": {
+        "computer": 120,
+        "door:entrance-hall-door": 120,
+        "door:front-door": 120,
+        "door:living-workshop-threshold": 120,
+        "door:room-door-jonas": 120,
+        "door:room-door-lea": 120,
+        "door:room-door-mia": 120,
+        "door:room-door-nora": 120,
+        "door:room-door-sarah": 120,
+        "door:room-door-tim": 120,
+        "door:shared-bath-door": 120,
+        "door:shared-living-door": 120,
+        "door:shared-pantry-door": 120,
+        "door:shared-utility-door": 120,
+        "door:shared-wc-door": 120,
+        "door:shared-workshop-door": 120,
+        "door:vacant-door": 120,
+        "door:vacant-kitchen-threshold": 120,
+        "pump": 120,
+        "stove": 120,
+        "workbench": 120
+      },
+      "toolDurability": {
+        "tool-start-0": 24,
+        "tool-start-1": 30,
+        "tool-start-2": 36,
+        "tool-start-3": 40,
+        "tool-start-4": 40
+      },
+      "equipmentJob": null,
+      "toolJob": null,
+      "orders": 0,
+      "services": 0,
+      "trade": 0,
+      "proposals": 0,
+      "gardenJobs": [
+        {
+          "actorId": "nora",
+          "assignedAt": 549,
+          "carried": 0,
+          "observedAt": null,
+          "phase": "PLANT",
+          "plotId": "y-garden-1",
+          "seedKind": "typed",
+          "selectedCrop": "radish",
+          "workedMinutes": 0
+        },
+        {
+          "actorId": "mia",
+          "assignedAt": 540,
+          "carried": 0,
+          "observedAt": null,
+          "phase": "PLANT",
+          "plotId": "y-garden-2",
+          "seedKind": "typed",
+          "selectedCrop": "lettuce",
+          "workedMinutes": 0
+        }
+      ],
+      "plots": [
+        {
+          "id": "y-garden-1",
+          "crop": "radish",
+          "plantedAt": null,
+          "tendedAt": null
+        },
+        {
+          "id": "y-garden-2",
+          "crop": "lettuce",
+          "plantedAt": null,
+          "tendedAt": null
+        }
+      ]
+    },
+    {
+      "minute": 585,
+      "events": 880,
+      "actors": [
+        {
+          "id": "jonas",
+          "hunger": 45,
+          "tile": {
+            "x": 41,
+            "y": 25
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 43,
+            "y": 12
+          },
+          "energy": null
+        },
+        {
+          "id": "lea",
+          "hunger": 72,
+          "tile": {
+            "x": 54,
+            "y": 6
+          },
+          "goal": null,
+          "energy": null
+        },
+        {
+          "id": "mia",
+          "hunger": 43,
+          "tile": {
+            "x": 45,
+            "y": 12
+          },
+          "goal": null,
+          "energy": null
+        },
+        {
+          "id": "nora",
+          "hunger": 51,
+          "tile": {
+            "x": 40,
+            "y": 5
+          },
+          "goal": null,
+          "energy": null
+        },
+        {
+          "id": "sarah",
+          "hunger": 47,
+          "tile": {
+            "x": 30,
+            "y": 27
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 43,
+            "y": 38
+          },
+          "energy": null
+        },
+        {
+          "id": "tim",
+          "hunger": 76,
+          "tile": {
+            "x": 59,
+            "y": 17
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 66,
+            "y": 18
+          },
+          "energy": null
+        }
+      ],
+      "food": {
+        "apple": 4,
+        "bread": 0
+      },
+      "consumed": {
+        "apple": 0,
+        "bread": 4
+      },
+      "produce": {},
+      "water": {
+        "source": 60,
+        "canister": 0,
+        "tank": 78,
+        "task": null
+      },
+      "cashCents": 55860,
+      "earnedCents": 0,
+      "condition": {
+        "computer": 120,
+        "door:entrance-hall-door": 120,
+        "door:front-door": 120,
+        "door:living-workshop-threshold": 120,
+        "door:room-door-jonas": 120,
+        "door:room-door-lea": 120,
+        "door:room-door-mia": 120,
+        "door:room-door-nora": 120,
+        "door:room-door-sarah": 120,
+        "door:room-door-tim": 120,
+        "door:shared-bath-door": 120,
+        "door:shared-living-door": 120,
+        "door:shared-pantry-door": 120,
+        "door:shared-utility-door": 120,
+        "door:shared-wc-door": 120,
+        "door:shared-workshop-door": 120,
+        "door:vacant-door": 120,
+        "door:vacant-kitchen-threshold": 120,
+        "pump": 120,
+        "stove": 120,
+        "workbench": 120
+      },
+      "toolDurability": {
+        "tool-start-0": 24,
+        "tool-start-1": 30,
+        "tool-start-2": 36,
+        "tool-start-3": 40,
+        "tool-start-4": 40
+      },
+      "equipmentJob": null,
+      "toolJob": null,
+      "orders": 0,
+      "services": 0,
+      "trade": 0,
+      "proposals": 0,
+      "gardenJobs": [
+        {
+          "actorId": "nora",
+          "assignedAt": 549,
+          "carried": 0,
+          "observedAt": null,
+          "phase": "PLANT",
+          "plotId": "y-garden-1",
+          "seedKind": "typed",
+          "selectedCrop": "radish",
+          "workedMinutes": 0
+        },
+        {
+          "actorId": "mia",
+          "assignedAt": 540,
+          "carried": 0,
+          "observedAt": null,
+          "phase": "PLANT",
+          "plotId": "y-garden-2",
+          "seedKind": "typed",
+          "selectedCrop": "lettuce",
+          "workedMinutes": 0
+        }
+      ],
+      "plots": [
+        {
+          "id": "y-garden-1",
+          "crop": "radish",
+          "plantedAt": null,
+          "tendedAt": null
+        },
+        {
+          "id": "y-garden-2",
+          "crop": "lettuce",
+          "plantedAt": null,
+          "tendedAt": null
+        }
+      ]
+    },
+    {
+      "minute": 600,
+      "events": 989,
+      "actors": [
+        {
+          "id": "jonas",
+          "hunger": 46,
+          "tile": {
+            "x": 43,
+            "y": 12
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 39,
+            "y": 9
+          },
+          "energy": null
+        },
+        {
+          "id": "lea",
+          "hunger": 73,
+          "tile": {
+            "x": 54,
+            "y": 6
+          },
+          "goal": null,
+          "energy": null
+        },
+        {
+          "id": "mia",
+          "hunger": 44,
+          "tile": {
+            "x": 45,
+            "y": 21
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 27,
+            "y": 28
+          },
+          "energy": null
+        },
+        {
+          "id": "nora",
+          "hunger": 51,
+          "tile": {
+            "x": 42,
+            "y": 14
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 40,
+            "y": 28
+          },
+          "energy": null
+        },
+        {
+          "id": "sarah",
+          "hunger": 48,
+          "tile": {
+            "x": 42,
+            "y": 24
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 43,
+            "y": 38
+          },
+          "energy": null
+        },
+        {
+          "id": "tim",
+          "hunger": 77,
+          "tile": {
+            "x": 60,
+            "y": 18
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 39,
+            "y": 6
+          },
+          "energy": null
+        }
+      ],
+      "food": {
+        "apple": 4,
+        "bread": 0
+      },
+      "consumed": {
+        "apple": 0,
+        "bread": 4
+      },
+      "produce": {},
+      "water": {
+        "source": 60,
+        "canister": 0,
+        "tank": 78,
+        "task": null
+      },
+      "cashCents": 55860,
+      "earnedCents": 0,
+      "condition": {
+        "computer": 120,
+        "door:entrance-hall-door": 120,
+        "door:front-door": 120,
+        "door:living-workshop-threshold": 120,
+        "door:room-door-jonas": 120,
+        "door:room-door-lea": 120,
+        "door:room-door-mia": 120,
+        "door:room-door-nora": 120,
+        "door:room-door-sarah": 120,
+        "door:room-door-tim": 120,
+        "door:shared-bath-door": 120,
+        "door:shared-living-door": 120,
+        "door:shared-pantry-door": 120,
+        "door:shared-utility-door": 120,
+        "door:shared-wc-door": 120,
+        "door:shared-workshop-door": 120,
+        "door:vacant-door": 120,
+        "door:vacant-kitchen-threshold": 120,
+        "pump": 120,
+        "stove": 120,
+        "workbench": 120
+      },
+      "toolDurability": {
+        "tool-start-0": 24,
+        "tool-start-1": 30,
+        "tool-start-2": 36,
+        "tool-start-3": 40,
+        "tool-start-4": 40
+      },
+      "equipmentJob": null,
+      "toolJob": null,
+      "orders": 0,
+      "services": 0,
+      "trade": 0,
+      "proposals": 0,
+      "gardenJobs": [
+        {
+          "actorId": "nora",
+          "assignedAt": 549,
+          "carried": 0,
+          "observedAt": null,
+          "phase": "PLANT",
+          "plotId": "y-garden-1",
+          "seedKind": "typed",
+          "selectedCrop": "radish",
+          "workedMinutes": 0
+        },
+        {
+          "actorId": "mia",
+          "assignedAt": 540,
+          "carried": 0,
+          "observedAt": null,
+          "phase": "PLANT",
+          "plotId": "y-garden-2",
+          "seedKind": "typed",
+          "selectedCrop": "lettuce",
+          "workedMinutes": 0
+        }
+      ],
+      "plots": [
+        {
+          "id": "y-garden-1",
+          "crop": "radish",
+          "plantedAt": null,
+          "tendedAt": null
+        },
+        {
+          "id": "y-garden-2",
+          "crop": "lettuce",
+          "plantedAt": null,
+          "tendedAt": null
+        }
+      ]
+    },
+    {
+      "minute": 615,
+      "events": 1107,
+      "actors": [
+        {
+          "id": "jonas",
+          "hunger": 46,
+          "tile": {
+            "x": 38,
+            "y": 7
+          },
+          "goal": {
+            "blockedSteps": 1,
+            "x": 10,
+            "y": 37
+          },
+          "energy": null
+        },
+        {
+          "id": "lea",
+          "hunger": 73,
+          "tile": {
+            "x": 54,
+            "y": 6
+          },
+          "goal": null,
+          "energy": null
+        },
+        {
+          "id": "mia",
+          "hunger": 44,
+          "tile": {
+            "x": 33,
+            "y": 24
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 27,
+            "y": 28
+          },
+          "energy": null
+        },
+        {
+          "id": "nora",
+          "hunger": 52,
+          "tile": {
+            "x": 41,
+            "y": 27
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 40,
+            "y": 28
+          },
+          "energy": null
+        },
+        {
+          "id": "sarah",
+          "hunger": 48,
+          "tile": {
+            "x": 49,
+            "y": 32
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 43,
+            "y": 38
+          },
+          "energy": null
+        },
+        {
+          "id": "tim",
+          "hunger": 77,
+          "tile": {
+            "x": 45,
+            "y": 18
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 39,
+            "y": 6
+          },
+          "energy": null
+        }
+      ],
+      "food": {
+        "apple": 4,
+        "bread": 0
+      },
+      "consumed": {
+        "apple": 0,
+        "bread": 4
+      },
+      "produce": {},
+      "water": {
+        "source": 60,
+        "canister": 0,
+        "tank": 78,
+        "task": null
+      },
+      "cashCents": 55860,
+      "earnedCents": 0,
+      "condition": {
+        "computer": 120,
+        "door:entrance-hall-door": 120,
+        "door:front-door": 120,
+        "door:living-workshop-threshold": 120,
+        "door:room-door-jonas": 120,
+        "door:room-door-lea": 120,
+        "door:room-door-mia": 120,
+        "door:room-door-nora": 120,
+        "door:room-door-sarah": 120,
+        "door:room-door-tim": 120,
+        "door:shared-bath-door": 120,
+        "door:shared-living-door": 120,
+        "door:shared-pantry-door": 120,
+        "door:shared-utility-door": 120,
+        "door:shared-wc-door": 120,
+        "door:shared-workshop-door": 120,
+        "door:vacant-door": 120,
+        "door:vacant-kitchen-threshold": 120,
+        "pump": 120,
+        "stove": 120,
+        "workbench": 120
+      },
+      "toolDurability": {
+        "tool-start-0": 24,
+        "tool-start-1": 30,
+        "tool-start-2": 36,
+        "tool-start-3": 40,
+        "tool-start-4": 40
+      },
+      "equipmentJob": null,
+      "toolJob": null,
+      "orders": 0,
+      "services": 0,
+      "trade": 0,
+      "proposals": 0,
+      "gardenJobs": [
+        {
+          "actorId": "nora",
+          "assignedAt": 549,
+          "carried": 0,
+          "observedAt": null,
+          "phase": "PLANT",
+          "plotId": "y-garden-1",
+          "seedKind": "typed",
+          "selectedCrop": "radish",
+          "workedMinutes": 0
+        },
+        {
+          "actorId": "mia",
+          "assignedAt": 540,
+          "carried": 0,
+          "observedAt": null,
+          "phase": "PLANT",
+          "plotId": "y-garden-2",
+          "seedKind": "typed",
+          "selectedCrop": "lettuce",
+          "workedMinutes": 0
+        }
+      ],
+      "plots": [
+        {
+          "id": "y-garden-1",
+          "crop": "radish",
+          "plantedAt": null,
+          "tendedAt": null
+        },
+        {
+          "id": "y-garden-2",
+          "crop": "lettuce",
+          "plantedAt": null,
+          "tendedAt": null
+        }
+      ]
+    },
+    {
+      "minute": 630,
+      "events": 1201,
+      "actors": [
+        {
+          "id": "jonas",
+          "hunger": 47,
+          "tile": {
+            "x": 45,
+            "y": 10
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 10,
+            "y": 37
+          },
+          "energy": null
+        },
+        {
+          "id": "lea",
+          "hunger": 74,
+          "tile": {
+            "x": 54,
+            "y": 6
+          },
+          "goal": null,
+          "energy": null
+        },
+        {
+          "id": "mia",
+          "hunger": 45,
+          "tile": {
+            "x": 28,
+            "y": 28
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 62,
+            "y": 38
+          },
+          "energy": null
+        },
+        {
+          "id": "nora",
+          "hunger": 52,
+          "tile": {
+            "x": 41,
+            "y": 28
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 42,
+            "y": 5
+          },
+          "energy": null
+        },
+        {
+          "id": "sarah",
+          "hunger": 49,
+          "tile": {
+            "x": 43,
+            "y": 38
+          },
+          "goal": null,
+          "energy": null
+        },
+        {
+          "id": "tim",
+          "hunger": 78,
+          "tile": {
+            "x": 39,
+            "y": 9
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 39,
+            "y": 6
+          },
+          "energy": null
+        }
+      ],
+      "food": {
+        "apple": 4,
+        "bread": 0
+      },
+      "consumed": {
+        "apple": 0,
+        "bread": 4
+      },
+      "produce": {},
+      "water": {
+        "source": 60,
+        "canister": 0,
+        "tank": 76,
+        "task": null
+      },
+      "cashCents": 55860,
+      "earnedCents": 0,
+      "condition": {
+        "computer": 120,
+        "door:entrance-hall-door": 120,
+        "door:front-door": 120,
+        "door:living-workshop-threshold": 120,
+        "door:room-door-jonas": 120,
+        "door:room-door-lea": 120,
+        "door:room-door-mia": 120,
+        "door:room-door-nora": 120,
+        "door:room-door-sarah": 120,
+        "door:room-door-tim": 120,
+        "door:shared-bath-door": 120,
+        "door:shared-living-door": 120,
+        "door:shared-pantry-door": 120,
+        "door:shared-utility-door": 120,
+        "door:shared-wc-door": 120,
+        "door:shared-workshop-door": 120,
+        "door:vacant-door": 120,
+        "door:vacant-kitchen-threshold": 120,
+        "pump": 120,
+        "stove": 120,
+        "workbench": 120
+      },
+      "toolDurability": {
+        "tool-start-0": 24,
+        "tool-start-1": 30,
+        "tool-start-2": 36,
+        "tool-start-3": 40,
+        "tool-start-4": 40
+      },
+      "equipmentJob": null,
+      "toolJob": null,
+      "orders": 0,
+      "services": 0,
+      "trade": 0,
+      "proposals": 0,
+      "gardenJobs": [
+        {
+          "actorId": "nora",
+          "assignedAt": 549,
+          "carried": 0,
+          "observedAt": null,
+          "phase": "PLANT",
+          "plotId": "y-garden-1",
+          "seedKind": "typed",
+          "selectedCrop": "radish",
+          "workedMinutes": 0
+        },
+        {
+          "actorId": "mia",
+          "assignedAt": 540,
+          "carried": 0,
+          "observedAt": null,
+          "phase": "PLANT",
+          "plotId": "y-garden-2",
+          "seedKind": "typed",
+          "selectedCrop": "lettuce",
+          "workedMinutes": 0
+        }
+      ],
+      "plots": [
+        {
+          "id": "y-garden-1",
+          "crop": "radish",
+          "plantedAt": null,
+          "tendedAt": null
+        },
+        {
+          "id": "y-garden-2",
+          "crop": "lettuce",
+          "plantedAt": null,
+          "tendedAt": null
+        }
+      ]
+    },
+    {
+      "minute": 645,
+      "events": 1318,
+      "actors": [
+        {
+          "id": "jonas",
+          "hunger": 47,
+          "tile": {
+            "x": 49,
+            "y": 21
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 10,
+            "y": 37
+          },
+          "energy": null
+        },
+        {
+          "id": "lea",
+          "hunger": 74,
+          "tile": {
+            "x": 54,
+            "y": 15
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 40,
+            "y": 28
+          },
+          "energy": null
+        },
+        {
+          "id": "mia",
+          "hunger": 45,
+          "tile": {
+            "x": 39,
+            "y": 24
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 62,
+            "y": 38
+          },
+          "energy": null
+        },
+        {
+          "id": "nora",
+          "hunger": 53,
+          "tile": {
+            "x": 42,
+            "y": 16
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 42,
+            "y": 5
+          },
+          "energy": null
+        },
+        {
+          "id": "sarah",
+          "hunger": 49,
+          "tile": {
+            "x": 43,
+            "y": 38
+          },
+          "goal": null,
+          "energy": null
+        },
+        {
+          "id": "tim",
+          "hunger": 56,
+          "tile": {
+            "x": 43,
+            "y": 12
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 27,
+            "y": 28
+          },
+          "energy": null
+        }
+      ],
+      "food": {
+        "apple": 3,
+        "bread": 0
+      },
+      "consumed": {
+        "apple": 1,
+        "bread": 4
+      },
+      "produce": {},
+      "water": {
+        "source": 60,
+        "canister": 0,
+        "tank": 76,
+        "task": null
+      },
+      "cashCents": 55860,
+      "earnedCents": 0,
+      "condition": {
+        "computer": 120,
+        "door:entrance-hall-door": 120,
+        "door:front-door": 120,
+        "door:living-workshop-threshold": 120,
+        "door:room-door-jonas": 120,
+        "door:room-door-lea": 120,
+        "door:room-door-mia": 120,
+        "door:room-door-nora": 120,
+        "door:room-door-sarah": 120,
+        "door:room-door-tim": 120,
+        "door:shared-bath-door": 120,
+        "door:shared-living-door": 120,
+        "door:shared-pantry-door": 120,
+        "door:shared-utility-door": 120,
+        "door:shared-wc-door": 120,
+        "door:shared-workshop-door": 120,
+        "door:vacant-door": 120,
+        "door:vacant-kitchen-threshold": 120,
+        "pump": 120,
+        "stove": 120,
+        "workbench": 120
+      },
+      "toolDurability": {
+        "tool-start-0": 24,
+        "tool-start-1": 30,
+        "tool-start-2": 36,
+        "tool-start-3": 40,
+        "tool-start-4": 40
+      },
+      "equipmentJob": null,
+      "toolJob": null,
+      "orders": 0,
+      "services": 0,
+      "trade": 0,
+      "proposals": 0,
+      "gardenJobs": [
+        {
+          "actorId": "nora",
+          "assignedAt": 549,
+          "carried": 0,
+          "observedAt": null,
+          "phase": "PLANT",
+          "plotId": "y-garden-1",
+          "seedKind": "typed",
+          "selectedCrop": "radish",
+          "workedMinutes": 0
+        },
+        {
+          "actorId": "mia",
+          "assignedAt": 540,
+          "carried": 0,
+          "observedAt": null,
+          "phase": "PLANT",
+          "plotId": "y-garden-2",
+          "seedKind": "typed",
+          "selectedCrop": "lettuce",
+          "workedMinutes": 0
+        }
+      ],
+      "plots": [
+        {
+          "id": "y-garden-1",
+          "crop": "radish",
+          "plantedAt": null,
+          "tendedAt": null
+        },
+        {
+          "id": "y-garden-2",
+          "crop": "lettuce",
+          "plantedAt": null,
+          "tendedAt": null
+        }
+      ]
+    },
+    {
+      "minute": 660,
+      "events": 1444,
+      "actors": [
+        {
+          "id": "jonas",
+          "hunger": 48,
+          "tile": {
+            "x": 49,
+            "y": 36
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 10,
+            "y": 37
+          },
+          "energy": null
+        },
+        {
+          "id": "lea",
+          "hunger": 75,
+          "tile": {
+            "x": 51,
+            "y": 23
+          },
+          "goal": {
+            "blockedSteps": 1,
+            "x": 40,
+            "y": 28
+          },
+          "energy": null
+        },
+        {
+          "id": "mia",
+          "hunger": 46,
+          "tile": {
+            "x": 48,
+            "y": 20
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 62,
+            "y": 38
+          },
+          "energy": null
+        },
+        {
+          "id": "nora",
+          "hunger": 53,
+          "tile": {
+            "x": 41,
+            "y": 5
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 17,
+            "y": 38
+          },
+          "energy": null
+        },
+        {
+          "id": "sarah",
+          "hunger": 50,
+          "tile": {
+            "x": 43,
+            "y": 38
+          },
+          "goal": null,
+          "energy": null
+        },
+        {
+          "id": "tim",
+          "hunger": 56,
+          "tile": {
+            "x": 40,
+            "y": 24
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 27,
+            "y": 28
+          },
+          "energy": null
+        }
+      ],
+      "food": {
+        "apple": 3,
+        "bread": 0
+      },
+      "consumed": {
+        "apple": 1,
+        "bread": 4
+      },
+      "produce": {},
+      "water": {
+        "source": 60,
+        "canister": 0,
+        "tank": 76,
+        "task": null
+      },
+      "cashCents": 55860,
+      "earnedCents": 0,
+      "condition": {
+        "computer": 120,
+        "door:entrance-hall-door": 120,
+        "door:front-door": 120,
+        "door:living-workshop-threshold": 120,
+        "door:room-door-jonas": 120,
+        "door:room-door-lea": 120,
+        "door:room-door-mia": 120,
+        "door:room-door-nora": 120,
+        "door:room-door-sarah": 120,
+        "door:room-door-tim": 120,
+        "door:shared-bath-door": 120,
+        "door:shared-living-door": 120,
+        "door:shared-pantry-door": 120,
+        "door:shared-utility-door": 120,
+        "door:shared-wc-door": 120,
+        "door:shared-workshop-door": 120,
+        "door:vacant-door": 120,
+        "door:vacant-kitchen-threshold": 120,
+        "pump": 120,
+        "stove": 120,
+        "workbench": 120
+      },
+      "toolDurability": {
+        "tool-start-0": 24,
+        "tool-start-1": 30,
+        "tool-start-2": 36,
+        "tool-start-3": 40,
+        "tool-start-4": 40
+      },
+      "equipmentJob": null,
+      "toolJob": null,
+      "orders": 0,
+      "services": 0,
+      "trade": 0,
+      "proposals": 0,
+      "gardenJobs": [
+        {
+          "actorId": "nora",
+          "assignedAt": 549,
+          "carried": 0,
+          "observedAt": null,
+          "phase": "PLANT",
+          "plotId": "y-garden-1",
+          "seedKind": "typed",
+          "selectedCrop": "radish",
+          "workedMinutes": 0
+        },
+        {
+          "actorId": "mia",
+          "assignedAt": 540,
+          "carried": 0,
+          "observedAt": null,
+          "phase": "PLANT",
+          "plotId": "y-garden-2",
+          "seedKind": "typed",
+          "selectedCrop": "lettuce",
+          "workedMinutes": 0
+        }
+      ],
+      "plots": [
+        {
+          "id": "y-garden-1",
+          "crop": "radish",
+          "plantedAt": null,
+          "tendedAt": null
+        },
+        {
+          "id": "y-garden-2",
+          "crop": "lettuce",
+          "plantedAt": null,
+          "tendedAt": null
+        }
+      ]
+    },
+    {
+      "minute": 675,
+      "events": 1561,
+      "actors": [
+        {
+          "id": "jonas",
+          "hunger": 48,
+          "tile": {
+            "x": 34,
+            "y": 36
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 10,
+            "y": 37
+          },
+          "energy": null
+        },
+        {
+          "id": "lea",
+          "hunger": 75,
+          "tile": {
+            "x": 41,
+            "y": 28
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 40,
+            "y": 28
+          },
+          "energy": null
+        },
+        {
+          "id": "mia",
+          "hunger": 46,
+          "tile": {
+            "x": 49,
+            "y": 33
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 62,
+            "y": 38
+          },
+          "energy": null
+        },
+        {
+          "id": "nora",
+          "hunger": 54,
+          "tile": {
+            "x": 45,
+            "y": 9
+          },
+          "goal": {
+            "blockedSteps": 2,
+            "x": 17,
+            "y": 38
+          },
+          "energy": null
+        },
+        {
+          "id": "sarah",
+          "hunger": 50,
+          "tile": {
+            "x": 43,
+            "y": 38
+          },
+          "goal": null,
+          "energy": null
+        },
+        {
+          "id": "tim",
+          "hunger": 57,
+          "tile": {
+            "x": 29,
+            "y": 28
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 27,
+            "y": 28
+          },
+          "energy": null
+        }
+      ],
+      "food": {
+        "apple": 3,
+        "bread": 0
+      },
+      "consumed": {
+        "apple": 1,
+        "bread": 4
+      },
+      "produce": {},
+      "water": {
+        "source": 60,
+        "canister": 0,
+        "tank": 76,
+        "task": null
+      },
+      "cashCents": 55860,
+      "earnedCents": 0,
+      "condition": {
+        "computer": 120,
+        "door:entrance-hall-door": 120,
+        "door:front-door": 120,
+        "door:living-workshop-threshold": 120,
+        "door:room-door-jonas": 120,
+        "door:room-door-lea": 120,
+        "door:room-door-mia": 120,
+        "door:room-door-nora": 120,
+        "door:room-door-sarah": 120,
+        "door:room-door-tim": 120,
+        "door:shared-bath-door": 120,
+        "door:shared-living-door": 120,
+        "door:shared-pantry-door": 120,
+        "door:shared-utility-door": 120,
+        "door:shared-wc-door": 120,
+        "door:shared-workshop-door": 120,
+        "door:vacant-door": 120,
+        "door:vacant-kitchen-threshold": 120,
+        "pump": 120,
+        "stove": 120,
+        "workbench": 120
+      },
+      "toolDurability": {
+        "tool-start-0": 24,
+        "tool-start-1": 30,
+        "tool-start-2": 36,
+        "tool-start-3": 40,
+        "tool-start-4": 40
+      },
+      "equipmentJob": null,
+      "toolJob": null,
+      "orders": 0,
+      "services": 0,
+      "trade": 0,
+      "proposals": 0,
+      "gardenJobs": [
+        {
+          "actorId": "nora",
+          "assignedAt": 549,
+          "carried": 0,
+          "observedAt": null,
+          "phase": "PLANT",
+          "plotId": "y-garden-1",
+          "seedKind": "typed",
+          "selectedCrop": "radish",
+          "workedMinutes": 0
+        },
+        {
+          "actorId": "mia",
+          "assignedAt": 540,
+          "carried": 0,
+          "observedAt": null,
+          "phase": "PLANT",
+          "plotId": "y-garden-2",
+          "seedKind": "typed",
+          "selectedCrop": "lettuce",
+          "workedMinutes": 0
+        }
+      ],
+      "plots": [
+        {
+          "id": "y-garden-1",
+          "crop": "radish",
+          "plantedAt": null,
+          "tendedAt": null
+        },
+        {
+          "id": "y-garden-2",
+          "crop": "lettuce",
+          "plantedAt": null,
+          "tendedAt": null
+        }
+      ]
+    },
+    {
+      "minute": 690,
+      "events": 1652,
+      "actors": [
+        {
+          "id": "jonas",
+          "hunger": 49,
+          "tile": {
+            "x": 20,
+            "y": 37
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 10,
+            "y": 37
+          },
+          "energy": null
+        },
+        {
+          "id": "lea",
+          "hunger": 76,
+          "tile": {
+            "x": 40,
+            "y": 28
+          },
+          "goal": null,
+          "energy": null
+        },
+        {
+          "id": "mia",
+          "hunger": 47,
+          "tile": {
+            "x": 62,
+            "y": 35
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 62,
+            "y": 38
+          },
+          "energy": null
+        },
+        {
+          "id": "nora",
+          "hunger": 54,
+          "tile": {
+            "x": 49,
+            "y": 18
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 17,
+            "y": 38
+          },
+          "energy": null
+        },
+        {
+          "id": "sarah",
+          "hunger": 51,
+          "tile": {
+            "x": 43,
+            "y": 38
+          },
+          "goal": null,
+          "energy": null
+        },
+        {
+          "id": "tim",
+          "hunger": 57,
+          "tile": {
+            "x": 30,
+            "y": 27
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 6,
+            "y": 30
+          },
+          "energy": null
+        }
+      ],
+      "food": {
+        "apple": 3,
+        "bread": 0
+      },
+      "consumed": {
+        "apple": 1,
+        "bread": 4
+      },
+      "produce": {},
+      "water": {
+        "source": 60,
+        "canister": 0,
+        "tank": 74,
+        "task": null
+      },
+      "cashCents": 55860,
+      "earnedCents": 0,
+      "condition": {
+        "computer": 120,
+        "door:entrance-hall-door": 120,
+        "door:front-door": 120,
+        "door:living-workshop-threshold": 120,
+        "door:room-door-jonas": 120,
+        "door:room-door-lea": 120,
+        "door:room-door-mia": 120,
+        "door:room-door-nora": 120,
+        "door:room-door-sarah": 120,
+        "door:room-door-tim": 120,
+        "door:shared-bath-door": 120,
+        "door:shared-living-door": 120,
+        "door:shared-pantry-door": 120,
+        "door:shared-utility-door": 120,
+        "door:shared-wc-door": 120,
+        "door:shared-workshop-door": 120,
+        "door:vacant-door": 120,
+        "door:vacant-kitchen-threshold": 120,
+        "pump": 120,
+        "stove": 120,
+        "workbench": 120
+      },
+      "toolDurability": {
+        "tool-start-0": 24,
+        "tool-start-1": 30,
+        "tool-start-2": 36,
+        "tool-start-3": 40,
+        "tool-start-4": 40
+      },
+      "equipmentJob": null,
+      "toolJob": null,
+      "orders": 0,
+      "services": 0,
+      "trade": 0,
+      "proposals": 0,
+      "gardenJobs": [
+        {
+          "actorId": "nora",
+          "assignedAt": 549,
+          "carried": 0,
+          "observedAt": null,
+          "phase": "PLANT",
+          "plotId": "y-garden-1",
+          "seedKind": "typed",
+          "selectedCrop": "radish",
+          "workedMinutes": 0
+        },
+        {
+          "actorId": "mia",
+          "assignedAt": 540,
+          "carried": 0,
+          "observedAt": null,
+          "phase": "PLANT",
+          "plotId": "y-garden-2",
+          "seedKind": "typed",
+          "selectedCrop": "lettuce",
+          "workedMinutes": 0
+        }
+      ],
+      "plots": [
+        {
+          "id": "y-garden-1",
+          "crop": "radish",
+          "plantedAt": null,
+          "tendedAt": null
+        },
+        {
+          "id": "y-garden-2",
+          "crop": "lettuce",
+          "plantedAt": null,
+          "tendedAt": null
+        }
+      ]
+    },
+    {
+      "minute": 705,
+      "events": 1752,
+      "actors": [
+        {
+          "id": "jonas",
+          "hunger": 49,
+          "tile": {
+            "x": 14,
+            "y": 37
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 21,
+            "y": 37
+          },
+          "energy": null
+        },
+        {
+          "id": "lea",
+          "hunger": 76,
+          "tile": {
+            "x": 37,
+            "y": 24
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 35,
+            "y": 27
+          },
+          "energy": null
+        },
+        {
+          "id": "mia",
+          "hunger": 47,
+          "tile": {
+            "x": 59,
+            "y": 39
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 24,
+            "y": 38
+          },
+          "energy": null
+        },
+        {
+          "id": "nora",
+          "hunger": 55,
+          "tile": {
+            "x": 49,
+            "y": 33
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 17,
+            "y": 38
+          },
+          "energy": null
+        },
+        {
+          "id": "sarah",
+          "hunger": 51,
+          "tile": {
+            "x": 43,
+            "y": 38
+          },
+          "goal": null,
+          "energy": null
+        },
+        {
+          "id": "tim",
+          "hunger": 58,
+          "tile": {
+            "x": 22,
+            "y": 22
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 6,
+            "y": 30
+          },
+          "energy": null
+        }
+      ],
+      "food": {
+        "apple": 3,
+        "bread": 0
+      },
+      "consumed": {
+        "apple": 1,
+        "bread": 4
+      },
+      "produce": {},
+      "water": {
+        "source": 60,
+        "canister": 0,
+        "tank": 74,
+        "task": null
+      },
+      "cashCents": 55860,
+      "earnedCents": 0,
+      "condition": {
+        "computer": 120,
+        "door:entrance-hall-door": 120,
+        "door:front-door": 120,
+        "door:living-workshop-threshold": 120,
+        "door:room-door-jonas": 120,
+        "door:room-door-lea": 120,
+        "door:room-door-mia": 120,
+        "door:room-door-nora": 120,
+        "door:room-door-sarah": 120,
+        "door:room-door-tim": 120,
+        "door:shared-bath-door": 120,
+        "door:shared-living-door": 120,
+        "door:shared-pantry-door": 120,
+        "door:shared-utility-door": 120,
+        "door:shared-wc-door": 120,
+        "door:shared-workshop-door": 120,
+        "door:vacant-door": 120,
+        "door:vacant-kitchen-threshold": 120,
+        "pump": 120,
+        "stove": 120,
+        "workbench": 120
+      },
+      "toolDurability": {
+        "tool-start-0": 24,
+        "tool-start-1": 30,
+        "tool-start-2": 36,
+        "tool-start-3": 40,
+        "tool-start-4": 40
+      },
+      "equipmentJob": null,
+      "toolJob": null,
+      "orders": 0,
+      "services": 0,
+      "trade": 0,
+      "proposals": 0,
+      "gardenJobs": [
+        {
+          "actorId": "nora",
+          "assignedAt": 549,
+          "carried": 0,
+          "observedAt": null,
+          "phase": "PLANT",
+          "plotId": "y-garden-1",
+          "seedKind": "typed",
+          "selectedCrop": "radish",
+          "workedMinutes": 0
+        }
+      ],
+      "plots": [
+        {
+          "id": "y-garden-1",
+          "crop": "radish",
+          "plantedAt": null,
+          "tendedAt": null
+        },
+        {
+          "id": "y-garden-2",
+          "crop": "lettuce",
+          "plantedAt": 699,
+          "tendedAt": null
+        }
+      ]
+    },
+    {
+      "minute": 720,
+      "events": 1860,
+      "actors": [
+        {
+          "id": "jonas",
+          "hunger": 50,
+          "tile": {
+            "x": 29,
+            "y": 37
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 39,
+            "y": 6
+          },
+          "energy": null
+        },
+        {
+          "id": "lea",
+          "hunger": 77,
+          "tile": {
+            "x": 35,
+            "y": 27
+          },
+          "goal": null,
+          "energy": null
+        },
+        {
+          "id": "mia",
+          "hunger": 48,
+          "tile": {
+            "x": 44,
+            "y": 39
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 24,
+            "y": 38
+          },
+          "energy": null
+        },
+        {
+          "id": "nora",
+          "hunger": 55,
+          "tile": {
+            "x": 37,
+            "y": 36
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 17,
+            "y": 38
+          },
+          "energy": null
+        },
+        {
+          "id": "sarah",
+          "hunger": 52,
+          "tile": {
+            "x": 43,
+            "y": 38
+          },
+          "goal": null,
+          "energy": null
+        },
+        {
+          "id": "tim",
+          "hunger": 58,
+          "tile": {
+            "x": 8,
+            "y": 23
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 6,
+            "y": 30
+          },
+          "energy": null
+        }
+      ],
+      "food": {
+        "apple": 3,
+        "bread": 0
+      },
+      "consumed": {
+        "apple": 1,
+        "bread": 4
+      },
+      "produce": {},
+      "water": {
+        "source": 60,
+        "canister": 0,
+        "tank": 74,
+        "task": null
+      },
+      "cashCents": 55860,
+      "earnedCents": 0,
+      "condition": {
+        "computer": 120,
+        "door:entrance-hall-door": 120,
+        "door:front-door": 120,
+        "door:living-workshop-threshold": 120,
+        "door:room-door-jonas": 120,
+        "door:room-door-lea": 120,
+        "door:room-door-mia": 120,
+        "door:room-door-nora": 120,
+        "door:room-door-sarah": 120,
+        "door:room-door-tim": 120,
+        "door:shared-bath-door": 120,
+        "door:shared-living-door": 120,
+        "door:shared-pantry-door": 120,
+        "door:shared-utility-door": 120,
+        "door:shared-wc-door": 120,
+        "door:shared-workshop-door": 120,
+        "door:vacant-door": 120,
+        "door:vacant-kitchen-threshold": 120,
+        "pump": 120,
+        "stove": 120,
+        "workbench": 120
+      },
+      "toolDurability": {
+        "tool-start-0": 24,
+        "tool-start-1": 30,
+        "tool-start-2": 36,
+        "tool-start-3": 40,
+        "tool-start-4": 40
+      },
+      "equipmentJob": null,
+      "toolJob": null,
+      "orders": 0,
+      "services": 0,
+      "trade": 0,
+      "proposals": 0,
+      "gardenJobs": [
+        {
+          "actorId": "nora",
+          "assignedAt": 549,
+          "carried": 0,
+          "observedAt": null,
+          "phase": "PLANT",
+          "plotId": "y-garden-1",
+          "seedKind": "typed",
+          "selectedCrop": "radish",
+          "workedMinutes": 0
+        }
+      ],
+      "plots": [
+        {
+          "id": "y-garden-1",
+          "crop": "radish",
+          "plantedAt": null,
+          "tendedAt": null
+        },
+        {
+          "id": "y-garden-2",
+          "crop": "lettuce",
+          "plantedAt": 699,
+          "tendedAt": null
+        }
+      ]
+    },
+    {
+      "minute": 735,
+      "events": 1981,
+      "actors": [
+        {
+          "id": "jonas",
+          "hunger": 50,
+          "tile": {
+            "x": 43,
+            "y": 36
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 39,
+            "y": 6
+          },
+          "energy": null
+        },
+        {
+          "id": "lea",
+          "hunger": 77,
+          "tile": {
+            "x": 34,
+            "y": 24
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 71,
+            "y": 9
+          },
+          "energy": null
+        },
+        {
+          "id": "mia",
+          "hunger": 48,
+          "tile": {
+            "x": 30,
+            "y": 40
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 24,
+            "y": 38
+          },
+          "energy": null
+        },
+        {
+          "id": "nora",
+          "hunger": 56,
+          "tile": {
+            "x": 25,
+            "y": 39
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 17,
+            "y": 38
+          },
+          "energy": null
+        },
+        {
+          "id": "sarah",
+          "hunger": 52,
+          "tile": {
+            "x": 44,
+            "y": 38
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 35,
+            "y": 27
+          },
+          "energy": null
+        },
+        {
+          "id": "tim",
+          "hunger": 59,
+          "tile": {
+            "x": 8,
+            "y": 27
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 62,
+            "y": 38
+          },
+          "energy": null
+        }
+      ],
+      "food": {
+        "apple": 3,
+        "bread": 0
+      },
+      "consumed": {
+        "apple": 1,
+        "bread": 4
+      },
+      "produce": {},
+      "water": {
+        "source": 60,
+        "canister": 0,
+        "tank": 69,
+        "task": null
+      },
+      "cashCents": 55860,
+      "earnedCents": 0,
+      "condition": {
+        "computer": 120,
+        "door:entrance-hall-door": 120,
+        "door:front-door": 120,
+        "door:living-workshop-threshold": 120,
+        "door:room-door-jonas": 120,
+        "door:room-door-lea": 120,
+        "door:room-door-mia": 120,
+        "door:room-door-nora": 120,
+        "door:room-door-sarah": 120,
+        "door:room-door-tim": 120,
+        "door:shared-bath-door": 120,
+        "door:shared-living-door": 120,
+        "door:shared-pantry-door": 120,
+        "door:shared-utility-door": 120,
+        "door:shared-wc-door": 120,
+        "door:shared-workshop-door": 120,
+        "door:vacant-door": 120,
+        "door:vacant-kitchen-threshold": 120,
+        "pump": 120,
+        "stove": 120,
+        "workbench": 120
+      },
+      "toolDurability": {
+        "tool-start-0": 24,
+        "tool-start-1": 30,
+        "tool-start-2": 36,
+        "tool-start-3": 40,
+        "tool-start-4": 40
+      },
+      "equipmentJob": null,
+      "toolJob": null,
+      "orders": 0,
+      "services": 0,
+      "trade": 0,
+      "proposals": 0,
+      "gardenJobs": [
+        {
+          "actorId": "nora",
+          "assignedAt": 549,
+          "carried": 0,
+          "observedAt": null,
+          "phase": "PLANT",
+          "plotId": "y-garden-1",
+          "seedKind": "typed",
+          "selectedCrop": "radish",
+          "workedMinutes": 0
+        },
+        {
+          "actorId": "tim",
+          "assignedAt": 729,
+          "carried": 0,
+          "observedAt": null,
+          "phase": "TEND",
+          "plotId": "y-garden-2",
+          "workedMinutes": 0
+        }
+      ],
+      "plots": [
+        {
+          "id": "y-garden-1",
+          "crop": "radish",
+          "plantedAt": null,
+          "tendedAt": null
+        },
+        {
+          "id": "y-garden-2",
+          "crop": "lettuce",
+          "plantedAt": 699,
+          "tendedAt": null
+        }
+      ]
+    },
+    {
+      "minute": 750,
+      "events": 2105,
+      "actors": [
+        {
+          "id": "jonas",
+          "hunger": 51,
+          "tile": {
+            "x": 49,
+            "y": 27
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 39,
+            "y": 6
+          },
+          "energy": null
+        },
+        {
+          "id": "lea",
+          "hunger": 78,
+          "tile": {
+            "x": 49,
+            "y": 24
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 39,
+            "y": 5
+          },
+          "energy": null
+        },
+        {
+          "id": "mia",
+          "hunger": 49,
+          "tile": {
+            "x": 24,
+            "y": 38
+          },
+          "goal": null,
+          "energy": null
+        },
+        {
+          "id": "nora",
+          "hunger": 56,
+          "tile": {
+            "x": 21,
+            "y": 38
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 23,
+            "y": 38
+          },
+          "energy": null
+        },
+        {
+          "id": "sarah",
+          "hunger": 53,
+          "tile": {
+            "x": 49,
+            "y": 32
+          },
+          "goal": {
+            "blockedSteps": 1,
+            "x": 35,
+            "y": 27
+          },
+          "energy": null
+        },
+        {
+          "id": "tim",
+          "hunger": 59,
+          "tile": {
+            "x": 12,
+            "y": 18
+          },
+          "goal": {
+            "blockedSteps": 3,
+            "x": 62,
+            "y": 38
+          },
+          "energy": null
+        }
+      ],
+      "food": {
+        "apple": 3,
+        "bread": 0
+      },
+      "consumed": {
+        "apple": 1,
+        "bread": 4
+      },
+      "produce": {},
+      "water": {
+        "source": 60,
+        "canister": 0,
+        "tank": 69,
+        "task": null
+      },
+      "cashCents": 55860,
+      "earnedCents": 0,
+      "condition": {
+        "computer": 120,
+        "door:entrance-hall-door": 120,
+        "door:front-door": 120,
+        "door:living-workshop-threshold": 120,
+        "door:room-door-jonas": 120,
+        "door:room-door-lea": 120,
+        "door:room-door-mia": 120,
+        "door:room-door-nora": 120,
+        "door:room-door-sarah": 120,
+        "door:room-door-tim": 120,
+        "door:shared-bath-door": 120,
+        "door:shared-living-door": 120,
+        "door:shared-pantry-door": 120,
+        "door:shared-utility-door": 120,
+        "door:shared-wc-door": 120,
+        "door:shared-workshop-door": 120,
+        "door:vacant-door": 120,
+        "door:vacant-kitchen-threshold": 120,
+        "pump": 120,
+        "stove": 120,
+        "workbench": 120
+      },
+      "toolDurability": {
+        "tool-start-0": 23,
+        "tool-start-1": 30,
+        "tool-start-2": 36,
+        "tool-start-3": 40,
+        "tool-start-4": 40
+      },
+      "equipmentJob": null,
+      "toolJob": null,
+      "orders": 0,
+      "services": 0,
+      "trade": 0,
+      "proposals": 0,
+      "gardenJobs": [
+        {
+          "actorId": "nora",
+          "assignedAt": 549,
+          "carried": 0,
+          "observedAt": 745,
+          "phase": "PLANT",
+          "plotId": "y-garden-1",
+          "seedKind": "typed",
+          "selectedCrop": "radish",
+          "workedMinutes": 2
+        },
+        {
+          "actorId": "tim",
+          "assignedAt": 729,
+          "carried": 0,
+          "observedAt": null,
+          "phase": "TEND",
+          "plotId": "y-garden-2",
+          "workedMinutes": 0
+        }
+      ],
+      "plots": [
+        {
+          "id": "y-garden-1",
+          "crop": "radish",
+          "plantedAt": null,
+          "tendedAt": null
+        },
+        {
+          "id": "y-garden-2",
+          "crop": "lettuce",
+          "plantedAt": 699,
+          "tendedAt": null
+        }
+      ]
+    },
+    {
+      "minute": 765,
+      "events": 2218,
+      "actors": [
+        {
+          "id": "jonas",
+          "hunger": 51,
+          "tile": {
+            "x": 42,
+            "y": 20
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 39,
+            "y": 6
+          },
+          "energy": null
+        },
+        {
+          "id": "lea",
+          "hunger": 78,
+          "tile": {
+            "x": 39,
+            "y": 19
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 39,
+            "y": 5
+          },
+          "energy": null
+        },
+        {
+          "id": "mia",
+          "hunger": 49,
+          "tile": {
+            "x": 24,
+            "y": 38
+          },
+          "goal": null,
+          "energy": null
+        },
+        {
+          "id": "nora",
+          "hunger": 57,
+          "tile": {
+            "x": 22,
+            "y": 38
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 17,
+            "y": 38
+          },
+          "energy": null
+        },
+        {
+          "id": "sarah",
+          "hunger": 53,
+          "tile": {
+            "x": 44,
+            "y": 24
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 35,
+            "y": 27
+          },
+          "energy": null
+        },
+        {
+          "id": "tim",
+          "hunger": 60,
+          "tile": {
+            "x": 24,
+            "y": 16
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 62,
+            "y": 38
+          },
+          "energy": null
+        }
+      ],
+      "food": {
+        "apple": 3,
+        "bread": 0
+      },
+      "consumed": {
+        "apple": 1,
+        "bread": 4
+      },
+      "produce": {},
+      "water": {
+        "source": 60,
+        "canister": 0,
+        "tank": 69,
+        "task": null
+      },
+      "cashCents": 55860,
+      "earnedCents": 0,
+      "condition": {
+        "computer": 120,
+        "door:entrance-hall-door": 120,
+        "door:front-door": 120,
+        "door:living-workshop-threshold": 120,
+        "door:room-door-jonas": 120,
+        "door:room-door-lea": 120,
+        "door:room-door-mia": 120,
+        "door:room-door-nora": 120,
+        "door:room-door-sarah": 120,
+        "door:room-door-tim": 120,
+        "door:shared-bath-door": 120,
+        "door:shared-living-door": 120,
+        "door:shared-pantry-door": 120,
+        "door:shared-utility-door": 120,
+        "door:shared-wc-door": 120,
+        "door:shared-workshop-door": 120,
+        "door:vacant-door": 120,
+        "door:vacant-kitchen-threshold": 120,
+        "pump": 120,
+        "stove": 120,
+        "workbench": 120
+      },
+      "toolDurability": {
+        "tool-start-0": 23,
+        "tool-start-1": 30,
+        "tool-start-2": 36,
+        "tool-start-3": 40,
+        "tool-start-4": 40
+      },
+      "equipmentJob": null,
+      "toolJob": null,
+      "orders": 0,
+      "services": 0,
+      "trade": 0,
+      "proposals": 0,
+      "gardenJobs": [
+        {
+          "actorId": "nora",
+          "assignedAt": 549,
+          "carried": 0,
+          "observedAt": 745,
+          "phase": "PLANT",
+          "plotId": "y-garden-1",
+          "seedKind": "typed",
+          "selectedCrop": "radish",
+          "workedMinutes": 2
+        },
+        {
+          "actorId": "tim",
+          "assignedAt": 729,
+          "carried": 0,
+          "observedAt": null,
+          "phase": "TEND",
+          "plotId": "y-garden-2",
+          "workedMinutes": 0
+        }
+      ],
+      "plots": [
+        {
+          "id": "y-garden-1",
+          "crop": "radish",
+          "plantedAt": null,
+          "tendedAt": null
+        },
+        {
+          "id": "y-garden-2",
+          "crop": "lettuce",
+          "plantedAt": 699,
+          "tendedAt": null
+        }
+      ]
+    },
+    {
+      "minute": 780,
+      "events": 2324,
+      "actors": [
+        {
+          "id": "jonas",
+          "hunger": 52,
+          "tile": {
+            "x": 39,
+            "y": 9
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 39,
+            "y": 6
+          },
+          "energy": null
+        },
+        {
+          "id": "lea",
+          "hunger": 57,
+          "tile": {
+            "x": 39,
+            "y": 5
+          },
+          "goal": null,
+          "energy": null
+        },
+        {
+          "id": "mia",
+          "hunger": 50,
+          "tile": {
+            "x": 24,
+            "y": 38
+          },
+          "goal": null,
+          "energy": null
+        },
+        {
+          "id": "nora",
+          "hunger": 57,
+          "tile": {
+            "x": 19,
+            "y": 38
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 17,
+            "y": 38
+          },
+          "energy": null
+        },
+        {
+          "id": "sarah",
+          "hunger": 54,
+          "tile": {
+            "x": 31,
+            "y": 26
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 35,
+            "y": 27
+          },
+          "energy": null
+        },
+        {
+          "id": "tim",
+          "hunger": 60,
+          "tile": {
+            "x": 33,
+            "y": 22
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 62,
+            "y": 38
+          },
+          "energy": null
+        }
+      ],
+      "food": {
+        "apple": 2,
+        "bread": 0
+      },
+      "consumed": {
+        "apple": 2,
+        "bread": 4
+      },
+      "produce": {},
+      "water": {
+        "source": 60,
+        "canister": 0,
+        "tank": 69,
+        "task": null
+      },
+      "cashCents": 55860,
+      "earnedCents": 0,
+      "condition": {
+        "computer": 120,
+        "door:entrance-hall-door": 120,
+        "door:front-door": 120,
+        "door:living-workshop-threshold": 120,
+        "door:room-door-jonas": 120,
+        "door:room-door-lea": 120,
+        "door:room-door-mia": 120,
+        "door:room-door-nora": 120,
+        "door:room-door-sarah": 120,
+        "door:room-door-tim": 120,
+        "door:shared-bath-door": 120,
+        "door:shared-living-door": 120,
+        "door:shared-pantry-door": 120,
+        "door:shared-utility-door": 120,
+        "door:shared-wc-door": 120,
+        "door:shared-workshop-door": 120,
+        "door:vacant-door": 120,
+        "door:vacant-kitchen-threshold": 120,
+        "pump": 120,
+        "stove": 120,
+        "workbench": 120
+      },
+      "toolDurability": {
+        "tool-start-0": 23,
+        "tool-start-1": 30,
+        "tool-start-2": 36,
+        "tool-start-3": 40,
+        "tool-start-4": 40
+      },
+      "equipmentJob": null,
+      "toolJob": null,
+      "orders": 0,
+      "services": 0,
+      "trade": 0,
+      "proposals": 0,
+      "gardenJobs": [
+        {
+          "actorId": "nora",
+          "assignedAt": 549,
+          "carried": 0,
+          "observedAt": 745,
+          "phase": "PLANT",
+          "plotId": "y-garden-1",
+          "seedKind": "typed",
+          "selectedCrop": "radish",
+          "workedMinutes": 2
+        },
+        {
+          "actorId": "tim",
+          "assignedAt": 729,
+          "carried": 0,
+          "observedAt": null,
+          "phase": "TEND",
+          "plotId": "y-garden-2",
+          "workedMinutes": 0
+        }
+      ],
+      "plots": [
+        {
+          "id": "y-garden-1",
+          "crop": "radish",
+          "plantedAt": null,
+          "tendedAt": null
+        },
+        {
+          "id": "y-garden-2",
+          "crop": "lettuce",
+          "plantedAt": 699,
+          "tendedAt": null
+        }
+      ]
+    },
+    {
+      "minute": 795,
+      "events": 2438,
+      "actors": [
+        {
+          "id": "jonas",
+          "hunger": 52,
+          "tile": {
+            "x": 45,
+            "y": 10
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 10,
+            "y": 37
+          },
+          "energy": null
+        },
+        {
+          "id": "lea",
+          "hunger": 57,
+          "tile": {
+            "x": 52,
+            "y": 6
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 71,
+            "y": 9
+          },
+          "energy": null
+        },
+        {
+          "id": "mia",
+          "hunger": 50,
+          "tile": {
+            "x": 24,
+            "y": 38
+          },
+          "goal": null,
+          "energy": null
+        },
+        {
+          "id": "nora",
+          "hunger": 58,
+          "tile": {
+            "x": 18,
+            "y": 38
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 23,
+            "y": 38
+          },
+          "energy": null
+        },
+        {
+          "id": "sarah",
+          "hunger": 54,
+          "tile": {
+            "x": 35,
+            "y": 27
+          },
+          "goal": null,
+          "energy": null
+        },
+        {
+          "id": "tim",
+          "hunger": 61,
+          "tile": {
+            "x": 48,
+            "y": 22
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 62,
+            "y": 38
+          },
+          "energy": null
+        }
+      ],
+      "food": {
+        "apple": 2,
+        "bread": 4
+      },
+      "consumed": {
+        "apple": 2,
+        "bread": 4
+      },
+      "produce": {},
+      "water": {
+        "source": 60,
+        "canister": 0,
+        "tank": 64,
+        "task": null
+      },
+      "cashCents": 55860,
+      "earnedCents": 0,
+      "condition": {
+        "computer": 120,
+        "door:entrance-hall-door": 120,
+        "door:front-door": 120,
+        "door:living-workshop-threshold": 120,
+        "door:room-door-jonas": 120,
+        "door:room-door-lea": 120,
+        "door:room-door-mia": 120,
+        "door:room-door-nora": 120,
+        "door:room-door-sarah": 120,
+        "door:room-door-tim": 120,
+        "door:shared-bath-door": 120,
+        "door:shared-living-door": 120,
+        "door:shared-pantry-door": 120,
+        "door:shared-utility-door": 120,
+        "door:shared-wc-door": 120,
+        "door:shared-workshop-door": 120,
+        "door:vacant-door": 120,
+        "door:vacant-kitchen-threshold": 120,
+        "pump": 120,
+        "stove": 120,
+        "workbench": 120
+      },
+      "toolDurability": {
+        "tool-start-0": 23,
+        "tool-start-1": 30,
+        "tool-start-2": 36,
+        "tool-start-3": 40,
+        "tool-start-4": 40
+      },
+      "equipmentJob": null,
+      "toolJob": null,
+      "orders": 0,
+      "services": 0,
+      "trade": 0,
+      "proposals": 0,
+      "gardenJobs": [
+        {
+          "actorId": "nora",
+          "assignedAt": 549,
+          "carried": 0,
+          "observedAt": 745,
+          "phase": "PLANT",
+          "plotId": "y-garden-1",
+          "seedKind": "typed",
+          "selectedCrop": "radish",
+          "workedMinutes": 2
+        },
+        {
+          "actorId": "tim",
+          "assignedAt": 729,
+          "carried": 0,
+          "observedAt": null,
+          "phase": "TEND",
+          "plotId": "y-garden-2",
+          "workedMinutes": 0
+        }
+      ],
+      "plots": [
+        {
+          "id": "y-garden-1",
+          "crop": "radish",
+          "plantedAt": null,
+          "tendedAt": null
+        },
+        {
+          "id": "y-garden-2",
+          "crop": "lettuce",
+          "plantedAt": 699,
+          "tendedAt": null
+        }
+      ]
+    },
+    {
+      "minute": 810,
+      "events": 2524,
+      "actors": [
+        {
+          "id": "jonas",
+          "hunger": 53,
+          "tile": {
+            "x": 45,
+            "y": 15
+          },
+          "goal": {
+            "blockedSteps": 3,
+            "x": 10,
+            "y": 37
+          },
+          "energy": null
+        },
+        {
+          "id": "lea",
+          "hunger": 58,
+          "tile": {
+            "x": 59,
+            "y": 14
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 71,
+            "y": 9
+          },
+          "energy": null
+        },
+        {
+          "id": "mia",
+          "hunger": 51,
+          "tile": {
+            "x": 24,
+            "y": 38
+          },
+          "goal": null,
+          "energy": null
+        },
+        {
+          "id": "nora",
+          "hunger": 58,
+          "tile": {
+            "x": 21,
+            "y": 38
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 23,
+            "y": 38
+          },
+          "energy": null
+        },
+        {
+          "id": "sarah",
+          "hunger": 55,
+          "tile": {
+            "x": 32,
+            "y": 26
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 64,
+            "y": 30
+          },
+          "energy": null
+        },
+        {
+          "id": "tim",
+          "hunger": 61,
+          "tile": {
+            "x": 49,
+            "y": 33
+          },
+          "goal": null,
+          "energy": null
+        }
+      ],
+      "food": {
+        "apple": 2,
+        "bread": 4
+      },
+      "consumed": {
+        "apple": 2,
+        "bread": 4
+      },
+      "produce": {},
+      "water": {
+        "source": 60,
+        "canister": 0,
+        "tank": 64,
+        "task": null
+      },
+      "cashCents": 55860,
+      "earnedCents": 0,
+      "condition": {
+        "computer": 120,
+        "door:entrance-hall-door": 120,
+        "door:front-door": 120,
+        "door:living-workshop-threshold": 120,
+        "door:room-door-jonas": 120,
+        "door:room-door-lea": 120,
+        "door:room-door-mia": 120,
+        "door:room-door-nora": 120,
+        "door:room-door-sarah": 120,
+        "door:room-door-tim": 120,
+        "door:shared-bath-door": 120,
+        "door:shared-living-door": 120,
+        "door:shared-pantry-door": 120,
+        "door:shared-utility-door": 120,
+        "door:shared-wc-door": 120,
+        "door:shared-workshop-door": 120,
+        "door:vacant-door": 120,
+        "door:vacant-kitchen-threshold": 120,
+        "pump": 120,
+        "stove": 120,
+        "workbench": 120
+      },
+      "toolDurability": {
+        "tool-start-0": 23,
+        "tool-start-1": 30,
+        "tool-start-2": 36,
+        "tool-start-3": 40,
+        "tool-start-4": 40
+      },
+      "equipmentJob": null,
+      "toolJob": null,
+      "orders": 0,
+      "services": 0,
+      "trade": 0,
+      "proposals": 0,
+      "gardenJobs": [
+        {
+          "actorId": "nora",
+          "assignedAt": 549,
+          "carried": 0,
+          "observedAt": 745,
+          "phase": "PLANT",
+          "plotId": "y-garden-1",
+          "seedKind": "typed",
+          "selectedCrop": "radish",
+          "workedMinutes": 2
+        },
+        {
+          "actorId": "tim",
+          "assignedAt": 729,
+          "carried": 0,
+          "observedAt": null,
+          "phase": "TEND",
+          "plotId": "y-garden-2",
+          "workedMinutes": 0
+        }
+      ],
+      "plots": [
+        {
+          "id": "y-garden-1",
+          "crop": "radish",
+          "plantedAt": null,
+          "tendedAt": null
+        },
+        {
+          "id": "y-garden-2",
+          "crop": "lettuce",
+          "plantedAt": 699,
+          "tendedAt": null
+        }
+      ]
+    },
+    {
+      "minute": 825,
+      "events": 2605,
+      "actors": [
+        {
+          "id": "jonas",
+          "hunger": 53,
+          "tile": {
+            "x": 49,
+            "y": 15
+          },
+          "goal": {
+            "blockedSteps": 2,
+            "x": 10,
+            "y": 37
+          },
+          "energy": null
+        },
+        {
+          "id": "lea",
+          "hunger": 58,
+          "tile": {
+            "x": 69,
+            "y": 15
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 71,
+            "y": 9
+          },
+          "energy": null
+        },
+        {
+          "id": "mia",
+          "hunger": 51,
+          "tile": {
+            "x": 24,
+            "y": 38
+          },
+          "goal": null,
+          "energy": null
+        },
+        {
+          "id": "nora",
+          "hunger": 59,
+          "tile": {
+            "x": 23,
+            "y": 38
+          },
+          "goal": null,
+          "energy": null
+        },
+        {
+          "id": "sarah",
+          "hunger": 55,
+          "tile": {
+            "x": 43,
+            "y": 24
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 64,
+            "y": 30
+          },
+          "energy": null
+        },
+        {
+          "id": "tim",
+          "hunger": 62,
+          "tile": {
+            "x": 48,
+            "y": 24
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 35,
+            "y": 27
+          },
+          "energy": null
+        }
+      ],
+      "food": {
+        "apple": 2,
+        "bread": 4
+      },
+      "consumed": {
+        "apple": 2,
+        "bread": 4
+      },
+      "produce": {},
+      "water": {
+        "source": 60,
+        "canister": 0,
+        "tank": 64,
+        "task": null
+      },
+      "cashCents": 55860,
+      "earnedCents": 0,
+      "condition": {
+        "computer": 120,
+        "door:entrance-hall-door": 120,
+        "door:front-door": 120,
+        "door:living-workshop-threshold": 120,
+        "door:room-door-jonas": 120,
+        "door:room-door-lea": 120,
+        "door:room-door-mia": 120,
+        "door:room-door-nora": 120,
+        "door:room-door-sarah": 120,
+        "door:room-door-tim": 120,
+        "door:shared-bath-door": 120,
+        "door:shared-living-door": 120,
+        "door:shared-pantry-door": 120,
+        "door:shared-utility-door": 120,
+        "door:shared-wc-door": 120,
+        "door:shared-workshop-door": 120,
+        "door:vacant-door": 120,
+        "door:vacant-kitchen-threshold": 120,
+        "pump": 120,
+        "stove": 120,
+        "workbench": 120
+      },
+      "toolDurability": {
+        "tool-start-0": 23,
+        "tool-start-1": 30,
+        "tool-start-2": 36,
+        "tool-start-3": 40,
+        "tool-start-4": 40
+      },
+      "equipmentJob": null,
+      "toolJob": null,
+      "orders": 0,
+      "services": 0,
+      "trade": 0,
+      "proposals": 0,
+      "gardenJobs": [
+        {
+          "actorId": "nora",
+          "assignedAt": 549,
+          "carried": 0,
+          "observedAt": 745,
+          "phase": "PLANT",
+          "plotId": "y-garden-1",
+          "seedKind": "typed",
+          "selectedCrop": "radish",
+          "workedMinutes": 2
+        },
+        {
+          "actorId": "tim",
+          "assignedAt": 729,
+          "carried": 0,
+          "observedAt": null,
+          "phase": "TEND",
+          "plotId": "y-garden-2",
+          "workedMinutes": 0
+        }
+      ],
+      "plots": [
+        {
+          "id": "y-garden-1",
+          "crop": "radish",
+          "plantedAt": null,
+          "tendedAt": null
+        },
+        {
+          "id": "y-garden-2",
+          "crop": "lettuce",
+          "plantedAt": 699,
+          "tendedAt": null
+        }
+      ]
+    },
+    {
+      "minute": 840,
+      "events": 2701,
+      "actors": [
+        {
+          "id": "jonas",
+          "hunger": 54,
+          "tile": {
+            "x": 49,
+            "y": 28
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 10,
+            "y": 37
+          },
+          "energy": null
+        },
+        {
+          "id": "lea",
+          "hunger": 59,
+          "tile": {
+            "x": 71,
+            "y": 9
+          },
+          "goal": null,
+          "energy": null
+        },
+        {
+          "id": "mia",
+          "hunger": 52,
+          "tile": {
+            "x": 24,
+            "y": 38
+          },
+          "goal": null,
+          "energy": null
+        },
+        {
+          "id": "nora",
+          "hunger": 59,
+          "tile": {
+            "x": 23,
+            "y": 38
+          },
+          "goal": null,
+          "energy": null
+        },
+        {
+          "id": "sarah",
+          "hunger": 56,
+          "tile": {
+            "x": 57,
+            "y": 23
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 64,
+            "y": 30
+          },
+          "energy": null
+        },
+        {
+          "id": "tim",
+          "hunger": 62,
+          "tile": {
+            "x": 33,
+            "y": 24
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 35,
+            "y": 27
+          },
+          "energy": null
+        }
+      ],
+      "food": {
+        "apple": 2,
+        "bread": 4
+      },
+      "consumed": {
+        "apple": 2,
+        "bread": 4
+      },
+      "produce": {},
+      "water": {
+        "source": 60,
+        "canister": 0,
+        "tank": 64,
+        "task": null
+      },
+      "cashCents": 55860,
+      "earnedCents": 0,
+      "condition": {
+        "computer": 112,
+        "door:entrance-hall-door": 120,
+        "door:front-door": 120,
+        "door:living-workshop-threshold": 120,
+        "door:room-door-jonas": 120,
+        "door:room-door-lea": 120,
+        "door:room-door-mia": 120,
+        "door:room-door-nora": 120,
+        "door:room-door-sarah": 120,
+        "door:room-door-tim": 120,
+        "door:shared-bath-door": 120,
+        "door:shared-living-door": 120,
+        "door:shared-pantry-door": 120,
+        "door:shared-utility-door": 120,
+        "door:shared-wc-door": 120,
+        "door:shared-workshop-door": 120,
+        "door:vacant-door": 120,
+        "door:vacant-kitchen-threshold": 120,
+        "pump": 120,
+        "stove": 120,
+        "workbench": 120
+      },
+      "toolDurability": {
+        "tool-start-0": 23,
+        "tool-start-1": 30,
+        "tool-start-2": 36,
+        "tool-start-3": 40,
+        "tool-start-4": 40
+      },
+      "equipmentJob": null,
+      "toolJob": null,
+      "orders": 0,
+      "services": 0,
+      "trade": 0,
+      "proposals": 0,
+      "gardenJobs": [
+        {
+          "actorId": "nora",
+          "assignedAt": 549,
+          "carried": 0,
+          "observedAt": 745,
+          "phase": "PLANT",
+          "plotId": "y-garden-1",
+          "seedKind": "typed",
+          "selectedCrop": "radish",
+          "workedMinutes": 2
+        },
+        {
+          "actorId": "tim",
+          "assignedAt": 729,
+          "carried": 0,
+          "observedAt": null,
+          "phase": "TEND",
+          "plotId": "y-garden-2",
+          "workedMinutes": 0
+        }
+      ],
+      "plots": [
+        {
+          "id": "y-garden-1",
+          "crop": "radish",
+          "plantedAt": null,
+          "tendedAt": null
+        },
+        {
+          "id": "y-garden-2",
+          "crop": "lettuce",
+          "plantedAt": 699,
+          "tendedAt": null
+        }
+      ]
+    },
+    {
+      "minute": 855,
+      "events": 2815,
+      "actors": [
+        {
+          "id": "jonas",
+          "hunger": 54,
+          "tile": {
+            "x": 42,
+            "y": 36
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 10,
+            "y": 37
+          },
+          "energy": null
+        },
+        {
+          "id": "lea",
+          "hunger": 59,
+          "tile": {
+            "x": 71,
+            "y": 9
+          },
+          "goal": null,
+          "energy": null
+        },
+        {
+          "id": "mia",
+          "hunger": 52,
+          "tile": {
+            "x": 24,
+            "y": 38
+          },
+          "goal": null,
+          "energy": null
+        },
+        {
+          "id": "nora",
+          "hunger": 60,
+          "tile": {
+            "x": 23,
+            "y": 38
+          },
+          "goal": null,
+          "energy": null
+        },
+        {
+          "id": "sarah",
+          "hunger": 56,
+          "tile": {
+            "x": 65,
+            "y": 30
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 64,
+            "y": 30
+          },
+          "energy": null
+        },
+        {
+          "id": "tim",
+          "hunger": 63,
+          "tile": {
+            "x": 35,
+            "y": 27
+          },
+          "goal": null,
+          "energy": null
+        }
+      ],
+      "food": {
+        "apple": 2,
+        "bread": 4
+      },
+      "consumed": {
+        "apple": 2,
+        "bread": 4
+      },
+      "produce": {},
+      "water": {
+        "source": 60,
+        "canister": 0,
+        "tank": 59,
+        "task": null
+      },
+      "cashCents": 55860,
+      "earnedCents": 0,
+      "condition": {
+        "computer": 97,
+        "door:entrance-hall-door": 120,
+        "door:front-door": 120,
+        "door:living-workshop-threshold": 120,
+        "door:room-door-jonas": 120,
+        "door:room-door-lea": 120,
+        "door:room-door-mia": 120,
+        "door:room-door-nora": 120,
+        "door:room-door-sarah": 120,
+        "door:room-door-tim": 120,
+        "door:shared-bath-door": 120,
+        "door:shared-living-door": 120,
+        "door:shared-pantry-door": 120,
+        "door:shared-utility-door": 120,
+        "door:shared-wc-door": 120,
+        "door:shared-workshop-door": 120,
+        "door:vacant-door": 120,
+        "door:vacant-kitchen-threshold": 120,
+        "pump": 120,
+        "stove": 120,
+        "workbench": 120
+      },
+      "toolDurability": {
+        "tool-start-0": 23,
+        "tool-start-1": 30,
+        "tool-start-2": 36,
+        "tool-start-3": 40,
+        "tool-start-4": 40
+      },
+      "equipmentJob": null,
+      "toolJob": null,
+      "orders": 0,
+      "services": 0,
+      "trade": 0,
+      "proposals": 0,
+      "gardenJobs": [
+        {
+          "actorId": "nora",
+          "assignedAt": 549,
+          "carried": 0,
+          "observedAt": 745,
+          "phase": "PLANT",
+          "plotId": "y-garden-1",
+          "seedKind": "typed",
+          "selectedCrop": "radish",
+          "workedMinutes": 2
+        },
+        {
+          "actorId": "tim",
+          "assignedAt": 729,
+          "carried": 0,
+          "observedAt": null,
+          "phase": "TEND",
+          "plotId": "y-garden-2",
+          "workedMinutes": 0
+        }
+      ],
+      "plots": [
+        {
+          "id": "y-garden-1",
+          "crop": "radish",
+          "plantedAt": null,
+          "tendedAt": null
+        },
+        {
+          "id": "y-garden-2",
+          "crop": "lettuce",
+          "plantedAt": 699,
+          "tendedAt": null
+        }
+      ]
+    },
+    {
+      "minute": 870,
+      "events": 2909,
+      "actors": [
+        {
+          "id": "jonas",
+          "hunger": 55,
+          "tile": {
+            "x": 28,
+            "y": 37
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 10,
+            "y": 37
+          },
+          "energy": null
+        },
+        {
+          "id": "lea",
+          "hunger": 60,
+          "tile": {
+            "x": 69,
+            "y": 11
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 45,
+            "y": 10
+          },
+          "energy": null
+        },
+        {
+          "id": "mia",
+          "hunger": 53,
+          "tile": {
+            "x": 28,
+            "y": 38
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 35,
+            "y": 27
+          },
+          "energy": null
+        },
+        {
+          "id": "nora",
+          "hunger": 60,
+          "tile": {
+            "x": 23,
+            "y": 38
+          },
+          "goal": null,
+          "energy": null
+        },
+        {
+          "id": "sarah",
+          "hunger": 57,
+          "tile": {
+            "x": 64,
+            "y": 30
+          },
+          "goal": null,
+          "energy": null
+        },
+        {
+          "id": "tim",
+          "hunger": 63,
+          "tile": {
+            "x": 37,
+            "y": 24
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 42,
+            "y": 5
+          },
+          "energy": null
+        }
+      ],
+      "food": {
+        "apple": 2,
+        "bread": 4
+      },
+      "consumed": {
+        "apple": 2,
+        "bread": 4
+      },
+      "produce": {},
+      "water": {
+        "source": 60,
+        "canister": 0,
+        "tank": 59,
+        "task": {
+          "actorId": "tim",
+          "id": "water-2819",
+          "minutes": 0,
+          "observedAt": 856,
+          "phase": "COLLECT",
+          "startedAt": 856
+        }
+      },
+      "cashCents": 58260,
+      "earnedCents": 2400,
+      "condition": {
+        "computer": 95,
+        "door:entrance-hall-door": 120,
+        "door:front-door": 120,
+        "door:living-workshop-threshold": 120,
+        "door:room-door-jonas": 120,
+        "door:room-door-lea": 120,
+        "door:room-door-mia": 120,
+        "door:room-door-nora": 120,
+        "door:room-door-sarah": 120,
+        "door:room-door-tim": 120,
+        "door:shared-bath-door": 120,
+        "door:shared-living-door": 120,
+        "door:shared-pantry-door": 120,
+        "door:shared-utility-door": 120,
+        "door:shared-wc-door": 120,
+        "door:shared-workshop-door": 120,
+        "door:vacant-door": 120,
+        "door:vacant-kitchen-threshold": 120,
+        "pump": 120,
+        "stove": 120,
+        "workbench": 120
+      },
+      "toolDurability": {
+        "tool-start-0": 23,
+        "tool-start-1": 30,
+        "tool-start-2": 36,
+        "tool-start-3": 40,
+        "tool-start-4": 40
+      },
+      "equipmentJob": null,
+      "toolJob": null,
+      "orders": 0,
+      "services": 0,
+      "trade": 0,
+      "proposals": 0,
+      "gardenJobs": [
+        {
+          "actorId": "nora",
+          "assignedAt": 549,
+          "carried": 0,
+          "observedAt": 745,
+          "phase": "PLANT",
+          "plotId": "y-garden-1",
+          "seedKind": "typed",
+          "selectedCrop": "radish",
+          "workedMinutes": 2
+        },
+        {
+          "actorId": "tim",
+          "assignedAt": 729,
+          "carried": 0,
+          "observedAt": null,
+          "phase": "TEND",
+          "plotId": "y-garden-2",
+          "workedMinutes": 0
+        }
+      ],
+      "plots": [
+        {
+          "id": "y-garden-1",
+          "crop": "radish",
+          "plantedAt": null,
+          "tendedAt": null
+        },
+        {
+          "id": "y-garden-2",
+          "crop": "lettuce",
+          "plantedAt": 699,
+          "tendedAt": null
+        }
+      ]
+    },
+    {
+      "minute": 885,
+      "events": 3015,
+      "actors": [
+        {
+          "id": "jonas",
+          "hunger": 55,
+          "tile": {
+            "x": 13,
+            "y": 37
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 10,
+            "y": 37
+          },
+          "energy": null
+        },
+        {
+          "id": "lea",
+          "hunger": 60,
+          "tile": {
+            "x": 60,
+            "y": 17
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 45,
+            "y": 10
+          },
+          "energy": null
+        },
+        {
+          "id": "mia",
+          "hunger": 53,
+          "tile": {
+            "x": 41,
+            "y": 36
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 35,
+            "y": 27
+          },
+          "energy": null
+        },
+        {
+          "id": "nora",
+          "hunger": 61,
+          "tile": {
+            "x": 23,
+            "y": 38
+          },
+          "goal": null,
+          "energy": null
+        },
+        {
+          "id": "sarah",
+          "hunger": 57,
+          "tile": {
+            "x": 64,
+            "y": 30
+          },
+          "goal": null,
+          "energy": null
+        },
+        {
+          "id": "tim",
+          "hunger": 64,
+          "tile": {
+            "x": 42,
+            "y": 14
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 42,
+            "y": 5
+          },
+          "energy": null
+        }
+      ],
+      "food": {
+        "apple": 2,
+        "bread": 4
+      },
+      "consumed": {
+        "apple": 2,
+        "bread": 4
+      },
+      "produce": {},
+      "water": {
+        "source": 60,
+        "canister": 0,
+        "tank": 59,
+        "task": {
+          "actorId": "tim",
+          "id": "water-2819",
+          "minutes": 0,
+          "observedAt": 856,
+          "phase": "COLLECT",
+          "startedAt": 856
+        }
+      },
+      "cashCents": 58260,
+      "earnedCents": 2400,
+      "condition": {
+        "computer": 95,
+        "door:entrance-hall-door": 120,
+        "door:front-door": 120,
+        "door:living-workshop-threshold": 120,
+        "door:room-door-jonas": 120,
+        "door:room-door-lea": 120,
+        "door:room-door-mia": 120,
+        "door:room-door-nora": 120,
+        "door:room-door-sarah": 120,
+        "door:room-door-tim": 120,
+        "door:shared-bath-door": 120,
+        "door:shared-living-door": 120,
+        "door:shared-pantry-door": 120,
+        "door:shared-utility-door": 120,
+        "door:shared-wc-door": 120,
+        "door:shared-workshop-door": 120,
+        "door:vacant-door": 120,
+        "door:vacant-kitchen-threshold": 120,
+        "pump": 120,
+        "stove": 120,
+        "workbench": 120
+      },
+      "toolDurability": {
+        "tool-start-0": 23,
+        "tool-start-1": 30,
+        "tool-start-2": 36,
+        "tool-start-3": 40,
+        "tool-start-4": 40
+      },
+      "equipmentJob": null,
+      "toolJob": null,
+      "orders": 0,
+      "services": 0,
+      "trade": 0,
+      "proposals": 0,
+      "gardenJobs": [
+        {
+          "actorId": "nora",
+          "assignedAt": 549,
+          "carried": 0,
+          "observedAt": 745,
+          "phase": "PLANT",
+          "plotId": "y-garden-1",
+          "seedKind": "typed",
+          "selectedCrop": "radish",
+          "workedMinutes": 2
+        },
+        {
+          "actorId": "tim",
+          "assignedAt": 729,
+          "carried": 0,
+          "observedAt": null,
+          "phase": "TEND",
+          "plotId": "y-garden-2",
+          "workedMinutes": 0
+        }
+      ],
+      "plots": [
+        {
+          "id": "y-garden-1",
+          "crop": "radish",
+          "plantedAt": null,
+          "tendedAt": null
+        },
+        {
+          "id": "y-garden-2",
+          "crop": "lettuce",
+          "plantedAt": 699,
+          "tendedAt": null
+        }
+      ]
+    },
+    {
+      "minute": 900,
+      "events": 3121,
+      "actors": [
+        {
+          "id": "jonas",
+          "hunger": 56,
+          "tile": {
+            "x": 15,
+            "y": 37
+          },
+          "goal": {
+            "blockedSteps": 3,
+            "x": 39,
+            "y": 6
+          },
+          "energy": null
+        },
+        {
+          "id": "lea",
+          "hunger": 61,
+          "tile": {
+            "x": 45,
+            "y": 17
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 45,
+            "y": 10
+          },
+          "energy": null
+        },
+        {
+          "id": "mia",
+          "hunger": 54,
+          "tile": {
+            "x": 49,
+            "y": 29
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 35,
+            "y": 27
+          },
+          "energy": null
+        },
+        {
+          "id": "nora",
+          "hunger": 61,
+          "tile": {
+            "x": 23,
+            "y": 38
+          },
+          "goal": null,
+          "energy": null
+        },
+        {
+          "id": "sarah",
+          "hunger": 58,
+          "tile": {
+            "x": 69,
+            "y": 22
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 71,
+            "y": 9
+          },
+          "energy": null
+        },
+        {
+          "id": "tim",
+          "hunger": 64,
+          "tile": {
+            "x": 44,
+            "y": 5
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 33,
+            "y": 37
+          },
+          "energy": null
+        }
+      ],
+      "food": {
+        "apple": 2,
+        "bread": 4
+      },
+      "consumed": {
+        "apple": 2,
+        "bread": 4
+      },
+      "produce": {},
+      "water": {
+        "source": 60,
+        "canister": 0,
+        "tank": 59,
+        "task": {
+          "actorId": "tim",
+          "id": "water-2819",
+          "minutes": 0,
+          "observedAt": 894,
+          "phase": "SOURCE",
+          "startedAt": 856
+        }
+      },
+      "cashCents": 58260,
+      "earnedCents": 2400,
+      "condition": {
+        "computer": 95,
+        "door:entrance-hall-door": 120,
+        "door:front-door": 120,
+        "door:living-workshop-threshold": 120,
+        "door:room-door-jonas": 120,
+        "door:room-door-lea": 120,
+        "door:room-door-mia": 120,
+        "door:room-door-nora": 120,
+        "door:room-door-sarah": 120,
+        "door:room-door-tim": 120,
+        "door:shared-bath-door": 120,
+        "door:shared-living-door": 120,
+        "door:shared-pantry-door": 120,
+        "door:shared-utility-door": 120,
+        "door:shared-wc-door": 120,
+        "door:shared-workshop-door": 120,
+        "door:vacant-door": 120,
+        "door:vacant-kitchen-threshold": 120,
+        "pump": 120,
+        "stove": 120,
+        "workbench": 120
+      },
+      "toolDurability": {
+        "tool-start-0": 23,
+        "tool-start-1": 30,
+        "tool-start-2": 36,
+        "tool-start-3": 40,
+        "tool-start-4": 40
+      },
+      "equipmentJob": null,
+      "toolJob": null,
+      "orders": 0,
+      "services": 0,
+      "trade": 0,
+      "proposals": 0,
+      "gardenJobs": [
+        {
+          "actorId": "nora",
+          "assignedAt": 549,
+          "carried": 0,
+          "observedAt": 745,
+          "phase": "PLANT",
+          "plotId": "y-garden-1",
+          "seedKind": "typed",
+          "selectedCrop": "radish",
+          "workedMinutes": 2
+        },
+        {
+          "actorId": "tim",
+          "assignedAt": 729,
+          "carried": 0,
+          "observedAt": null,
+          "phase": "TEND",
+          "plotId": "y-garden-2",
+          "workedMinutes": 0
+        }
+      ],
+      "plots": [
+        {
+          "id": "y-garden-1",
+          "crop": "radish",
+          "plantedAt": null,
+          "tendedAt": null
+        },
+        {
+          "id": "y-garden-2",
+          "crop": "lettuce",
+          "plantedAt": 699,
+          "tendedAt": null
+        }
+      ]
+    },
+    {
+      "minute": 915,
+      "events": 3242,
+      "actors": [
+        {
+          "id": "jonas",
+          "hunger": 56,
+          "tile": {
+            "x": 27,
+            "y": 37
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 39,
+            "y": 6
+          },
+          "energy": null
+        },
+        {
+          "id": "lea",
+          "hunger": 61,
+          "tile": {
+            "x": 39,
+            "y": 8
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 39,
+            "y": 5
+          },
+          "energy": null
+        },
+        {
+          "id": "mia",
+          "hunger": 54,
+          "tile": {
+            "x": 39,
+            "y": 24
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 35,
+            "y": 27
+          },
+          "energy": null
+        },
+        {
+          "id": "nora",
+          "hunger": 62,
+          "tile": {
+            "x": 18,
+            "y": 37
+          },
+          "goal": null,
+          "energy": null
+        },
+        {
+          "id": "sarah",
+          "hunger": 58,
+          "tile": {
+            "x": 69,
+            "y": 11
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 71,
+            "y": 9
+          },
+          "energy": null
+        },
+        {
+          "id": "tim",
+          "hunger": 65,
+          "tile": {
+            "x": 45,
+            "y": 14
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 33,
+            "y": 37
+          },
+          "energy": null
+        }
+      ],
+      "food": {
+        "apple": 2,
+        "bread": 4
+      },
+      "consumed": {
+        "apple": 2,
+        "bread": 4
+      },
+      "produce": {},
+      "water": {
+        "source": 60,
+        "canister": 0,
+        "tank": 59,
+        "task": {
+          "actorId": "tim",
+          "id": "water-2819",
+          "minutes": 0,
+          "observedAt": 894,
+          "phase": "SOURCE",
+          "startedAt": 856
+        }
+      },
+      "cashCents": 58260,
+      "earnedCents": 2400,
+      "condition": {
+        "computer": 95,
+        "door:entrance-hall-door": 120,
+        "door:front-door": 120,
+        "door:living-workshop-threshold": 120,
+        "door:room-door-jonas": 120,
+        "door:room-door-lea": 120,
+        "door:room-door-mia": 120,
+        "door:room-door-nora": 120,
+        "door:room-door-sarah": 120,
+        "door:room-door-tim": 120,
+        "door:shared-bath-door": 120,
+        "door:shared-living-door": 120,
+        "door:shared-pantry-door": 120,
+        "door:shared-utility-door": 120,
+        "door:shared-wc-door": 120,
+        "door:shared-workshop-door": 120,
+        "door:vacant-door": 120,
+        "door:vacant-kitchen-threshold": 120,
+        "pump": 120,
+        "stove": 120,
+        "workbench": 120
+      },
+      "toolDurability": {
+        "tool-start-0": 23,
+        "tool-start-1": 30,
+        "tool-start-2": 36,
+        "tool-start-3": 40,
+        "tool-start-4": 40
+      },
+      "equipmentJob": null,
+      "toolJob": null,
+      "orders": 0,
+      "services": 0,
+      "trade": 0,
+      "proposals": 0,
+      "gardenJobs": [
+        {
+          "actorId": "nora",
+          "assignedAt": 549,
+          "carried": 0,
+          "observedAt": 745,
+          "phase": "PLANT",
+          "plotId": "y-garden-1",
+          "seedKind": "typed",
+          "selectedCrop": "radish",
+          "workedMinutes": 2
+        },
+        {
+          "actorId": "tim",
+          "assignedAt": 729,
+          "carried": 0,
+          "observedAt": null,
+          "phase": "TEND",
+          "plotId": "y-garden-2",
+          "workedMinutes": 0
+        }
+      ],
+      "plots": [
+        {
+          "id": "y-garden-1",
+          "crop": "radish",
+          "plantedAt": null,
+          "tendedAt": null
+        },
+        {
+          "id": "y-garden-2",
+          "crop": "lettuce",
+          "plantedAt": 699,
+          "tendedAt": null
+        }
+      ]
+    },
+    {
+      "minute": 930,
+      "events": 3344,
+      "actors": [
+        {
+          "id": "jonas",
+          "hunger": 57,
+          "tile": {
+            "x": 39,
+            "y": 36
+          },
+          "goal": {
+            "blockedSteps": 1,
+            "x": 39,
+            "y": 6
+          },
+          "energy": null
+        },
+        {
+          "id": "lea",
+          "hunger": 26,
+          "tile": {
+            "x": 39,
+            "y": 5
+          },
+          "goal": null,
+          "energy": null
+        },
+        {
+          "id": "mia",
+          "hunger": 55,
+          "tile": {
+            "x": 35,
+            "y": 27
+          },
+          "goal": null,
+          "energy": null
+        },
+        {
+          "id": "nora",
+          "hunger": 62,
+          "tile": {
+            "x": 21,
+            "y": 37
+          },
+          "goal": null,
+          "energy": null
+        },
+        {
+          "id": "sarah",
+          "hunger": 59,
+          "tile": {
+            "x": 71,
+            "y": 9
+          },
+          "goal": null,
+          "energy": null
+        },
+        {
+          "id": "tim",
+          "hunger": 65,
+          "tile": {
+            "x": 49,
+            "y": 25
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 33,
+            "y": 37
+          },
+          "energy": null
+        }
+      ],
+      "food": {
+        "apple": 2,
+        "bread": 3
+      },
+      "consumed": {
+        "apple": 2,
+        "bread": 5
+      },
+      "produce": {},
+      "water": {
+        "source": 60,
+        "canister": 0,
+        "tank": 59,
+        "task": {
+          "actorId": "tim",
+          "id": "water-2819",
+          "minutes": 0,
+          "observedAt": 894,
+          "phase": "SOURCE",
+          "startedAt": 856
+        }
+      },
+      "cashCents": 58260,
+      "earnedCents": 2400,
+      "condition": {
+        "computer": 83,
+        "door:entrance-hall-door": 120,
+        "door:front-door": 120,
+        "door:living-workshop-threshold": 120,
+        "door:room-door-jonas": 120,
+        "door:room-door-lea": 120,
+        "door:room-door-mia": 120,
+        "door:room-door-nora": 120,
+        "door:room-door-sarah": 120,
+        "door:room-door-tim": 120,
+        "door:shared-bath-door": 120,
+        "door:shared-living-door": 120,
+        "door:shared-pantry-door": 120,
+        "door:shared-utility-door": 120,
+        "door:shared-wc-door": 120,
+        "door:shared-workshop-door": 120,
+        "door:vacant-door": 120,
+        "door:vacant-kitchen-threshold": 120,
+        "pump": 120,
+        "stove": 120,
+        "workbench": 120
+      },
+      "toolDurability": {
+        "tool-start-0": 23,
+        "tool-start-1": 30,
+        "tool-start-2": 36,
+        "tool-start-3": 40,
+        "tool-start-4": 40
+      },
+      "equipmentJob": null,
+      "toolJob": null,
+      "orders": 0,
+      "services": 0,
+      "trade": 0,
+      "proposals": 0,
+      "gardenJobs": [
+        {
+          "actorId": "nora",
+          "assignedAt": 549,
+          "carried": 0,
+          "observedAt": 745,
+          "phase": "PLANT",
+          "plotId": "y-garden-1",
+          "seedKind": "typed",
+          "selectedCrop": "radish",
+          "workedMinutes": 2
+        },
+        {
+          "actorId": "tim",
+          "assignedAt": 729,
+          "carried": 0,
+          "observedAt": null,
+          "phase": "TEND",
+          "plotId": "y-garden-2",
+          "workedMinutes": 0
+        }
+      ],
+      "plots": [
+        {
+          "id": "y-garden-1",
+          "crop": "radish",
+          "plantedAt": null,
+          "tendedAt": null
+        },
+        {
+          "id": "y-garden-2",
+          "crop": "lettuce",
+          "plantedAt": 699,
+          "tendedAt": null
+        }
+      ]
+    },
+    {
+      "minute": 945,
+      "events": 3433,
+      "actors": [
+        {
+          "id": "jonas",
+          "hunger": 57,
+          "tile": {
+            "x": 46,
+            "y": 36
+          },
+          "goal": null,
+          "energy": null
+        },
+        {
+          "id": "lea",
+          "hunger": 26,
+          "tile": {
+            "x": 39,
+            "y": 5
+          },
+          "goal": null,
+          "energy": null
+        },
+        {
+          "id": "mia",
+          "hunger": 55,
+          "tile": {
+            "x": 32,
+            "y": 26
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 22,
+            "y": 36
+          },
+          "energy": null
+        },
+        {
+          "id": "nora",
+          "hunger": 63,
+          "tile": {
+            "x": 21,
+            "y": 37
+          },
+          "goal": null,
+          "energy": null
+        },
+        {
+          "id": "sarah",
+          "hunger": 59,
+          "tile": {
+            "x": 71,
+            "y": 9
+          },
+          "goal": null,
+          "energy": null
+        },
+        {
+          "id": "tim",
+          "hunger": 66,
+          "tile": {
+            "x": 46,
+            "y": 37
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 33,
+            "y": 37
+          },
+          "energy": null
+        }
+      ],
+      "food": {
+        "apple": 2,
+        "bread": 3
+      },
+      "consumed": {
+        "apple": 2,
+        "bread": 5
+      },
+      "produce": {},
+      "water": {
+        "source": 60,
+        "canister": 0,
+        "tank": 54,
+        "task": {
+          "actorId": "tim",
+          "id": "water-2819",
+          "minutes": 0,
+          "observedAt": 894,
+          "phase": "SOURCE",
+          "startedAt": 856
+        }
+      },
+      "cashCents": 60660,
+      "earnedCents": 4800,
+      "condition": {
+        "computer": 70,
+        "door:entrance-hall-door": 120,
+        "door:front-door": 120,
+        "door:living-workshop-threshold": 120,
+        "door:room-door-jonas": 120,
+        "door:room-door-lea": 120,
+        "door:room-door-mia": 120,
+        "door:room-door-nora": 120,
+        "door:room-door-sarah": 120,
+        "door:room-door-tim": 120,
+        "door:shared-bath-door": 120,
+        "door:shared-living-door": 120,
+        "door:shared-pantry-door": 120,
+        "door:shared-utility-door": 120,
+        "door:shared-wc-door": 120,
+        "door:shared-workshop-door": 120,
+        "door:vacant-door": 120,
+        "door:vacant-kitchen-threshold": 120,
+        "pump": 120,
+        "stove": 120,
+        "workbench": 120
+      },
+      "toolDurability": {
+        "tool-start-0": 23,
+        "tool-start-1": 30,
+        "tool-start-2": 36,
+        "tool-start-3": 40,
+        "tool-start-4": 40
+      },
+      "equipmentJob": null,
+      "toolJob": null,
+      "orders": 0,
+      "services": 0,
+      "trade": 0,
+      "proposals": 0,
+      "gardenJobs": [
+        {
+          "actorId": "nora",
+          "assignedAt": 549,
+          "carried": 0,
+          "observedAt": 745,
+          "phase": "PLANT",
+          "plotId": "y-garden-1",
+          "seedKind": "typed",
+          "selectedCrop": "radish",
+          "workedMinutes": 2
+        },
+        {
+          "actorId": "tim",
+          "assignedAt": 729,
+          "carried": 0,
+          "observedAt": null,
+          "phase": "TEND",
+          "plotId": "y-garden-2",
+          "workedMinutes": 0
+        }
+      ],
+      "plots": [
+        {
+          "id": "y-garden-1",
+          "crop": "radish",
+          "plantedAt": null,
+          "tendedAt": null
+        },
+        {
+          "id": "y-garden-2",
+          "crop": "lettuce",
+          "plantedAt": 699,
+          "tendedAt": null
+        }
+      ]
+    },
+    {
+      "minute": 960,
+      "events": 3522,
+      "actors": [
+        {
+          "id": "jonas",
+          "hunger": 58,
+          "tile": {
+            "x": 43,
+            "y": 38
+          },
+          "goal": null,
+          "energy": null
+        },
+        {
+          "id": "lea",
+          "hunger": 27,
+          "tile": {
+            "x": 39,
+            "y": 5
+          },
+          "goal": null,
+          "energy": null
+        },
+        {
+          "id": "mia",
+          "hunger": 56,
+          "tile": {
+            "x": 43,
+            "y": 24
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 22,
+            "y": 36
+          },
+          "energy": null
+        },
+        {
+          "id": "nora",
+          "hunger": 63,
+          "tile": {
+            "x": 30,
+            "y": 36
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 35,
+            "y": 27
+          },
+          "energy": null
+        },
+        {
+          "id": "sarah",
+          "hunger": 60,
+          "tile": {
+            "x": 69,
+            "y": 13
+          },
+          "goal": {
+            "blockedSteps": 0,
+            "x": 39,
+            "y": 6
+          },
+          "energy": null
+        },
+        {
+          "id": "tim",
+          "hunger": 66,
+          "tile": {
+            "x": 33,
+            "y": 37
+          },
+          "goal": null,
+          "energy": null
+        }
+      ],
+      "food": {
+        "apple": 2,
+        "bread": 3
+      },
+      "consumed": {
+        "apple": 2,
+        "bread": 5
+      },
+      "produce": {},
+      "water": {
+        "source": 60,
+        "canister": 0,
+        "tank": 54,
+        "task": {
+          "actorId": "tim",
+          "id": "water-2819",
+          "minutes": 2,
+          "observedAt": 960,
+          "phase": "PUMP",
+          "startedAt": 856
+        }
+      },
+      "cashCents": 60220,
+      "earnedCents": 4800,
+      "condition": {
+        "computer": 70,
+        "door:entrance-hall-door": 120,
+        "door:front-door": 120,
+        "door:living-workshop-threshold": 120,
+        "door:room-door-jonas": 120,
+        "door:room-door-lea": 120,
+        "door:room-door-mia": 120,
+        "door:room-door-nora": 120,
+        "door:room-door-sarah": 120,
+        "door:room-door-tim": 120,
+        "door:shared-bath-door": 120,
+        "door:shared-living-door": 120,
+        "door:shared-pantry-door": 120,
+        "door:shared-utility-door": 120,
+        "door:shared-wc-door": 120,
+        "door:shared-workshop-door": 120,
+        "door:vacant-door": 120,
+        "door:vacant-kitchen-threshold": 120,
+        "pump": 118,
+        "stove": 120,
+        "workbench": 120
+      },
+      "toolDurability": {
+        "tool-start-0": 23,
+        "tool-start-1": 30,
+        "tool-start-2": 36,
+        "tool-start-3": 40,
+        "tool-start-4": 40
+      },
+      "equipmentJob": null,
+      "toolJob": null,
+      "orders": 0,
+      "services": 0,
+      "trade": 0,
+      "proposals": 0,
+      "gardenJobs": [
+        {
+          "actorId": "nora",
+          "assignedAt": 549,
+          "carried": 0,
+          "observedAt": 745,
+          "phase": "PLANT",
+          "plotId": "y-garden-1",
+          "seedKind": "typed",
+          "selectedCrop": "radish",
+          "workedMinutes": 2
+        },
+        {
+          "actorId": "tim",
+          "assignedAt": 729,
+          "carried": 0,
+          "observedAt": null,
+          "phase": "TEND",
+          "plotId": "y-garden-2",
+          "workedMinutes": 0
+        }
+      ],
+      "plots": [
+        {
+          "id": "y-garden-1",
+          "crop": "radish",
+          "plantedAt": null,
+          "tendedAt": null
+        },
+        {
+          "id": "y-garden-2",
+          "crop": "lettuce",
+          "plantedAt": 699,
+          "tendedAt": null
+        }
+      ]
+    }
+  ],
+  "verifiedCheckpoints": [
+    {
+      "elapsedMinutes": 240,
+      "proof": {
+        "stateHash": "dc18ff41d3875ea7b5866e6e4027d63005cb07204d01bed8ddd0ace562fb2715",
+        "version": 1860,
+        "events": 1860
+      },
+      "coldReopen": true
+    },
+    {
+      "elapsedMinutes": 480,
+      "proof": {
+        "stateHash": "576270817805bae22f6ce7ea4a09f27932249985c40f29dc4cdc09735f2ff4ee",
+        "version": 3522,
+        "events": 3522
+      },
+      "coldReopen": true
+    }
+  ],
+  "elapsedMinutes": 480,
+  "mode": "offline autonomous engine dispatch; no external mind or manual actor commands",
+  "initialMinute": 480,
+  "wallSeconds": 71.53
+}

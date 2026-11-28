@@ -1,0 +1,346 @@
+TAP version 13
+# (node:50193) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: mind records are journaled, counted, replay-safe and survive a restart of the same world
+ok 1 - mind records are journaled, counted, replay-safe and survive a restart of the same world
+  ---
+  duration_ms: 768.27447
+  type: 'test'
+  ...
+# Subtest: intentions are validated against feasible options and executed through the canonical path
+ok 2 - intentions are validated against feasible options and executed through the canonical path
+  ---
+  duration_ms: 904.241831
+  type: 'test'
+  ...
+# Subtest: domain invariants: only the trusted host may record; rings and counters stay consistent
+ok 3 - domain invariants: only the trusted host may record; rings and counters stay consistent
+  ---
+  duration_ms: 6.85128
+  type: 'test'
+  ...
+# Subtest: stale pantry intent releases only at a free boundary, with no invented meal
+ok 4 - stale pantry intent releases only at a free boundary, with no invented meal
+  ---
+  duration_ms: 1.088728
+  type: 'test'
+  ...
+# Subtest: stale owned-food and superseded pantry intentions wait for a free decision boundary
+ok 5 - stale owned-food and superseded pantry intentions wait for a free decision boundary
+  ---
+  duration_ms: 0.497639
+  type: 'test'
+  ...
+# (node:50194) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: stored vegetables: at the meal threshold
+ok 6 - stored vegetables: at the meal threshold
+  ---
+  duration_ms: 5.806689
+  type: 'test'
+  ...
+# Subtest: stored vegetables: below the urgent food threshold
+ok 7 - stored vegetables: below the urgent food threshold
+  ---
+  duration_ms: 1.099775
+  type: 'test'
+  ...
+# Subtest: stored vegetables: at the urgent food threshold
+ok 8 - stored vegetables: at the urgent food threshold
+  ---
+  duration_ms: 0.648786
+  type: 'test'
+  ...
+# Subtest: stored vegetables: with critical hunger
+ok 9 - stored vegetables: with critical hunger
+  ---
+  duration_ms: 0.385591
+  type: 'test'
+  ...
+# Subtest: stored vegetables: below the meal threshold
+ok 10 - stored vegetables: below the meal threshold
+  ---
+  duration_ms: 0.342255
+  type: 'test'
+  ...
+# Subtest: stored vegetables: with an empty store
+ok 11 - stored vegetables: with an empty store
+  ---
+  duration_ms: 0.295785
+  type: 'test'
+  ...
+# Subtest: stored vegetables: away from the kitchen store below the travel threshold
+ok 12 - stored vegetables: away from the kitchen store below the travel threshold
+  ---
+  duration_ms: 0.258339
+  type: 'test'
+  ...
+# Subtest: stored vegetables: with an urgent care need
+ok 13 - stored vegetables: with an urgent care need
+  ---
+  duration_ms: 0.25231
+  type: 'test'
+  ...
+# Subtest: an active garden job does not prevent another resident from reaching and eating stored produce
+ok 14 - an active garden job does not prevent another resident from reaching and eating stored produce
+  ---
+  duration_ms: 46.325726
+  type: 'test'
+  ...
+# Subtest: owned food avoids an unnecessary trip to the garden store
+ok 15 - owned food avoids an unnecessary trip to the garden store
+  ---
+  duration_ms: 1.977607
+  type: 'test'
+  ...
+# Subtest: a resident behind a closed door cannot consume stored vegetables remotely
+ok 16 - a resident behind a closed door cannot consume stored vegetables remotely
+  ---
+  duration_ms: 2.397598
+  type: 'test'
+  ...
+# Subtest: two hungry residents recheck the last portion before either can eat it twice
+ok 17 - two hungry residents recheck the last portion before either can eat it twice
+  ---
+  duration_ms: 0.337278
+  type: 'test'
+  ...
+# Subtest: seed 73: urgent hunger is not sidelined by a new garden assignment
+ok 18 - seed 73: urgent hunger is not sidelined by a new garden assignment
+  ---
+  duration_ms: 540.211467
+  type: 'test'
+  ...
+# Subtest: an already assigned gardener can release the job on urgent hunger before 180 minutes
+ok 19 - an already assigned gardener can release the job on urgent hunger before 180 minutes
+  ---
+  duration_ms: 5.346886
+  type: 'test'
+  ...
+# Subtest: seed 73: urgent hunger leads to a real journaled meal within 180 simulated minutes
+ok 20 - seed 73: urgent hunger leads to a real journaled meal within 180 simulated minutes
+  ---
+  duration_ms: 9782.359332
+  type: 'test'
+  ...
+# Subtest: autonomous kitchen choice prepares a recipe only when ingredients and reserve exist
+ok 21 - autonomous kitchen choice prepares a recipe only when ingredients and reserve exist
+  ---
+  duration_ms: 0.739303
+  type: 'test'
+  ...
+# (node:50238) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: bounded seeds -> planting -> tending -> 48h growth -> physical harvest -> kitchen vegetables -> actual food
+ok 22 - bounded seeds -> planting -> tending -> 48h growth -> physical harvest -> kitchen vegetables -> actual food
+  ---
+  duration_ms: 13.72853
+  type: 'test'
+  ...
+# Subtest: no phantom harvest, job duplication, late cancellation of carried produce or early growth
+ok 23 - no phantom harvest, job duplication, late cancellation of carried produce or early growth
+  ---
+  duration_ms: 0.751702
+  type: 'test'
+  ...
+# Subtest: garden opens in the same persisted world and is available through read-only API
+ok 24 - garden opens in the same persisted world and is available through read-only API
+  ---
+  duration_ms: 223.124951
+  type: 'test'
+  ...
+# Subtest: gardening counts verified working minutes, never arrival, walking or skipped time
+ok 25 - gardening counts verified working minutes, never arrival, walking or skipped time
+  ---
+  duration_ms: 0.973495
+  type: 'test'
+  ...
+# (node:50249) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: GARDEN recovers assignment before activation marker
+ok 26 - GARDEN recovers assignment before activation marker
+  ---
+  duration_ms: 6476.296986
+  type: 'test'
+  ...
+# Subtest: GARDEN recovers completed planting before activation marker
+ok 27 - GARDEN recovers completed planting before activation marker
+  ---
+  duration_ms: 5955.367897
+  type: 'test'
+  ...
+# (node:50281) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: registered and in-progress intentions survive restart in the SAME world; arrival is not invented
+ok 28 - registered and in-progress intentions survive restart in the SAME world; arrival is not invented
+  ---
+  duration_ms: 5370.602588
+  type: 'test'
+  ...
+# Subtest: cancelled task remains cancelled after restart and no false completion is recorded
+ok 29 - cancelled task remains cancelled after restart and no false completion is recorded
+  ---
+  duration_ms: 937.315315
+  type: 'test'
+  ...
+# Subtest: a social approach cannot claim a real conversation or verified relationship outcome
+ok 30 - a social approach cannot claim a real conversation or verified relationship outcome
+  ---
+  duration_ms: 415.336925
+  type: 'test'
+  ...
+# Subtest: route help spends only the time left on the original intention
+ok 31 - route help spends only the time left on the original intention
+  ---
+  duration_ms: 0.520443
+  type: 'test'
+  ...
+# Subtest: internal help waits for a blocked door and retries the same intention after reopening
+ok 32 - internal help waits for a blocked door and retries the same intention after reopening
+  ---
+  duration_ms: 1568.304402
+  type: 'test'
+  ...
+# Subtest: internal help records a second verified obstruction as failure
+ok 33 - internal help records a second verified obstruction as failure
+  ---
+  duration_ms: 1740.177744
+  type: 'test'
+  ...
+# (node:50292) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: WORK reconciles accepted commission if activation was not journaled
+ok 34 - WORK reconciles accepted commission if activation was not journaled
+  ---
+  duration_ms: 6755.075875
+  type: 'test'
+  ...
+# Subtest: WORK reconciles completed commission if activation was not journaled
+ok 35 - WORK reconciles completed commission if activation was not journaled
+  ---
+  duration_ms: 8751.669324
+  type: 'test'
+  ...
+# Subtest: cultivation goal resolves an existing garden offer, not a new action or plot
+ok 36 - cultivation goal resolves an existing garden offer, not a new action or plot
+  ---
+  duration_ms: 2.443316
+  type: 'test'
+  ...
+# Subtest: phases reuse the same domain executor and unsupported phases fail closed
+ok 37 - phases reuse the same domain executor and unsupported phases fail closed
+  ---
+  duration_ms: 0.539612
+  type: 'test'
+  ...
+# Subtest: no offer, foreign domain or invented goal action never becomes a garden task
+ok 38 - no offer, foreign domain or invented goal action never becomes a garden task
+  ---
+  duration_ms: 0.405219
+  type: 'test'
+  ...
+# Subtest: critical hunger, urgent care and open tasks stop voluntary gardening
+ok 39 - critical hunger, urgent care and open tasks stop voluntary gardening
+  ---
+  duration_ms: 0.222986
+  type: 'test'
+  ...
+# Subtest: own, recent verified garden failures cool down only cultivation
+ok 40 - own, recent verified garden failures cool down only cultivation
+  ---
+  duration_ms: 0.231569
+  type: 'test'
+  ...
+# Subtest: invalid requested goals and mixed resident offers cannot register
+ok 41 - invalid requested goals and mixed resident offers cannot register
+  ---
+  duration_ms: 0.415415
+  type: 'test'
+  ...
+# Subtest: AUTO uses goal priority but cannot choose gardening during critical hunger
+ok 42 - AUTO uses goal priority but cannot choose gardening during critical hunger
+  ---
+  duration_ms: 0.964792
+  type: 'test'
+  ...
+# Subtest: AUTO selects food first when available, garden after basic need is satisfied
+ok 43 - AUTO selects food first when available, garden after basic need is satisfied
+  ---
+  duration_ms: 0.224878
+  type: 'test'
+  ...
+# Subtest: verified completed planting adjusts only the gardener’s future CULTIVATE motive
+ok 44 - verified completed planting adjusts only the gardener’s future CULTIVATE motive
+  ---
+  duration_ms: 0.482256
+  type: 'test'
+  ...
+# Subtest: an independently verified harvest memory and an intent receipt are not double scored
+ok 45 - an independently verified harvest memory and an intent receipt are not double scored
+  ---
+  duration_ms: 0.507794
+  type: 'test'
+  ...
+# Subtest: personal nourishment becomes a bounded existing PANTRY chain, with no world command
+ok 46 - personal nourishment becomes a bounded existing PANTRY chain, with no world command
+  ---
+  duration_ms: 2.450707
+  type: 'test'
+  ...
+# Subtest: owned food is preferred over visiting the fridge
+ok 47 - owned food is preferred over visiting the fridge
+  ---
+  duration_ms: 0.301073
+  type: 'test'
+  ...
+# Subtest: urgent care and an existing intention take precedence
+ok 48 - urgent care and an existing intention take precedence
+  ---
+  duration_ms: 0.242365
+  type: 'test'
+  ...
+# Subtest: a hungry person without reachable food gets NO plan, never imaginary supply
+ok 49 - a hungry person without reachable food gets NO plan, never imaginary supply
+  ---
+  duration_ms: 0.228774
+  type: 'test'
+  ...
+# Subtest: recent unsuccessful food goal cools down only its actor
+ok 50 - recent unsuccessful food goal cools down only its actor
+  ---
+  duration_ms: 0.289887
+  type: 'test'
+  ...
+# Subtest: stale version and foreign actor action are rejected, not registered
+ok 51 - stale version and foreign actor action are rejected, not registered
+  ---
+  duration_ms: 0.423928
+  type: 'test'
+  ...
+# Subtest: specialist or invented actions cannot enter the food executor
+ok 52 - specialist or invented actions cannot enter the food executor
+  ---
+  duration_ms: 0.289866
+  type: 'test'
+  ...
+# Subtest: a missing pantry item only cools down that food, not a fresh alternative
+ok 53 - a missing pantry item only cools down that food, not a fresh alternative
+  ---
+  duration_ms: 0.956479
+  type: 'test'
+  ...
+# Subtest: a stale food source does not block a feasible replacement, but other failures still cool down
+ok 54 - a stale food source does not block a feasible replacement, but other failures still cool down
+  ---
+  duration_ms: 0.48463
+  type: 'test'
+  ...
+1..54
+# tests 54
+# suites 0
+# pass 54
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 31384.013586

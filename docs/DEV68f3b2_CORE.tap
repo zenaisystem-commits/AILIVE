@@ -1,0 +1,46 @@
+✔ adaptive supply chooses verified nearby interaction tile when depot center is occupied (1.86234ms)
+✔ adaptive route can approach and open a permitted closed door, not a private one (0.84136ms)
+✔ adaptive assignment respects meal claims and maintenance and immediately starts a real route (1.62507ms)
+✔ recent failed collection prefers a different viable worker without permanent exclusion (0.40211ms)
+✔ carried food is never released by collection timeout, and delivery can resume (0.18752ms)
+✔ expired uncollected reservation releases without claiming cargo or manufacturing food (0.12631ms)
+✔ an adjacent depot goal is recognized as a supply journey and can yield to a reachable meal (0.58224ms)
+✔ reachable detour loses to a cheaper authorized door including operation cost (0.49581ms)
+✔ distant shortcut first walks to the door without teleporting or opening remotely (0.41175ms)
+✔ private door exclusion preserves the reachable detour (0.4013ms)
+✔ occupied care room is never opened to shorten a supply route (0.3835ms)
+✔ equal effective cost retains the existing route with hysteresis (0.18658ms)
+✔ no door leaves normal routing unchanged (0.12319ms)
+✔ V2 can remain at the best existing landmark; V1 still chooses a new route (20.50895ms)
+✔ V2 retains the real recovery route for exhausted residents (3.21136ms)
+✔ V2 social sensing keeps actual visibility but does not approach during a fresh study (55.24614ms)
+✔ stale or off-site study does not suppress a V2 social approach (7.70525ms)
+✔ autonomy version is journal identity; restart preserves it and explicit upgrade is refused (1915.728398ms)
+✔ planning grid is rebuilt after door changes, without mutating world (5.11878ms)
+✔ V3 with taskContinuity=1 protects garden job from unrelated social approach (1.69398ms)
+✔ V3 with taskContinuity=1 protects food supply task from unrelated social approach (2.38439ms)
+✔ V3 with taskContinuity=1 protects garden job from unrelated exploration in planning (2.26272ms)
+✔ V3 with taskContinuity=1 protects food supply task from unrelated exploration in planning (2.30184ms)
+✔ V3 with taskContinuity=1 allows genuine rest to override garden job (2.37914ms)
+✔ V3 with taskContinuity=1 allows genuine rest to override food supply task (2.41906ms)
+✔ V3 without taskContinuity flag behaves like V2 (no task protection) (2.18901ms)
+✔ taskContinuity flag validation: only allowed with autonomyVersion=3 (1.28225ms)
+✔ historical seeds without taskContinuity flag maintain exact canonical matching (1567.131066ms)
+✔ fresh Alpha seed protection survives real SQLite cold reopen (2009.158378ms)
+✔ invalid continuity seed values and old schema are rejected by canonical validator (6.71644ms)
+✔ task completion restores leisure and protection preserves actual visible observations (3.9174ms)
+✔ partial work lease expires only after 720 minutes without observation; delivery protected (0.7415ms)
+✔ advanced stale lease is released through canonical action despite hunger, not by changing state (0.85197ms)
+✔ normal need interruption retains partially completed job before expiration (0.20333ms)
+✔ observer reports canonical age, partial work and concurrent hunger without mutation (0.301ms)
+✔ physical recovery requirement pauses advanced plot work without losing its credited minutes (0.26766ms)
+✔ supply projection reports phase, cargo and exact milestone ages without mutation (0.20426ms)
+✔ absent supply task yields null without fabricating a task (0.10238ms)
+ℹ tests 38
+ℹ suites 0
+ℹ pass 38
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 6086.529544

@@ -1,0 +1,132 @@
+TAP version 13
+# (node:74931) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: actual usage includes thought tokens, survives restart, enforces rate and daily call limits
+ok 1 - actual usage includes thought tokens, survives restart, enforces rate and daily call limits
+  ---
+  duration_ms: 48.132103
+  type: 'test'
+  ...
+# Subtest: daily cost gate blocks before network; monthly cap persists across Pacific days
+ok 2 - daily cost gate blocks before network; monthly cap persists across Pacific days
+  ---
+  duration_ms: 41.316621
+  type: 'test'
+  ...
+# Subtest: HTTP failure, network failure and missing usage retain reservation
+ok 3 - HTTP failure, network failure and missing usage retain reservation
+  ---
+  duration_ms: 9.905476
+  type: 'test'
+  ...
+# Subtest: invalid model, alternate endpoint and payload fail before dispatch
+ok 4 - invalid model, alternate endpoint and payload fail before dispatch
+  ---
+  duration_ms: 4.921205
+  type: 'test'
+  ...
+# Subtest: corrupt ledger fails closed
+ok 5 - corrupt ledger fails closed
+  ---
+  duration_ms: 2.330236
+  type: 'test'
+  ...
+# Subtest: two concurrent instances share the persisted reservation before an HTTP response arrives
+ok 6 - two concurrent instances share the persisted reservation before an HTTP response arrives
+  ---
+  duration_ms: 7.573626
+  type: 'test'
+  ...
+# (node:74933) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: Interactions sends stateless JSON request with header-only key and returns measured usage
+ok 7 - Interactions sends stateless JSON request with header-only key and returns measured usage
+  ---
+  duration_ms: 40.232611
+  type: 'test'
+  ...
+# Subtest: Native Gemini fallback uses header not query key, JSON MIME, all text parts and provider usage
+ok 8 - Native Gemini fallback uses header not query key, JSON MIME, all text parts and provider usage
+  ---
+  duration_ms: 0.992954
+  type: 'test'
+  ...
+# Subtest: non-executable personal idea and real token usage are journaled and replayed, not executed
+ok 9 - non-executable personal idea and real token usage are journaled and replayed, not executed
+  ---
+  duration_ms: 797.507484
+  type: 'test'
+  ...
+# Subtest: incomplete Gemini interaction is rejected without fabricated success
+ok 10 - incomplete Gemini interaction is rejected without fabricated success
+  ---
+  duration_ms: 1.074355
+  type: 'test'
+  ...
+# (node:74937) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: old multi-account router -> external mind -> validated intent -> journal -> canonical movement
+ok 11 - old multi-account router -> external mind -> validated intent -> journal -> canonical movement
+  ---
+  duration_ms: 2148.185563
+  type: 'test'
+  ...
+# Subtest: no API key -> no mind activation, no external model request
+ok 12 - no API key -> no mind activation, no external model request
+  ---
+  duration_ms: 5.906291
+  type: 'test'
+  ...
+# Subtest: rejected LLM action never becomes a world command
+ok 13 - rejected LLM action never becomes a world command
+  ---
+  duration_ms: 309.247908
+  type: 'test'
+  ...
+# Subtest: unknown model provider must never register an executable intention
+ok 14 - unknown model provider must never register an executable intention
+  ---
+  duration_ms: 225.119002
+  type: 'test'
+  ...
+# Subtest: multi-account Gemini failover selects the second configured credential after 429
+ok 15 - multi-account Gemini failover selects the second configured credential after 429
+  ---
+  duration_ms: 2.241521
+  type: 'test'
+  ...
+# Subtest: daily decision gate blocks a model call without touching the world
+ok 16 - daily decision gate blocks a model call without touching the world
+  ---
+  duration_ms: 208.920021
+  type: 'test'
+  ...
+# Subtest: mind budget fails closed on corrupt or unreadable quota records
+ok 17 - mind budget fails closed on corrupt or unreadable quota records
+  ---
+  duration_ms: 370.57095
+  type: 'test'
+  ...
+# (node:74985) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: Gemini observation scopes model writes separately from operator; records a real host decision
+ok 18 - Gemini observation scopes model writes separately from operator; records a real host decision
+  ---
+  duration_ms: 1441.360989
+  type: 'test'
+  ...
+# Subtest: Alpha cost guard and compact Gemini prompt run through a real host with mock network
+ok 19 - Alpha cost guard and compact Gemini prompt run through a real host with mock network
+  ---
+  duration_ms: 579.261567
+  type: 'test'
+  ...
+1..19
+# tests 19
+# suites 0
+# pass 19
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 3629.561393

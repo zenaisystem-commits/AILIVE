@@ -1,0 +1,5 @@
+
+> @ai-living-world/simulation@2.0.0 verify:boundary
+> node scripts/verify-boundary.mjs
+
+Boundary: engine package contains one world, no retired UI and no broken imports.

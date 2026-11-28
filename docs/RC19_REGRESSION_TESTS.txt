@@ -1,0 +1,552 @@
+TAP version 13
+# (node:22870) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: real world host authorizes NPC greenery only when public construction exists; no extra resources
+ok 1 - real world host authorizes NPC greenery only when public construction exists; no extra resources
+  ---
+  duration_ms: 153.332908
+  type: 'test'
+  ...
+# Subtest: neighborhood-seating-v1: finite seeds, real worker minutes, stage growth, decay, maintenance, replant
+ok 2 - neighborhood-seating-v1: finite seeds, real worker minutes, stage growth, decay, maintenance, replant
+  ---
+  duration_ms: 3.48289
+  type: 'test'
+  ...
+# Subtest: neighborhood-pergola-v1: finite seeds, real worker minutes, stage growth, decay, maintenance, replant
+ok 3 - neighborhood-pergola-v1: finite seeds, real worker minutes, stage growth, decay, maintenance, replant
+  ---
+  duration_ms: 1.495941
+  type: 'test'
+  ...
+# Subtest: unbuilt or wrong blueprint site is not eligible; food seed reserve cannot be depleted
+ok 4 - unbuilt or wrong blueprint site is not eligible; food seed reserve cannot be depleted
+  ---
+  duration_ms: 0.8637
+  type: 'test'
+  ...
+# Subtest: working without domain presence, interruption and mutated event action is rejected
+ok 5 - working without domain presence, interruption and mutated event action is rejected
+  ---
+  duration_ms: 0.555566
+  type: 'test'
+  ...
+# Subtest: garden conservation counts each planted public bed as a spent finite seed
+ok 6 - garden conservation counts each planted public bed as a spent finite seed
+  ---
+  duration_ms: 1.265845
+  type: 'test'
+  ...
+# Subtest: public greenery only admits authenticated NPC actions; system and external callers cannot bypass it
+ok 7 - public greenery only admits authenticated NPC actions; system and external callers cannot bypass it
+  ---
+  duration_ms: 1.041307
+  type: 'test'
+  ...
+# (node:22932) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: alternative depot routes stay within verified pickup tiles and cannot bypass care
+ok 8 - alternative depot routes stay within verified pickup tiles and cannot bypass care
+  ---
+  duration_ms: 2.847204
+  type: 'test'
+  ...
+# Subtest: depot routing is restricted to explicit P07 verification mode
+ok 9 - depot routing is restricted to explicit P07 verification mode
+  ---
+  duration_ms: 1.853218
+  type: 'test'
+  ...
+# Subtest: restock volunteers keep a basic-needs reserve while kitchen food exists
+ok 10 - restock volunteers keep a basic-needs reserve while kitchen food exists
+  ---
+  duration_ms: 0.20564
+  type: 'test'
+  ...
+# Subtest: P07 host lets hungry residents eat before assigning a new depot run; reopen preserves receipts
+ok 11 - P07 host lets hungry residents eat before assigning a new depot run; reopen preserves receipts
+  ---
+  duration_ms: 6922.267376
+  type: 'test'
+  ...
+# Subtest: a short elective activity may delay precautionary restocking but never emergency supply
+ok 12 - a short elective activity may delay precautionary restocking but never emergency supply
+  ---
+  duration_ms: 0.255034
+  type: 'test'
+  ...
+# (node:22992) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: V1: approved catchment, founder mandate, delivery, physical work, real recharge and cold replay
+ok 13 - V1: approved catchment, founder mandate, delivery, physical work, real recharge and cold replay
+  ---
+  duration_ms: 6344.854637
+  type: 'test'
+  ...
+# Subtest: V2: approved catchment, founder mandate, delivery, physical work, real recharge and cold replay
+ok 14 - V2: approved catchment, founder mandate, delivery, physical work, real recharge and cold replay
+  ---
+  duration_ms: 5730.23459
+  type: 'test'
+  ...
+# Subtest: approved project waits for consenting willing founders; a different founder mandate does not grant authority
+ok 15 - approved project waits for consenting willing founders; a different founder mandate does not grant authority
+  ---
+  duration_ms: 0.790049
+  type: 'test'
+  ...
+# Subtest: V2 can recruit a physical helper for an empty stranded canister; legacy cannot
+ok 16 - V2 can recruit a physical helper for an empty stranded canister; legacy cannot
+  ---
+  duration_ms: 5.825415
+  type: 'test'
+  ...
+# Subtest: relay does not chase a moving holder, send several helpers or enter a private room
+ok 17 - relay does not chase a moving holder, send several helpers or enter a private room
+  ---
+  duration_ms: 0.672151
+  type: 'test'
+  ...
+# Subtest: new transport never claims an already committed paid worker in V2
+ok 18 - new transport never claims an already committed paid worker in V2
+  ---
+  duration_ms: 0.874816
+  type: 'test'
+  ...
+# Subtest: only V2 gives a bounded empty-canister return window, urgent needs still cancel
+ok 19 - only V2 gives a bounded empty-canister return window, urgent needs still cancel
+  ---
+  duration_ms: 1.917885
+  type: 'test'
+  ...
+# Subtest: early voluntary shopping requires real wallet, stock, proximity and a capable seller
+ok 20 - early voluntary shopping requires real wallet, stock, proximity and a capable seller
+  ---
+  duration_ms: 10.598346
+  type: 'test'
+  ...
+# Subtest: P16 chooses one provisioning action from own stock, kitchen and market
+ok 21 - P16 chooses one provisioning action from own stock, kitchen and market
+  ---
+  duration_ms: 12.152765
+  type: 'test'
+  ...
+# Subtest: the same early purchase changes with the buyer’s own meal evidence and revises after a contrary outcome
+ok 22 - the same early purchase changes with the buyer’s own meal evidence and revises after a contrary outcome
+  ---
+  duration_ms: 37.63524
+  type: 'test'
+  ...
+# Subtest: in the real P07 topology, a funded customer must travel to the counter before a buy action
+ok 23 - in the real P07 topology, a funded customer must travel to the counter before a buy action
+  ---
+  duration_ms: 1.232284
+  type: 'test'
+  ...
+# Subtest: market read model exposes only actual shift and receipt times
+ok 24 - market read model exposes only actual shift and receipt times
+  ---
+  duration_ms: 0.380172
+  type: 'test'
+  ...
+# Subtest: read-only market demand explains the absence or presence of an actual possible buyer
+ok 25 - read-only market demand explains the absence or presence of an actual possible buyer
+  ---
+  duration_ms: 17.081771
+  type: 'test'
+  ...
+# Subtest: a funded buyer travels to the counter while the confirmed seller is still approaching
+ok 26 - a funded buyer travels to the counter while the confirmed seller is still approaching
+  ---
+  duration_ms: 0.791631
+  type: 'test'
+  ...
+# Subtest: an imminent basic need prevents accepting an optional sales shift
+ok 27 - an imminent basic need prevents accepting an optional sales shift
+  ---
+  duration_ms: 2.700353
+  type: 'test'
+  ...
+# Subtest: market diagnostics distinguish a reserved customer route from a blocked counter
+ok 28 - market diagnostics distinguish a reserved customer route from a blocked counter
+  ---
+  duration_ms: 1.304833
+  type: 'test'
+  ...
+# Subtest: an unfunded customer does not trigger route searches, and an apple-only balance still enables buying
+ok 29 - an unfunded customer does not trigger route searches, and an apple-only balance still enables buying
+  ---
+  duration_ms: 1.474979
+  type: 'test'
+  ...
+# Subtest: market diagnostics do not mistake busy, traveling customers for blocked physical paths
+ok 30 - market diagnostics do not mistake busy, traveling customers for blocked physical paths
+  ---
+  duration_ms: 0.290587
+  type: 'test'
+  ...
+# Subtest: a short free walk can inform staffing without advancing or redirecting its buyer
+ok 31 - a short free walk can inform staffing without advancing or redirecting its buyer
+  ---
+  duration_ms: 3.193685
+  type: 'test'
+  ...
+# Subtest: a normal autonomous tick volunteers an eligible seller and sends a funded buyer toward the counter
+ok 32 - a normal autonomous tick volunteers an eligible seller and sends a funded buyer toward the counter
+  ---
+  duration_ms: 0.854576
+  type: 'test'
+  ...
+# Subtest: a single voluntary-task arbiter considers a real market opportunity before assigning garden or paid work
+ok 33 - a single voluntary-task arbiter considers a real market opportunity before assigning garden or paid work
+  ---
+  duration_ms: 1.650293
+  type: 'test'
+  ...
+# Subtest: a live policy dispatch executes only the seller picked by the shared arbiter
+ok 34 - a live policy dispatch executes only the seller picked by the shared arbiter
+  ---
+  duration_ms: 1.345614
+  type: 'test'
+  ...
+# Subtest: an ongoing sales shift ends through a domain action when hunger becomes urgent
+ok 35 - an ongoing sales shift ends through a domain action when hunger becomes urgent
+  ---
+  duration_ms: 0.308304
+  type: 'test'
+  ...
+# Subtest: short encounters still respect forecast toilet and hygiene needs
+ok 36 - short encounters still respect forecast toilet and hygiene needs
+  ---
+  duration_ms: 0.822688
+  type: 'test'
+  ...
+# Subtest: market staffing diagnosis separates missing buyers, protected rest, and voluntary staff
+ok 37 - market staffing diagnosis separates missing buyers, protected rest, and voluntary staff
+  ---
+  duration_ms: 3.219043
+  type: 'test'
+  ...
+# Subtest: market dispatch uses the same opt-in learning gate, only at the counter
+ok 38 - market dispatch uses the same opt-in learning gate, only at the counter
+  ---
+  duration_ms: 1.485225
+  type: 'test'
+  ...
+# Subtest: A5: paired own, completed meals change food strategy; ablation removes the effect
+ok 39 - A5: paired own, completed meals change food strategy; ablation removes the effect
+  ---
+  duration_ms: 1.629061
+  type: 'test'
+  ...
+# Subtest: A5: contrary meal outcome invalidates earlier experience, later evidence can recover
+ok 40 - A5: contrary meal outcome invalidates earlier experience, later evidence can recover
+  ---
+  duration_ms: 0.233552
+  type: 'test'
+  ...
+# Subtest: A5: the same contract requires a genuine lower purchase price at market
+ok 41 - A5: the same contract requires a genuine lower purchase price at market
+  ---
+  duration_ms: 0.170276
+  type: 'test'
+  ...
+# Subtest: A5: invalid contexts and unoffered strategies fail closed; input remains immutable
+ok 42 - A5: invalid contexts and unoffered strategies fail closed; input remains immutable
+  ---
+  duration_ms: 0.511039
+  type: 'test'
+  ...
+# Subtest: A5 physical chain: genuine consumption leads to a different legal TAKE and correct resource balance
+ok 43 - A5 physical chain: genuine consumption leads to a different legal TAKE and correct resource balance
+  ---
+  duration_ms: 2.860284
+  type: 'test'
+  ...
+# Subtest: A5 physical counterevidence makes a resident revert to conservative pantry food
+ok 44 - A5 physical counterevidence makes a resident revert to conservative pantry food
+  ---
+  duration_ms: 0.72433
+  type: 'test'
+  ...
+# (node:23136) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: A5 host stays fail-closed on invalid learning mode
+ok 45 - A5 host stays fail-closed on invalid learning mode
+  ---
+  duration_ms: 166.435362
+  type: 'test'
+  ...
+# Subtest: DEV68e2 autonomous food projection falls back to raw produce or cold recipes when the stove is down
+ok 46 - DEV68e2 autonomous food projection falls back to raw produce or cold recipes when the stove is down
+  ---
+  duration_ms: 1.002949
+  type: 'test'
+  ...
+# Subtest: water station accepts a confirmed idle neighbor, not a far tile
+ok 47 - water station accepts a confirmed idle neighbor, not a far tile
+  ---
+  duration_ms: 1.633597
+  type: 'test'
+  ...
+# Subtest: water station approach chooses a reachable, unoccupied neighboring tile
+ok 48 - water station approach chooses a reachable, unoccupied neighboring tile
+  ---
+  duration_ms: 2.610808
+  type: 'test'
+  ...
+# Subtest: water collection goes to actual cabinet rather than tank
+ok 49 - water collection goes to actual cabinet rather than tank
+  ---
+  duration_ms: 2.714974
+  type: 'test'
+  ...
+# Subtest: water pump starts from adjacent tile when exact station is occupied
+ok 50 - water pump starts from adjacent tile when exact station is occupied
+  ---
+  duration_ms: 1.881882
+  type: 'test'
+  ...
+# Subtest: water pumping observation requires physical presence throughout the task
+ok 51 - water pumping observation requires physical presence throughout the task
+  ---
+  duration_ms: 0.275795
+  type: 'test'
+  ...
+# Subtest: blocked cabinet access triggers alternative real storage-adjacent tile
+ok 52 - blocked cabinet access triggers alternative real storage-adjacent tile
+  ---
+  duration_ms: 1.63507
+  type: 'test'
+  ...
+# Subtest: current project respects architecture manifest
+ok 53 - current project respects architecture manifest
+  ---
+  duration_ms: 79.123411
+  type: 'test'
+  ...
+# Subtest: legal read-model domain import is allowed
+ok 54 - legal read-model domain import is allowed
+  ---
+  duration_ms: 4.760723
+  type: 'test'
+  ...
+# Subtest: domain cannot import host or persistence
+ok 55 - domain cannot import host or persistence
+  ---
+  duration_ms: 3.762912
+  type: 'test'
+  ...
+# Subtest: host policies cannot touch raw SQLite or WorldStore
+ok 56 - host policies cannot touch raw SQLite or WorldStore
+  ---
+  duration_ms: 2.808235
+  type: 'test'
+  ...
+# Subtest: unregistered browser import and generated paths cannot silently bypass checks
+ok 57 - unregistered browser import and generated paths cannot silently bypass checks
+  ---
+  duration_ms: 2.822066
+  type: 'test'
+  ...
+# Subtest: browser imports are resolved through the documented HTTP asset alias
+ok 58 - browser imports are resolved through the documented HTTP asset alias
+  ---
+  duration_ms: 2.709867
+  type: 'test'
+  ...
+# Subtest: compiled runtime imports need a real TypeScript source in the owning block
+ok 59 - compiled runtime imports need a real TypeScript source in the owning block
+  ---
+  duration_ms: 4.711589
+  type: 'test'
+  ...
+# Subtest: new production folders are not silently outside the architecture
+ok 60 - new production folders are not silently outside the architecture
+  ---
+  duration_ms: 2.760013
+  type: 'test'
+  ...
+# Subtest: critical boundaries are not widened by a policy edit
+ok 61 - critical boundaries are not widened by a policy edit
+  ---
+  duration_ms: 0.735747
+  type: 'test'
+  ...
+# Subtest: deleting an entrypoint protection does not open its module
+ok 62 - deleting an entrypoint protection does not open its module
+  ---
+  duration_ms: 0.550058
+  type: 'test'
+  ...
+# Subtest: additional privileged importers are explicitly denied
+ok 63 - additional privileged importers are explicitly denied
+  ---
+  duration_ms: 0.265049
+  type: 'test'
+  ...
+# Subtest: new raw sqlite readers cannot be authorized by editing JSON alone
+ok 64 - new raw sqlite readers cannot be authorized by editing JSON alone
+  ---
+  duration_ms: 0.188724
+  type: 'test'
+  ...
+# Subtest: narrowing critical permissions remains possible
+ok 65 - narrowing critical permissions remains possible
+  ---
+  duration_ms: 0.170546
+  type: 'test'
+  ...
+# Subtest: water recovery diagnostic access is exact, not a directory-wide permission
+ok 66 - water recovery diagnostic access is exact, not a directory-wide permission
+  ---
+  duration_ms: 0.23256
+  type: 'test'
+  ...
+# Subtest: compiled runtime requires zero cycles; editing allowances cannot waive the gate
+ok 67 - compiled runtime requires zero cycles; editing allowances cannot waive the gate
+  ---
+  duration_ms: 3.234016
+  type: 'test'
+  ...
+# Subtest: current compiled runtime is acyclic
+ok 68 - current compiled runtime is acyclic
+  ---
+  duration_ms: 11.501765
+  type: 'test'
+  ...
+# Subtest: host action capabilities cannot be imported by arbitrary production policies
+ok 69 - host action capabilities cannot be imported by arbitrary production policies
+  ---
+  duration_ms: 0.181293
+  type: 'test'
+  ...
+# Subtest: current host wiring and negative generic submit / raw NPC bypasses
+ok 70 - current host wiring and negative generic submit / raw NPC bypasses
+  ---
+  duration_ms: 1.821341
+  type: 'test'
+  ...
+# Subtest: HTTP admission ownership cannot be widened or removed in architecture configuration
+ok 71 - HTTP admission ownership cannot be widened or removed in architecture configuration
+  ---
+  duration_ms: 0.170286
+  type: 'test'
+  ...
+# Subtest: actual production source is wired only to the two decision ports
+ok 72 - actual production source is wired only to the two decision ports
+  ---
+  duration_ms: 2.428644
+  type: 'test'
+  ...
+# Subtest: accidental access to another branch is caught at build time
+ok 73 - accidental access to another branch is caught at build time
+  ---
+  duration_ms: 2.107972
+  type: 'test'
+  ...
+# Subtest: raw world wiring is rejected
+ok 74 - raw world wiring is rejected
+  ---
+  duration_ms: 1.505716
+  type: 'test'
+  ...
+# Subtest: expansive scope policy cannot become authority
+ok 75 - expansive scope policy cannot become authority
+  ---
+  duration_ms: 1.028097
+  type: 'test'
+  ...
+# Subtest: real operational dispatcher wiring passes
+ok 76 - real operational dispatcher wiring passes
+  ---
+  duration_ms: 7.692774
+  type: 'test'
+  ...
+# Subtest: cross-branch mutation is rejected by source check
+ok 77 - cross-branch mutation is rejected by source check
+  ---
+  duration_ms: 3.706096
+  type: 'test'
+  ...
+# Subtest: unbounded raw world dispatcher call is rejected
+ok 78 - unbounded raw world dispatcher call is rejected
+  ---
+  duration_ms: 1.678606
+  type: 'test'
+  ...
+# Subtest: file edits cannot silently expand operational policy
+ok 79 - file edits cannot silently expand operational policy
+  ---
+  duration_ms: 1.331593
+  type: 'test'
+  ...
+# Subtest: all new production dispatch call sites reject raw world
+ok 80 - all new production dispatch call sites reject raw world
+  ---
+  duration_ms: 4.675224
+  type: 'test'
+  ...
+# Subtest: an additional aliased or wrong-port invocation cannot evade the wiring guard
+ok 81 - an additional aliased or wrong-port invocation cannot evade the wiring guard
+  ---
+  duration_ms: 1.674179
+  type: 'test'
+  ...
+# Subtest: all five supply host entrypoints reject bypass and w alias is checked
+ok 82 - all five supply host entrypoints reject bypass and w alias is checked
+  ---
+  duration_ms: 7.247784
+  type: 'test'
+  ...
+# Subtest: food dispatcher first arguments and both callback bindings are fail-closed
+ok 83 - food dispatcher first arguments and both callback bindings are fail-closed
+  ---
+  duration_ms: 7.935279
+  type: 'test'
+  ...
+# Subtest: all seven work dispatcher bindings reject a raw world argument
+ok 84 - all seven work dispatcher bindings reject a raw world argument
+  ---
+  duration_ms: 5.262658
+  type: 'test'
+  ...
+# Subtest: all four furnishing and residency dispatchers reject a raw world argument
+ok 85 - all four furnishing and residency dispatchers reject a raw world argument
+  ---
+  duration_ms: 3.66912
+  type: 'test'
+  ...
+# Subtest: current governance dispatcher has only explicitly granted world methods
+ok 86 - current governance dispatcher has only explicitly granted world methods
+  ---
+  duration_ms: 2.049293
+  type: 'test'
+  ...
+# Subtest: future accidental raw-world access is detected before delivery
+ok 87 - future accidental raw-world access is detected before delivery
+  ---
+  duration_ms: 1.611004
+  type: 'test'
+  ...
+# Subtest: direct host bypass is rejected
+ok 88 - direct host bypass is rejected
+  ---
+  duration_ms: 1.292555
+  type: 'test'
+  ...
+# Subtest: a permissive replacement policy is rejected
+ok 89 - a permissive replacement policy is rejected
+  ---
+  duration_ms: 0.953264
+  type: 'test'
+  ...
+1..89
+# tests 89
+# suites 0
+# pass 89
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 12933.786545

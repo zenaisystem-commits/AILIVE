@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "profile": "full",
+  "startedAt": "2026-11-26T19:01:18.071Z",
+  "nodeVersion": "v22.16.0",
+  "project": "AILIVEA",
+  "status": "PASS",
+  "steps": [
+    {
+      "id": "runtime",
+      "label": "Laufzeit- und Frame-Regressionen",
+      "status": "PASS",
+      "exitCode": 0,
+      "durationMs": 1348,
+      "tests": 28,
+      "passed": 28,
+      "failed": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "id": "recovery",
+      "label": "Aufgabenunterbrechung und Wiederaufnahme",
+      "status": "PASS",
+      "exitCode": 0,
+      "durationMs": 309,
+      "tests": 11,
+      "passed": 11,
+      "failed": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "id": "visits",
+      "label": "Externe Besuchskontrakte",
+      "status": "PASS",
+      "exitCode": 0,
+      "durationMs": 1349,
+      "tests": 1,
+      "passed": 1,
+      "failed": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "id": "residency",
+      "label": "Aufnahme und Kandidaten",
+      "status": "PASS",
+      "exitCode": 0,
+      "durationMs": 624,
+      "tests": 12,
+      "passed": 12,
+      "failed": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "id": "housing",
+      "label": "Wohneinheiten",
+      "status": "PASS",
+      "exitCode": 0,
+      "durationMs": 633,
+      "tests": 8,
+      "passed": 8,
+      "failed": 0,
+      "timedOut": false,
+      "interrupted": false
+    }
+  ],
+  "warning": "PASS covers only the named profile. Full duration longruns are never implied by a quick or full run.",
+  "elapsedMs": 4263,
+  "summary": {
+    "executedSteps": 5,
+    "plannedSteps": 5,
+    "reportedTests": 60,
+    "reportedPassed": 60,
+    "reportedFailed": 0
+  },
+  "logfile": "/mnt/data/rc20_work/AI_Living_World/test-reports/rc21-tail2/2026-11-26T19-01-18-071Z-33334-full.log",
+  "finishedAt": "2026-11-26T19:01:22.350Z"
+}

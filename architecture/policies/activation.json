@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "purpose": "Auditable activation gates for existing decision loops. The active defaults are unchanged; persisted governance remains authoritative.",
+  "gates": {
+    "governance": "PERSISTED_GOVERNANCE",
+    "settlement": "AUTO_DEVELOPMENT_WITH_ARBITRATION",
+    "goalPilot": "OPT_IN_GOAL_PILOT",
+    "residency": "AUTO_DEVELOPMENT_ACTIVE_LAYOUT",
+    "catchment": "AUTO_DEVELOPMENT_ACTIVE_LAYOUT",
+    "needDecisions": "OPT_IN_NEEDS_ACTIVE_LAYOUT"
+  },
+  "compatibility": {
+    "worldState": "UNCHANGED",
+    "existingSaves": "NO_MIGRATION",
+    "activeLauncherDefaults": "UNCHANGED",
+    "authority": "READ_ONLY_GATES_NOT_PERMISSIONS"
+  }
+}

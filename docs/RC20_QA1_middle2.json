@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "profile": "full",
+  "startedAt": "2026-11-26T18:59:59.287Z",
+  "nodeVersion": "v22.16.0",
+  "project": "AILIVEA",
+  "status": "INTERRUPTED",
+  "steps": [
+    {
+      "id": "map-expansion",
+      "label": "Kartengrenzen, Navigation und Neustart",
+      "status": "PASS",
+      "exitCode": 0,
+      "durationMs": 2477,
+      "tests": 1,
+      "passed": 1,
+      "failed": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "id": "city-construction-integration",
+      "label": "Echter Stadtbau mit Zustimmung, Lieferungen, Arbeit und Replay",
+      "status": "PASS",
+      "exitCode": 0,
+      "durationMs": 83356,
+      "tests": 1,
+      "passed": 1,
+      "failed": 0,
+      "timedOut": false,
+      "interrupted": false
+    },
+    {
+      "id": "grocery-construction",
+      "label": "Lebensmittelladen: bezahlte Baustoffe, Bauarbeit und Kaltstart",
+      "status": "INTERRUPTED",
+      "exitCode": 130,
+      "durationMs": 18137,
+      "tests": null,
+      "passed": null,
+      "failed": null,
+      "timedOut": false,
+      "interrupted": true
+    }
+  ],
+  "warning": "PASS covers only the named profile. Full duration longruns are never implied by a quick or full run.",
+  "elapsedMs": 103970,
+  "summary": {
+    "executedSteps": 3,
+    "plannedSteps": 8,
+    "reportedTests": 2,
+    "reportedPassed": 2,
+    "reportedFailed": 0
+  },
+  "logfile": "/mnt/data/rc20_work/AI_Living_World/test-reports/rc21-middle2/2026-11-26T18-59-59-291Z-32516-full.log",
+  "finishedAt": "2026-11-26T19:01:43.279Z"
+}

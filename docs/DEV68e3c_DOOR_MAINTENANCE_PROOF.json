@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "door": "front-door",
+  "registeredDoors": 17,
+  "initial": 120,
+  "confirmedChanges": 60,
+  "beforeMaintenance": 60,
+  "afterMaintenance": 120,
+  "afterTwoChanges": 118,
+  "driverRemaining": 34,
+  "materialConsumed": 1,
+  "midwayJournal": {
+    "stateHash": "b8f4dcb6a149be03d6a252eb344297631287b8fc51e83589642a0724eb835ebf",
+    "version": 692,
+    "events": 692
+  },
+  "journal": {
+    "stateHash": "e3fc2b5f8d070e5e158c55f1e3909fcb139d12e1446bc79fb0abd148efc555a2",
+    "version": 708,
+    "events": 708
+  },
+  "simMinute": 784
+}

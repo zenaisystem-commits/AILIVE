@@ -1,0 +1,136 @@
+{
+  "profile": "ALPHA_HOME_V1",
+  "seed": 17,
+  "verifiedThroughMinutes": 1170,
+  "days": [
+    {
+      "day": 1,
+      "elapsedMinutes": 1170,
+      "fullDay": false,
+      "withinVerifiedPrefix": true,
+      "foodEnd": 7,
+      "waterEnd": 64,
+      "cashEndCents": 76360,
+      "earnedDeltaCents": 16800,
+      "minSampledFood": 3,
+      "minSampledWater": 49,
+      "maxSampledHunger": 85
+    }
+  ],
+  "observedShortages": {
+    "emptyFood": {
+      "count": 0,
+      "observations": 0,
+      "longest": null,
+      "episodes": []
+    },
+    "emptyWaterTank": {
+      "count": 0,
+      "observations": 0,
+      "longest": null,
+      "episodes": []
+    },
+    "emptyTankWithSourceWater": {
+      "count": 0,
+      "observations": 0,
+      "longest": null,
+      "episodes": []
+    },
+    "highHunger": {
+      "count": 0,
+      "observations": 0,
+      "longest": null,
+      "episodes": []
+    },
+    "byFood": {
+      "apple": {
+        "count": 0,
+        "observations": 0,
+        "longest": null,
+        "episodes": []
+      },
+      "bread": {
+        "count": 2,
+        "observations": 24,
+        "longest": {
+          "firstMinute": 555,
+          "lastMinute": 765,
+          "observations": 15,
+          "spanMinutes": 210
+        },
+        "episodes": [
+          {
+            "firstMinute": 555,
+            "lastMinute": 765,
+            "observations": 15,
+            "spanMinutes": 210
+          },
+          {
+            "firstMinute": 1095,
+            "lastMinute": 1215,
+            "observations": 9,
+            "spanMinutes": 120
+          }
+        ]
+      }
+    }
+  },
+  "technicalStatus": "NOT_FULLY_VERIFIED",
+  "requestedMinutes": 10080,
+  "elapsedMinutes": 1170,
+  "events": 8361,
+  "coldReopens": 5,
+  "samples": 79,
+  "food": {
+    "start": 8,
+    "end": 7,
+    "minSampled": 3,
+    "emptySamples": 0
+  },
+  "water": {
+    "start": 80,
+    "end": 64,
+    "minSampled": 49,
+    "emptySamples": 0
+  },
+  "finance": {
+    "startCents": 60000,
+    "endCents": 76360,
+    "earnedDeltaCents": 16800
+  },
+  "maxSampledHunger": 85,
+  "highHungerSamples": 0,
+  "residents": {
+    "jonas": {
+      "maxHunger": 79,
+      "highHungerSamples": 0,
+      "minEnergy": 36
+    },
+    "lea": {
+      "maxHunger": 79,
+      "highHungerSamples": 0,
+      "minEnergy": 51
+    },
+    "mia": {
+      "maxHunger": 77,
+      "highHungerSamples": 0,
+      "minEnergy": 47
+    },
+    "nora": {
+      "maxHunger": 85,
+      "highHungerSamples": 0,
+      "minEnergy": 49
+    },
+    "sarah": {
+      "maxHunger": 81,
+      "highHungerSamples": 0,
+      "minEnergy": 51
+    },
+    "tim": {
+      "maxHunger": 76,
+      "highHungerSamples": 0,
+      "minEnergy": 42
+    }
+  },
+  "scope": "Derived from recorded samples and reported cold-reopen proofs, not an independent replay. Sampled minima are not continuous minima. No welfare pass implied."
+}

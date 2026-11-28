@@ -1,0 +1,18 @@
+# DEV39b – Automatisierte Evidenz- und Hypothesenanalyse
+
+Basis: frisch entpacktes DEV39. Simulationskern, Mind, Memory, Renderer, Dashboard und öffentliche API unverändert.
+
+## Umsetzung
+- Agenten-Leitstelle → Offene Forschungsaufträge → Journal untersuchen. Ausdrücklich bestätigter separater Journal-Arbeitsplan mit anschließender Startfreigabe. Bestehende Arbeitspläne erhalten keine Journalberechtigung (fehlendes Feld wird als false gelesen). Pro Revision und Modus ein nicht abgebrochener Plan.
+- Vier persistente Schritte: Auftrag prüfen, Laufanker prüfen, autorisierte Journalanalyse, Zusammenfassung. Die Quellensuche bleibt ein separater normaler Arbeitsplan. Journalanalyse wartet auf beendeten Betrieb und nutzt die vorhandene Betriebssperre und den ausschließlich lesenden SQLite-Zugriff. Bei nicht vorhandener oder unsicherer Datenbank wird der Plan blockiert.
+- Automatische lokale Suche im letzten Fenster von maximal 100 Ereignissen der zum Ausführungszeitpunkt aktuellen Welt. Begrenzte Schlagwort- und Synonymerkennung aus Titel, Kontext und Reproduktion; keine freien SQL-Abfragen, Modellaufrufe oder Schreibzugriffe. Bei fehlenden Treffern keine Hypothesenbewertung. Die Auswahl bevorzugt passende Aktionsketten, sucht einen dokumentierten anderen Ausgang derselben Aktion desselben Akteurs und kann explizite Intent-Evidenz aus dem Fenster berücksichtigen. Vergleich ist keine kontrollierte Gegenprobe. Zwei regelbasierte, unbestätigte Alternativhypothesen, nächster Prüfschritt.
+- Dauerhafte Textbelege in der bestehenden privaten Arbeitsplanablage (Revision, Zeit, Journalstand, Fenstergrenzen, Fenster-SHA-256, maximal vier Ereignisse mit Sequenz und SHA-256). Historische Laufanker werden niemals automatisch dem aktuellen Weltjournal zugeordnet. Keine Vollständigkeits- oder Kausalitätsbehauptung.
+- Enger Journalmodul-Zugriff explizit um research-jobs.mjs erweitert; Architekturmanifest und Code-Ceiling entsprechend angepasst. Keine Änderung der SQLite-Freigaben.
+
+## Abnahme
+`node --test tools/studio/*.test.mjs tools/developer-agent/alpha-research-agent.test.mjs tools/alpha-observation.test.mjs tools/check-architecture.test.mjs`: 106/106 bestanden, 0 fehlgeschlagen, 0 übersprungen, 18,27 s.
+Vier neue gezielte Tests: dokumentierter Kontrast und SHA-256-Belege, begrenztes Fenster und keine historische Zuordnung, persistente explizit autorisierte Journalaufgabe mit Warteverhalten und unveränderter DB, rückwärtskompatible Berechtigungen und fehlende DB. Erweiterter echter Studio-Integrationstest: Alpha startet mit sechs Bewohnern, sauberer Stopp, Journalauftrag über authentifizierte API gestartet und vom Hintergrunddienst abgeschlossen; Journalstand stimmt mit der manuellen Abfrage überein, DB-Hash bleibt gleich. Gegenhypothesen und Kontrast mit synthetischen Fixtures geprüft, nicht als bestätigter realer Simulationsbefund.
+Architekturprüfung: 332 Produktionsdateien, 29 erlaubte Abhängigkeitskanten, keine Verletzung. Runtime-Fingerprint: 127 Module.
+
+## Grenzen
+Nur letztes Fenster der aktuellen beendeten Welt, keine automatische Mehrfenstersuche, generationsspezifische Weltidentität oder vollständige Replay-Signaturverifikation. Heuristische Auswahl und feste Hypothesentexte, keine freie KI-Ursachenforschung; keine kontrollierten Experimente. Belege sind lesbarer Text in der Auftragsablage, keine separate strukturierte Evidenzdatenbank. Frühere Belege werden nicht automatisch nach Weltwechsel neu verifiziert. Normale Betriebs- und Dateirechte bleiben unverändert. Browserdarstellung, echte Provider, Docker, vollständige Quick-Suite und Langzeitlauf nicht durchgeführt.

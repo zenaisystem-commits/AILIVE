@@ -1,0 +1,28 @@
+# AI Living World – kooperative Navigation und Kanister-Rückgabe (19.11.2026)
+
+## Ausgangspunkt und Ziel
+
+Fortsetzung des unveränderten *Wasser & Stabilität*-Projektpakets. Eine einzige kanonische Welt, SQLite-Journal und autorisierte NPC-Aktionen bleiben erhalten. Es gibt keinen existierenden Nutzer-Spielstand; alle Datenbanken der Prüfung sind ausdrücklich Testkopien. Vorheriger reproduzierter Fehler in Seed 73: Jonas lieferte zehn Wassereinheiten, blieb mit dem leeren Kanister am belegten Vorratsschrank hängen und brach bei Simulationsminute 1131 (`PAUSED / ROUTE_TIMEOUT`) ab.
+
+## Geprüfte Änderungen
+
+1. `simulation/src/core/domain-local-space.ts`: Navigation **V3** ermöglicht einem untätigen, verfügbaren Bewohner, auf einen tatsächlich blockierten Weg einer anderen Person zu reagieren. `cooperativeIdleYield` prüft, ob der Bewohner nach einem **realen kardinalen Schritt** einen gültigen Weg für den anderen freimacht. Zielkacheln anderer laufender Wege, geschlossene Türen, Kollisionen, private Räume und Care-Reservierungen werden nicht übergangen. Der ausweichende Bewohner erhält eine normale `LocalGoalChosenV2`-Absicht (`reason=YIELD`) mit einem regulären `LOCAL_STEP`. Keine Teleportation, direkte Mutation des fremden Bewegungsziels oder erfundene Erfüllung.
+2. `simulation/sandbox-web/house-layout.mjs` + `house-fixture.mjs`: Neue Seeds optieren in V3. Bestehende V2-Journale verbleiben bei ihrem ursprünglichen V2-Verhalten. Bei optional fehlender Home-Recovery-Konfiguration gibt es keinen unkontrollierten Zugriff.
+3. `simulation/sandbox-web/house-seed-compat.mjs` + `server.mjs`: Vor dem Öffnen einer vorhandenen Welt wird **nur lesend** mit dem gespeicherten *kanonischen Seed* verglichen. Unterstützt werden ausschließlich der aktuelle V3-Seed und der belegte, exakt passende V2-Seed desselben Weltlayouts. Fremde/unbekannte Seeds führen zu einem klaren Fehler statt automatischem Reset, Migration oder Welt-Fork. Keine Änderung an `WorldStore.bootstrapWorld`.
+4. `simulation/sandbox-web/house-supply-policy.mjs` + `water-station-approach.mjs`: Ein blockierter Standard-Zugang am Vorratsschrank kann auf eine tatsächlich erreichbare und unbesetzte Nachbarkachel des **wirklichen Schrankstandorts** ausweichen. `PROPERTY_STORE` / `PROPERTY_TAKE` passieren weiterhin nur durch den bestehenden kanonischen Positions- und Eigentumsvertrag. Die Wahl eines alternativen Standorts bedeutet noch keine erfolgreiche Übergabe; die Aktion muss vom WorldStore bestätigt werden.
+
+## Tatsächlich durchgeführte Tests
+
+- `cd simulation && npm run check`: Build + Boundary-Check + World-Verifikation bestanden, **39/39 Welt-/Integrationstests**, **6/6 Foundation-Tests**, **24/24 Regressionstests** = **69/69**.
+- `node --test mind/service.test.mjs mind/autonomous-day.test.mjs dashboard/clock.test.mjs`: **13/13** Tests mit lokalen Stub-Providern, keine bezahlten API-Anfragen.
+- `cd simulation && node --test scripts/verify-long-run-resume.test.mjs scripts/verify-long-run-audit.test.mjs scripts/verify-long-run-fairness.test.mjs`: **4/4**.
+- Neue gezielte Navigations-Regressionen prüfen tatsächliches Freimachen einer Kachel, V2-Bestandsschutz, niedrige Energie, bereits reservierte Ausweichziele und fehlende optionale Home-Recovery-Konfiguration. Der Vorratsschrank-Zugang wird zusätzlich per `water-station-access.test.mjs` überprüft.
+- Die alte V2-Test-SQLite bei Minute **1140** (`Seed 73, 4544 Events`) wurde mit der **neuen** Runtime geöffnet, vollständig verifiziert: **Welt-Hash `7d3e724e4bb292427e535a182b398fade08ed9dfd39051e0169573d3cb3b60a2`**. Die Datenbank blieb beim Öffnen und Audit **bytegleich**. Kein Seed-Upgrade.
+- **Reproduktion des Wasser-Rückweges**, unter kontrollierter Fortsetzung einer Kopie des bisherigen Seed-73-Fixtures von Minute **1020** bis **1140** (zwei 60-Minuten-HTTP-Aufrufe). Bestätigte Historie: `EXTRACTED` Minute **1037** (zehn Einheiten), `DEPOSITED` Minute **1102** (zehn Einheiten), anschließend **`COMPLETED` Minute 1113**. Bei Minute 1140 befand sich der Kanister wieder im Schrank (`STORAGE / house-cabinet`), nicht bei Jonas. Die alte Version hatte stattdessen `PAUSED / ROUTE_TIMEOUT` bei Minute 1131. Das neue Journal enthält **4601 Ereignisse**, vollständig erfolgreich verifiziert, Hash **`1ef8bb96ad79834572e8e4d35c4c06729866318d430de8931854901390219e1b`**. Cold-Reopen lieferte exakt den gleichen Hash, keine Byteänderung am SQLite-File.
+
+## Grenzen und nächste Schritte
+
+- Der kontrollierte Kanister-Test verwendet eine **V2-Testwelt**; er belegt die neue alternative Schrankposition im echten Ablauf. Die **neue V3-Ausweichregel** wurde mit gezielten deterministischen Bewegungstests, nicht bereits mit einem vollständigen 72-Stunden-Weltszenario validiert. Insbesondere ist ein Stillstand eines Dritten nicht immer ein sozialer Dialog oder eine Aufforderung zum Ausweichen: Bisher erfolgt eine automatische lokale Kooperation bei einem Planungstermin.
+- Ein vollständig erfolgreicher **72h × 3 Seeds**-Langlauf liegt noch nicht vor. Auch die lange Replay-CPU-Kurve, mehrtägige Ressourcen-Zyklen und der echte externe KI-End-to-End-Test mit ausdrücklichem Kostenlimit bleiben offen.
+- Das alte Langlauf-Fixture trägt den ursprünglichen Runtime-Fingerprint. Der Langlaufprüfer soll es **nicht** stillschweigend als neu zertifizierte V3-Langlaufserie akzeptieren. Für eine neue vollständige V3-Abnahme neue isolierte Fixturedatenbanken verwenden.
+- Sinnvolle nächste Arbeit: kooperative Hindernisreaktionen in echten längeren V3-Simulationen messen (`YIELD`, `WAIT_BLOCKED`, `ABORT_BLOCKED`, tatsächliche Folgeaktion), dann erst weitergehende interaktive Lösungen (bitten, warten, Abstand halten), Replay-Performance und 72-Stunden-Multiseed-Läufe.

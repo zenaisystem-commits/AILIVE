@@ -1,0 +1,76 @@
+TAP version 13
+# Subtest: real operational dispatcher wiring passes
+ok 1 - real operational dispatcher wiring passes
+  ---
+  duration_ms: 9.299447
+  type: 'test'
+  ...
+# Subtest: cross-branch mutation is rejected by source check
+ok 2 - cross-branch mutation is rejected by source check
+  ---
+  duration_ms: 3.905879
+  type: 'test'
+  ...
+# Subtest: unbounded raw world dispatcher call is rejected
+ok 3 - unbounded raw world dispatcher call is rejected
+  ---
+  duration_ms: 1.828713
+  type: 'test'
+  ...
+# Subtest: file edits cannot silently expand operational policy
+ok 4 - file edits cannot silently expand operational policy
+  ---
+  duration_ms: 1.674171
+  type: 'test'
+  ...
+# Subtest: all new production dispatch call sites reject raw world
+ok 5 - all new production dispatch call sites reject raw world
+  ---
+  duration_ms: 5.12866
+  type: 'test'
+  ...
+# Subtest: an additional aliased or wrong-port invocation cannot evade the wiring guard
+ok 6 - an additional aliased or wrong-port invocation cannot evade the wiring guard
+  ---
+  duration_ms: 1.908583
+  type: 'test'
+  ...
+# Subtest: all five supply host entrypoints reject bypass and w alias is checked
+ok 7 - all five supply host entrypoints reject bypass and w alias is checked
+  ---
+  duration_ms: 5.960813
+  type: 'test'
+  ...
+# Subtest: food dispatcher first arguments and both callback bindings are fail-closed
+ok 8 - food dispatcher first arguments and both callback bindings are fail-closed
+  ---
+  duration_ms: 8.131119
+  type: 'test'
+  ...
+# Subtest: all seven work dispatcher bindings reject a raw world argument
+ok 9 - all seven work dispatcher bindings reject a raw world argument
+  ---
+  duration_ms: 6.023888
+  type: 'test'
+  ...
+# Subtest: all four furnishing and residency dispatchers reject a raw world argument
+ok 10 - all four furnishing and residency dispatchers reject a raw world argument
+  ---
+  duration_ms: 4.753926
+  type: 'test'
+  ...
+# Subtest: direct resident-method calls must be allowed by the actor read contract
+ok 11 - direct resident-method calls must be allowed by the actor read contract
+  ---
+  duration_ms: 2.211069
+  type: 'test'
+  ...
+1..11
+# tests 11
+# suites 0
+# pass 11
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 109.132212

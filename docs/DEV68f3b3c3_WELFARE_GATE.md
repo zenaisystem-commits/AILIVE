@@ -1,0 +1,21 @@
+# DEV68f3b3c3 – Systemic Efficiency & Welfare
+
+## Architekturvertrag
+- Neuer schreibfreier Beobachtungszweig im bestehenden Verification-Block, `simulation/scripts/basket-welfare-evidence.mjs`, optional `--welfare-trace` im isolierten Forschungsprofil. Keine Änderung an WorldStore, Host-Dispatcher, Save-Schema, NPC-Policies, Institutionen oder Gesetzen; kein neuer Hauptblock. Keine neue Zuständigkeit oder zweite Inventarwahrheit.
+- Jede aufeinanderfolgende simulierte Minute wird **am Minutenende** anhand der kanonischen Zustände gelesen. Initialzustand wird nicht als verstrichene Minute gezählt. Ungültige Werte oder fehlende Minuten brechen die Messung ab. Person-Minuten getrennt je Bewohner und insgesamt; `anyCritical` zählt die Vereinigung, nicht die Summe überlappender Zustände. Schwellen: Hunger-Policy >=78, hoher Hunger >=85, Blase >=85, Hygiene <=43, Energie <=30, Stress >=85; zusätzlich kanonischer Erholungsbedarf. Das sind diagnostische Schwellen, keine neuen biologischen Gesetze oder eine klinische Definition. Leerer Kühlschrank ist nicht gleich fehlende Nahrung in der gesamten Welt.
+- Korbverfügbarkeit ist ein bewusst enger Proxy: kein verwendbarer gemeinschaftlicher Korb im Gemeinschaftsschrank, obwohl gemeinschaftliche Körbe existieren. `returnEligibleMinutes` ist die Kandidatenmenge des bestehenden Rückgabehelfers (kann auch während aktiver Sammlung auftreten), kein Beweis für überfällige Rückgabe. Fehlende Körbe separat. Keine Ableitung einer Wartezeit aus reiner Abwesenheit. Neue Berichte halten kumulierte Messung auch an jeder Stichprobe fest; keine Interpolation.
+
+## Verbindliche Abnahme vor Standardaktivierung
+Die folgenden strengen Kriterien sind vorgeschlagene Gates für **zukünftige** Experimente, nicht nachträglich vorregistrierte Grenzwerte der bisherigen Versuche:
+1. Kontroll/Pilot mit identischem Seed, Ausgangszustand und Simulationshorizont, zunächst 6 h, dann 24 h und 72 h für 17/41/73. Keine externen KI-Aufrufe oder manuelle NPC-Befehle. Alle Seeds berichten, Timeouts sind PARTIAL. Wiederholung bei abweichender Reproduzierbarkeit.
+2. Keine Fehler in Ressourcenbilanz, Zustandsvalidierung, Replay, Rechteprüfung, Rückgabe- und Leihverträgen. Teilmessungen dürfen niemals Freigabe auslösen.
+3. Lebensmittelmenge und Vorratsreichweite mindestens gleich; keine längeren tatsächlichen Leerphasen, keine Verschlechterung hoher Hunger-Personenminuten je Bewohner; Pflege-, Energie- und Stressbelastung getrennt prüfen, nicht durch Durchschnitt verdecken. Gartenfortschritt und Arbeitsverfügbarkeit ebenfalls vergleichen.
+4. Bei abgebrochener Sammlung Rückgabe nachweisen; Dauer, konkurrierende Ernte, blockierte oder abgelehnte Aktionen untersuchen. Kein Zwang zur Rückgabe entgegen vitalem Bedarf. Private Leihen getrennt validieren.
+5. Erst nach bestandenen Langzeit- und QUICK/FULL-Gates sowie GUI/Mac-Prüfung Standardaktivierung erwägen. Keine Änderung historischer Welten.
+
+## Nächster Kandidat: vorausschauende Auftragsfähigkeit
+Vor einer weiteren Kapazitätserhöhung zunächst einen isolierten, read-only Ansatz zur realistischen Aufgabenbewertung erproben: Wegkosten bis zum Depot plus erwartete Pflege-/Hungerunterbrechungen, verbleibendes Sammelzeitfenster, Rückweg und Alternativträger. Erkenntnisse aus vergangenen abgebrochenen Aufträgen dürfen nur über vorhandene Belege einfließen. Keine globale Optimierungsinstanz, keine erzwungenen Aufgaben, keine Änderung der biologischen Zeitraten. An den bereits vorhandenen Host-Vertrag anschließen; Core bleibt unabhängig und autoritativ. Erst danach Lagerpositionen oder Transportmittel getrennt testen. Politik, Normen und Institutionen weiterhin gemäß bestehender Roadmap, nicht durch diese technischen Policies ersetzen.
+
+## Reproduktion
+`node simulation/scripts/verify-alpha-maintenance-freerun.mjs --minutes 1440 --max-seconds 1800 --seed 73 --basket-research PILOT --welfare-trace --report /tmp/pilot73.json`
+Kontrolllauf: gleicher Befehl mit `CONTROL` und separater Ausgabedatei. Für weitere Seeds und 4320 Minuten analog. Nur gleiche Zeitpunkte vergleichen. Tests: `node --test simulation/scripts/basket-welfare-evidence.test.mjs simulation/sandbox-web/basket-supply-policy.test.mjs`.

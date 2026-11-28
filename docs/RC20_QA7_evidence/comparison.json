@@ -1,0 +1,29 @@
+{
+  "base": "QA6",
+  "candidate": "QA7",
+  "comparedMinutes": 480,
+  "samplesEqual": true,
+  "samplesCompared": 33,
+  "checkpointProofEqual": true,
+  "qa7VerifiedMinutes": 480,
+  "qa7Checkpoints": [
+    {
+      "elapsedMinutes": 240,
+      "proof": {
+        "stateHash": "3313218421113d21705bf09d102821b2afa30880507de0c578fee719f0a922ea",
+        "version": 1809,
+        "events": 1809
+      },
+      "coldReopen": true
+    },
+    {
+      "elapsedMinutes": 480,
+      "proof": {
+        "stateHash": "22ef35c1f10b65444856ee69cd473ce28ed6634f4cf3e52d41120ebe5caf522d",
+        "version": 3590,
+        "events": 3590
+      },
+      "coldReopen": true
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+TAP version 13
+# Subtest: paid commission and renewal authority are separate, control receipts tied to current job
+ok 1 - paid commission and renewal authority are separate, control receipts tied to current job
+  ---
+  duration_ms: 2.960615
+  type: 'test'
+  ...
+# Subtest: garden workers may only collect a tool for their current garden phase; export is separate
+ok 2 - garden workers may only collect a tool for their current garden phase; export is separate
+  ---
+  duration_ms: 0.864801
+  type: 'test'
+  ...
+# Subtest: maintenance cannot complete another resident job or trigger general control or proposal
+ok 3 - maintenance cannot complete another resident job or trigger general control or proposal
+  ---
+  duration_ms: 0.81751
+  type: 'test'
+  ...
+# Subtest: workshop continuation is actor-owned and cannot start or acquire materials
+ok 4 - workshop continuation is actor-owned and cannot start or acquire materials
+  ---
+  duration_ms: 0.662838
+  type: 'test'
+  ...
+# Subtest: workshop input receipts bind actor, actual station, material and version; read snapshots detached
+ok 5 - workshop input receipts bind actor, actual station, material and version; read snapshots detached
+  ---
+  duration_ms: 1.394558
+  type: 'test'
+  ...
+# Subtest: paid work and garden moves are restricted to actual work, kitchen or tool stations
+ok 6 - paid work and garden moves are restricted to actual work, kitchen or tool stations
+  ---
+  duration_ms: 0.902679
+  type: 'test'
+  ...
+# Subtest: house workshop finished output returns only with its canonical actor-owned completion receipt
+ok 7 - house workshop finished output returns only with its canonical actor-owned completion receipt
+  ---
+  duration_ms: 0.736468
+  type: 'test'
+  ...
+1..7
+# tests 7
+# suites 0
+# pass 7
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 115.863591

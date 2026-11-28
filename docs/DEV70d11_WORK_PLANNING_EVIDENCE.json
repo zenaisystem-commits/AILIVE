@@ -1,0 +1,6043 @@
+{
+  "scope": "P07 everyday V2; same normal host dispatch as DEV70d10, eight hours each, no production database or live LLM",
+  "baselineTrace": [
+    {
+      "at": 580,
+      "a": {
+        "acceptedAt": 577,
+        "actorId": "lea",
+        "authorization": {
+          "authorizedAt": 576,
+          "expiresAt": 756,
+          "founderId": "lea",
+          "id": "commission-804"
+        },
+        "creditedMinutes": 0,
+        "id": "commission-804",
+        "lastCreditedAt": 577
+      },
+      "actor": {
+        "model": "CharacterPublicStatus",
+        "schemaVersion": 2,
+        "id": "lea",
+        "name": "Lea",
+        "kind": "NPC",
+        "contextId": "cafe",
+        "activity": "WAIT",
+        "transit": null,
+        "localTile": {
+          "x": 38,
+          "y": 5
+        },
+        "localGoal": null
+      },
+      "h": 72,
+      "need": {
+        "hygiene": 44,
+        "bladder": 73
+      },
+      "rooms": {
+        "shared-bath": {
+          "reservation": {
+            "kind": "TOILET",
+            "personId": "tim",
+            "requestedAt": 555
+          },
+          "session": null
+        },
+        "shared-wc": {
+          "reservation": {
+            "kind": "TOILET",
+            "personId": "mia",
+            "requestedAt": 546
+          },
+          "session": null
+        }
+      }
+    },
+    {
+      "at": 590,
+      "a": {
+        "acceptedAt": 577,
+        "actorId": "lea",
+        "authorization": {
+          "authorizedAt": 576,
+          "expiresAt": 756,
+          "founderId": "lea",
+          "id": "commission-804"
+        },
+        "creditedMinutes": 0,
+        "id": "commission-804",
+        "lastCreditedAt": 577
+      },
+      "actor": {
+        "model": "CharacterPublicStatus",
+        "schemaVersion": 2,
+        "id": "lea",
+        "name": "Lea",
+        "kind": "NPC",
+        "contextId": "cafe",
+        "activity": "WAIT",
+        "transit": null,
+        "localTile": {
+          "x": 38,
+          "y": 5
+        },
+        "localGoal": null
+      },
+      "h": 72,
+      "need": {
+        "hygiene": 44,
+        "bladder": 74
+      },
+      "rooms": {
+        "shared-bath": {
+          "reservation": {
+            "kind": "TOILET",
+            "personId": "tim",
+            "requestedAt": 555
+          },
+          "session": null
+        },
+        "shared-wc": {
+          "reservation": {
+            "kind": "TOILET",
+            "personId": "mia",
+            "requestedAt": 546
+          },
+          "session": null
+        }
+      }
+    },
+    {
+      "at": 600,
+      "a": {
+        "acceptedAt": 577,
+        "actorId": "lea",
+        "authorization": {
+          "authorizedAt": 576,
+          "expiresAt": 756,
+          "founderId": "lea",
+          "id": "commission-804"
+        },
+        "creditedMinutes": 0,
+        "id": "commission-804",
+        "lastCreditedAt": 577
+      },
+      "actor": {
+        "model": "CharacterPublicStatus",
+        "schemaVersion": 2,
+        "id": "lea",
+        "name": "Lea",
+        "kind": "NPC",
+        "contextId": "cafe",
+        "activity": "WAIT",
+        "transit": null,
+        "localTile": {
+          "x": 38,
+          "y": 5
+        },
+        "localGoal": null
+      },
+      "h": 73,
+      "need": {
+        "hygiene": 44,
+        "bladder": 75
+      },
+      "rooms": {
+        "shared-bath": {
+          "reservation": null,
+          "session": {
+            "kind": "TOILET",
+            "minutes": 2,
+            "observedAt": 600,
+            "personId": "tim",
+            "startedAt": 598
+          }
+        },
+        "shared-wc": {
+          "reservation": null,
+          "session": {
+            "kind": "TOILET",
+            "minutes": 2,
+            "observedAt": 600,
+            "personId": "mia",
+            "startedAt": 598
+          }
+        }
+      }
+    },
+    {
+      "at": 610,
+      "a": {
+        "acceptedAt": 577,
+        "actorId": "lea",
+        "authorization": {
+          "authorizedAt": 576,
+          "expiresAt": 756,
+          "founderId": "lea",
+          "id": "commission-804"
+        },
+        "creditedMinutes": 0,
+        "id": "commission-804",
+        "lastCreditedAt": 577
+      },
+      "actor": {
+        "model": "CharacterPublicStatus",
+        "schemaVersion": 2,
+        "id": "lea",
+        "name": "Lea",
+        "kind": "NPC",
+        "contextId": "cafe",
+        "activity": "WAIT",
+        "transit": null,
+        "localTile": {
+          "x": 39,
+          "y": 5
+        },
+        "localGoal": {
+          "blockedSteps": 0,
+          "x": 40,
+          "y": 28
+        }
+      },
+      "h": 73,
+      "need": {
+        "hygiene": 43,
+        "bladder": 75
+      },
+      "rooms": {
+        "shared-bath": {
+          "reservation": null,
+          "session": null
+        },
+        "shared-wc": {
+          "reservation": {
+            "kind": "TOILET",
+            "personId": "lea",
+            "requestedAt": 608
+          },
+          "session": null
+        }
+      }
+    },
+    {
+      "at": 620,
+      "a": {
+        "acceptedAt": 577,
+        "actorId": "lea",
+        "authorization": {
+          "authorizedAt": 576,
+          "expiresAt": 756,
+          "founderId": "lea",
+          "id": "commission-804"
+        },
+        "creditedMinutes": 0,
+        "id": "commission-804",
+        "lastCreditedAt": 577
+      },
+      "actor": {
+        "model": "CharacterPublicStatus",
+        "schemaVersion": 2,
+        "id": "lea",
+        "name": "Lea",
+        "kind": "NPC",
+        "contextId": "cafe",
+        "activity": "WAIT",
+        "transit": null,
+        "localTile": {
+          "x": 42,
+          "y": 12
+        },
+        "localGoal": {
+          "blockedSteps": 0,
+          "x": 40,
+          "y": 28
+        }
+      },
+      "h": 73,
+      "need": {
+        "hygiene": 43,
+        "bladder": 76
+      },
+      "rooms": {
+        "shared-bath": {
+          "reservation": {
+            "kind": "TOILET",
+            "personId": "jonas",
+            "requestedAt": 617
+          },
+          "session": null
+        },
+        "shared-wc": {
+          "reservation": {
+            "kind": "TOILET",
+            "personId": "lea",
+            "requestedAt": 608
+          },
+          "session": null
+        }
+      }
+    },
+    {
+      "at": 630,
+      "a": {
+        "acceptedAt": 577,
+        "actorId": "lea",
+        "authorization": {
+          "authorizedAt": 576,
+          "expiresAt": 756,
+          "founderId": "lea",
+          "id": "commission-804"
+        },
+        "creditedMinutes": 0,
+        "id": "commission-804",
+        "lastCreditedAt": 577
+      },
+      "actor": {
+        "model": "CharacterPublicStatus",
+        "schemaVersion": 2,
+        "id": "lea",
+        "name": "Lea",
+        "kind": "NPC",
+        "contextId": "cafe",
+        "activity": "WAIT",
+        "transit": null,
+        "localTile": {
+          "x": 43,
+          "y": 21
+        },
+        "localGoal": {
+          "blockedSteps": 0,
+          "x": 40,
+          "y": 28
+        }
+      },
+      "h": 74,
+      "need": {
+        "hygiene": 42,
+        "bladder": 77
+      },
+      "rooms": {
+        "shared-bath": {
+          "reservation": {
+            "kind": "TOILET",
+            "personId": "jonas",
+            "requestedAt": 617
+          },
+          "session": null
+        },
+        "shared-wc": {
+          "reservation": {
+            "kind": "TOILET",
+            "personId": "lea",
+            "requestedAt": 608
+          },
+          "session": null
+        }
+      }
+    },
+    {
+      "at": 640,
+      "a": {
+        "acceptedAt": 577,
+        "actorId": "lea",
+        "authorization": {
+          "authorizedAt": 576,
+          "expiresAt": 756,
+          "founderId": "lea",
+          "id": "commission-804"
+        },
+        "creditedMinutes": 0,
+        "id": "commission-804",
+        "lastCreditedAt": 577
+      },
+      "actor": {
+        "model": "CharacterPublicStatus",
+        "schemaVersion": 2,
+        "id": "lea",
+        "name": "Lea",
+        "kind": "NPC",
+        "contextId": "street",
+        "activity": "WAIT",
+        "transit": null,
+        "localTile": {
+          "x": 40,
+          "y": 28
+        },
+        "localGoal": null
+      },
+      "h": 74,
+      "need": {
+        "hygiene": 42,
+        "bladder": 77
+      },
+      "rooms": {
+        "shared-bath": {
+          "reservation": {
+            "kind": "TOILET",
+            "personId": "jonas",
+            "requestedAt": 617
+          },
+          "session": null
+        },
+        "shared-wc": {
+          "reservation": {
+            "kind": "TOILET",
+            "personId": "lea",
+            "requestedAt": 608
+          },
+          "session": null
+        }
+      }
+    },
+    {
+      "at": 650,
+      "a": {
+        "acceptedAt": 577,
+        "actorId": "lea",
+        "authorization": {
+          "authorizedAt": 576,
+          "expiresAt": 756,
+          "founderId": "lea",
+          "id": "commission-804"
+        },
+        "creditedMinutes": 0,
+        "id": "commission-804",
+        "lastCreditedAt": 577
+      },
+      "actor": {
+        "model": "CharacterPublicStatus",
+        "schemaVersion": 2,
+        "id": "lea",
+        "name": "Lea",
+        "kind": "NPC",
+        "contextId": "street",
+        "activity": "WAIT",
+        "transit": null,
+        "localTile": {
+          "x": 40,
+          "y": 28
+        },
+        "localGoal": null
+      },
+      "h": 74,
+      "need": {
+        "hygiene": 42,
+        "bladder": 78
+      },
+      "rooms": {
+        "shared-bath": {
+          "reservation": {
+            "kind": "TOILET",
+            "personId": "jonas",
+            "requestedAt": 617
+          },
+          "session": null
+        },
+        "shared-wc": {
+          "reservation": {
+            "kind": "TOILET",
+            "personId": "lea",
+            "requestedAt": 608
+          },
+          "session": null
+        }
+      }
+    },
+    {
+      "at": 660,
+      "a": {
+        "acceptedAt": 577,
+        "actorId": "lea",
+        "authorization": {
+          "authorizedAt": 576,
+          "expiresAt": 756,
+          "founderId": "lea",
+          "id": "commission-804"
+        },
+        "creditedMinutes": 0,
+        "id": "commission-804",
+        "lastCreditedAt": 577
+      },
+      "actor": {
+        "model": "CharacterPublicStatus",
+        "schemaVersion": 2,
+        "id": "lea",
+        "name": "Lea",
+        "kind": "NPC",
+        "contextId": "street",
+        "activity": "WAIT",
+        "transit": null,
+        "localTile": {
+          "x": 40,
+          "y": 28
+        },
+        "localGoal": null
+      },
+      "h": 75,
+      "need": {
+        "hygiene": 41,
+        "bladder": 79
+      },
+      "rooms": {
+        "shared-bath": {
+          "reservation": {
+            "kind": "TOILET",
+            "personId": "jonas",
+            "requestedAt": 617
+          },
+          "session": null
+        },
+        "shared-wc": {
+          "reservation": {
+            "kind": "TOILET",
+            "personId": "lea",
+            "requestedAt": 608
+          },
+          "session": null
+        }
+      }
+    },
+    {
+      "at": 670,
+      "a": {
+        "acceptedAt": 577,
+        "actorId": "lea",
+        "authorization": {
+          "authorizedAt": 576,
+          "expiresAt": 756,
+          "founderId": "lea",
+          "id": "commission-804"
+        },
+        "creditedMinutes": 0,
+        "id": "commission-804",
+        "lastCreditedAt": 577
+      },
+      "actor": {
+        "model": "CharacterPublicStatus",
+        "schemaVersion": 2,
+        "id": "lea",
+        "name": "Lea",
+        "kind": "NPC",
+        "contextId": "street",
+        "activity": "WAIT",
+        "transit": null,
+        "localTile": {
+          "x": 40,
+          "y": 28
+        },
+        "localGoal": null
+      },
+      "h": 75,
+      "need": {
+        "hygiene": 41,
+        "bladder": 79
+      },
+      "rooms": {
+        "shared-bath": {
+          "reservation": {
+            "kind": "TOILET",
+            "personId": "jonas",
+            "requestedAt": 617
+          },
+          "session": null
+        },
+        "shared-wc": {
+          "reservation": {
+            "kind": "TOILET",
+            "personId": "lea",
+            "requestedAt": 608
+          },
+          "session": null
+        }
+      }
+    },
+    {
+      "at": 680,
+      "a": {
+        "acceptedAt": 577,
+        "actorId": "lea",
+        "authorization": {
+          "authorizedAt": 576,
+          "expiresAt": 756,
+          "founderId": "lea",
+          "id": "commission-804"
+        },
+        "creditedMinutes": 0,
+        "id": "commission-804",
+        "lastCreditedAt": 577
+      },
+      "actor": {
+        "model": "CharacterPublicStatus",
+        "schemaVersion": 2,
+        "id": "lea",
+        "name": "Lea",
+        "kind": "NPC",
+        "contextId": "street",
+        "activity": "WAIT",
+        "transit": null,
+        "localTile": {
+          "x": 40,
+          "y": 28
+        },
+        "localGoal": null
+      },
+      "h": 75,
+      "need": {
+        "hygiene": 40,
+        "bladder": 80
+      },
+      "rooms": {
+        "shared-bath": {
+          "reservation": {
+            "kind": "TOILET",
+            "personId": "jonas",
+            "requestedAt": 617
+          },
+          "session": null
+        },
+        "shared-wc": {
+          "reservation": {
+            "kind": "TOILET",
+            "personId": "lea",
+            "requestedAt": 608
+          },
+          "session": null
+        }
+      }
+    },
+    {
+      "at": 690,
+      "a": {
+        "acceptedAt": 577,
+        "actorId": "lea",
+        "authorization": {
+          "authorizedAt": 576,
+          "expiresAt": 756,
+          "founderId": "lea",
+          "id": "commission-804"
+        },
+        "creditedMinutes": 0,
+        "id": "commission-804",
+        "lastCreditedAt": 577
+      },
+      "actor": {
+        "model": "CharacterPublicStatus",
+        "schemaVersion": 2,
+        "id": "lea",
+        "name": "Lea",
+        "kind": "NPC",
+        "contextId": "street",
+        "activity": "WAIT",
+        "transit": null,
+        "localTile": {
+          "x": 40,
+          "y": 28
+        },
+        "localGoal": null
+      },
+      "h": 76,
+      "need": {
+        "hygiene": 40,
+        "bladder": 81
+      },
+      "rooms": {
+        "shared-bath": {
+          "reservation": {
+            "kind": "TOILET",
+            "personId": "jonas",
+            "requestedAt": 617
+          },
+          "session": null
+        },
+        "shared-wc": {
+          "reservation": {
+            "kind": "TOILET",
+            "personId": "lea",
+            "requestedAt": 608
+          },
+          "session": null
+        }
+      }
+    },
+    {
+      "at": 700,
+      "a": {
+        "acceptedAt": 577,
+        "actorId": "lea",
+        "authorization": {
+          "authorizedAt": 576,
+          "expiresAt": 756,
+          "founderId": "lea",
+          "id": "commission-804"
+        },
+        "creditedMinutes": 0,
+        "id": "commission-804",
+        "lastCreditedAt": 577
+      },
+      "actor": {
+        "model": "CharacterPublicStatus",
+        "schemaVersion": 2,
+        "id": "lea",
+        "name": "Lea",
+        "kind": "NPC",
+        "contextId": "street",
+        "activity": "WAIT",
+        "transit": null,
+        "localTile": {
+          "x": 40,
+          "y": 28
+        },
+        "localGoal": null
+      },
+      "h": 76,
+      "need": {
+        "hygiene": 40,
+        "bladder": 0
+      },
+      "rooms": {
+        "shared-bath": {
+          "reservation": null,
+          "session": null
+        },
+        "shared-wc": {
+          "reservation": null,
+          "session": null
+        }
+      }
+    },
+    {
+      "at": 710,
+      "a": {
+        "acceptedAt": 577,
+        "actorId": "lea",
+        "authorization": {
+          "authorizedAt": 576,
+          "expiresAt": 756,
+          "founderId": "lea",
+          "id": "commission-804"
+        },
+        "creditedMinutes": 0,
+        "id": "commission-804",
+        "lastCreditedAt": 577
+      },
+      "actor": {
+        "model": "CharacterPublicStatus",
+        "schemaVersion": 2,
+        "id": "lea",
+        "name": "Lea",
+        "kind": "NPC",
+        "contextId": "street",
+        "activity": "WAIT",
+        "transit": null,
+        "localTile": {
+          "x": 40,
+          "y": 28
+        },
+        "localGoal": null
+      },
+      "h": 76,
+      "need": {
+        "hygiene": 40,
+        "bladder": 0
+      },
+      "rooms": {
+        "shared-bath": {
+          "reservation": {
+            "kind": "SHOWER",
+            "personId": "lea",
+            "requestedAt": 710
+          },
+          "session": null
+        },
+        "shared-wc": {
+          "reservation": null,
+          "session": null
+        }
+      }
+    },
+    {
+      "at": 720,
+      "a": {
+        "acceptedAt": 577,
+        "actorId": "lea",
+        "authorization": {
+          "authorizedAt": 576,
+          "expiresAt": 756,
+          "founderId": "lea",
+          "id": "commission-804"
+        },
+        "creditedMinutes": 0,
+        "id": "commission-804",
+        "lastCreditedAt": 577
+      },
+      "actor": {
+        "model": "CharacterPublicStatus",
+        "schemaVersion": 2,
+        "id": "lea",
+        "name": "Lea",
+        "kind": "NPC",
+        "contextId": "street",
+        "activity": "WAIT",
+        "transit": null,
+        "localTile": {
+          "x": 37,
+          "y": 24
+        },
+        "localGoal": {
+          "blockedSteps": 0,
+          "x": 35,
+          "y": 27
+        }
+      },
+      "h": 77,
+      "need": {
+        "hygiene": 40,
+        "bladder": 1
+      },
+      "rooms": {
+        "shared-bath": {
+          "reservation": {
+            "kind": "SHOWER",
+            "personId": "lea",
+            "requestedAt": 710
+          },
+          "session": null
+        },
+        "shared-wc": {
+          "reservation": null,
+          "session": null
+        }
+      }
+    },
+    {
+      "at": 730,
+      "a": {
+        "acceptedAt": 577,
+        "actorId": "lea",
+        "authorization": {
+          "authorizedAt": 576,
+          "expiresAt": 756,
+          "founderId": "lea",
+          "id": "commission-804"
+        },
+        "creditedMinutes": 0,
+        "id": "commission-804",
+        "lastCreditedAt": 577
+      },
+      "actor": {
+        "model": "CharacterPublicStatus",
+        "schemaVersion": 2,
+        "id": "lea",
+        "name": "Lea",
+        "kind": "NPC",
+        "contextId": "street",
+        "activity": "WAIT",
+        "transit": null,
+        "localTile": {
+          "x": 33,
+          "y": 26
+        },
+        "localGoal": {
+          "blockedSteps": 0,
+          "x": 35,
+          "y": 27
+        }
+      },
+      "h": 77,
+      "need": {
+        "hygiene": 39,
+        "bladder": 2
+      },
+      "rooms": {
+        "shared-bath": {
+          "reservation": {
+            "kind": "SHOWER",
+            "personId": "lea",
+            "requestedAt": 710
+          },
+          "session": null
+        },
+        "shared-wc": {
+          "reservation": null,
+          "session": null
+        }
+      }
+    },
+    {
+      "at": 740,
+      "a": {
+        "acceptedAt": 577,
+        "actorId": "lea",
+        "authorization": {
+          "authorizedAt": 576,
+          "expiresAt": 756,
+          "founderId": "lea",
+          "id": "commission-804"
+        },
+        "creditedMinutes": 0,
+        "id": "commission-804",
+        "lastCreditedAt": 577
+      },
+      "actor": {
+        "model": "CharacterPublicStatus",
+        "schemaVersion": 2,
+        "id": "lea",
+        "name": "Lea",
+        "kind": "NPC",
+        "contextId": "street",
+        "activity": "WAIT",
+        "transit": null,
+        "localTile": {
+          "x": 35,
+          "y": 27
+        },
+        "localGoal": {
+          "blockedSteps": 0,
+          "x": 71,
+          "y": 9
+        }
+      },
+      "h": 77,
+      "need": {
+        "hygiene": 95,
+        "bladder": 2
+      },
+      "rooms": {
+        "shared-bath": {
+          "reservation": null,
+          "session": null
+        },
+        "shared-wc": {
+          "reservation": null,
+          "session": null
+        }
+      }
+    },
+    {
+      "at": 750,
+      "a": {
+        "acceptedAt": 577,
+        "actorId": "lea",
+        "authorization": {
+          "authorizedAt": 576,
+          "expiresAt": 756,
+          "founderId": "lea",
+          "id": "commission-804"
+        },
+        "creditedMinutes": 0,
+        "id": "commission-804",
+        "lastCreditedAt": 577
+      },
+      "actor": {
+        "model": "CharacterPublicStatus",
+        "schemaVersion": 2,
+        "id": "lea",
+        "name": "Lea",
+        "kind": "NPC",
+        "contextId": "street",
+        "activity": "WAIT",
+        "transit": null,
+        "localTile": {
+          "x": 34,
+          "y": 24
+        },
+        "localGoal": {
+          "blockedSteps": 0,
+          "x": 39,
+          "y": 5
+        }
+      },
+      "h": 78,
+      "need": {
+        "hygiene": 95,
+        "bladder": 2
+      },
+      "rooms": {
+        "shared-bath": {
+          "reservation": null,
+          "session": null
+        },
+        "shared-wc": {
+          "reservation": null,
+          "session": null
+        }
+      }
+    },
+    {
+      "at": 760,
+      "a": {
+        "acceptedAt": 577,
+        "actorId": "lea",
+        "authorization": {
+          "authorizedAt": 576,
+          "expiresAt": 756,
+          "founderId": "lea",
+          "id": "commission-804"
+        },
+        "creditedMinutes": 0,
+        "id": "commission-804",
+        "lastCreditedAt": 577
+      },
+      "actor": {
+        "model": "CharacterPublicStatus",
+        "schemaVersion": 2,
+        "id": "lea",
+        "name": "Lea",
+        "kind": "NPC",
+        "contextId": "street",
+        "activity": "WAIT",
+        "transit": null,
+        "localTile": {
+          "x": 42,
+          "y": 23
+        },
+        "localGoal": {
+          "blockedSteps": 1,
+          "x": 39,
+          "y": 5
+        }
+      },
+      "h": 78,
+      "need": {
+        "hygiene": 95,
+        "bladder": 3
+      },
+      "rooms": {
+        "shared-bath": {
+          "reservation": {
+            "kind": "SHOWER",
+            "personId": "mia",
+            "requestedAt": 751
+          },
+          "session": null
+        },
+        "shared-wc": {
+          "reservation": null,
+          "session": null
+        }
+      }
+    },
+    {
+      "at": 770,
+      "a": {
+        "acceptedAt": 577,
+        "actorId": "lea",
+        "authorization": {
+          "authorizedAt": 576,
+          "expiresAt": 756,
+          "founderId": "lea",
+          "id": "commission-804"
+        },
+        "creditedMinutes": 0,
+        "id": "commission-804",
+        "lastCreditedAt": 577
+      },
+      "actor": {
+        "model": "CharacterPublicStatus",
+        "schemaVersion": 2,
+        "id": "lea",
+        "name": "Lea",
+        "kind": "NPC",
+        "contextId": "cafe",
+        "activity": "WAIT",
+        "transit": null,
+        "localTile": {
+          "x": 39,
+          "y": 16
+        },
+        "localGoal": {
+          "blockedSteps": 0,
+          "x": 39,
+          "y": 5
+        }
+      },
+      "h": 78,
+      "need": {
+        "hygiene": 94,
+        "bladder": 4
+      },
+      "rooms": {
+        "shared-bath": {
+          "reservation": {
+            "kind": "SHOWER",
+            "personId": "mia",
+            "requestedAt": 751
+          },
+          "session": null
+        },
+        "shared-wc": {
+          "reservation": null,
+          "session": null
+        }
+      }
+    },
+    {
+      "at": 780,
+      "a": {
+        "acceptedAt": 577,
+        "actorId": "lea",
+        "authorization": {
+          "authorizedAt": 576,
+          "expiresAt": 756,
+          "founderId": "lea",
+          "id": "commission-804"
+        },
+        "creditedMinutes": 0,
+        "id": "commission-804",
+        "lastCreditedAt": 577
+      },
+      "actor": {
+        "model": "CharacterPublicStatus",
+        "schemaVersion": 2,
+        "id": "lea",
+        "name": "Lea",
+        "kind": "NPC",
+        "contextId": "cafe",
+        "activity": "WAIT",
+        "transit": null,
+        "localTile": {
+          "x": 39,
+          "y": 10
+        },
+        "localGoal": {
+          "blockedSteps": 0,
+          "x": 39,
+          "y": 5
+        }
+      },
+      "h": 79,
+      "need": {
+        "hygiene": 94,
+        "bladder": 4
+      },
+      "rooms": {
+        "shared-bath": {
+          "reservation": {
+            "kind": "SHOWER",
+            "personId": "mia",
+            "requestedAt": 751
+          },
+          "session": null
+        },
+        "shared-wc": {
+          "reservation": null,
+          "session": null
+        }
+      }
+    },
+    {
+      "at": 790,
+      "a": {
+        "acceptedAt": 577,
+        "actorId": "lea",
+        "authorization": {
+          "authorizedAt": 576,
+          "expiresAt": 756,
+          "founderId": "lea",
+          "id": "commission-804"
+        },
+        "creditedMinutes": 0,
+        "id": "commission-804",
+        "lastCreditedAt": 577
+      },
+      "actor": {
+        "model": "CharacterPublicStatus",
+        "schemaVersion": 2,
+        "id": "lea",
+        "name": "Lea",
+        "kind": "NPC",
+        "contextId": "cafe",
+        "activity": "WAIT",
+        "transit": null,
+        "localTile": {
+          "x": 39,
+          "y": 7
+        },
+        "localGoal": {
+          "blockedSteps": 0,
+          "x": 39,
+          "y": 5
+        }
+      },
+      "h": 79,
+      "need": {
+        "hygiene": 93,
+        "bladder": 5
+      },
+      "rooms": {
+        "shared-bath": {
+          "reservation": {
+            "kind": "SHOWER",
+            "personId": "mia",
+            "requestedAt": 751
+          },
+          "session": null
+        },
+        "shared-wc": {
+          "reservation": null,
+          "session": null
+        }
+      }
+    },
+    {
+      "at": 800,
+      "a": {
+        "acceptedAt": 577,
+        "actorId": "lea",
+        "authorization": {
+          "authorizedAt": 576,
+          "expiresAt": 756,
+          "founderId": "lea",
+          "id": "commission-804"
+        },
+        "creditedMinutes": 0,
+        "id": "commission-804",
+        "lastCreditedAt": 577
+      },
+      "actor": {
+        "model": "CharacterPublicStatus",
+        "schemaVersion": 2,
+        "id": "lea",
+        "name": "Lea",
+        "kind": "NPC",
+        "contextId": "cafe",
+        "activity": "WAIT",
+        "transit": null,
+        "localTile": {
+          "x": 45,
+          "y": 5
+        },
+        "localGoal": {
+          "blockedSteps": 0,
+          "x": 71,
+          "y": 9
+        }
+      },
+      "h": 57,
+      "need": {
+        "hygiene": 93,
+        "bladder": 6
+      },
+      "rooms": {
+        "shared-bath": {
+          "reservation": {
+            "kind": "SHOWER",
+            "personId": "mia",
+            "requestedAt": 751
+          },
+          "session": null
+        },
+        "shared-wc": {
+          "reservation": null,
+          "session": null
+        }
+      }
+    },
+    {
+      "at": 810,
+      "a": {
+        "acceptedAt": 577,
+        "actorId": "lea",
+        "authorization": {
+          "authorizedAt": 576,
+          "expiresAt": 756,
+          "founderId": "lea",
+          "id": "commission-804"
+        },
+        "creditedMinutes": 0,
+        "id": "commission-804",
+        "lastCreditedAt": 577
+      },
+      "actor": {
+        "model": "CharacterPublicStatus",
+        "schemaVersion": 2,
+        "id": "lea",
+        "name": "Lea",
+        "kind": "NPC",
+        "contextId": "cafe",
+        "activity": "WAIT",
+        "transit": null,
+        "localTile": {
+          "x": 54,
+          "y": 6
+        },
+        "localGoal": {
+          "blockedSteps": 0,
+          "x": 71,
+          "y": 9
+        }
+      },
+      "h": 57,
+      "need": {
+        "hygiene": 93,
+        "bladder": 6
+      },
+      "rooms": {
+        "shared-bath": {
+          "reservation": {
+            "kind": "SHOWER",
+            "personId": "mia",
+            "requestedAt": 751
+          },
+          "session": null
+        },
+        "shared-wc": {
+          "reservation": null,
+          "session": null
+        }
+      }
+    },
+    {
+      "at": 820,
+      "a": {
+        "acceptedAt": 577,
+        "actorId": "lea",
+        "authorization": {
+          "authorizedAt": 576,
+          "expiresAt": 756,
+          "founderId": "lea",
+          "id": "commission-804"
+        },
+        "creditedMinutes": 0,
+        "id": "commission-804",
+        "lastCreditedAt": 577
+      },
+      "actor": {
+        "model": "CharacterPublicStatus",
+        "schemaVersion": 2,
+        "id": "lea",
+        "name": "Lea",
+        "kind": "NPC",
+        "contextId": "cafe",
+        "activity": "WAIT",
+        "transit": null,
+        "localTile": {
+          "x": 59,
+          "y": 11
+        },
+        "localGoal": {
+          "blockedSteps": 0,
+          "x": 71,
+          "y": 9
+        }
+      },
+      "h": 57,
+      "need": {
+        "hygiene": 92,
+        "bladder": 7
+      },
+      "rooms": {
+        "shared-bath": {
+          "reservation": null,
+          "session": {
+            "kind": "SHOWER",
+            "minutes": 0,
+            "observedAt": 820,
+            "personId": "mia",
+            "startedAt": 820
+          }
+        },
+        "shared-wc": {
+          "reservation": null,
+          "session": null
+        }
+      }
+    },
+    {
+      "at": 830,
+      "a": {
+        "acceptedAt": 577,
+        "actorId": "lea",
+        "authorization": {
+          "authorizedAt": 576,
+          "expiresAt": 756,
+          "founderId": "lea",
+          "id": "commission-804"
+        },
+        "creditedMinutes": 0,
+        "id": "commission-804",
+        "lastCreditedAt": 577
+      },
+      "actor": {
+        "model": "CharacterPublicStatus",
+        "schemaVersion": 2,
+        "id": "lea",
+        "name": "Lea",
+        "kind": "NPC",
+        "contextId": "work",
+        "activity": "WAIT",
+        "transit": null,
+        "localTile": {
+          "x": 61,
+          "y": 17
+        },
+        "localGoal": {
+          "blockedSteps": 0,
+          "x": 71,
+          "y": 9
+        }
+      },
+      "h": 58,
+      "need": {
+        "hygiene": 92,
+        "bladder": 8
+      },
+      "rooms": {
+        "shared-bath": {
+          "reservation": null,
+          "session": null
+        },
+        "shared-wc": {
+          "reservation": null,
+          "session": null
+        }
+      }
+    },
+    {
+      "at": 840,
+      "a": {
+        "acceptedAt": 577,
+        "actorId": "lea",
+        "authorization": {
+          "authorizedAt": 576,
+          "expiresAt": 756,
+          "founderId": "lea",
+          "id": "commission-804"
+        },
+        "creditedMinutes": 0,
+        "id": "commission-804",
+        "lastCreditedAt": 577
+      },
+      "actor": {
+        "model": "CharacterPublicStatus",
+        "schemaVersion": 2,
+        "id": "lea",
+        "name": "Lea",
+        "kind": "NPC",
+        "contextId": "work",
+        "activity": "WAIT",
+        "transit": null,
+        "localTile": {
+          "x": 69,
+          "y": 15
+        },
+        "localGoal": {
+          "blockedSteps": 0,
+          "x": 71,
+          "y": 9
+        }
+      },
+      "h": 58,
+      "need": {
+        "hygiene": 91,
+        "bladder": 8
+      },
+      "rooms": {
+        "shared-bath": {
+          "reservation": {
+            "kind": "SHOWER",
+            "personId": "nora",
+            "requestedAt": 835
+          },
+          "session": null
+        },
+        "shared-wc": {
+          "reservation": null,
+          "session": null
+        }
+      }
+    }
+  ],
+  "intermediateFailure": {
+    "profile": "v2",
+    "seed": 41,
+    "minutes": 480,
+    "elapsed": 180,
+    "result": "FAIL",
+    "stage": "advance",
+    "error": "WorldError: FOUNDER_MANDATE_REQUIRED\n    at deny (file:///mnt/data/dev70d11_work/AI_Living_World/simulation/dist/core/domain-founder-authority.js:10:32)\n    at assertFounderAction (file:///mnt/data/dev70d11_work/AI_Living_World/simulation/dist/core/domain-founder-authority.js:64:13)\n    at prepareDomainAction (file:///mnt/data/dev70d11_work/AI_Living_World/simulation/dist/core/domain-v2.js:198:5)\n    at prepare (file:///mnt/data/dev70d11_work/AI_Living_World/simulation/dist/core/runtime.js:92:28)\n    at WorldStore.submit (file:///mnt/data/dev70d11_work/AI_Living_World/simulation/adapters/sqlite.mjs:1100:20)\n    at Object.submit (file:///mnt/data/dev70d11_work/AI_Living_World/simulation/adapters/living-core.mjs:268:22)\n    at submit (file:///mnt/data/dev70d11_work/AI_Living_World/simulation/sandbox-web/furnishing-policy.mjs:18:22)\n    at dispatchFurnishings (file:///mnt/data/dev70d11_work/AI_Living_World/simulation/sandbox-web/furnishing-policy.mjs:141:12)\n    at file:///mnt/data/dev70d11_work/AI_Living_World/simulation/sandbox-web/server.mjs:690:91\n    at measurePhase (file:///mnt/data/dev70d11_work/AI_Living_World/simulation/sandbox-web/server.mjs:605:15)",
+    "samples": [
+      {
+        "elapsed": 0,
+        "simMinute": 480,
+        "version": 13,
+        "population": 6,
+        "hunger": {
+          "jonas": 78,
+          "lea": 69,
+          "mia": 76,
+          "nora": 83,
+          "sarah": 80,
+          "tim": 73
+        },
+        "foodStock": {
+          "apple": 4,
+          "bread": 4
+        },
+        "foodConsumed": {
+          "apple": 0,
+          "bread": 0
+        },
+        "foodDepot": {
+          "apple": 48,
+          "bread": 48
+        },
+        "water": {
+          "well": 60,
+          "tank": 80,
+          "deposited": 0,
+          "recharged": 0,
+          "catchment": null
+        },
+        "money": {
+          "balanceCents": 60000,
+          "reservedCents": 0,
+          "spentCents": 0,
+          "projectReservedCents": 0,
+          "projectSpentCents": 0,
+          "workIncomeCents": 0,
+          "exportIncomeCents": 0
+        },
+        "work": {
+          "completed": 0,
+          "available": 6,
+          "active": null,
+          "authorization": null,
+          "workerNeeds": null,
+          "workerCare": null
+        },
+        "garden": {
+          "harvested": 0,
+          "stored": 0,
+          "consumed": 0,
+          "exported": 0
+        },
+        "mandates": {},
+        "construction": [],
+        "activities": [
+          {
+            "id": "jonas",
+            "activity": "WAIT",
+            "tile": {
+              "x": 19,
+              "y": 28
+            },
+            "goal": null
+          },
+          {
+            "id": "lea",
+            "activity": "WAIT",
+            "tile": {
+              "x": 8,
+              "y": 9
+            },
+            "goal": null
+          },
+          {
+            "id": "mia",
+            "activity": "WAIT",
+            "tile": {
+              "x": 19,
+              "y": 9
+            },
+            "goal": null
+          },
+          {
+            "id": "nora",
+            "activity": "WAIT",
+            "tile": {
+              "x": 73,
+              "y": 29
+            },
+            "goal": null
+          },
+          {
+            "id": "sarah",
+            "activity": "WAIT",
+            "tile": {
+              "x": 65,
+              "y": 29
+            },
+            "goal": null
+          },
+          {
+            "id": "tim",
+            "activity": "WAIT",
+            "tile": {
+              "x": 8,
+              "y": 28
+            },
+            "goal": null
+          }
+        ]
+      },
+      {
+        "elapsed": 60,
+        "simMinute": 540,
+        "version": 503,
+        "population": 6,
+        "hunger": {
+          "jonas": 44,
+          "lea": 71,
+          "mia": 78,
+          "nora": 85,
+          "sarah": 82,
+          "tim": 75
+        },
+        "foodStock": {
+          "apple": 4,
+          "bread": 2
+        },
+        "foodConsumed": {
+          "apple": 0,
+          "bread": 1
+        },
+        "foodDepot": {
+          "apple": 48,
+          "bread": 48
+        },
+        "water": {
+          "well": 60,
+          "tank": 78,
+          "deposited": 0,
+          "recharged": 0,
+          "catchment": null
+        },
+        "money": {
+          "balanceCents": 59040,
+          "reservedCents": 960,
+          "spentCents": 0,
+          "projectReservedCents": 0,
+          "projectSpentCents": 0,
+          "workIncomeCents": 0,
+          "exportIncomeCents": 0
+        },
+        "work": {
+          "completed": 0,
+          "available": 6,
+          "active": null,
+          "authorization": null,
+          "workerNeeds": null,
+          "workerCare": null
+        },
+        "garden": {
+          "harvested": 0,
+          "stored": 0,
+          "consumed": 0,
+          "exported": 0
+        },
+        "mandates": {
+          "jonas": {
+            "ADMISSION": 600
+          },
+          "mia": {
+            "PROCUREMENT": 541
+          }
+        },
+        "construction": [],
+        "activities": [
+          {
+            "id": "jonas",
+            "activity": "WAIT",
+            "tile": {
+              "x": 41,
+              "y": 10
+            },
+            "goal": null
+          },
+          {
+            "id": "lea",
+            "activity": "WAIT",
+            "tile": {
+              "x": 42,
+              "y": 19
+            },
+            "goal": {
+              "blockedSteps": 0,
+              "x": 42,
+              "y": 5
+            }
+          },
+          {
+            "id": "mia",
+            "activity": "WAIT",
+            "tile": {
+              "x": 38,
+              "y": 5
+            },
+            "goal": null
+          },
+          {
+            "id": "nora",
+            "activity": "WAIT",
+            "tile": {
+              "x": 27,
+              "y": 28
+            },
+            "goal": {
+              "blockedSteps": 0,
+              "x": 39,
+              "y": 6
+            }
+          },
+          {
+            "id": "sarah",
+            "activity": "WAIT",
+            "tile": {
+              "x": 40,
+              "y": 28
+            },
+            "goal": {
+              "blockedSteps": 0,
+              "x": 39,
+              "y": 5
+            }
+          },
+          {
+            "id": "tim",
+            "activity": "WAIT",
+            "tile": {
+              "x": 49,
+              "y": 25
+            },
+            "goal": {
+              "blockedSteps": 0,
+              "x": 62,
+              "y": 38
+            }
+          }
+        ]
+      },
+      {
+        "elapsed": 120,
+        "simMinute": 600,
+        "version": 985,
+        "population": 6,
+        "hunger": {
+          "jonas": 46,
+          "lea": 73,
+          "mia": 44,
+          "nora": 51,
+          "sarah": 48,
+          "tim": 77
+        },
+        "foodStock": {
+          "apple": 4,
+          "bread": 0
+        },
+        "foodConsumed": {
+          "apple": 0,
+          "bread": 4
+        },
+        "foodDepot": {
+          "apple": 56,
+          "bread": 48
+        },
+        "water": {
+          "well": 60,
+          "tank": 78,
+          "deposited": 0,
+          "recharged": 0,
+          "catchment": null
+        },
+        "money": {
+          "balanceCents": 57240,
+          "reservedCents": 1800,
+          "spentCents": 960,
+          "projectReservedCents": 0,
+          "projectSpentCents": 0,
+          "workIncomeCents": 0,
+          "exportIncomeCents": 0
+        },
+        "work": {
+          "completed": 0,
+          "available": 5,
+          "active": {
+            "acceptedAt": 588,
+            "actorId": "nora",
+            "authorization": {
+              "authorizedAt": 587,
+              "expiresAt": 767,
+              "founderId": "lea",
+              "id": "commission-886"
+            },
+            "creditedMinutes": 0,
+            "id": "commission-886",
+            "lastCreditedAt": 588
+          },
+          "authorization": null,
+          "workerNeeds": {
+            "hunger": 51,
+            "hygiene": 51,
+            "bladder": 4
+          },
+          "workerCare": null
+        },
+        "garden": {
+          "harvested": 0,
+          "stored": 0,
+          "consumed": 0,
+          "exported": 0
+        },
+        "mandates": {
+          "jonas": {
+            "ADMISSION": 600
+          },
+          "lea": {
+            "EXTERNAL_WORK": 646,
+            "PROCUREMENT": 633
+          },
+          "mia": {
+            "PROCUREMENT": 541
+          }
+        },
+        "construction": [],
+        "activities": [
+          {
+            "id": "jonas",
+            "activity": "WAIT",
+            "tile": {
+              "x": 59,
+              "y": 34
+            },
+            "goal": {
+              "blockedSteps": 0,
+              "x": 67,
+              "y": 39
+            }
+          },
+          {
+            "id": "lea",
+            "activity": "WAIT",
+            "tile": {
+              "x": 45,
+              "y": 7
+            },
+            "goal": {
+              "blockedSteps": 0,
+              "x": 68,
+              "y": 38
+            }
+          },
+          {
+            "id": "mia",
+            "activity": "WAIT",
+            "tile": {
+              "x": 40,
+              "y": 28
+            },
+            "goal": null
+          },
+          {
+            "id": "nora",
+            "activity": "WAIT",
+            "tile": {
+              "x": 51,
+              "y": 6
+            },
+            "goal": {
+              "blockedSteps": 0,
+              "x": 71,
+              "y": 9
+            }
+          },
+          {
+            "id": "sarah",
+            "activity": "WAIT",
+            "tile": {
+              "x": 47,
+              "y": 15
+            },
+            "goal": {
+              "blockedSteps": 0,
+              "x": 10,
+              "y": 37
+            }
+          },
+          {
+            "id": "tim",
+            "activity": "WAIT",
+            "tile": {
+              "x": 27,
+              "y": 28
+            },
+            "goal": null
+          }
+        ]
+      },
+      {
+        "elapsed": 180,
+        "simMinute": 660,
+        "version": 1466,
+        "population": 6,
+        "hunger": {
+          "jonas": 48,
+          "lea": 75,
+          "mia": 46,
+          "nora": 53,
+          "sarah": 50,
+          "tim": 56
+        },
+        "foodStock": {
+          "apple": 3,
+          "bread": 0
+        },
+        "foodConsumed": {
+          "apple": 1,
+          "bread": 4
+        },
+        "foodDepot": {
+          "apple": 56,
+          "bread": 48
+        },
+        "water": {
+          "well": 60,
+          "tank": 71,
+          "deposited": 0,
+          "recharged": 0,
+          "catchment": null
+        },
+        "money": {
+          "balanceCents": 57240,
+          "reservedCents": 1800,
+          "spentCents": 960,
+          "projectReservedCents": 0,
+          "projectSpentCents": 0,
+          "workIncomeCents": 0,
+          "exportIncomeCents": 0
+        },
+        "work": {
+          "completed": 0,
+          "available": 5,
+          "active": {
+            "acceptedAt": 588,
+            "actorId": "nora",
+            "authorization": {
+              "authorizedAt": 587,
+              "expiresAt": 767,
+              "founderId": "lea",
+              "id": "commission-886"
+            },
+            "creditedMinutes": 22,
+            "id": "commission-886",
+            "lastCreditedAt": 660
+          },
+          "authorization": null,
+          "workerNeeds": {
+            "hunger": 53,
+            "hygiene": 49,
+            "bladder": 8
+          },
+          "workerCare": null
+        },
+        "garden": {
+          "harvested": 0,
+          "stored": 0,
+          "consumed": 0,
+          "exported": 0
+        },
+        "mandates": {
+          "jonas": {
+            "ADMISSION": 600
+          },
+          "lea": {
+            "EXTERNAL_WORK": 646,
+            "PROCUREMENT": 633
+          },
+          "mia": {
+            "PROCUREMENT": 541
+          }
+        },
+        "construction": [],
+        "activities": [
+          {
+            "id": "jonas",
+            "activity": "WAIT",
+            "tile": {
+              "x": 49,
+              "y": 33
+            },
+            "goal": {
+              "blockedSteps": 0,
+              "x": 40,
+              "y": 28
+            }
+          },
+          {
+            "id": "lea",
+            "activity": "WAIT",
+            "tile": {
+              "x": 60,
+              "y": 34
+            },
+            "goal": {
+              "blockedSteps": 0,
+              "x": 68,
+              "y": 38
+            }
+          },
+          {
+            "id": "mia",
+            "activity": "WAIT",
+            "tile": {
+              "x": 68,
+              "y": 37
+            },
+            "goal": null
+          },
+          {
+            "id": "nora",
+            "activity": "WAIT",
+            "tile": {
+              "x": 71,
+              "y": 9
+            },
+            "goal": null
+          },
+          {
+            "id": "sarah",
+            "activity": "WAIT",
+            "tile": {
+              "x": 35,
+              "y": 27
+            },
+            "goal": null
+          },
+          {
+            "id": "tim",
+            "activity": "WAIT",
+            "tile": {
+              "x": 45,
+              "y": 5
+            },
+            "goal": {
+              "blockedSteps": 2,
+              "x": 62,
+              "y": 38
+            }
+          }
+        ]
+      }
+    ],
+    "reopens": []
+  },
+  "runs": [
+    {
+      "profile": "v2",
+      "seed": 17,
+      "minutes": 480,
+      "elapsed": 480,
+      "result": "PASS_INTEGRITY",
+      "seconds": 39.7,
+      "samples": [
+        {
+          "elapsed": 0,
+          "simMinute": 480,
+          "version": 13,
+          "population": 6,
+          "hunger": {
+            "jonas": 78,
+            "lea": 69,
+            "mia": 76,
+            "nora": 83,
+            "sarah": 80,
+            "tim": 73
+          },
+          "foodStock": {
+            "apple": 4,
+            "bread": 4
+          },
+          "foodConsumed": {
+            "apple": 0,
+            "bread": 0
+          },
+          "foodDepot": {
+            "apple": 48,
+            "bread": 48
+          },
+          "water": {
+            "well": 60,
+            "tank": 80,
+            "deposited": 0,
+            "recharged": 0,
+            "catchment": null
+          },
+          "money": {
+            "balanceCents": 60000,
+            "reservedCents": 0,
+            "spentCents": 0,
+            "projectReservedCents": 0,
+            "projectSpentCents": 0,
+            "workIncomeCents": 0,
+            "exportIncomeCents": 0
+          },
+          "work": {
+            "completed": 0,
+            "available": 6,
+            "active": null,
+            "authorization": null,
+            "workerNeeds": null,
+            "workerCare": null
+          },
+          "garden": {
+            "harvested": 0,
+            "stored": 0,
+            "consumed": 0,
+            "exported": 0
+          },
+          "mandates": {},
+          "construction": [],
+          "activities": [
+            {
+              "id": "jonas",
+              "activity": "WAIT",
+              "tile": {
+                "x": 19,
+                "y": 28
+              },
+              "goal": null
+            },
+            {
+              "id": "lea",
+              "activity": "WAIT",
+              "tile": {
+                "x": 8,
+                "y": 9
+              },
+              "goal": null
+            },
+            {
+              "id": "mia",
+              "activity": "WAIT",
+              "tile": {
+                "x": 19,
+                "y": 9
+              },
+              "goal": null
+            },
+            {
+              "id": "nora",
+              "activity": "WAIT",
+              "tile": {
+                "x": 73,
+                "y": 29
+              },
+              "goal": null
+            },
+            {
+              "id": "sarah",
+              "activity": "WAIT",
+              "tile": {
+                "x": 65,
+                "y": 29
+              },
+              "goal": null
+            },
+            {
+              "id": "tim",
+              "activity": "WAIT",
+              "tile": {
+                "x": 8,
+                "y": 28
+              },
+              "goal": null
+            }
+          ]
+        },
+        {
+          "elapsed": 60,
+          "simMinute": 540,
+          "version": 503,
+          "population": 6,
+          "hunger": {
+            "jonas": 44,
+            "lea": 71,
+            "mia": 78,
+            "nora": 85,
+            "sarah": 82,
+            "tim": 75
+          },
+          "foodStock": {
+            "apple": 4,
+            "bread": 2
+          },
+          "foodConsumed": {
+            "apple": 0,
+            "bread": 1
+          },
+          "foodDepot": {
+            "apple": 48,
+            "bread": 48
+          },
+          "water": {
+            "well": 60,
+            "tank": 78,
+            "deposited": 0,
+            "recharged": 0,
+            "catchment": null
+          },
+          "money": {
+            "balanceCents": 59040,
+            "reservedCents": 960,
+            "spentCents": 0,
+            "projectReservedCents": 0,
+            "projectSpentCents": 0,
+            "workIncomeCents": 0,
+            "exportIncomeCents": 0
+          },
+          "work": {
+            "completed": 0,
+            "available": 6,
+            "active": null,
+            "authorization": null,
+            "workerNeeds": null,
+            "workerCare": null
+          },
+          "garden": {
+            "harvested": 0,
+            "stored": 0,
+            "consumed": 0,
+            "exported": 0
+          },
+          "mandates": {
+            "jonas": {
+              "ADMISSION": 600,
+              "PROCUREMENT": 541
+            }
+          },
+          "construction": [],
+          "activities": [
+            {
+              "id": "jonas",
+              "activity": "WAIT",
+              "tile": {
+                "x": 41,
+                "y": 10
+              },
+              "goal": null
+            },
+            {
+              "id": "lea",
+              "activity": "WAIT",
+              "tile": {
+                "x": 42,
+                "y": 19
+              },
+              "goal": {
+                "blockedSteps": 0,
+                "x": 42,
+                "y": 5
+              }
+            },
+            {
+              "id": "mia",
+              "activity": "WAIT",
+              "tile": {
+                "x": 38,
+                "y": 5
+              },
+              "goal": null
+            },
+            {
+              "id": "nora",
+              "activity": "WAIT",
+              "tile": {
+                "x": 27,
+                "y": 28
+              },
+              "goal": {
+                "blockedSteps": 0,
+                "x": 39,
+                "y": 6
+              }
+            },
+            {
+              "id": "sarah",
+              "activity": "WAIT",
+              "tile": {
+                "x": 40,
+                "y": 28
+              },
+              "goal": {
+                "blockedSteps": 0,
+                "x": 39,
+                "y": 5
+              }
+            },
+            {
+              "id": "tim",
+              "activity": "WAIT",
+              "tile": {
+                "x": 49,
+                "y": 25
+              },
+              "goal": {
+                "blockedSteps": 0,
+                "x": 62,
+                "y": 38
+              }
+            }
+          ]
+        },
+        {
+          "elapsed": 120,
+          "simMinute": 600,
+          "version": 978,
+          "population": 6,
+          "hunger": {
+            "jonas": 46,
+            "lea": 73,
+            "mia": 44,
+            "nora": 51,
+            "sarah": 48,
+            "tim": 77
+          },
+          "foodStock": {
+            "apple": 4,
+            "bread": 0
+          },
+          "foodConsumed": {
+            "apple": 0,
+            "bread": 4
+          },
+          "foodDepot": {
+            "apple": 56,
+            "bread": 48
+          },
+          "water": {
+            "well": 60,
+            "tank": 78,
+            "deposited": 0,
+            "recharged": 0,
+            "catchment": null
+          },
+          "money": {
+            "balanceCents": 59040,
+            "reservedCents": 0,
+            "spentCents": 960,
+            "projectReservedCents": 0,
+            "projectSpentCents": 0,
+            "workIncomeCents": 0,
+            "exportIncomeCents": 0
+          },
+          "work": {
+            "completed": 0,
+            "available": 6,
+            "active": null,
+            "authorization": null,
+            "workerNeeds": null,
+            "workerCare": null
+          },
+          "garden": {
+            "harvested": 0,
+            "stored": 0,
+            "consumed": 0,
+            "exported": 0
+          },
+          "mandates": {
+            "jonas": {
+              "ADMISSION": 600,
+              "PROCUREMENT": 541
+            },
+            "sarah": {
+              "PROCUREMENT": 633
+            }
+          },
+          "construction": [],
+          "activities": [
+            {
+              "id": "jonas",
+              "activity": "WAIT",
+              "tile": {
+                "x": 59,
+                "y": 34
+              },
+              "goal": {
+                "blockedSteps": 0,
+                "x": 67,
+                "y": 39
+              }
+            },
+            {
+              "id": "lea",
+              "activity": "WAIT",
+              "tile": {
+                "x": 44,
+                "y": 6
+              },
+              "goal": {
+                "blockedSteps": 0,
+                "x": 68,
+                "y": 38
+              }
+            },
+            {
+              "id": "mia",
+              "activity": "WAIT",
+              "tile": {
+                "x": 40,
+                "y": 28
+              },
+              "goal": null
+            },
+            {
+              "id": "nora",
+              "activity": "WAIT",
+              "tile": {
+                "x": 45,
+                "y": 8
+              },
+              "goal": {
+                "blockedSteps": 0,
+                "x": 68,
+                "y": 38
+              }
+            },
+            {
+              "id": "sarah",
+              "activity": "WAIT",
+              "tile": {
+                "x": 47,
+                "y": 15
+              },
+              "goal": {
+                "blockedSteps": 0,
+                "x": 10,
+                "y": 37
+              }
+            },
+            {
+              "id": "tim",
+              "activity": "WAIT",
+              "tile": {
+                "x": 27,
+                "y": 28
+              },
+              "goal": null
+            }
+          ]
+        },
+        {
+          "elapsed": 180,
+          "simMinute": 660,
+          "version": 1454,
+          "population": 6,
+          "hunger": {
+            "jonas": 48,
+            "lea": 75,
+            "mia": 46,
+            "nora": 53,
+            "sarah": 50,
+            "tim": 56
+          },
+          "foodStock": {
+            "apple": 3,
+            "bread": 0
+          },
+          "foodConsumed": {
+            "apple": 1,
+            "bread": 4
+          },
+          "foodDepot": {
+            "apple": 56,
+            "bread": 48
+          },
+          "water": {
+            "well": 60,
+            "tank": 71,
+            "deposited": 0,
+            "recharged": 0,
+            "catchment": null
+          },
+          "money": {
+            "balanceCents": 57240,
+            "reservedCents": 1800,
+            "spentCents": 960,
+            "projectReservedCents": 0,
+            "projectSpentCents": 0,
+            "workIncomeCents": 0,
+            "exportIncomeCents": 0
+          },
+          "work": {
+            "completed": 0,
+            "available": 6,
+            "active": null,
+            "authorization": null,
+            "workerNeeds": null,
+            "workerCare": null
+          },
+          "garden": {
+            "harvested": 0,
+            "stored": 0,
+            "consumed": 0,
+            "exported": 0
+          },
+          "mandates": {
+            "jonas": {
+              "ADMISSION": 600,
+              "PROCUREMENT": 541
+            },
+            "sarah": {
+              "PROCUREMENT": 633
+            },
+            "tim": {
+              "PROCUREMENT": 710
+            }
+          },
+          "construction": [],
+          "activities": [
+            {
+              "id": "jonas",
+              "activity": "WAIT",
+              "tile": {
+                "x": 49,
+                "y": 34
+              },
+              "goal": {
+                "blockedSteps": 0,
+                "x": 40,
+                "y": 28
+              }
+            },
+            {
+              "id": "lea",
+              "activity": "WAIT",
+              "tile": {
+                "x": 58,
+                "y": 34
+              },
+              "goal": {
+                "blockedSteps": 0,
+                "x": 68,
+                "y": 38
+              }
+            },
+            {
+              "id": "mia",
+              "activity": "WAIT",
+              "tile": {
+                "x": 68,
+                "y": 37
+              },
+              "goal": null
+            },
+            {
+              "id": "nora",
+              "activity": "WAIT",
+              "tile": {
+                "x": 49,
+                "y": 30
+              },
+              "goal": {
+                "blockedSteps": 0,
+                "x": 68,
+                "y": 38
+              }
+            },
+            {
+              "id": "sarah",
+              "activity": "WAIT",
+              "tile": {
+                "x": 35,
+                "y": 27
+              },
+              "goal": {
+                "blockedSteps": 1,
+                "x": 10,
+                "y": 37
+              }
+            },
+            {
+              "id": "tim",
+              "activity": "WAIT",
+              "tile": {
+                "x": 44,
+                "y": 6
+              },
+              "goal": {
+                "blockedSteps": 1,
+                "x": 62,
+                "y": 38
+              }
+            }
+          ]
+        },
+        {
+          "elapsed": 240,
+          "simMinute": 720,
+          "version": 1870,
+          "population": 6,
+          "hunger": {
+            "jonas": 50,
+            "lea": 77,
+            "mia": 48,
+            "nora": 55,
+            "sarah": 52,
+            "tim": 58
+          },
+          "foodStock": {
+            "apple": 3,
+            "bread": 0
+          },
+          "foodConsumed": {
+            "apple": 1,
+            "bread": 4
+          },
+          "foodDepot": {
+            "apple": 56,
+            "bread": 48
+          },
+          "water": {
+            "well": 60,
+            "tank": 71,
+            "deposited": 0,
+            "recharged": 0,
+            "catchment": null
+          },
+          "money": {
+            "balanceCents": 57240,
+            "reservedCents": 1800,
+            "spentCents": 960,
+            "projectReservedCents": 0,
+            "projectSpentCents": 0,
+            "workIncomeCents": 0,
+            "exportIncomeCents": 0
+          },
+          "work": {
+            "completed": 0,
+            "available": 6,
+            "active": null,
+            "authorization": null,
+            "workerNeeds": null,
+            "workerCare": null
+          },
+          "garden": {
+            "harvested": 0,
+            "stored": 0,
+            "consumed": 0,
+            "exported": 0
+          },
+          "mandates": {
+            "jonas": {
+              "ADMISSION": 600,
+              "PROCUREMENT": 541
+            },
+            "sarah": {
+              "PROCUREMENT": 633
+            },
+            "tim": {
+              "PROCUREMENT": 710
+            }
+          },
+          "construction": [],
+          "activities": [
+            {
+              "id": "jonas",
+              "activity": "WAIT",
+              "tile": {
+                "x": 40,
+                "y": 28
+              },
+              "goal": null
+            },
+            {
+              "id": "lea",
+              "activity": "WAIT",
+              "tile": {
+                "x": 50,
+                "y": 37
+              },
+              "goal": {
+                "blockedSteps": 0,
+                "x": 27,
+                "y": 28
+              }
+            },
+            {
+              "id": "mia",
+              "activity": "WAIT",
+              "tile": {
+                "x": 23,
+                "y": 37
+              },
+              "goal": null
+            },
+            {
+              "id": "nora",
+              "activity": "WAIT",
+              "tile": {
+                "x": 64,
+                "y": 38
+              },
+              "goal": {
+                "blockedSteps": 0,
+                "x": 43,
+                "y": 5
+              }
+            },
+            {
+              "id": "sarah",
+              "activity": "WAIT",
+              "tile": {
+                "x": 49,
+                "y": 36
+              },
+              "goal": {
+                "blockedSteps": 0,
+                "x": 10,
+                "y": 37
+              }
+            },
+            {
+              "id": "tim",
+              "activity": "WAIT",
+              "tile": {
+                "x": 61,
+                "y": 34
+              },
+              "goal": {
+                "blockedSteps": 0,
+                "x": 62,
+                "y": 38
+              }
+            }
+          ]
+        },
+        {
+          "elapsed": 300,
+          "simMinute": 780,
+          "version": 2274,
+          "population": 6,
+          "hunger": {
+            "jonas": 52,
+            "lea": 79,
+            "mia": 50,
+            "nora": 57,
+            "sarah": 54,
+            "tim": 60
+          },
+          "foodStock": {
+            "apple": 3,
+            "bread": 0
+          },
+          "foodConsumed": {
+            "apple": 1,
+            "bread": 4
+          },
+          "foodDepot": {
+            "apple": 56,
+            "bread": 56
+          },
+          "water": {
+            "well": 60,
+            "tank": 64,
+            "deposited": 0,
+            "recharged": 0,
+            "catchment": null
+          },
+          "money": {
+            "balanceCents": 57240,
+            "reservedCents": 0,
+            "spentCents": 2760,
+            "projectReservedCents": 0,
+            "projectSpentCents": 0,
+            "workIncomeCents": 0,
+            "exportIncomeCents": 0
+          },
+          "work": {
+            "completed": 0,
+            "available": 6,
+            "active": null,
+            "authorization": null,
+            "workerNeeds": null,
+            "workerCare": null
+          },
+          "garden": {
+            "harvested": 0,
+            "stored": 0,
+            "consumed": 0,
+            "exported": 0
+          },
+          "mandates": {
+            "jonas": {
+              "ADMISSION": 600,
+              "EXTERNAL_WORK": 824,
+              "PROCUREMENT": 541
+            },
+            "sarah": {
+              "PROCUREMENT": 633
+            },
+            "tim": {
+              "PROCUREMENT": 710
+            }
+          },
+          "construction": [],
+          "activities": [
+            {
+              "id": "jonas",
+              "activity": "WAIT",
+              "tile": {
+                "x": 49,
+                "y": 26
+              },
+              "goal": {
+                "blockedSteps": 0,
+                "x": 10,
+                "y": 37
+              }
+            },
+            {
+              "id": "lea",
+              "activity": "WAIT",
+              "tile": {
+                "x": 34,
+                "y": 27
+              },
+              "goal": {
+                "blockedSteps": 0,
+                "x": 39,
+                "y": 6
+              }
+            },
+            {
+              "id": "mia",
+              "activity": "WAIT",
+              "tile": {
+                "x": 23,
+                "y": 37
+              },
+              "goal": null
+            },
+            {
+              "id": "nora",
+              "activity": "WAIT",
+              "tile": {
+                "x": 41,
+                "y": 5
+              },
+              "goal": null
+            },
+            {
+              "id": "sarah",
+              "activity": "WAIT",
+              "tile": {
+                "x": 26,
+                "y": 34
+              },
+              "goal": {
+                "blockedSteps": 3,
+                "x": 42,
+                "y": 5
+              }
+            },
+            {
+              "id": "tim",
+              "activity": "WAIT",
+              "tile": {
+                "x": 58,
+                "y": 38
+              },
+              "goal": {
+                "blockedSteps": 0,
+                "x": 43,
+                "y": 38
+              }
+            }
+          ]
+        },
+        {
+          "elapsed": 360,
+          "simMinute": 840,
+          "version": 2756,
+          "population": 6,
+          "hunger": {
+            "jonas": 54,
+            "lea": 58,
+            "mia": 52,
+            "nora": 59,
+            "sarah": 56,
+            "tim": 62
+          },
+          "foodStock": {
+            "apple": 2,
+            "bread": 0
+          },
+          "foodConsumed": {
+            "apple": 2,
+            "bread": 4
+          },
+          "foodDepot": {
+            "apple": 56,
+            "bread": 52
+          },
+          "water": {
+            "well": 60,
+            "tank": 59,
+            "deposited": 0,
+            "recharged": 0,
+            "catchment": null
+          },
+          "money": {
+            "balanceCents": 57240,
+            "reservedCents": 0,
+            "spentCents": 2760,
+            "projectReservedCents": 0,
+            "projectSpentCents": 0,
+            "workIncomeCents": 0,
+            "exportIncomeCents": 0
+          },
+          "work": {
+            "completed": 0,
+            "available": 6,
+            "active": null,
+            "authorization": null,
+            "workerNeeds": null,
+            "workerCare": null
+          },
+          "garden": {
+            "harvested": 0,
+            "stored": 0,
+            "consumed": 0,
+            "exported": 0
+          },
+          "mandates": {
+            "jonas": {
+              "ADMISSION": 600,
+              "EXTERNAL_WORK": 824,
+              "PROCUREMENT": 541
+            },
+            "sarah": {
+              "PROCUREMENT": 633
+            },
+            "tim": {
+              "PROCUREMENT": 855
+            }
+          },
+          "construction": [],
+          "activities": [
+            {
+              "id": "jonas",
+              "activity": "WAIT",
+              "tile": {
+                "x": 14,
+                "y": 37
+              },
+              "goal": {
+                "blockedSteps": 3,
+                "x": 39,
+                "y": 6
+              }
+            },
+            {
+              "id": "lea",
+              "activity": "WAIT",
+              "tile": {
+                "x": 40,
+                "y": 5
+              },
+              "goal": null
+            },
+            {
+              "id": "mia",
+              "activity": "WAIT",
+              "tile": {
+                "x": 48,
+                "y": 24
+              },
+              "goal": {
+                "blockedSteps": 0,
+                "x": 43,
+                "y": 5
+              }
+            },
+            {
+              "id": "nora",
+              "activity": "WAIT",
+              "tile": {
+                "x": 33,
+                "y": 27
+              },
+              "goal": {
+                "blockedSteps": 0,
+                "x": 41,
+                "y": 4
+              }
+            },
+            {
+              "id": "sarah",
+              "activity": "WAIT",
+              "tile": {
+                "x": 42,
+                "y": 6
+              },
+              "goal": {
+                "blockedSteps": 0,
+                "x": 42,
+                "y": 5
+              }
+            },
+            {
+              "id": "tim",
+              "activity": "WAIT",
+              "tile": {
+                "x": 41,
+                "y": 15
+              },
+              "goal": {
+                "blockedSteps": 0,
+                "x": 41,
+                "y": 5
+              }
+            }
+          ]
+        },
+        {
+          "elapsed": 420,
+          "simMinute": 900,
+          "version": 3224,
+          "population": 6,
+          "hunger": {
+            "jonas": 56,
+            "lea": 60,
+            "mia": 54,
+            "nora": 61,
+            "sarah": 58,
+            "tim": 64
+          },
+          "foodStock": {
+            "apple": 2,
+            "bread": 0
+          },
+          "foodConsumed": {
+            "apple": 2,
+            "bread": 4
+          },
+          "foodDepot": {
+            "apple": 56,
+            "bread": 52
+          },
+          "water": {
+            "well": 60,
+            "tank": 54,
+            "deposited": 0,
+            "recharged": 0,
+            "catchment": null
+          },
+          "money": {
+            "balanceCents": 57240,
+            "reservedCents": 0,
+            "spentCents": 2760,
+            "projectReservedCents": 0,
+            "projectSpentCents": 0,
+            "workIncomeCents": 0,
+            "exportIncomeCents": 0
+          },
+          "work": {
+            "completed": 0,
+            "available": 5,
+            "active": {
+              "acceptedAt": 843,
+              "actorId": "lea",
+              "authorization": {
+                "authorizedAt": 842,
+                "expiresAt": 1022,
+                "founderId": "sarah",
+                "id": "commission-2774"
+              },
+              "creditedMinutes": 6,
+              "id": "commission-2774",
+              "lastCreditedAt": 900
+            },
+            "authorization": null,
+            "workerNeeds": {
+              "hunger": 60,
+              "hygiene": 91,
+              "bladder": 9
+            },
+            "workerCare": null
+          },
+          "garden": {
+            "harvested": 0,
+            "stored": 0,
+            "consumed": 0,
+            "exported": 0
+          },
+          "mandates": {
+            "jonas": {
+              "ADMISSION": 600,
+              "EXTERNAL_WORK": 824,
+              "PROCUREMENT": 541
+            },
+            "sarah": {
+              "EXTERNAL_WORK": 901,
+              "PROCUREMENT": 633
+            },
+            "tim": {
+              "PROCUREMENT": 960
+            }
+          },
+          "construction": [],
+          "activities": [
+            {
+              "id": "jonas",
+              "activity": "WAIT",
+              "tile": {
+                "x": 42,
+                "y": 21
+              },
+              "goal": {
+                "blockedSteps": 0,
+                "x": 39,
+                "y": 6
+              }
+            },
+            {
+              "id": "lea",
+              "activity": "WAIT",
+              "tile": {
+                "x": 71,
+                "y": 9
+              },
+              "goal": null
+            },
+            {
+              "id": "mia",
+              "activity": "WAIT",
+              "tile": {
+                "x": 40,
+                "y": 5
+              },
+              "goal": null
+            },
+            {
+              "id": "nora",
+              "activity": "WAIT",
+              "tile": {
+                "x": 45,
+                "y": 15
+              },
+              "goal": {
+                "blockedSteps": 0,
+                "x": 33,
+                "y": 37
+              }
+            },
+            {
+              "id": "sarah",
+              "activity": "WAIT",
+              "tile": {
+                "x": 59,
+                "y": 17
+              },
+              "goal": {
+                "blockedSteps": 0,
+                "x": 66,
+                "y": 18
+              }
+            },
+            {
+              "id": "tim",
+              "activity": "WAIT",
+              "tile": {
+                "x": 35,
+                "y": 27
+              },
+              "goal": null
+            }
+          ]
+        },
+        {
+          "elapsed": 480,
+          "simMinute": 960,
+          "version": 3650,
+          "population": 6,
+          "hunger": {
+            "jonas": 58,
+            "lea": 62,
+            "mia": 56,
+            "nora": 63,
+            "sarah": 60,
+            "tim": 66
+          },
+          "foodStock": {
+            "apple": 2,
+            "bread": 0
+          },
+          "foodConsumed": {
+            "apple": 2,
+            "bread": 4
+          },
+          "foodDepot": {
+            "apple": 56,
+            "bread": 52
+          },
+          "water": {
+            "well": 50,
+            "tank": 54,
+            "deposited": 0,
+            "recharged": 0,
+            "catchment": {
+              "costCents": 9000,
+              "deliveredAt": null,
+              "installedAt": null,
+              "lastWorkedAt": null,
+              "lastWorkerId": null,
+              "orderedAt": 901,
+              "proposalId": "water-catchment-780",
+              "workedMinutes": 0
+            }
+          },
+          "money": {
+            "balanceCents": 50640,
+            "reservedCents": 0,
+            "spentCents": 2760,
+            "projectReservedCents": 0,
+            "projectSpentCents": 0,
+            "workIncomeCents": 2400,
+            "exportIncomeCents": 0
+          },
+          "work": {
+            "completed": 1,
+            "available": 4,
+            "active": {
+              "acceptedAt": 922,
+              "actorId": "sarah",
+              "authorization": {
+                "authorizedAt": 921,
+                "expiresAt": 1101,
+                "founderId": "sarah",
+                "id": "commission-3358"
+              },
+              "creditedMinutes": 16,
+              "id": "commission-3358",
+              "lastCreditedAt": 960
+            },
+            "authorization": null,
+            "workerNeeds": {
+              "hunger": 60,
+              "hygiene": 83,
+              "bladder": 27
+            },
+            "workerCare": null
+          },
+          "garden": {
+            "harvested": 0,
+            "stored": 0,
+            "consumed": 0,
+            "exported": 0
+          },
+          "mandates": {
+            "jonas": {
+              "ADMISSION": 600,
+              "EXTERNAL_WORK": 824,
+              "PROCUREMENT": 541
+            },
+            "sarah": {
+              "EXTERNAL_WORK": 980,
+              "PROCUREMENT": 633
+            },
+            "tim": {
+              "PROCUREMENT": 960
+            }
+          },
+          "construction": [],
+          "activities": [
+            {
+              "id": "jonas",
+              "activity": "WAIT",
+              "tile": {
+                "x": 42,
+                "y": 5
+              },
+              "goal": {
+                "blockedSteps": 0,
+                "x": 45,
+                "y": 12
+              }
+            },
+            {
+              "id": "lea",
+              "activity": "WAIT",
+              "tile": {
+                "x": 45,
+                "y": 17
+              },
+              "goal": {
+                "blockedSteps": 0,
+                "x": 45,
+                "y": 10
+              }
+            },
+            {
+              "id": "mia",
+              "activity": "WAIT",
+              "tile": {
+                "x": 35,
+                "y": 27
+              },
+              "goal": null
+            },
+            {
+              "id": "nora",
+              "activity": "WAIT",
+              "tile": {
+                "x": 47,
+                "y": 37
+              },
+              "goal": {
+                "blockedSteps": 0,
+                "x": 56,
+                "y": 6
+              }
+            },
+            {
+              "id": "sarah",
+              "activity": "WAIT",
+              "tile": {
+                "x": 71,
+                "y": 8
+              },
+              "goal": null
+            },
+            {
+              "id": "tim",
+              "activity": "WAIT",
+              "tile": {
+                "x": 6,
+                "y": 30
+              },
+              "goal": null
+            }
+          ]
+        }
+      ],
+      "reopens": [
+        {
+          "elapsed": 240,
+          "version": 1870,
+          "events": 1870,
+          "stateHash": "912b2b611dba83f2212c735b66289bf1e57635facec1a2cd39573bb64fc2084c"
+        },
+        {
+          "elapsed": 480,
+          "version": 3650,
+          "events": 3650,
+          "stateHash": "c124d26870bdb0d8bf629e263e0a3514d0d529d31be9a58f337d649cd9fe43dd"
+        }
+      ]
+    },
+    {
+      "profile": "v2",
+      "seed": 41,
+      "minutes": 480,
+      "elapsed": 480,
+      "result": "PASS_INTEGRITY",
+      "seconds": 40.7,
+      "samples": [
+        {
+          "elapsed": 0,
+          "simMinute": 480,
+          "version": 13,
+          "population": 6,
+          "hunger": {
+            "jonas": 78,
+            "lea": 69,
+            "mia": 76,
+            "nora": 83,
+            "sarah": 80,
+            "tim": 73
+          },
+          "foodStock": {
+            "apple": 4,
+            "bread": 4
+          },
+          "foodConsumed": {
+            "apple": 0,
+            "bread": 0
+          },
+          "foodDepot": {
+            "apple": 48,
+            "bread": 48
+          },
+          "water": {
+            "well": 60,
+            "tank": 80,
+            "deposited": 0,
+            "recharged": 0,
+            "catchment": null
+          },
+          "money": {
+            "balanceCents": 60000,
+            "reservedCents": 0,
+            "spentCents": 0,
+            "projectReservedCents": 0,
+            "projectSpentCents": 0,
+            "workIncomeCents": 0,
+            "exportIncomeCents": 0
+          },
+          "work": {
+            "completed": 0,
+            "available": 6,
+            "active": null,
+            "authorization": null,
+            "workerNeeds": null,
+            "workerCare": null
+          },
+          "garden": {
+            "harvested": 0,
+            "stored": 0,
+            "consumed": 0,
+            "exported": 0
+          },
+          "mandates": {},
+          "construction": [],
+          "activities": [
+            {
+              "id": "jonas",
+              "activity": "WAIT",
+              "tile": {
+                "x": 19,
+                "y": 28
+              },
+              "goal": null
+            },
+            {
+              "id": "lea",
+              "activity": "WAIT",
+              "tile": {
+                "x": 8,
+                "y": 9
+              },
+              "goal": null
+            },
+            {
+              "id": "mia",
+              "activity": "WAIT",
+              "tile": {
+                "x": 19,
+                "y": 9
+              },
+              "goal": null
+            },
+            {
+              "id": "nora",
+              "activity": "WAIT",
+              "tile": {
+                "x": 73,
+                "y": 29
+              },
+              "goal": null
+            },
+            {
+              "id": "sarah",
+              "activity": "WAIT",
+              "tile": {
+                "x": 65,
+                "y": 29
+              },
+              "goal": null
+            },
+            {
+              "id": "tim",
+              "activity": "WAIT",
+              "tile": {
+                "x": 8,
+                "y": 28
+              },
+              "goal": null
+            }
+          ]
+        },
+        {
+          "elapsed": 60,
+          "simMinute": 540,
+          "version": 503,
+          "population": 6,
+          "hunger": {
+            "jonas": 44,
+            "lea": 71,
+            "mia": 78,
+            "nora": 85,
+            "sarah": 82,
+            "tim": 75
+          },
+          "foodStock": {
+            "apple": 4,
+            "bread": 2
+          },
+          "foodConsumed": {
+            "apple": 0,
+            "bread": 1
+          },
+          "foodDepot": {
+            "apple": 48,
+            "bread": 48
+          },
+          "water": {
+            "well": 60,
+            "tank": 78,
+            "deposited": 0,
+            "recharged": 0,
+            "catchment": null
+          },
+          "money": {
+            "balanceCents": 59040,
+            "reservedCents": 960,
+            "spentCents": 0,
+            "projectReservedCents": 0,
+            "projectSpentCents": 0,
+            "workIncomeCents": 0,
+            "exportIncomeCents": 0
+          },
+          "work": {
+            "completed": 0,
+            "available": 6,
+            "active": null,
+            "authorization": null,
+            "workerNeeds": null,
+            "workerCare": null
+          },
+          "garden": {
+            "harvested": 0,
+            "stored": 0,
+            "consumed": 0,
+            "exported": 0
+          },
+          "mandates": {
+            "jonas": {
+              "ADMISSION": 600
+            },
+            "mia": {
+              "PROCUREMENT": 541
+            }
+          },
+          "construction": [],
+          "activities": [
+            {
+              "id": "jonas",
+              "activity": "WAIT",
+              "tile": {
+                "x": 41,
+                "y": 10
+              },
+              "goal": null
+            },
+            {
+              "id": "lea",
+              "activity": "WAIT",
+              "tile": {
+                "x": 42,
+                "y": 19
+              },
+              "goal": {
+                "blockedSteps": 0,
+                "x": 42,
+                "y": 5
+              }
+            },
+            {
+              "id": "mia",
+              "activity": "WAIT",
+              "tile": {
+                "x": 38,
+                "y": 5
+              },
+              "goal": null
+            },
+            {
+              "id": "nora",
+              "activity": "WAIT",
+              "tile": {
+                "x": 27,
+                "y": 28
+              },
+              "goal": {
+                "blockedSteps": 0,
+                "x": 39,
+                "y": 6
+              }
+            },
+            {
+              "id": "sarah",
+              "activity": "WAIT",
+              "tile": {
+                "x": 40,
+                "y": 28
+              },
+              "goal": {
+                "blockedSteps": 0,
+                "x": 39,
+                "y": 5
+              }
+            },
+            {
+              "id": "tim",
+              "activity": "WAIT",
+              "tile": {
+                "x": 49,
+                "y": 25
+              },
+              "goal": {
+                "blockedSteps": 0,
+                "x": 62,
+                "y": 38
+              }
+            }
+          ]
+        },
+        {
+          "elapsed": 120,
+          "simMinute": 600,
+          "version": 985,
+          "population": 6,
+          "hunger": {
+            "jonas": 46,
+            "lea": 73,
+            "mia": 44,
+            "nora": 51,
+            "sarah": 48,
+            "tim": 77
+          },
+          "foodStock": {
+            "apple": 4,
+            "bread": 0
+          },
+          "foodConsumed": {
+            "apple": 0,
+            "bread": 4
+          },
+          "foodDepot": {
+            "apple": 56,
+            "bread": 48
+          },
+          "water": {
+            "well": 60,
+            "tank": 78,
+            "deposited": 0,
+            "recharged": 0,
+            "catchment": null
+          },
+          "money": {
+            "balanceCents": 57240,
+            "reservedCents": 1800,
+            "spentCents": 960,
+            "projectReservedCents": 0,
+            "projectSpentCents": 0,
+            "workIncomeCents": 0,
+            "exportIncomeCents": 0
+          },
+          "work": {
+            "completed": 0,
+            "available": 5,
+            "active": {
+              "acceptedAt": 588,
+              "actorId": "nora",
+              "authorization": {
+                "authorizedAt": 587,
+                "expiresAt": 767,
+                "founderId": "lea",
+                "id": "commission-886"
+              },
+              "creditedMinutes": 0,
+              "id": "commission-886",
+              "lastCreditedAt": 588
+            },
+            "authorization": null,
+            "workerNeeds": {
+              "hunger": 51,
+              "hygiene": 51,
+              "bladder": 4
+            },
+            "workerCare": null
+          },
+          "garden": {
+            "harvested": 0,
+            "stored": 0,
+            "consumed": 0,
+            "exported": 0
+          },
+          "mandates": {
+            "jonas": {
+              "ADMISSION": 600
+            },
+            "lea": {
+              "EXTERNAL_WORK": 646,
+              "PROCUREMENT": 633
+            },
+            "mia": {
+              "PROCUREMENT": 541
+            }
+          },
+          "construction": [],
+          "activities": [
+            {
+              "id": "jonas",
+              "activity": "WAIT",
+              "tile": {
+                "x": 59,
+                "y": 34
+              },
+              "goal": {
+                "blockedSteps": 0,
+                "x": 67,
+                "y": 39
+              }
+            },
+            {
+              "id": "lea",
+              "activity": "WAIT",
+              "tile": {
+                "x": 45,
+                "y": 7
+              },
+              "goal": {
+                "blockedSteps": 0,
+                "x": 68,
+                "y": 38
+              }
+            },
+            {
+              "id": "mia",
+              "activity": "WAIT",
+              "tile": {
+                "x": 40,
+                "y": 28
+              },
+              "goal": null
+            },
+            {
+              "id": "nora",
+              "activity": "WAIT",
+              "tile": {
+                "x": 51,
+                "y": 6
+              },
+              "goal": {
+                "blockedSteps": 0,
+                "x": 71,
+                "y": 9
+              }
+            },
+            {
+              "id": "sarah",
+              "activity": "WAIT",
+              "tile": {
+                "x": 47,
+                "y": 15
+              },
+              "goal": {
+                "blockedSteps": 0,
+                "x": 10,
+                "y": 37
+              }
+            },
+            {
+              "id": "tim",
+              "activity": "WAIT",
+              "tile": {
+                "x": 27,
+                "y": 28
+              },
+              "goal": null
+            }
+          ]
+        },
+        {
+          "elapsed": 180,
+          "simMinute": 660,
+          "version": 1466,
+          "population": 6,
+          "hunger": {
+            "jonas": 48,
+            "lea": 75,
+            "mia": 46,
+            "nora": 53,
+            "sarah": 50,
+            "tim": 56
+          },
+          "foodStock": {
+            "apple": 3,
+            "bread": 0
+          },
+          "foodConsumed": {
+            "apple": 1,
+            "bread": 4
+          },
+          "foodDepot": {
+            "apple": 56,
+            "bread": 48
+          },
+          "water": {
+            "well": 60,
+            "tank": 71,
+            "deposited": 0,
+            "recharged": 0,
+            "catchment": null
+          },
+          "money": {
+            "balanceCents": 57240,
+            "reservedCents": 1800,
+            "spentCents": 960,
+            "projectReservedCents": 0,
+            "projectSpentCents": 0,
+            "workIncomeCents": 0,
+            "exportIncomeCents": 0
+          },
+          "work": {
+            "completed": 0,
+            "available": 5,
+            "active": {
+              "acceptedAt": 588,
+              "actorId": "nora",
+              "authorization": {
+                "authorizedAt": 587,
+                "expiresAt": 767,
+                "founderId": "lea",
+                "id": "commission-886"
+              },
+              "creditedMinutes": 22,
+              "id": "commission-886",
+              "lastCreditedAt": 660
+            },
+            "authorization": null,
+            "workerNeeds": {
+              "hunger": 53,
+              "hygiene": 49,
+              "bladder": 8
+            },
+            "workerCare": null
+          },
+          "garden": {
+            "harvested": 0,
+            "stored": 0,
+            "consumed": 0,
+            "exported": 0
+          },
+          "mandates": {
+            "jonas": {
+              "ADMISSION": 600
+            },
+            "lea": {
+              "EXTERNAL_WORK": 646,
+              "PROCUREMENT": 633
+            },
+            "mia": {
+              "PROCUREMENT": 541
+            }
+          },
+          "construction": [],
+          "activities": [
+            {
+              "id": "jonas",
+              "activity": "WAIT",
+              "tile": {
+                "x": 49,
+                "y": 33
+              },
+              "goal": {
+                "blockedSteps": 0,
+                "x": 40,
+                "y": 28
+              }
+            },
+            {
+              "id": "lea",
+              "activity": "WAIT",
+              "tile": {
+                "x": 60,
+                "y": 34
+              },
+              "goal": {
+                "blockedSteps": 0,
+                "x": 68,
+                "y": 38
+              }
+            },
+            {
+              "id": "mia",
+              "activity": "WAIT",
+              "tile": {
+                "x": 68,
+                "y": 37
+              },
+              "goal": null
+            },
+            {
+              "id": "nora",
+              "activity": "WAIT",
+              "tile": {
+                "x": 71,
+                "y": 9
+              },
+              "goal": null
+            },
+            {
+              "id": "sarah",
+              "activity": "WAIT",
+              "tile": {
+                "x": 35,
+                "y": 27
+              },
+              "goal": null
+            },
+            {
+              "id": "tim",
+              "activity": "WAIT",
+              "tile": {
+                "x": 45,
+                "y": 5
+              },
+              "goal": {
+                "blockedSteps": 2,
+                "x": 62,
+                "y": 38
+              }
+            }
+          ]
+        },
+        {
+          "elapsed": 240,
+          "simMinute": 720,
+          "version": 1904,
+          "population": 6,
+          "hunger": {
+            "jonas": 50,
+            "lea": 77,
+            "mia": 48,
+            "nora": 55,
+            "sarah": 52,
+            "tim": 58
+          },
+          "foodStock": {
+            "apple": 3,
+            "bread": 0
+          },
+          "foodConsumed": {
+            "apple": 1,
+            "bread": 4
+          },
+          "foodDepot": {
+            "apple": 56,
+            "bread": 56
+          },
+          "water": {
+            "well": 60,
+            "tank": 71,
+            "deposited": 0,
+            "recharged": 0,
+            "catchment": null
+          },
+          "money": {
+            "balanceCents": 59640,
+            "reservedCents": 0,
+            "spentCents": 2760,
+            "projectReservedCents": 0,
+            "projectSpentCents": 0,
+            "workIncomeCents": 2400,
+            "exportIncomeCents": 0
+          },
+          "work": {
+            "completed": 1,
+            "available": 5,
+            "active": null,
+            "authorization": null,
+            "workerNeeds": null,
+            "workerCare": null
+          },
+          "garden": {
+            "harvested": 0,
+            "stored": 0,
+            "consumed": 0,
+            "exported": 0
+          },
+          "mandates": {
+            "jonas": {
+              "ADMISSION": 600
+            },
+            "lea": {
+              "EXTERNAL_WORK": 646,
+              "PROCUREMENT": 633
+            },
+            "mia": {
+              "ADMISSION": 778,
+              "PROCUREMENT": 541
+            }
+          },
+          "construction": [],
+          "activities": [
+            {
+              "id": "jonas",
+              "activity": "WAIT",
+              "tile": {
+                "x": 40,
+                "y": 28
+              },
+              "goal": null
+            },
+            {
+              "id": "lea",
+              "activity": "WAIT",
+              "tile": {
+                "x": 49,
+                "y": 31
+              },
+              "goal": {
+                "blockedSteps": 0,
+                "x": 27,
+                "y": 28
+              }
+            },
+            {
+              "id": "mia",
+              "activity": "WAIT",
+              "tile": {
+                "x": 23,
+                "y": 37
+              },
+              "goal": {
+                "blockedSteps": 0,
+                "x": 43,
+                "y": 5
+              }
+            },
+            {
+              "id": "nora",
+              "activity": "WAIT",
+              "tile": {
+                "x": 40,
+                "y": 5
+              },
+              "goal": null
+            },
+            {
+              "id": "sarah",
+              "activity": "WAIT",
+              "tile": {
+                "x": 42,
+                "y": 36
+              },
+              "goal": {
+                "blockedSteps": 0,
+                "x": 10,
+                "y": 37
+              }
+            },
+            {
+              "id": "tim",
+              "activity": "WAIT",
+              "tile": {
+                "x": 62,
+                "y": 38
+              },
+              "goal": null
+            }
+          ]
+        },
+        {
+          "elapsed": 300,
+          "simMinute": 780,
+          "version": 2400,
+          "population": 6,
+          "hunger": {
+            "jonas": 52,
+            "lea": 79,
+            "mia": 50,
+            "nora": 57,
+            "sarah": 54,
+            "tim": 60
+          },
+          "foodStock": {
+            "apple": 3,
+            "bread": 0
+          },
+          "foodConsumed": {
+            "apple": 1,
+            "bread": 4
+          },
+          "foodDepot": {
+            "apple": 56,
+            "bread": 56
+          },
+          "water": {
+            "well": 60,
+            "tank": 64,
+            "deposited": 0,
+            "recharged": 0,
+            "catchment": null
+          },
+          "money": {
+            "balanceCents": 59640,
+            "reservedCents": 0,
+            "spentCents": 2760,
+            "projectReservedCents": 0,
+            "projectSpentCents": 0,
+            "workIncomeCents": 2400,
+            "exportIncomeCents": 0
+          },
+          "work": {
+            "completed": 1,
+            "available": 5,
+            "active": null,
+            "authorization": null,
+            "workerNeeds": null,
+            "workerCare": null
+          },
+          "garden": {
+            "harvested": 0,
+            "stored": 0,
+            "consumed": 0,
+            "exported": 0
+          },
+          "mandates": {
+            "jonas": {
+              "ADMISSION": 600
+            },
+            "lea": {
+              "EXTERNAL_WORK": 646,
+              "PROCUREMENT": 633
+            },
+            "mia": {
+              "ADMISSION": 778,
+              "PROCUREMENT": 541
+            }
+          },
+          "construction": [],
+          "activities": [
+            {
+              "id": "jonas",
+              "activity": "WAIT",
+              "tile": {
+                "x": 41,
+                "y": 7
+              },
+              "goal": {
+                "blockedSteps": 0,
+                "x": 41,
+                "y": 5
+              }
+            },
+            {
+              "id": "lea",
+              "activity": "WAIT",
+              "tile": {
+                "x": 32,
+                "y": 24
+              },
+              "goal": {
+                "blockedSteps": 0,
+                "x": 39,
+                "y": 6
+              }
+            },
+            {
+              "id": "mia",
+              "activity": "WAIT",
+              "tile": {
+                "x": 63,
+                "y": 39
+              },
+              "goal": {
+                "blockedSteps": 3,
+                "x": 43,
+                "y": 5
+              }
+            },
+            {
+              "id": "nora",
+              "activity": "WAIT",
+              "tile": {
+                "x": 48,
+                "y": 36
+              },
+              "goal": {
+                "blockedSteps": 0,
+                "x": 17,
+                "y": 38
+              }
+            },
+            {
+              "id": "sarah",
+              "activity": "WAIT",
+              "tile": {
+                "x": 29,
+                "y": 38
+              },
+              "goal": {
+                "blockedSteps": 0,
+                "x": 68,
+                "y": 40
+              }
+            },
+            {
+              "id": "tim",
+              "activity": "WAIT",
+              "tile": {
+                "x": 49,
+                "y": 20
+              },
+              "goal": {
+                "blockedSteps": 0,
+                "x": 10,
+                "y": 37
+              }
+            }
+          ]
+        },
+        {
+          "elapsed": 360,
+          "simMinute": 840,
+          "version": 2850,
+          "population": 6,
+          "hunger": {
+            "jonas": 54,
+            "lea": 58,
+            "mia": 52,
+            "nora": 59,
+            "sarah": 56,
+            "tim": 62
+          },
+          "foodStock": {
+            "apple": 2,
+            "bread": 0
+          },
+          "foodConsumed": {
+            "apple": 2,
+            "bread": 4
+          },
+          "foodDepot": {
+            "apple": 56,
+            "bread": 56
+          },
+          "water": {
+            "well": 60,
+            "tank": 64,
+            "deposited": 0,
+            "recharged": 0,
+            "catchment": null
+          },
+          "money": {
+            "balanceCents": 59640,
+            "reservedCents": 0,
+            "spentCents": 2760,
+            "projectReservedCents": 0,
+            "projectSpentCents": 0,
+            "workIncomeCents": 2400,
+            "exportIncomeCents": 0
+          },
+          "work": {
+            "completed": 1,
+            "available": 5,
+            "active": null,
+            "authorization": null,
+            "workerNeeds": null,
+            "workerCare": null
+          },
+          "garden": {
+            "harvested": 0,
+            "stored": 0,
+            "consumed": 0,
+            "exported": 0
+          },
+          "mandates": {
+            "jonas": {
+              "ADMISSION": 600
+            },
+            "lea": {
+              "EXTERNAL_WORK": 646,
+              "PROCUREMENT": 633
+            },
+            "mia": {
+              "ADMISSION": 778,
+              "PROCUREMENT": 541
+            }
+          },
+          "construction": [],
+          "activities": [
+            {
+              "id": "jonas",
+              "activity": "WAIT",
+              "tile": {
+                "x": 41,
+                "y": 6
+              },
+              "goal": {
+                "blockedSteps": 0,
+                "x": 45,
+                "y": 12
+              }
+            },
+            {
+              "id": "lea",
+              "activity": "WAIT",
+              "tile": {
+                "x": 39,
+                "y": 5
+              },
+              "goal": null
+            },
+            {
+              "id": "mia",
+              "activity": "WAIT",
+              "tile": {
+                "x": 43,
+                "y": 5
+              },
+              "goal": null
+            },
+            {
+              "id": "nora",
+              "activity": "WAIT",
+              "tile": {
+                "x": 31,
+                "y": 24
+              },
+              "goal": {
+                "blockedSteps": 0,
+                "x": 35,
+                "y": 27
+              }
+            },
+            {
+              "id": "sarah",
+              "activity": "WAIT",
+              "tile": {
+                "x": 52,
+                "y": 39
+              },
+              "goal": {
+                "blockedSteps": 0,
+                "x": 42,
+                "y": 5
+              }
+            },
+            {
+              "id": "tim",
+              "activity": "WAIT",
+              "tile": {
+                "x": 14,
+                "y": 37
+              },
+              "goal": {
+                "blockedSteps": 0,
+                "x": 43,
+                "y": 38
+              }
+            }
+          ]
+        },
+        {
+          "elapsed": 420,
+          "simMinute": 900,
+          "version": 3253,
+          "population": 6,
+          "hunger": {
+            "jonas": 56,
+            "lea": 60,
+            "mia": 54,
+            "nora": 61,
+            "sarah": 58,
+            "tim": 64
+          },
+          "foodStock": {
+            "apple": 2,
+            "bread": 0
+          },
+          "foodConsumed": {
+            "apple": 2,
+            "bread": 4
+          },
+          "foodDepot": {
+            "apple": 56,
+            "bread": 56
+          },
+          "water": {
+            "well": 60,
+            "tank": 59,
+            "deposited": 0,
+            "recharged": 0,
+            "catchment": null
+          },
+          "money": {
+            "balanceCents": 59640,
+            "reservedCents": 0,
+            "spentCents": 2760,
+            "projectReservedCents": 0,
+            "projectSpentCents": 0,
+            "workIncomeCents": 2400,
+            "exportIncomeCents": 0
+          },
+          "work": {
+            "completed": 1,
+            "available": 5,
+            "active": null,
+            "authorization": null,
+            "workerNeeds": null,
+            "workerCare": null
+          },
+          "garden": {
+            "harvested": 0,
+            "stored": 0,
+            "consumed": 0,
+            "exported": 0
+          },
+          "mandates": {
+            "jonas": {
+              "ADMISSION": 600
+            },
+            "lea": {
+              "EXTERNAL_WORK": 646,
+              "PROCUREMENT": 633
+            },
+            "mia": {
+              "ADMISSION": 778,
+              "PROCUREMENT": 541
+            }
+          },
+          "construction": [],
+          "activities": [
+            {
+              "id": "jonas",
+              "activity": "WAIT",
+              "tile": {
+                "x": 41,
+                "y": 6
+              },
+              "goal": {
+                "blockedSteps": 0,
+                "x": 45,
+                "y": 12
+              }
+            },
+            {
+              "id": "lea",
+              "activity": "WAIT",
+              "tile": {
+                "x": 39,
+                "y": 5
+              },
+              "goal": null
+            },
+            {
+              "id": "mia",
+              "activity": "WAIT",
+              "tile": {
+                "x": 49,
+                "y": 22
+              },
+              "goal": {
+                "blockedSteps": 3,
+                "x": 33,
+                "y": 37
+              }
+            },
+            {
+              "id": "nora",
+              "activity": "WAIT",
+              "tile": {
+                "x": 49,
+                "y": 36
+              },
+              "goal": {
+                "blockedSteps": 0,
+                "x": 17,
+                "y": 38
+              }
+            },
+            {
+              "id": "sarah",
+              "activity": "WAIT",
+              "tile": {
+                "x": 44,
+                "y": 5
+              },
+              "goal": {
+                "blockedSteps": 0,
+                "x": 66,
+                "y": 18
+              }
+            },
+            {
+              "id": "tim",
+              "activity": "WAIT",
+              "tile": {
+                "x": 45,
+                "y": 24
+              },
+              "goal": {
+                "blockedSteps": 0,
+                "x": 35,
+                "y": 27
+              }
+            }
+          ]
+        },
+        {
+          "elapsed": 480,
+          "simMinute": 960,
+          "version": 3714,
+          "population": 6,
+          "hunger": {
+            "jonas": 58,
+            "lea": 62,
+            "mia": 56,
+            "nora": 63,
+            "sarah": 60,
+            "tim": 66
+          },
+          "foodStock": {
+            "apple": 2,
+            "bread": 0
+          },
+          "foodConsumed": {
+            "apple": 2,
+            "bread": 4
+          },
+          "foodDepot": {
+            "apple": 56,
+            "bread": 56
+          },
+          "water": {
+            "well": 50,
+            "tank": 54,
+            "deposited": 0,
+            "recharged": 0,
+            "catchment": {
+              "costCents": 9000,
+              "deliveredAt": null,
+              "installedAt": null,
+              "lastWorkedAt": null,
+              "lastWorkerId": null,
+              "orderedAt": 929,
+              "proposalId": "water-catchment-775",
+              "workedMinutes": 0
+            }
+          },
+          "money": {
+            "balanceCents": 50640,
+            "reservedCents": 0,
+            "spentCents": 2760,
+            "projectReservedCents": 0,
+            "projectSpentCents": 0,
+            "workIncomeCents": 2400,
+            "exportIncomeCents": 0
+          },
+          "work": {
+            "completed": 1,
+            "available": 4,
+            "active": {
+              "acceptedAt": 931,
+              "actorId": "tim",
+              "authorization": {
+                "authorizedAt": 930,
+                "expiresAt": 1110,
+                "founderId": "tim",
+                "id": "commission-3478"
+              },
+              "creditedMinutes": 0,
+              "id": "commission-3478",
+              "lastCreditedAt": 931
+            },
+            "authorization": null,
+            "workerNeeds": {
+              "hunger": 66,
+              "hygiene": 94,
+              "bladder": 23
+            },
+            "workerCare": null
+          },
+          "garden": {
+            "harvested": 0,
+            "stored": 0,
+            "consumed": 0,
+            "exported": 0
+          },
+          "mandates": {
+            "jonas": {
+              "ADMISSION": 600
+            },
+            "lea": {
+              "EXTERNAL_WORK": 646,
+              "PROCUREMENT": 633
+            },
+            "mia": {
+              "ADMISSION": 778,
+              "PROCUREMENT": 541
+            },
+            "tim": {
+              "EXTERNAL_WORK": 989,
+              "PROCUREMENT": 988
+            }
+          },
+          "construction": [],
+          "activities": [
+            {
+              "id": "jonas",
+              "activity": "WAIT",
+              "tile": {
+                "x": 42,
+                "y": 23
+              },
+              "goal": {
+                "blockedSteps": 0,
+                "x": 35,
+                "y": 27
+              }
+            },
+            {
+              "id": "lea",
+              "activity": "WAIT",
+              "tile": {
+                "x": 49,
+                "y": 27
+              },
+              "goal": {
+                "blockedSteps": 3,
+                "x": 10,
+                "y": 37
+              }
+            },
+            {
+              "id": "mia",
+              "activity": "WAIT",
+              "tile": {
+                "x": 48,
+                "y": 31
+              },
+              "goal": {
+                "blockedSteps": 0,
+                "x": 56,
+                "y": 6
+              }
+            },
+            {
+              "id": "nora",
+              "activity": "WAIT",
+              "tile": {
+                "x": 24,
+                "y": 38
+              },
+              "goal": {
+                "blockedSteps": 0,
+                "x": 62,
+                "y": 39
+              }
+            },
+            {
+              "id": "sarah",
+              "activity": "WAIT",
+              "tile": {
+                "x": 47,
+                "y": 18
+              },
+              "goal": {
+                "blockedSteps": 0,
+                "x": 45,
+                "y": 14
+              }
+            },
+            {
+              "id": "tim",
+              "activity": "WAIT",
+              "tile": {
+                "x": 52,
+                "y": 24
+              },
+              "goal": {
+                "blockedSteps": 0,
+                "x": 71,
+                "y": 9
+              }
+            }
+          ]
+        }
+      ],
+      "reopens": [
+        {
+          "elapsed": 240,
+          "version": 1904,
+          "events": 1904,
+          "stateHash": "b4602438336431c930f5e08a4c4b651f3ab45785753f852fff91ee2222128f46"
+        },
+        {
+          "elapsed": 480,
+          "version": 3714,
+          "events": 3714,
+          "stateHash": "fb75860e212db17c7645130ef25a2c75a6f36d6d5d315f51c34ee96d241201e3"
+        }
+      ]
+    },
+    {
+      "profile": "v2",
+      "seed": 73,
+      "minutes": 480,
+      "elapsed": 480,
+      "result": "PASS_INTEGRITY",
+      "seconds": 45.6,
+      "samples": [
+        {
+          "elapsed": 0,
+          "simMinute": 480,
+          "version": 13,
+          "population": 6,
+          "hunger": {
+            "jonas": 78,
+            "lea": 69,
+            "mia": 76,
+            "nora": 83,
+            "sarah": 80,
+            "tim": 73
+          },
+          "foodStock": {
+            "apple": 4,
+            "bread": 4
+          },
+          "foodConsumed": {
+            "apple": 0,
+            "bread": 0
+          },
+          "foodDepot": {
+            "apple": 48,
+            "bread": 48
+          },
+          "water": {
+            "well": 60,
+            "tank": 80,
+            "deposited": 0,
+            "recharged": 0,
+            "catchment": null
+          },
+          "money": {
+            "balanceCents": 60000,
+            "reservedCents": 0,
+            "spentCents": 0,
+            "projectReservedCents": 0,
+            "projectSpentCents": 0,
+            "workIncomeCents": 0,
+            "exportIncomeCents": 0
+          },
+          "work": {
+            "completed": 0,
+            "available": 6,
+            "active": null,
+            "authorization": null,
+            "workerNeeds": null,
+            "workerCare": null
+          },
+          "garden": {
+            "harvested": 0,
+            "stored": 0,
+            "consumed": 0,
+            "exported": 0
+          },
+          "mandates": {},
+          "construction": [],
+          "activities": [
+            {
+              "id": "jonas",
+              "activity": "WAIT",
+              "tile": {
+                "x": 19,
+                "y": 28
+              },
+              "goal": null
+            },
+            {
+              "id": "lea",
+              "activity": "WAIT",
+              "tile": {
+                "x": 8,
+                "y": 9
+              },
+              "goal": null
+            },
+            {
+              "id": "mia",
+              "activity": "WAIT",
+              "tile": {
+                "x": 19,
+                "y": 9
+              },
+              "goal": null
+            },
+            {
+              "id": "nora",
+              "activity": "WAIT",
+              "tile": {
+                "x": 73,
+                "y": 29
+              },
+              "goal": null
+            },
+            {
+              "id": "sarah",
+              "activity": "WAIT",
+              "tile": {
+                "x": 65,
+                "y": 29
+              },
+              "goal": null
+            },
+            {
+              "id": "tim",
+              "activity": "WAIT",
+              "tile": {
+                "x": 8,
+                "y": 28
+              },
+              "goal": null
+            }
+          ]
+        },
+        {
+          "elapsed": 60,
+          "simMinute": 540,
+          "version": 503,
+          "population": 6,
+          "hunger": {
+            "jonas": 44,
+            "lea": 71,
+            "mia": 78,
+            "nora": 85,
+            "sarah": 82,
+            "tim": 75
+          },
+          "foodStock": {
+            "apple": 4,
+            "bread": 2
+          },
+          "foodConsumed": {
+            "apple": 0,
+            "bread": 1
+          },
+          "foodDepot": {
+            "apple": 48,
+            "bread": 48
+          },
+          "water": {
+            "well": 60,
+            "tank": 78,
+            "deposited": 0,
+            "recharged": 0,
+            "catchment": null
+          },
+          "money": {
+            "balanceCents": 59040,
+            "reservedCents": 960,
+            "spentCents": 0,
+            "projectReservedCents": 0,
+            "projectSpentCents": 0,
+            "workIncomeCents": 0,
+            "exportIncomeCents": 0
+          },
+          "work": {
+            "completed": 0,
+            "available": 6,
+            "active": null,
+            "authorization": null,
+            "workerNeeds": null,
+            "workerCare": null
+          },
+          "garden": {
+            "harvested": 0,
+            "stored": 0,
+            "consumed": 0,
+            "exported": 0
+          },
+          "mandates": {
+            "jonas": {
+              "ADMISSION": 600
+            },
+            "lea": {
+              "PROCUREMENT": 541
+            }
+          },
+          "construction": [],
+          "activities": [
+            {
+              "id": "jonas",
+              "activity": "WAIT",
+              "tile": {
+                "x": 41,
+                "y": 10
+              },
+              "goal": null
+            },
+            {
+              "id": "lea",
+              "activity": "WAIT",
+              "tile": {
+                "x": 42,
+                "y": 19
+              },
+              "goal": {
+                "blockedSteps": 0,
+                "x": 42,
+                "y": 5
+              }
+            },
+            {
+              "id": "mia",
+              "activity": "WAIT",
+              "tile": {
+                "x": 38,
+                "y": 5
+              },
+              "goal": null
+            },
+            {
+              "id": "nora",
+              "activity": "WAIT",
+              "tile": {
+                "x": 27,
+                "y": 28
+              },
+              "goal": {
+                "blockedSteps": 0,
+                "x": 39,
+                "y": 6
+              }
+            },
+            {
+              "id": "sarah",
+              "activity": "WAIT",
+              "tile": {
+                "x": 40,
+                "y": 28
+              },
+              "goal": {
+                "blockedSteps": 0,
+                "x": 39,
+                "y": 5
+              }
+            },
+            {
+              "id": "tim",
+              "activity": "WAIT",
+              "tile": {
+                "x": 49,
+                "y": 25
+              },
+              "goal": {
+                "blockedSteps": 0,
+                "x": 62,
+                "y": 38
+              }
+            }
+          ]
+        },
+        {
+          "elapsed": 120,
+          "simMinute": 600,
+          "version": 988,
+          "population": 6,
+          "hunger": {
+            "jonas": 46,
+            "lea": 73,
+            "mia": 44,
+            "nora": 51,
+            "sarah": 48,
+            "tim": 77
+          },
+          "foodStock": {
+            "apple": 4,
+            "bread": 0
+          },
+          "foodConsumed": {
+            "apple": 0,
+            "bread": 4
+          },
+          "foodDepot": {
+            "apple": 56,
+            "bread": 48
+          },
+          "water": {
+            "well": 60,
+            "tank": 78,
+            "deposited": 0,
+            "recharged": 0,
+            "catchment": null
+          },
+          "money": {
+            "balanceCents": 57240,
+            "reservedCents": 1800,
+            "spentCents": 960,
+            "projectReservedCents": 0,
+            "projectSpentCents": 0,
+            "workIncomeCents": 0,
+            "exportIncomeCents": 0
+          },
+          "work": {
+            "completed": 0,
+            "available": 5,
+            "active": {
+              "acceptedAt": 588,
+              "actorId": "nora",
+              "authorization": {
+                "authorizedAt": 587,
+                "expiresAt": 767,
+                "founderId": "lea",
+                "id": "commission-889"
+              },
+              "creditedMinutes": 0,
+              "id": "commission-889",
+              "lastCreditedAt": 588
+            },
+            "authorization": null,
+            "workerNeeds": {
+              "hunger": 51,
+              "hygiene": 51,
+              "bladder": 4
+            },
+            "workerCare": null
+          },
+          "garden": {
+            "harvested": 0,
+            "stored": 0,
+            "consumed": 0,
+            "exported": 0
+          },
+          "mandates": {
+            "jonas": {
+              "ADMISSION": 600
+            },
+            "lea": {
+              "EXTERNAL_WORK": 646,
+              "PROCUREMENT": 633
+            }
+          },
+          "construction": [],
+          "activities": [
+            {
+              "id": "jonas",
+              "activity": "WAIT",
+              "tile": {
+                "x": 59,
+                "y": 34
+              },
+              "goal": {
+                "blockedSteps": 0,
+                "x": 67,
+                "y": 39
+              }
+            },
+            {
+              "id": "lea",
+              "activity": "WAIT",
+              "tile": {
+                "x": 45,
+                "y": 7
+              },
+              "goal": {
+                "blockedSteps": 0,
+                "x": 68,
+                "y": 38
+              }
+            },
+            {
+              "id": "mia",
+              "activity": "WAIT",
+              "tile": {
+                "x": 40,
+                "y": 28
+              },
+              "goal": null
+            },
+            {
+              "id": "nora",
+              "activity": "WAIT",
+              "tile": {
+                "x": 51,
+                "y": 6
+              },
+              "goal": {
+                "blockedSteps": 0,
+                "x": 71,
+                "y": 9
+              }
+            },
+            {
+              "id": "sarah",
+              "activity": "WAIT",
+              "tile": {
+                "x": 47,
+                "y": 15
+              },
+              "goal": {
+                "blockedSteps": 0,
+                "x": 10,
+                "y": 37
+              }
+            },
+            {
+              "id": "tim",
+              "activity": "WAIT",
+              "tile": {
+                "x": 27,
+                "y": 28
+              },
+              "goal": null
+            }
+          ]
+        },
+        {
+          "elapsed": 180,
+          "simMinute": 660,
+          "version": 1470,
+          "population": 6,
+          "hunger": {
+            "jonas": 48,
+            "lea": 75,
+            "mia": 46,
+            "nora": 53,
+            "sarah": 50,
+            "tim": 56
+          },
+          "foodStock": {
+            "apple": 3,
+            "bread": 0
+          },
+          "foodConsumed": {
+            "apple": 1,
+            "bread": 4
+          },
+          "foodDepot": {
+            "apple": 56,
+            "bread": 48
+          },
+          "water": {
+            "well": 60,
+            "tank": 71,
+            "deposited": 0,
+            "recharged": 0,
+            "catchment": null
+          },
+          "money": {
+            "balanceCents": 57240,
+            "reservedCents": 1800,
+            "spentCents": 960,
+            "projectReservedCents": 0,
+            "projectSpentCents": 0,
+            "workIncomeCents": 0,
+            "exportIncomeCents": 0
+          },
+          "work": {
+            "completed": 0,
+            "available": 5,
+            "active": {
+              "acceptedAt": 588,
+              "actorId": "nora",
+              "authorization": {
+                "authorizedAt": 587,
+                "expiresAt": 767,
+                "founderId": "lea",
+                "id": "commission-889"
+              },
+              "creditedMinutes": 22,
+              "id": "commission-889",
+              "lastCreditedAt": 660
+            },
+            "authorization": null,
+            "workerNeeds": {
+              "hunger": 53,
+              "hygiene": 49,
+              "bladder": 8
+            },
+            "workerCare": null
+          },
+          "garden": {
+            "harvested": 0,
+            "stored": 0,
+            "consumed": 0,
+            "exported": 0
+          },
+          "mandates": {
+            "jonas": {
+              "ADMISSION": 600
+            },
+            "lea": {
+              "EXTERNAL_WORK": 646,
+              "PROCUREMENT": 633
+            }
+          },
+          "construction": [],
+          "activities": [
+            {
+              "id": "jonas",
+              "activity": "WAIT",
+              "tile": {
+                "x": 49,
+                "y": 33
+              },
+              "goal": {
+                "blockedSteps": 0,
+                "x": 40,
+                "y": 28
+              }
+            },
+            {
+              "id": "lea",
+              "activity": "WAIT",
+              "tile": {
+                "x": 60,
+                "y": 34
+              },
+              "goal": {
+                "blockedSteps": 0,
+                "x": 68,
+                "y": 38
+              }
+            },
+            {
+              "id": "mia",
+              "activity": "WAIT",
+              "tile": {
+                "x": 68,
+                "y": 37
+              },
+              "goal": null
+            },
+            {
+              "id": "nora",
+              "activity": "WAIT",
+              "tile": {
+                "x": 71,
+                "y": 9
+              },
+              "goal": null
+            },
+            {
+              "id": "sarah",
+              "activity": "WAIT",
+              "tile": {
+                "x": 35,
+                "y": 27
+              },
+              "goal": null
+            },
+            {
+              "id": "tim",
+              "activity": "WAIT",
+              "tile": {
+                "x": 45,
+                "y": 5
+              },
+              "goal": {
+                "blockedSteps": 2,
+                "x": 62,
+                "y": 38
+              }
+            }
+          ]
+        },
+        {
+          "elapsed": 240,
+          "simMinute": 720,
+          "version": 1906,
+          "population": 6,
+          "hunger": {
+            "jonas": 50,
+            "lea": 77,
+            "mia": 48,
+            "nora": 55,
+            "sarah": 52,
+            "tim": 58
+          },
+          "foodStock": {
+            "apple": 3,
+            "bread": 0
+          },
+          "foodConsumed": {
+            "apple": 1,
+            "bread": 4
+          },
+          "foodDepot": {
+            "apple": 56,
+            "bread": 56
+          },
+          "water": {
+            "well": 60,
+            "tank": 71,
+            "deposited": 0,
+            "recharged": 0,
+            "catchment": null
+          },
+          "money": {
+            "balanceCents": 59640,
+            "reservedCents": 0,
+            "spentCents": 2760,
+            "projectReservedCents": 0,
+            "projectSpentCents": 0,
+            "workIncomeCents": 2400,
+            "exportIncomeCents": 0
+          },
+          "work": {
+            "completed": 1,
+            "available": 5,
+            "active": null,
+            "authorization": null,
+            "workerNeeds": null,
+            "workerCare": null
+          },
+          "garden": {
+            "harvested": 0,
+            "stored": 0,
+            "consumed": 0,
+            "exported": 0
+          },
+          "mandates": {
+            "jonas": {
+              "ADMISSION": 600
+            },
+            "lea": {
+              "EXTERNAL_WORK": 646,
+              "PROCUREMENT": 633
+            }
+          },
+          "construction": [],
+          "activities": [
+            {
+              "id": "jonas",
+              "activity": "WAIT",
+              "tile": {
+                "x": 40,
+                "y": 28
+              },
+              "goal": null
+            },
+            {
+              "id": "lea",
+              "activity": "WAIT",
+              "tile": {
+                "x": 49,
+                "y": 31
+              },
+              "goal": {
+                "blockedSteps": 0,
+                "x": 27,
+                "y": 28
+              }
+            },
+            {
+              "id": "mia",
+              "activity": "WAIT",
+              "tile": {
+                "x": 23,
+                "y": 37
+              },
+              "goal": {
+                "blockedSteps": 0,
+                "x": 43,
+                "y": 5
+              }
+            },
+            {
+              "id": "nora",
+              "activity": "WAIT",
+              "tile": {
+                "x": 40,
+                "y": 5
+              },
+              "goal": null
+            },
+            {
+              "id": "sarah",
+              "activity": "WAIT",
+              "tile": {
+                "x": 42,
+                "y": 36
+              },
+              "goal": {
+                "blockedSteps": 0,
+                "x": 10,
+                "y": 37
+              }
+            },
+            {
+              "id": "tim",
+              "activity": "WAIT",
+              "tile": {
+                "x": 62,
+                "y": 38
+              },
+              "goal": null
+            }
+          ]
+        },
+        {
+          "elapsed": 300,
+          "simMinute": 780,
+          "version": 2367,
+          "population": 6,
+          "hunger": {
+            "jonas": 52,
+            "lea": 79,
+            "mia": 50,
+            "nora": 57,
+            "sarah": 54,
+            "tim": 60
+          },
+          "foodStock": {
+            "apple": 3,
+            "bread": 0
+          },
+          "foodConsumed": {
+            "apple": 1,
+            "bread": 4
+          },
+          "foodDepot": {
+            "apple": 56,
+            "bread": 52
+          },
+          "water": {
+            "well": 60,
+            "tank": 64,
+            "deposited": 0,
+            "recharged": 0,
+            "catchment": null
+          },
+          "money": {
+            "balanceCents": 59640,
+            "reservedCents": 0,
+            "spentCents": 2760,
+            "projectReservedCents": 0,
+            "projectSpentCents": 0,
+            "workIncomeCents": 2400,
+            "exportIncomeCents": 0
+          },
+          "work": {
+            "completed": 1,
+            "available": 5,
+            "active": null,
+            "authorization": null,
+            "workerNeeds": null,
+            "workerCare": null
+          },
+          "garden": {
+            "harvested": 0,
+            "stored": 0,
+            "consumed": 0,
+            "exported": 0
+          },
+          "mandates": {
+            "jonas": {
+              "ADMISSION": 600
+            },
+            "lea": {
+              "EXTERNAL_WORK": 646,
+              "PROCUREMENT": 633
+            }
+          },
+          "construction": [],
+          "activities": [
+            {
+              "id": "jonas",
+              "activity": "WAIT",
+              "tile": {
+                "x": 41,
+                "y": 7
+              },
+              "goal": {
+                "blockedSteps": 0,
+                "x": 41,
+                "y": 5
+              }
+            },
+            {
+              "id": "lea",
+              "activity": "WAIT",
+              "tile": {
+                "x": 32,
+                "y": 24
+              },
+              "goal": {
+                "blockedSteps": 0,
+                "x": 39,
+                "y": 5
+              }
+            },
+            {
+              "id": "mia",
+              "activity": "WAIT",
+              "tile": {
+                "x": 43,
+                "y": 22
+              },
+              "goal": {
+                "blockedSteps": 0,
+                "x": 43,
+                "y": 5
+              }
+            },
+            {
+              "id": "nora",
+              "activity": "WAIT",
+              "tile": {
+                "x": 49,
+                "y": 27
+              },
+              "goal": {
+                "blockedSteps": 0,
+                "x": 17,
+                "y": 38
+              }
+            },
+            {
+              "id": "sarah",
+              "activity": "WAIT",
+              "tile": {
+                "x": 26,
+                "y": 34
+              },
+              "goal": {
+                "blockedSteps": 0,
+                "x": 39,
+                "y": 6
+              }
+            },
+            {
+              "id": "tim",
+              "activity": "WAIT",
+              "tile": {
+                "x": 42,
+                "y": 7
+              },
+              "goal": {
+                "blockedSteps": 0,
+                "x": 42,
+                "y": 5
+              }
+            }
+          ]
+        },
+        {
+          "elapsed": 360,
+          "simMinute": 840,
+          "version": 2825,
+          "population": 6,
+          "hunger": {
+            "jonas": 54,
+            "lea": 58,
+            "mia": 52,
+            "nora": 59,
+            "sarah": 56,
+            "tim": 62
+          },
+          "foodStock": {
+            "apple": 2,
+            "bread": 0
+          },
+          "foodConsumed": {
+            "apple": 2,
+            "bread": 4
+          },
+          "foodDepot": {
+            "apple": 56,
+            "bread": 52
+          },
+          "water": {
+            "well": 60,
+            "tank": 59,
+            "deposited": 0,
+            "recharged": 0,
+            "catchment": {
+              "costCents": 9000,
+              "deliveredAt": null,
+              "installedAt": null,
+              "lastWorkedAt": null,
+              "lastWorkerId": null,
+              "orderedAt": 825,
+              "proposalId": "water-catchment-775",
+              "workedMinutes": 0
+            }
+          },
+          "money": {
+            "balanceCents": 50640,
+            "reservedCents": 0,
+            "spentCents": 2760,
+            "projectReservedCents": 0,
+            "projectSpentCents": 0,
+            "workIncomeCents": 2400,
+            "exportIncomeCents": 0
+          },
+          "work": {
+            "completed": 1,
+            "available": 5,
+            "active": null,
+            "authorization": null,
+            "workerNeeds": null,
+            "workerCare": null
+          },
+          "garden": {
+            "harvested": 0,
+            "stored": 0,
+            "consumed": 0,
+            "exported": 0
+          },
+          "mandates": {
+            "jonas": {
+              "ADMISSION": 600
+            },
+            "lea": {
+              "ADMISSION": 884,
+              "EXTERNAL_WORK": 646,
+              "PROCUREMENT": 884
+            }
+          },
+          "construction": [],
+          "activities": [
+            {
+              "id": "jonas",
+              "activity": "WAIT",
+              "tile": {
+                "x": 38,
+                "y": 6
+              },
+              "goal": {
+                "blockedSteps": 0,
+                "x": 38,
+                "y": 5
+              }
+            },
+            {
+              "id": "lea",
+              "activity": "WAIT",
+              "tile": {
+                "x": 45,
+                "y": 12
+              },
+              "goal": {
+                "blockedSteps": 0,
+                "x": 67,
+                "y": 39
+              }
+            },
+            {
+              "id": "mia",
+              "activity": "WAIT",
+              "tile": {
+                "x": 42,
+                "y": 5
+              },
+              "goal": {
+                "blockedSteps": 0,
+                "x": 33,
+                "y": 37
+              }
+            },
+            {
+              "id": "nora",
+              "activity": "WAIT",
+              "tile": {
+                "x": 32,
+                "y": 26
+              },
+              "goal": {
+                "blockedSteps": 0,
+                "x": 22,
+                "y": 36
+              }
+            },
+            {
+              "id": "sarah",
+              "activity": "WAIT",
+              "tile": {
+                "x": 39,
+                "y": 15
+              },
+              "goal": {
+                "blockedSteps": 1,
+                "x": 39,
+                "y": 6
+              }
+            },
+            {
+              "id": "tim",
+              "activity": "WAIT",
+              "tile": {
+                "x": 55,
+                "y": 18
+              },
+              "goal": {
+                "blockedSteps": 0,
+                "x": 43,
+                "y": 5
+              }
+            }
+          ]
+        },
+        {
+          "elapsed": 420,
+          "simMinute": 900,
+          "version": 3327,
+          "population": 6,
+          "hunger": {
+            "jonas": 56,
+            "lea": 60,
+            "mia": 54,
+            "nora": 61,
+            "sarah": 58,
+            "tim": 64
+          },
+          "foodStock": {
+            "apple": 2,
+            "bread": 4
+          },
+          "foodConsumed": {
+            "apple": 2,
+            "bread": 4
+          },
+          "foodDepot": {
+            "apple": 56,
+            "bread": 52
+          },
+          "water": {
+            "well": 60,
+            "tank": 59,
+            "deposited": 0,
+            "recharged": 0,
+            "catchment": {
+              "costCents": 9000,
+              "deliveredAt": null,
+              "installedAt": null,
+              "lastWorkedAt": null,
+              "lastWorkerId": null,
+              "orderedAt": 825,
+              "proposalId": "water-catchment-775",
+              "workedMinutes": 0
+            }
+          },
+          "money": {
+            "balanceCents": 50640,
+            "reservedCents": 0,
+            "spentCents": 2760,
+            "projectReservedCents": 0,
+            "projectSpentCents": 0,
+            "workIncomeCents": 2400,
+            "exportIncomeCents": 0
+          },
+          "work": {
+            "completed": 1,
+            "available": 4,
+            "active": {
+              "acceptedAt": 854,
+              "actorId": "sarah",
+              "authorization": {
+                "authorizedAt": 853,
+                "expiresAt": 1033,
+                "founderId": "sarah",
+                "id": "commission-2937"
+              },
+              "creditedMinutes": 0,
+              "id": "commission-2937",
+              "lastCreditedAt": 854
+            },
+            "authorization": null,
+            "workerNeeds": {
+              "hunger": 58,
+              "hygiene": 86,
+              "bladder": 23
+            },
+            "workerCare": null
+          },
+          "garden": {
+            "harvested": 0,
+            "stored": 0,
+            "consumed": 0,
+            "exported": 0
+          },
+          "mandates": {
+            "jonas": {
+              "ADMISSION": 600
+            },
+            "lea": {
+              "ADMISSION": 884,
+              "EXTERNAL_WORK": 646,
+              "PROCUREMENT": 954
+            },
+            "sarah": {
+              "EXTERNAL_WORK": 912
+            }
+          },
+          "construction": [],
+          "activities": [
+            {
+              "id": "jonas",
+              "activity": "WAIT",
+              "tile": {
+                "x": 48,
+                "y": 15
+              },
+              "goal": {
+                "blockedSteps": 0,
+                "x": 10,
+                "y": 37
+              }
+            },
+            {
+              "id": "lea",
+              "activity": "WAIT",
+              "tile": {
+                "x": 63,
+                "y": 39
+              },
+              "goal": {
+                "blockedSteps": 0,
+                "x": 24,
+                "y": 38
+              }
+            },
+            {
+              "id": "mia",
+              "activity": "WAIT",
+              "tile": {
+                "x": 45,
+                "y": 37
+              },
+              "goal": {
+                "blockedSteps": 0,
+                "x": 33,
+                "y": 37
+              }
+            },
+            {
+              "id": "nora",
+              "activity": "WAIT",
+              "tile": {
+                "x": 32,
+                "y": 36
+              },
+              "goal": {
+                "blockedSteps": 0,
+                "x": 22,
+                "y": 36
+              }
+            },
+            {
+              "id": "sarah",
+              "activity": "WAIT",
+              "tile": {
+                "x": 69,
+                "y": 12
+              },
+              "goal": {
+                "blockedSteps": 0,
+                "x": 71,
+                "y": 9
+              }
+            },
+            {
+              "id": "tim",
+              "activity": "WAIT",
+              "tile": {
+                "x": 31,
+                "y": 24
+              },
+              "goal": {
+                "blockedSteps": 0,
+                "x": 35,
+                "y": 27
+              }
+            }
+          ]
+        },
+        {
+          "elapsed": 480,
+          "simMinute": 960,
+          "version": 3833,
+          "population": 6,
+          "hunger": {
+            "jonas": 58,
+            "lea": 62,
+            "mia": 56,
+            "nora": 63,
+            "sarah": 60,
+            "tim": 66
+          },
+          "foodStock": {
+            "apple": 2,
+            "bread": 4
+          },
+          "foodConsumed": {
+            "apple": 2,
+            "bread": 4
+          },
+          "foodDepot": {
+            "apple": 56,
+            "bread": 52
+          },
+          "water": {
+            "well": 50,
+            "tank": 54,
+            "deposited": 0,
+            "recharged": 0,
+            "catchment": {
+              "costCents": 9000,
+              "deliveredAt": 915,
+              "installedAt": null,
+              "lastWorkedAt": null,
+              "lastWorkerId": null,
+              "orderedAt": 825,
+              "proposalId": "water-catchment-775",
+              "workedMinutes": 0
+            }
+          },
+          "money": {
+            "balanceCents": 38640,
+            "reservedCents": 0,
+            "spentCents": 2760,
+            "projectReservedCents": 14400,
+            "projectSpentCents": 0,
+            "workIncomeCents": 4800,
+            "exportIncomeCents": 0
+          },
+          "work": {
+            "completed": 2,
+            "available": 3,
+            "active": {
+              "acceptedAt": 941,
+              "actorId": "lea",
+              "authorization": {
+                "authorizedAt": 940,
+                "expiresAt": 1120,
+                "founderId": "sarah",
+                "id": "commission-3659"
+              },
+              "creditedMinutes": 0,
+              "id": "commission-3659",
+              "lastCreditedAt": 941
+            },
+            "authorization": null,
+            "workerNeeds": {
+              "hunger": 62,
+              "hygiene": 88,
+              "bladder": 13
+            },
+            "workerCare": null
+          },
+          "garden": {
+            "harvested": 0,
+            "stored": 0,
+            "consumed": 0,
+            "exported": 0
+          },
+          "mandates": {
+            "jonas": {
+              "ADMISSION": 600
+            },
+            "lea": {
+              "ADMISSION": 884,
+              "EXTERNAL_WORK": 646,
+              "PROCUREMENT": 954
+            },
+            "sarah": {
+              "EXTERNAL_WORK": 995,
+              "PROCUREMENT": 989
+            },
+            "tim": {
+              "PROCUREMENT": 973
+            }
+          },
+          "construction": [],
+          "activities": [
+            {
+              "id": "jonas",
+              "activity": "WAIT",
+              "tile": {
+                "x": 35,
+                "y": 27
+              },
+              "goal": null
+            },
+            {
+              "id": "lea",
+              "activity": "WAIT",
+              "tile": {
+                "x": 31,
+                "y": 36
+              },
+              "goal": {
+                "blockedSteps": 0,
+                "x": 71,
+                "y": 9
+              }
+            },
+            {
+              "id": "mia",
+              "activity": "WAIT",
+              "tile": {
+                "x": 56,
+                "y": 17
+              },
+              "goal": {
+                "blockedSteps": 0,
+                "x": 56,
+                "y": 6
+              }
+            },
+            {
+              "id": "nora",
+              "activity": "WAIT",
+              "tile": {
+                "x": 39,
+                "y": 39
+              },
+              "goal": {
+                "blockedSteps": 0,
+                "x": 62,
+                "y": 39
+              }
+            },
+            {
+              "id": "sarah",
+              "activity": "WAIT",
+              "tile": {
+                "x": 60,
+                "y": 17
+              },
+              "goal": {
+                "blockedSteps": 0,
+                "x": 45,
+                "y": 10
+              }
+            },
+            {
+              "id": "tim",
+              "activity": "WAIT",
+              "tile": {
+                "x": 49,
+                "y": 32
+              },
+              "goal": {
+                "blockedSteps": 0,
+                "x": 32,
+                "y": 37
+              }
+            }
+          ]
+        }
+      ],
+      "reopens": [
+        {
+          "elapsed": 240,
+          "version": 1906,
+          "events": 1906,
+          "stateHash": "a18ee4c8bbacf17bc19d6e94e56109fe0298d47ecacd8079e9df8a156fc398fb"
+        },
+        {
+          "elapsed": 480,
+          "version": 3833,
+          "events": 3833,
+          "stateHash": "d769efbf00176fc79ce7adc2a6b3c95542f79a154e120a3f0910cafdcd66a84c"
+        }
+      ]
+    }
+  ],
+  "tests": {
+    "targeted": 29,
+    "new": 4,
+    "passed": 29,
+    "static": 7
+  }
+}

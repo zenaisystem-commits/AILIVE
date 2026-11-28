@@ -1,0 +1,34 @@
+TAP version 13
+# Subtest: actual production source is wired only to the two decision ports
+ok 1 - actual production source is wired only to the two decision ports
+  ---
+  duration_ms: 4.861115
+  type: 'test'
+  ...
+# Subtest: accidental access to another branch is caught at build time
+ok 2 - accidental access to another branch is caught at build time
+  ---
+  duration_ms: 2.377834
+  type: 'test'
+  ...
+# Subtest: raw world wiring is rejected
+ok 3 - raw world wiring is rejected
+  ---
+  duration_ms: 2.360557
+  type: 'test'
+  ...
+# Subtest: expansive scope policy cannot become authority
+ok 4 - expansive scope policy cannot become authority
+  ---
+  duration_ms: 1.755197
+  type: 'test'
+  ...
+1..4
+# tests 4
+# suites 0
+# pass 4
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 22.893213

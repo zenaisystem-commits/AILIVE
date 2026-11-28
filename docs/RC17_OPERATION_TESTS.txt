@@ -1,0 +1,262 @@
+TAP version 13
+# Subtest: real alpha launch, isolated persistent profile, authenticated inspector, crash after commit, restart and verified backup restore
+ok 1 - real alpha launch, isolated persistent profile, authenticated inspector, crash after commit, restart and verified backup restore
+  ---
+  duration_ms: 13354.190258
+  type: 'test'
+  ...
+# Subtest: unassisted observation launcher advances automatically, blocks HTTP writes and persists a restartable journal
+ok 2 - unassisted observation launcher advances automatically, blocks HTTP writes and persists a restartable journal
+  ---
+  duration_ms: 15167.389462
+  type: 'test'
+  ...
+# Subtest: external watchdog stops a genuinely frozen Alpha process and preserves committed world
+ok 3 - external watchdog stops a genuinely frozen Alpha process and preserves committed world
+  ---
+  duration_ms: 9829.195453
+  type: 'test'
+  ...
+# Subtest: one public launcher; help and invalid options
+ok 4 - one public launcher; help and invalid options
+  ---
+  duration_ms: 269.610929
+  type: 'test'
+  ...
+# Subtest: public launcher starts and resumes supervised Alpha with local developer sidecar
+ok 5 - public launcher starts and resumes supervised Alpha with local developer sidecar
+  ---
+  duration_ms: 4874.065927
+  type: 'test'
+  ...
+# Subtest: default routing uses saved choices, environment keys override, explicit offline bypasses all; no remote calls
+ok 6 - default routing uses saved choices, environment keys override, explicit offline bypasses all; no remote calls
+  ---
+  duration_ms: 1952.92593
+  type: 'test'
+  ...
+# Externer Beobachtungswächter: /tmp/alw-watchdog-Q1uuv0/logs/alpha-watchdog/run-a3Ru4a
+# Externer Beobachtungswächter: /tmp/alw-watchdog-lC5Xfx/logs/alpha-watchdog/run-XishoH
+# Subtest: clean shutdown preserves independent evidence
+ok 7 - clean shutdown preserves independent evidence
+  ---
+  duration_ms: 138.829476
+  type: 'test'
+  ...
+# Externer Beobachtungswächter: /tmp/alw-watchdog-jFLyNx/logs/alpha-watchdog/run-y5uN3p
+# Subtest: frozen child is terminated after missed heartbeat; no restart
+ok 8 - frozen child is terminated after missed heartbeat; no restart
+  ---
+  duration_ms: 1312.001837
+  type: 'test'
+  ...
+# Externer Beobachtungswächter: /tmp/alw-watchdog-lyRh2I/logs/alpha-watchdog/run-L8yc9B
+# Subtest: responsive child without simulation progress is stopped distinctly
+ok 9 - responsive child without simulation progress is stopped distinctly
+  ---
+  duration_ms: 555.087141
+  type: 'test'
+  ...
+# Externer Beobachtungswächter: /tmp/alw-watchdog-V0OJvQ/logs/alpha-watchdog/run-vLIG6f
+# Externer Beobachtungswächter: /tmp/alw-watchdog-AJlqU8/logs/alpha-watchdog/run-YGasEo
+# Subtest: startup without readiness and child error remain failed
+ok 10 - startup without readiness and child error remain failed
+  ---
+  duration_ms: 308.079402
+  type: 'test'
+  ...
+# Externer Beobachtungswächter: /tmp/alw-watchdog-MoAhqU/logs/alpha-watchdog/run-1cDjHb
+# Subtest: regressing heartbeat is rejected
+ok 11 - regressing heartbeat is rejected
+  ---
+  duration_ms: 70.647112
+  type: 'test'
+  ...
+# Externer Beobachtungswächter: /tmp/alw-watchdog-oKWhtV/logs/alpha-watchdog/run-voctgg
+# Externer Beobachtungswächter: /tmp/alw-watchdog-dFoWO2/logs/alpha-watchdog/run-xytbQi
+# Subtest: zero exit without readiness is not a successful run
+ok 12 - zero exit without readiness is not a successful run
+  ---
+  duration_ms: 35.177767
+  type: 'test'
+  ...
+# Subtest: critical disk space blocks launch without touching world
+ok 13 - critical disk space blocks launch without touching world
+  ---
+  duration_ms: 4.914726
+  type: 'test'
+  ...
+# Externer Beobachtungswächter: /tmp/alw-watchdog-VdUPza/logs/alpha-watchdog/run-ckGXIQ
+# Subtest: disk reserve crossed during live run stops child without restart
+ok 14 - disk reserve crossed during live run stops child without restart
+  ---
+  duration_ms: 311.319468
+  type: 'test'
+  ...
+# Externer Beobachtungswächter: /tmp/alw-watchdog-JUxqlg/logs/alpha-watchdog/run-mORvyw
+# Subtest: unexpected zero exit after readiness is a failure without shutdown handshake
+ok 15 - unexpected zero exit after readiness is a failure without shutdown handshake
+  ---
+  duration_ms: 63.946468
+  type: 'test'
+  ...
+# Subtest: RSS telemetry is sampled and peak stays monotonic
+ok 16 - RSS telemetry is sampled and peak stays monotonic
+  ---
+  duration_ms: 134.948667
+  type: 'test'
+  ...
+# Subtest: current project respects architecture manifest
+ok 17 - current project respects architecture manifest
+  ---
+  duration_ms: 52.053778
+  type: 'test'
+  ...
+# Subtest: legal read-model domain import is allowed
+ok 18 - legal read-model domain import is allowed
+  ---
+  duration_ms: 4.456411
+  type: 'test'
+  ...
+# Subtest: domain cannot import host or persistence
+ok 19 - domain cannot import host or persistence
+  ---
+  duration_ms: 4.034072
+  type: 'test'
+  ...
+# Subtest: host policies cannot touch raw SQLite or WorldStore
+ok 20 - host policies cannot touch raw SQLite or WorldStore
+  ---
+  duration_ms: 3.274434
+  type: 'test'
+  ...
+# Subtest: unregistered browser import and generated paths cannot silently bypass checks
+ok 21 - unregistered browser import and generated paths cannot silently bypass checks
+  ---
+  duration_ms: 3.660297
+  type: 'test'
+  ...
+# Subtest: browser imports are resolved through the documented HTTP asset alias
+ok 22 - browser imports are resolved through the documented HTTP asset alias
+  ---
+  duration_ms: 3.054997
+  type: 'test'
+  ...
+# Subtest: compiled runtime imports need a real TypeScript source in the owning block
+ok 23 - compiled runtime imports need a real TypeScript source in the owning block
+  ---
+  duration_ms: 4.694697
+  type: 'test'
+  ...
+# Subtest: new production folders are not silently outside the architecture
+ok 24 - new production folders are not silently outside the architecture
+  ---
+  duration_ms: 3.270729
+  type: 'test'
+  ...
+# Subtest: critical boundaries are not widened by a policy edit
+ok 25 - critical boundaries are not widened by a policy edit
+  ---
+  duration_ms: 0.474509
+  type: 'test'
+  ...
+# Subtest: deleting an entrypoint protection does not open its module
+ok 26 - deleting an entrypoint protection does not open its module
+  ---
+  duration_ms: 0.407877
+  type: 'test'
+  ...
+# Subtest: additional privileged importers are explicitly denied
+ok 27 - additional privileged importers are explicitly denied
+  ---
+  duration_ms: 0.215952
+  type: 'test'
+  ...
+# Subtest: new raw sqlite readers cannot be authorized by editing JSON alone
+ok 28 - new raw sqlite readers cannot be authorized by editing JSON alone
+  ---
+  duration_ms: 0.138573
+  type: 'test'
+  ...
+# Subtest: narrowing critical permissions remains possible
+ok 29 - narrowing critical permissions remains possible
+  ---
+  duration_ms: 0.129459
+  type: 'test'
+  ...
+# Subtest: water recovery diagnostic access is exact, not a directory-wide permission
+ok 30 - water recovery diagnostic access is exact, not a directory-wide permission
+  ---
+  duration_ms: 0.124642
+  type: 'test'
+  ...
+# Subtest: compiled runtime requires zero cycles; editing allowances cannot waive the gate
+ok 31 - compiled runtime requires zero cycles; editing allowances cannot waive the gate
+  ---
+  duration_ms: 4.153445
+  type: 'test'
+  ...
+# Subtest: current compiled runtime is acyclic
+ok 32 - current compiled runtime is acyclic
+  ---
+  duration_ms: 7.77921
+  type: 'test'
+  ...
+# Subtest: host action capabilities cannot be imported by arbitrary production policies
+ok 33 - host action capabilities cannot be imported by arbitrary production policies
+  ---
+  duration_ms: 0.153095
+  type: 'test'
+  ...
+# Subtest: current host wiring and negative generic submit / raw NPC bypasses
+ok 34 - current host wiring and negative generic submit / raw NPC bypasses
+  ---
+  duration_ms: 1.553058
+  type: 'test'
+  ...
+# Testwarnung mit geheimem Wert private-test-token-1234567
+# Subtest: diagnostics keep token out of logs, including console warnings
+ok 35 - diagnostics keep token out of logs, including console warnings
+  ---
+  duration_ms: 3.553614
+  type: 'test'
+  ...
+# Subtest: Explicit legacy Mac start resumes the journal and the Radium preview uses its own world
+ok 36 - Explicit legacy Mac start resumes the journal and the Radium preview uses its own world
+  ---
+  duration_ms: 4995.811267
+  type: 'test'
+  ...
+# Subtest: Mac starter refuses tampered runtime without rewriting the release fingerprint or creating a world
+ok 37 - Mac starter refuses tampered runtime without rewriting the release fingerprint or creating a world
+  ---
+  duration_ms: 455.545648
+  type: 'test'
+  ...
+# Subtest: exclusive owner, delegated child, no release by child, stale token rejected
+ok 38 - exclusive owner, delegated child, no release by child, stale token rejected
+  ---
+  duration_ms: 5.352655
+  type: 'test'
+  ...
+# Subtest: lease with dead owner is refused and preserved
+ok 39 - lease with dead owner is refused and preserved
+  ---
+  duration_ms: 1.773689
+  type: 'test'
+  ...
+# Subtest: public and direct world paths reject busy operation; engine CLI is no longer a start path
+ok 40 - public and direct world paths reject busy operation; engine CLI is no longer a start path
+  ---
+  duration_ms: 1787.62557
+  type: 'test'
+  ...
+1..40
+# tests 40
+# suites 0
+# pass 40
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 38422.035283

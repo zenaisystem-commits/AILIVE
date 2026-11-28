@@ -1,0 +1,68 @@
+﻿Objekt_ID,Raum_ID,Kategorie,Objektart,Masse_Kacheln,Zielbreite_Pixel,Zielhoehe_Pixel,Vorhandenes_Sprite,Prioritaet,Status
+room-lea-bed,room-lea,Schlafzimmer,Bett,3×4,288,384,p-seven-bed-lea.png,P1,Vorhanden; Qualitätsprüfung/Upgrade optional
+room-lea-wardrobe,room-lea,Schlafzimmer,Kleiderschrank,3×1,288,96,p-seven-wardrobe-wide.png,P1,Vorhanden; Qualitätsprüfung/Upgrade optional
+room-lea-desk,room-lea,Schlafzimmer & Werkstatt,Schreibtisch,2×3,192,288,p-seven-desk-wide.png,P1,Vorhanden; Qualitätsprüfung/Upgrade optional
+room-lea-rug,room-lea,Teppiche,Teppich,3×3,288,288,p-seven-rug-clay.png,P1,Vorhanden; Qualitätsprüfung/Upgrade optional
+room-lea-plant,room-lea,Pflanzen,Pflanze,1×1,96,96,p-seven-plant-fern.png,P1,Vorhanden; Qualitätsprüfung/Upgrade optional
+room-mia-bed,room-mia,Schlafzimmer,Bett,3×4,288,384,p-seven-bed-mia.png,P1,Vorhanden; Qualitätsprüfung/Upgrade optional
+room-mia-wardrobe,room-mia,Schlafzimmer,Kleiderschrank,3×1,288,96,p-seven-wardrobe-wide.png,P1,Vorhanden; Qualitätsprüfung/Upgrade optional
+room-mia-desk,room-mia,Schlafzimmer & Werkstatt,Schreibtisch,2×3,192,288,p-seven-desk-wide.png,P1,Vorhanden; Qualitätsprüfung/Upgrade optional
+room-mia-rug,room-mia,Teppiche,Teppich,3×3,288,288,p-seven-rug-teal.png,P1,Vorhanden; Qualitätsprüfung/Upgrade optional
+room-mia-plant,room-mia,Pflanzen,Pflanze,1×1,96,96,p-seven-plant-sage.png,P1,Vorhanden; Qualitätsprüfung/Upgrade optional
+room-tim-bed,room-tim,Schlafzimmer,Bett,3×4,288,384,p-seven-bed-tim.png,P1,Vorhanden; Qualitätsprüfung/Upgrade optional
+room-tim-wardrobe,room-tim,Schlafzimmer,Kleiderschrank,3×1,288,96,p-seven-wardrobe-wide.png,P1,Vorhanden; Qualitätsprüfung/Upgrade optional
+room-tim-desk,room-tim,Schlafzimmer & Werkstatt,Schreibtisch,2×3,192,288,p-seven-desk-wide.png,P1,Vorhanden; Qualitätsprüfung/Upgrade optional
+room-tim-rug,room-tim,Teppiche,Teppich,3×3,288,288,p-seven-rug-clay.png,P1,Vorhanden; Qualitätsprüfung/Upgrade optional
+room-tim-plant,room-tim,Pflanzen,Pflanze,1×1,96,96,p-seven-plant-fern.png,P1,Vorhanden; Qualitätsprüfung/Upgrade optional
+room-jonas-bed,room-jonas,Schlafzimmer,Bett,3×4,288,384,p-seven-bed-jonas.png,P1,Vorhanden; Qualitätsprüfung/Upgrade optional
+room-jonas-wardrobe,room-jonas,Schlafzimmer,Kleiderschrank,3×1,288,96,p-seven-wardrobe-wide.png,P1,Vorhanden; Qualitätsprüfung/Upgrade optional
+room-jonas-desk,room-jonas,Schlafzimmer & Werkstatt,Schreibtisch,2×3,192,288,p-seven-desk-wide.png,P1,Vorhanden; Qualitätsprüfung/Upgrade optional
+room-jonas-rug,room-jonas,Teppiche,Teppich,3×3,288,288,p-seven-rug-teal.png,P1,Vorhanden; Qualitätsprüfung/Upgrade optional
+room-jonas-plant,room-jonas,Pflanzen,Pflanze,1×1,96,96,p-seven-plant-sage.png,P1,Vorhanden; Qualitätsprüfung/Upgrade optional
+room-sarah-bed,room-sarah,Schlafzimmer,Bett,3×4,288,384,p-seven-bed-sarah.png,P1,Vorhanden; Qualitätsprüfung/Upgrade optional
+room-sarah-wardrobe,room-sarah,Schlafzimmer,Kleiderschrank,3×1,288,96,p-seven-wardrobe-wide.png,P1,Vorhanden; Qualitätsprüfung/Upgrade optional
+room-sarah-desk,room-sarah,Schlafzimmer & Werkstatt,Schreibtisch,2×3,192,288,p-seven-desk-wide.png,P1,Vorhanden; Qualitätsprüfung/Upgrade optional
+room-sarah-rug,room-sarah,Teppiche,Teppich,3×3,288,288,p-seven-rug-linen.png,P1,Vorhanden; Qualitätsprüfung/Upgrade optional
+room-sarah-plant,room-sarah,Pflanzen,Pflanze,1×1,96,96,p-seven-plant-olive.png,P1,Vorhanden; Qualitätsprüfung/Upgrade optional
+room-nora-bed,room-nora,Schlafzimmer,Bett,3×4,288,384,p-seven-bed-nora.png,P1,Vorhanden; Qualitätsprüfung/Upgrade optional
+room-nora-wardrobe,room-nora,Schlafzimmer,Kleiderschrank,3×1,288,96,p-seven-wardrobe-wide.png,P1,Vorhanden; Qualitätsprüfung/Upgrade optional
+room-nora-desk,room-nora,Schlafzimmer & Werkstatt,Schreibtisch,2×3,192,288,p-seven-desk-wide.png,P1,Vorhanden; Qualitätsprüfung/Upgrade optional
+room-nora-rug,room-nora,Teppiche,Teppich,3×3,288,288,p-seven-rug-linen.png,P1,Vorhanden; Qualitätsprüfung/Upgrade optional
+room-nora-plant,room-nora,Pflanzen,Pflanze,1×1,96,96,p-seven-plant-olive.png,P1,Vorhanden; Qualitätsprüfung/Upgrade optional
+vacant-bed,room-vacant,Schlafzimmer,Bett,2×3,192,288,p08-vacant-bed.png,P1,Vorhanden; Qualitätsprüfung/Upgrade optional
+vacant-wardrobe,room-vacant,Schlafzimmer,Kleiderschrank,2×1,192,96,p-seven-wardrobe.png,P1,Vorhanden; Qualitätsprüfung/Upgrade optional
+k-fridge,shared-kitchen,Küche,Kühlschrank,2×1,192,96,p-seven-fridge-wide.png,P0,Vorhanden; Qualitätsprüfung/Upgrade optional
+k-cabinet,shared-kitchen,Küche,Vorratsschrank,3×1,288,96,p-seven-cabinet-wide.png,P0,Vorhanden; Qualitätsprüfung/Upgrade optional
+k-counter,shared-kitchen,Küche,Küchenzeile/Arbeitsplatte,10×2,960,192,p-seven-counter-wide.png,P0,Vorhanden; Qualitätsprüfung/Upgrade optional
+k-tank,shared-kitchen,Küche,Wassertank,1×1,96,96,p08-kitchen-tank.png,P0,Vorhanden; Qualitätsprüfung/Upgrade optional
+k-dining,shared-kitchen,Küche,Esstisch,8×4,768,384,p-seven-dining.png,P0,Vorhanden; Qualitätsprüfung/Upgrade optional
+k-chairs,shared-kitchen,Küche,Stuhlgruppe,8×1,768,96,p08-kitchen-stool.png,P0,Vorhanden; Qualitätsprüfung/Upgrade optional
+k-plant,shared-kitchen,Pflanzen,Pflanze,1×1,96,96,p-seven-plant-fern.png,P1,Vorhanden; Qualitätsprüfung/Upgrade optional
+w-workbench,shared-workshop,Werkstatt,Werkbank,8×2,768,192,p-seven-workbench-wide.png,P1,Vorhanden; Qualitätsprüfung/Upgrade optional
+w-tools,shared-workshop,Werkstatt,Werkzeugwand,1×4,96,384,p-seven-tools.png,P1,Vorhanden; Qualitätsprüfung/Upgrade optional
+w-books,shared-workshop,Wohnen & Werkstatt,Bücherregal,1×3,96,288,p-seven-books.png,P1,Vorhanden; Qualitätsprüfung/Upgrade optional
+w-desk,shared-workshop,Schlafzimmer & Werkstatt,Schreibtisch,1×2,96,192,p-seven-desk.png,P1,Vorhanden; Qualitätsprüfung/Upgrade optional
+w-rug,shared-workshop,Teppiche,Teppich,3×3,288,288,p-seven-rug-linen.png,P1,Vorhanden; Qualitätsprüfung/Upgrade optional
+l-sofa,shared-living,Wohnzimmer,Sofa,6×2,576,192,p-seven-sofa.png,P0,Vorhanden; Qualitätsprüfung/Upgrade optional
+l-coffee,shared-living,Wohnzimmer,Couchtisch,3×1,288,96,p08-living-coffee.png,P0,Vorhanden; Qualitätsprüfung/Upgrade optional
+l-media,shared-living,Wohnzimmer,Medienmöbel,5×1,480,96,p08-living-media.png,P0,Vorhanden; Qualitätsprüfung/Upgrade optional
+l-shelf,shared-living,Wohnen & Werkstatt,Bücherregal,1×3,96,288,p-seven-books.png,P1,Vorhanden; Qualitätsprüfung/Upgrade optional
+l-armchair,shared-living,Wohnzimmer,Sessel,1×1,96,96,p08-living-armchair.png,P0,Vorhanden; Qualitätsprüfung/Upgrade optional
+l-rug,shared-living,Teppiche,Teppich,7×5,672,480,p-seven-lounge-rug.png,P1,Vorhanden; Qualitätsprüfung/Upgrade optional
+b-shower,shared-bath,Bad & WC,Dusche,2×2,192,192,p-seven-shower.png,P1,Vorhanden; Qualitätsprüfung/Upgrade optional
+b-toilet,shared-bath,Bad & WC,Toilette,1×1,96,96,p-seven-toilet.png,P1,Vorhanden; Qualitätsprüfung/Upgrade optional
+b-basin,shared-bath,Bad & WC,Waschtisch,1×1,96,96,p-seven-vanity.png,P1,Vorhanden; Qualitätsprüfung/Upgrade optional
+b-tub,shared-bath,Bad & WC,Badewanne,2×3,192,288,p-seven-bath.png,P1,Vorhanden; Qualitätsprüfung/Upgrade optional
+wc-toilet,shared-wc,Bad & WC,Toilette,1×1,96,96,p-seven-toilet.png,P1,Vorhanden; Qualitätsprüfung/Upgrade optional
+wc-basin,shared-wc,Bad & WC,Waschbecken,1×1,96,96,p-seven-basin.png,P1,Vorhanden; Qualitätsprüfung/Upgrade optional
+h-coat,entrance-hall,Eingang,Garderobe,1×1,96,96,p08-entrance-coatrack.png,P1,Vorhanden; Qualitätsprüfung/Upgrade optional
+h-bench,entrance-hall,Eingang,Bank,1×1,96,96,p08-entrance-bench.png,P1,Vorhanden; Qualitätsprüfung/Upgrade optional
+u-washer,shared-utility,Hauswirtschaft,Waschmaschine,1×1,96,96,p-seven-washer.png,P1,Vorhanden; Qualitätsprüfung/Upgrade optional
+u-dryer,shared-utility,Hauswirtschaft,Trockner,1×1,96,96,p-seven-dryer.png,P1,Vorhanden; Qualitätsprüfung/Upgrade optional
+u-shelf,shared-utility,Hauswirtschaft & Vorrat,Regal,1×3,96,288,p-seven-shelf-short.png,P1,Vorhanden; Qualitätsprüfung/Upgrade optional
+p-shelf-1,shared-pantry,Hauswirtschaft & Vorrat,Regal,1×4,96,384,p-seven-shelf-tall.png,P1,Vorhanden; Qualitätsprüfung/Upgrade optional
+p-shelf-2,shared-pantry,Hauswirtschaft & Vorrat,Regal,1×3,96,288,p-seven-shelf-short.png,P1,Vorhanden; Qualitätsprüfung/Upgrade optional
+y-well,shared-courtyard,Außenbereich,Brunnen,2×2,192,192,p08-yard-well.png,P2,Vorhanden; Qualitätsprüfung/Upgrade optional
+y-garden-1,shared-courtyard,Außenbereich,Beet,6×2,576,192,p08-yard-gardenbed.png,P2,Vorhanden; Qualitätsprüfung/Upgrade optional
+y-garden-2,shared-courtyard,Außenbereich,Beet,6×2,576,192,p08-yard-gardenbed.png,P2,Vorhanden; Qualitätsprüfung/Upgrade optional
+y-tree,shared-courtyard,Außenbereich,Baum,1×1,96,96,p08-yard-tree.png,P2,Vorhanden; Qualitätsprüfung/Upgrade optional

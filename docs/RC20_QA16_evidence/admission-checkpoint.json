@@ -1,0 +1,77 @@
+{
+  "source": "continued QA15 admission fixture",
+  "file": "/tmp/qa16/admission-resume.sqlite",
+  "simMinute": 6019,
+  "minutesAfterAdmission": 2624,
+  "currentSeq": 39945,
+  "stateHashStored": "594cf1c3537595dfb141c624bc45beae595d7332113619e64af621a3bcf38bf7",
+  "quickCheck": "ok",
+  "semanticReplay": "not verified for this checkpoint",
+  "emilMeals": [
+    4142,
+    4935,
+    6000
+  ],
+  "emilCare": [
+    {
+      "minute": 3533,
+      "kind": "TOILET"
+    },
+    {
+      "minute": 4082,
+      "kind": "SHOWER"
+    },
+    {
+      "minute": 4678,
+      "kind": "TOILET"
+    },
+    {
+      "minute": 5529,
+      "kind": "SHOWER"
+    },
+    {
+      "minute": 5806,
+      "kind": "TOILET"
+    }
+  ],
+  "emilRestChoices": [
+    4486,
+    4501,
+    4606,
+    4621,
+    4636,
+    4726,
+    4741,
+    4756,
+    4771,
+    4786,
+    4801,
+    4816,
+    4831,
+    4846,
+    4861,
+    4876,
+    4891,
+    4906,
+    5686,
+    5701,
+    5716,
+    5731,
+    5746,
+    5971,
+    6016
+  ],
+  "dailyObservations": [
+    {
+      "meals": 1,
+      "toilet": 2,
+      "rest": 13
+    },
+    {
+      "meals": 2,
+      "toilet": 1,
+      "rest": 12
+    }
+  ],
+  "sha256": "afba1042ff344bd6edcc9891985a479018dfb3ff2bfa0df98e4cb2805c4c560a"
+}

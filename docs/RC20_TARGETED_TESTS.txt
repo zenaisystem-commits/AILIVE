@@ -1,0 +1,754 @@
+
+### Focused 29/29
+TAP version 13
+# Subtest: three operational leaves have only their own frozen, detached capabilities
+ok 1 - three operational leaves have only their own frozen, detached capabilities
+  ---
+  duration_ms: 2.844639
+  type: 'test'
+  ...
+# Subtest: market command scope prevents off-catalog sale, actor spoofing and hidden flags
+ok 2 - market command scope prevents off-catalog sale, actor spoofing and hidden flags
+  ---
+  duration_ms: 0.929829
+  type: 'test'
+  ...
+# Subtest: construction controls accept only canonical project operations and valid assigned-worker routes
+ok 3 - construction controls accept only canonical project operations and valid assigned-worker routes
+  ---
+  duration_ms: 21.64019
+  type: 'test'
+  ...
+# Subtest: supplier responder may answer only searched, registered trade contacts with exact request
+ok 4 - supplier responder may answer only searched, registered trade contacts with exact request
+  ---
+  duration_ms: 0.502996
+  type: 'test'
+  ...
+# Subtest: JSON settings cannot expand operational read methods or commands
+ok 5 - JSON settings cannot expand operational read methods or commands
+  ---
+  duration_ms: 0.418379
+  type: 'test'
+  ...
+# Subtest: operational and decision reads share bounded argument shapes without broadening access
+ok 6 - operational and decision reads share bounded argument shapes without broadening access
+  ---
+  duration_ms: 0.315064
+  type: 'test'
+  ...
+# Subtest: retail employment command is narrowly scoped to actor, site and proposal
+ok 7 - retail employment command is narrowly scoped to actor, site and proposal
+  ---
+  duration_ms: 4.461071
+  type: 'test'
+  ...
+# Subtest: construction founder commands are bound to existing commitments, actor and short procurement scope
+ok 8 - construction founder commands are bound to existing commitments, actor and short procurement scope
+  ---
+  duration_ms: 0.555265
+  type: 'test'
+  ...
+# Subtest: green port cannot move non-workers, write cottage state or forge another actor
+ok 9 - green port cannot move non-workers, write cottage state or forge another actor
+  ---
+  duration_ms: 0.939683
+  type: 'test'
+  ...
+# Subtest: cottage port restricts founder mandate, request ownership and system operations
+ok 10 - cottage port restricts founder mandate, request ownership and system operations
+  ---
+  duration_ms: 0.792061
+  type: 'test'
+  ...
+# Subtest: visitor port limits contact, mandate, movement and meeting operations
+ok 11 - visitor port limits contact, mandate, movement and meeting operations
+  ---
+  duration_ms: 0.548355
+  type: 'test'
+  ...
+# Subtest: mutating a caller-owned policy after port creation cannot expand command permissions
+ok 12 - mutating a caller-owned policy after port creation cannot expand command permissions
+  ---
+  duration_ms: 0.267553
+  type: 'test'
+  ...
+# Subtest: water, household loans and food transport cannot borrow each other’s objects
+ok 13 - water, household loans and food transport cannot borrow each other’s objects
+  ---
+  duration_ms: 8.218993
+  type: 'test'
+  ...
+# Subtest: water assignment, relay and control are isolated from catchment project authority
+ok 14 - water assignment, relay and control are isolated from catchment project authority
+  ---
+  duration_ms: 1.027966
+  type: 'test'
+  ...
+# Subtest: food transport is bound to the task actor and reads detached limited snapshots
+ok 15 - food transport is bound to the task actor and reads detached limited snapshots
+  ---
+  duration_ms: 0.941256
+  type: 'test'
+  ...
+# Subtest: verification adviser cannot obtain a writable port or mutate its input and snapshots
+ok 16 - verification adviser cannot obtain a writable port or mutate its input and snapshots
+  ---
+  duration_ms: 0.59844
+  type: 'test'
+  ...
+# Subtest: water source, tank, relay and catchment movement cannot target unrelated stations
+ok 17 - water source, tank, relay and catchment movement cannot target unrelated stations
+  ---
+  duration_ms: 3.466114
+  type: 'test'
+  ...
+# Subtest: cabinet journeys are bound to the current storage, including the historical P06 approach
+ok 18 - cabinet journeys are bound to the current storage, including the historical P06 approach
+  ---
+  duration_ms: 0.573203
+  type: 'test'
+  ...
+# Subtest: paid commission and renewal authority are separate, control receipts tied to current job
+ok 19 - paid commission and renewal authority are separate, control receipts tied to current job
+  ---
+  duration_ms: 7.478509
+  type: 'test'
+  ...
+# Subtest: garden workers may only collect a tool for their current garden phase; export is separate
+ok 20 - garden workers may only collect a tool for their current garden phase; export is separate
+  ---
+  duration_ms: 1.152964
+  type: 'test'
+  ...
+# Subtest: maintenance cannot complete another resident job or trigger general control or proposal
+ok 21 - maintenance cannot complete another resident job or trigger general control or proposal
+  ---
+  duration_ms: 1.106264
+  type: 'test'
+  ...
+# Subtest: workshop continuation is actor-owned and cannot start or acquire materials
+ok 22 - workshop continuation is actor-owned and cannot start or acquire materials
+  ---
+  duration_ms: 0.753784
+  type: 'test'
+  ...
+# Subtest: workshop input receipts bind actor, actual station, material and version; read snapshots detached
+ok 23 - workshop input receipts bind actor, actual station, material and version; read snapshots detached
+  ---
+  duration_ms: 2.367411
+  type: 'test'
+  ...
+# Subtest: paid work and garden moves are restricted to actual work, kitchen or tool stations
+ok 24 - paid work and garden moves are restricted to actual work, kitchen or tool stations
+  ---
+  duration_ms: 1.504953
+  type: 'test'
+  ...
+# (node:24397) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: shared profile is the complete open-interests configuration, with independent actor lists
+ok 25 - shared profile is the complete open-interests configuration, with independent actor lists
+  ---
+  duration_ms: 5.634556
+  type: 'test'
+  ...
+# Subtest: alpha save initialization is recoverable; profile mismatch never replaces an existing database
+ok 26 - alpha save initialization is recoverable; profile mismatch never replaces an existing database
+  ---
+  duration_ms: 6.875697
+  type: 'test'
+  ...
+# Subtest: Alpha 0.1 profile is frozen to one offline household strategy; new research does not change it
+ok 27 - Alpha 0.1 profile is frozen to one offline household strategy; new research does not change it
+  ---
+  duration_ms: 0.191268
+  type: 'test'
+  ...
+# (node:24408) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: research profile is offline and bound to seed and mode, standard save unaffected
+ok 28 - research profile is offline and bound to seed and mode, standard save unaffected
+  ---
+  duration_ms: 2322.017203
+  type: 'test'
+  ...
+# Subtest: host mode switches require explicit booleans, even in trusted legacy configurations
+ok 29 - host mode switches require explicit booleans, even in trusted legacy configurations
+  ---
+  duration_ms: 0.643187
+  type: 'test'
+  ...
+1..29
+# tests 29
+# suites 0
+# pass 29
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 3171.152743
+
+### Additional 73/74; outdated stub missing geometry
+TAP version 13
+# (node:25617) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: parallel physical crop cycles conserve two harvests, and seed saving preserves species
+ok 1 - parallel physical crop cycles conserve two harvests, and seed saving preserves species
+  ---
+  duration_ms: 42.475183
+  type: 'test'
+  ...
+# Subtest: release returns reserved seeds; one actor and one plot per lease
+ok 2 - release returns reserved seeds; one actor and one plot per lease
+  ---
+  duration_ms: 1.499526
+  type: 'test'
+  ...
+# Subtest: SQLite advanced activation persists and is not repeatable
+ok 3 - SQLite advanced activation persists and is not repeatable
+  ---
+  duration_ms: 401.43787
+  type: 'test'
+  ...
+# (node:25618) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: an attested local world resumes from a verified prefix plus suffix, then re-attests on stop
+ok 4 - an attested local world resumes from a verified prefix plus suffix, then re-attests on stop
+  ---
+  duration_ms: 1344.382388
+  type: 'test'
+  ...
+# Subtest: tampering with an already sealed event rejects startup and leaves journal unchanged
+ok 5 - tampering with an already sealed event rejects startup and leaves journal unchanged
+  ---
+  duration_ms: 466.475245
+  type: 'test'
+  ...
+# Subtest: an older unsigned P07 journal is audited once and attested without changing its gameplay events
+ok 6 - an older unsigned P07 journal is audited once and attested without changing its gameplay events
+  ---
+  duration_ms: 503.479648
+  type: 'test'
+  ...
+# (node:25681) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: alternative depot routes stay within verified pickup tiles and cannot bypass care
+ok 7 - alternative depot routes stay within verified pickup tiles and cannot bypass care
+  ---
+  duration_ms: 8.175802
+  type: 'test'
+  ...
+# Subtest: depot routing is restricted to explicit P07 verification mode
+ok 8 - depot routing is restricted to explicit P07 verification mode
+  ---
+  duration_ms: 7.232743
+  type: 'test'
+  ...
+# Subtest: restock volunteers keep a basic-needs reserve while kitchen food exists
+ok 9 - restock volunteers keep a basic-needs reserve while kitchen food exists
+  ---
+  duration_ms: 0.389366
+  type: 'test'
+  ...
+# Subtest: P07 host lets hungry residents eat before assigning a new depot run; reopen preserves receipts
+ok 10 - P07 host lets hungry residents eat before assigning a new depot run; reopen preserves receipts
+  ---
+  duration_ms: 10472.365849
+  type: 'test'
+  ...
+# Subtest: a short elective activity may delay precautionary restocking but never emergency supply
+ok 11 - a short elective activity may delay precautionary restocking but never emergency supply
+  ---
+  duration_ms: 0.222054
+  type: 'test'
+  ...
+# (node:25706) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: V1: approved catchment, founder mandate, delivery, physical work, real recharge and cold replay
+ok 12 - V1: approved catchment, founder mandate, delivery, physical work, real recharge and cold replay
+  ---
+  duration_ms: 9277.314652
+  type: 'test'
+  ...
+# Subtest: V2: approved catchment, founder mandate, delivery, physical work, real recharge and cold replay
+ok 13 - V2: approved catchment, founder mandate, delivery, physical work, real recharge and cold replay
+  ---
+  duration_ms: 7403.948463
+  type: 'test'
+  ...
+# Subtest: approved project waits for consenting willing founders; a different founder mandate does not grant authority
+ok 14 - approved project waits for consenting willing founders; a different founder mandate does not grant authority
+  ---
+  duration_ms: 0.65158
+  type: 'test'
+  ...
+# Subtest: V2 can recruit a physical helper for an empty stranded canister; legacy cannot
+ok 15 - V2 can recruit a physical helper for an empty stranded canister; legacy cannot
+  ---
+  duration_ms: 7.330038
+  type: 'test'
+  ...
+# Subtest: relay does not chase a moving holder, send several helpers or enter a private room
+ok 16 - relay does not chase a moving holder, send several helpers or enter a private room
+  ---
+  duration_ms: 0.809908
+  type: 'test'
+  ...
+# Subtest: new transport never claims an already committed paid worker in V2
+ok 17 - new transport never claims an already committed paid worker in V2
+  ---
+  duration_ms: 0.807785
+  type: 'test'
+  ...
+# Subtest: only V2 gives a bounded empty-canister return window, urgent needs still cancel
+ok 18 - only V2 gives a bounded empty-canister return window, urgent needs still cancel
+  ---
+  duration_ms: 1.241959
+  type: 'test'
+  ...
+# (node:25764) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: GARDEN_HANDOVER: a hungry carrier hands over 4 carried vegetables to an adjacent partner
+ok 19 - GARDEN_HANDOVER: a hungry carrier hands over 4 carried vegetables to an adjacent partner
+  ---
+  duration_ms: 11.971852
+  type: 'test'
+  ...
+# Subtest: GARDEN_RELEASE during DELIVER: delivery interruption preserves carried produce in stock
+ok 20 - GARDEN_RELEASE during DELIVER: delivery interruption preserves carried produce in stock
+  ---
+  duration_ms: 3.388858
+  type: 'test'
+  ...
+# Subtest: GARDEN_HANDOVER validation: rejects invalid attempts
+ok 21 - GARDEN_HANDOVER validation: rejects invalid attempts
+  ---
+  duration_ms: 2.198478
+  type: 'test'
+  ...
+# Subtest: Policy integration: dispatchGarden triggers handover when partner is adjacent
+ok 22 - Policy integration: dispatchGarden triggers handover when partner is adjacent
+  ---
+  duration_ms: 1.932688
+  type: 'test'
+  ...
+# Subtest: Replay determinism: SQLite world with garden domain passes w.verify()
+ok 23 - Replay determinism: SQLite world with garden domain passes w.verify()
+  ---
+  duration_ms: 117.306026
+  type: 'test'
+  ...
+# (node:25775) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: stored vegetables: at the meal threshold
+ok 24 - stored vegetables: at the meal threshold
+  ---
+  duration_ms: 5.539008
+  type: 'test'
+  ...
+# Subtest: stored vegetables: below the urgent food threshold
+ok 25 - stored vegetables: below the urgent food threshold
+  ---
+  duration_ms: 0.431549
+  type: 'test'
+  ...
+# Subtest: stored vegetables: at the urgent food threshold
+ok 26 - stored vegetables: at the urgent food threshold
+  ---
+  duration_ms: 0.493072
+  type: 'test'
+  ...
+# Subtest: stored vegetables: with critical hunger
+ok 27 - stored vegetables: with critical hunger
+  ---
+  duration_ms: 0.286151
+  type: 'test'
+  ...
+# Subtest: stored vegetables: below the meal threshold
+ok 28 - stored vegetables: below the meal threshold
+  ---
+  duration_ms: 0.303036
+  type: 'test'
+  ...
+# Subtest: stored vegetables: with an empty store
+ok 29 - stored vegetables: with an empty store
+  ---
+  duration_ms: 0.240392
+  type: 'test'
+  ...
+# Subtest: stored vegetables: away from the kitchen store below the travel threshold
+ok 30 - stored vegetables: away from the kitchen store below the travel threshold
+  ---
+  duration_ms: 0.217497
+  type: 'test'
+  ...
+# Subtest: stored vegetables: with an urgent care need
+ok 31 - stored vegetables: with an urgent care need
+  ---
+  duration_ms: 0.16615
+  type: 'test'
+  ...
+# Subtest: an active garden job does not prevent another resident from reaching and eating stored produce
+ok 32 - an active garden job does not prevent another resident from reaching and eating stored produce
+  ---
+  duration_ms: 36.728498
+  type: 'test'
+  ...
+# Subtest: owned food avoids an unnecessary trip to the garden store
+ok 33 - owned food avoids an unnecessary trip to the garden store
+  ---
+  duration_ms: 2.622877
+  type: 'test'
+  ...
+# Subtest: a resident behind a closed door cannot consume stored vegetables remotely
+ok 34 - a resident behind a closed door cannot consume stored vegetables remotely
+  ---
+  duration_ms: 1.776453
+  type: 'test'
+  ...
+# Subtest: two hungry residents recheck the last portion before either can eat it twice
+ok 35 - two hungry residents recheck the last portion before either can eat it twice
+  ---
+  duration_ms: 0.551169
+  type: 'test'
+  ...
+# Subtest: seed 73: urgent hunger is not sidelined by a new garden assignment
+ok 36 - seed 73: urgent hunger is not sidelined by a new garden assignment
+  ---
+  duration_ms: 393.806754
+  type: 'test'
+  ...
+# Subtest: an already assigned gardener can release the job on urgent hunger before 180 minutes
+ok 37 - an already assigned gardener can release the job on urgent hunger before 180 minutes
+  ---
+  duration_ms: 1.160276
+  type: 'test'
+  ...
+# Subtest: seed 73: urgent hunger leads to a real journaled meal within 180 simulated minutes
+ok 38 - seed 73: urgent hunger leads to a real journaled meal within 180 simulated minutes
+  ---
+  duration_ms: 8326.661379
+  type: 'test'
+  ...
+# Subtest: autonomous kitchen choice prepares a recipe only when ingredients and reserve exist
+ok 39 - autonomous kitchen choice prepares a recipe only when ingredients and reserve exist
+  ---
+  duration_ms: 1.027906
+  type: 'test'
+  ...
+# (node:25880) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: six actual crops exhaust original seeds; one stored vegetable preserves a seventh crop with exact conservation
+ok 40 - six actual crops exhaust original seeds; one stored vegetable preserves a seventh crop with exact conservation
+  ---
+  duration_ms: 38.472655
+  type: 'test'
+  ...
+# Subtest: normal garden arbiter notices depleted seeds and proposes real kitchen travel, not a phantom grant
+ok 41 - normal garden arbiter notices depleted seeds and proposes real kitchen travel, not a phantom grant
+  ---
+  duration_ms: 225.869766
+  type: 'test'
+  ...
+# (node:25902) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: bounded seeds -> planting -> tending -> 48h growth -> physical harvest -> kitchen vegetables -> actual food
+ok 42 - bounded seeds -> planting -> tending -> 48h growth -> physical harvest -> kitchen vegetables -> actual food
+  ---
+  duration_ms: 17.071514
+  type: 'test'
+  ...
+# Subtest: no phantom harvest, job duplication, late cancellation of carried produce or early growth
+ok 43 - no phantom harvest, job duplication, late cancellation of carried produce or early growth
+  ---
+  duration_ms: 0.990911
+  type: 'test'
+  ...
+# Subtest: garden opens in the same persisted world and is available through read-only API
+ok 44 - garden opens in the same persisted world and is available through read-only API
+  ---
+  duration_ms: 262.453646
+  type: 'test'
+  ...
+# Subtest: gardening counts verified working minutes, never arrival, walking or skipped time
+ok 45 - gardening counts verified working minutes, never arrival, walking or skipped time
+  ---
+  duration_ms: 0.674705
+  type: 'test'
+  ...
+# (node:25935) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: verified paid work at the P06 workstation survives a journal reopen
+ok 46 - verified paid work at the P06 workstation survives a journal reopen
+  ---
+  duration_ms: 4218.300455
+  type: 'test'
+  ...
+# Subtest: verified paid work at the P07 workstation survives a journal reopen
+ok 47 - verified paid work at the P07 workstation survives a journal reopen
+  ---
+  duration_ms: 5998.425256
+  type: 'test'
+  ...
+# Subtest: P07 cognition offers and validates work at the actual shared desk
+ok 48 - P07 cognition offers and validates work at the actual shared desk
+  ---
+  duration_ms: 168.047588
+  type: 'test'
+  ...
+# Subtest: workstation access is layout-specific and rejects fake/unreachable attendance
+ok 49 - workstation access is layout-specific and rejects fake/unreachable attendance
+  ---
+  duration_ms: 0.549787
+  type: 'test'
+  ...
+# Subtest: finite offers, authorizations and the physical attendance gate reject phantom pay
+ok 50 - finite offers, authorizations and the physical attendance gate reject phantom pay
+  ---
+  duration_ms: 0.866434
+  type: 'test'
+  ...
+# Subtest: cancelled contract restores limited offer and never pays unverified work
+ok 51 - cancelled contract restores limited offer and never pays unverified work
+  ---
+  duration_ms: 0.224578
+  type: 'test'
+  ...
+# Subtest: renewed commissions stay at one offer per day and pay only verified work
+ok 52 - renewed commissions stay at one offer per day and pay only verified work
+  ---
+  duration_ms: 4.966292
+  type: 'test'
+  ...
+# Subtest: V2 work credits require the saved layout access while V1 remains replay-compatible
+ok 53 - V2 work credits require the saved layout access while V1 remains replay-compatible
+  ---
+  duration_ms: 0.276176
+  type: 'test'
+  ...
+# (node:25957) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: garden goal is opt-in and rejects a nonexistent goal type
+ok 54 - garden goal is opt-in and rejects a nonexistent goal type
+  ---
+  duration_ms: 332.030419
+  type: 'test'
+  ...
+# Subtest: an actor-specific garden offer includes the real domain work phase
+ok 55 - an actor-specific garden offer includes the real domain work phase
+  ---
+  duration_ms: 99.006304
+  type: 'test'
+  ...
+# Subtest: P07 cultivation intent survives restart and finishes only after physical planting evidence
+ok 56 - P07 cultivation intent survives restart and finishes only after physical planting evidence
+  ---
+  duration_ms: 16868.670418
+  type: 'test'
+  ...
+# (node:26028) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: multiple opted-in residents require explicit, unique, existing IDs
+ok 57 - multiple opted-in residents require explicit, unique, existing IDs
+  ---
+  duration_ms: 319.550085
+  type: 'test'
+  ...
+# Subtest: two personal meal goals register independently, then verify real meals
+ok 58 - two personal meal goals register independently, then verify real meals
+  ---
+  duration_ms: 6648.703433
+  type: 'test'
+  ...
+# Subtest: simultaneous gardening wishes do not create two conflicting garden intents
+ok 59 - simultaneous gardening wishes do not create two conflicting garden intents
+  ---
+  duration_ms: 2117.887717
+  type: 'test'
+  ...
+# Subtest: reserved garden resources cannot create fake offers or alter the other personal goals
+ok 60 - reserved garden resources cannot create fake offers or alter the other personal goals
+  ---
+  duration_ms: 0.811191
+  type: 'test'
+  ...
+# Subtest: shared-work ordering rotates fairly and deterministically with simulation time
+ok 61 - shared-work ordering rotates fairly and deterministically with simulation time
+  ---
+  duration_ms: 0.248514
+  type: 'test'
+  ...
+# Subtest: water station accepts a confirmed idle neighbor, not a far tile
+ok 62 - water station accepts a confirmed idle neighbor, not a far tile
+  ---
+  duration_ms: 2.573152
+  type: 'test'
+  ...
+# Subtest: water station approach chooses a reachable, unoccupied neighboring tile
+ok 63 - water station approach chooses a reachable, unoccupied neighboring tile
+  ---
+  duration_ms: 1.986239
+  type: 'test'
+  ...
+# Subtest: water collection goes to actual cabinet rather than tank
+ok 64 - water collection goes to actual cabinet rather than tank
+  ---
+  duration_ms: 2.894675
+  type: 'test'
+  ...
+# Subtest: water pump starts from adjacent tile when exact station is occupied
+ok 65 - water pump starts from adjacent tile when exact station is occupied
+  ---
+  duration_ms: 2.031587
+  type: 'test'
+  ...
+# Subtest: water pumping observation requires physical presence throughout the task
+ok 66 - water pumping observation requires physical presence throughout the task
+  ---
+  duration_ms: 0.256757
+  type: 'test'
+  ...
+# Subtest: blocked cabinet access triggers alternative real storage-adjacent tile
+not ok 67 - blocked cabinet access triggers alternative real storage-adjacent tile
+  ---
+  duration_ms: 3.644333
+  type: 'test'
+  location: '/mnt/data/rc20_work/AI_Living_World/simulation/sandbox-web/water-station-access.test.mjs:86:1'
+  failureType: 'testCodeFailure'
+  error: 'OPERATIONAL_COMMAND_INVALID'
+  code: 'OPERATIONAL_COMMAND_INVALID'
+  stack: |-
+    deny (file:///mnt/data/rc20_work/AI_Living_World/simulation/sandbox-web/operational-world-ports.mjs:64:39)
+    actor.submit (file:///mnt/data/rc20_work/AI_Living_World/simulation/sandbox-web/operational-world-ports.mjs:434:5)
+    submit (file:///mnt/data/rc20_work/AI_Living_World/simulation/sandbox-web/house-supply-policy.mjs:21:16)
+    walk (file:///mnt/data/rc20_work/AI_Living_World/simulation/sandbox-web/house-supply-policy.mjs:38:32)
+    dispatchWater (file:///mnt/data/rc20_work/AI_Living_World/simulation/sandbox-web/house-supply-policy.mjs:140:6)
+    TestContext.<anonymous> (file:///mnt/data/rc20_work/AI_Living_World/simulation/sandbox-web/water-station-access.test.mjs:91:2)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+  ...
+# (node:26102) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: persistent database refuses a different canonical world identity without changing existing journal
+ok 68 - persistent database refuses a different canonical world identity without changing existing journal
+  ---
+  duration_ms: 8.145816
+  type: 'test'
+  ...
+# Subtest: reopening canonical world restores same journal and identity
+ok 69 - reopening canonical world restores same journal and identity
+  ---
+  duration_ms: 289.333652
+  type: 'test'
+  ...
+# Subtest: an existing non-world file is not overwritten
+ok 70 - an existing non-world file is not overwritten
+  ---
+  duration_ms: 3.386871
+  type: 'test'
+  ...
+# Subtest: transactional single-world invariant prevents a second bootstrap in the same database
+ok 71 - transactional single-world invariant prevents a second bootstrap in the same database
+  ---
+  duration_ms: 60.567005
+  type: 'test'
+  ...
+# Subtest: previously journaled navigation V2 seed reopens with its original policy, not a silent upgrade
+ok 72 - previously journaled navigation V2 seed reopens with its original policy, not a silent upgrade
+  ---
+  duration_ms: 238.069845
+  type: 'test'
+  ...
+# Subtest: new journal opts into navigation V4 without changing existing V2/V3 journals
+ok 73 - new journal opts into navigation V4 without changing existing V2/V3 journals
+  ---
+  duration_ms: 72.265384
+  type: 'test'
+  ...
+# Subtest: AP04 practice is explicit and requires V4; refusing a V3 save leaves the journal unchanged
+ok 74 - AP04 practice is explicit and requires V4; refusing a V3 save leaves the journal unchanged
+  ---
+  duration_ms: 369.413957
+  type: 'test'
+  ...
+1..74
+# tests 74
+# suites 0
+# pass 73
+# fail 1
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 41396.211994
+
+### Corrected water fixture 6/6
+TAP version 13
+# Subtest: water station accepts a confirmed idle neighbor, not a far tile
+ok 1 - water station accepts a confirmed idle neighbor, not a far tile
+  ---
+  duration_ms: 1.848321
+  type: 'test'
+  ...
+# Subtest: water station approach chooses a reachable, unoccupied neighboring tile
+ok 2 - water station approach chooses a reachable, unoccupied neighboring tile
+  ---
+  duration_ms: 2.122423
+  type: 'test'
+  ...
+# Subtest: water collection goes to actual cabinet rather than tank
+ok 3 - water collection goes to actual cabinet rather than tank
+  ---
+  duration_ms: 3.731924
+  type: 'test'
+  ...
+# Subtest: water pump starts from adjacent tile when exact station is occupied
+ok 4 - water pump starts from adjacent tile when exact station is occupied
+  ---
+  duration_ms: 2.460132
+  type: 'test'
+  ...
+# Subtest: water pumping observation requires physical presence throughout the task
+ok 5 - water pumping observation requires physical presence throughout the task
+  ---
+  duration_ms: 0.354223
+  type: 'test'
+  ...
+# Subtest: blocked cabinet access triggers alternative real storage-adjacent tile
+ok 6 - blocked cabinet access triggers alternative real storage-adjacent tile
+  ---
+  duration_ms: 2.902487
+  type: 'test'
+  ...
+1..6
+# tests 6
+# suites 0
+# pass 6
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 130.437274
+
+### Compiler 5.8.3
+
+> @ai-living-world/simulation@2.0.0 build
+> tsc --project tsconfig.json
+
+
+### Pinned compiler retrieval failed
+npm error code EAI_AGAIN
+npm error syscall getaddrinfo
+npm error errno EAI_AGAIN
+npm error request to https://registry.npmjs.org/typescript failed, reason: getaddrinfo EAI_AGAIN registry.npmjs.org
+npm error A complete log of this run can be found in: /home/oai/.npm/_logs/2026-11-26T18_50_56_952Z-debug-0.log
+
+### Packer tests
+...
+----------------------------------------------------------------------
+Ran 3 tests in 0.038s
+
+OK
+Wrote /tmp/tmpq18ie6qi/release.zip (9 verified files; 2050 bytes)

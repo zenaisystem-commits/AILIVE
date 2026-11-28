@@ -1,0 +1,75 @@
+TAP version 13
+# Subtest: bounded life receipts pass 1024 verified actions, remember old IDs and preserve social consequences
+ok 1 - bounded life receipts pass 1024 verified actions, remember old IDs and preserve social consequences
+  ---
+  duration_ms: 27.938
+  type: 'test'
+  ...
+# Subtest: food archival protects pending Mind cursor and new intents store global positions
+ok 2 - food archival protects pending Mind cursor and new intents store global positions
+  ---
+  duration_ms: 29.80758
+  type: 'test'
+  ...
+# Subtest: food supply receipts archive without altering depot sums or active tasks
+ok 3 - food supply receipts archive without altering depot sums or active tasks
+  ---
+  duration_ms: 7.193371
+  type: 'test'
+  ...
+# Subtest: no premature archive, no unverified item transfer, pending offers cannot be removed
+ok 4 - no premature archive, no unverified item transfer, pending offers cannot be removed
+  ---
+  duration_ms: 1.47069
+  type: 'test'
+  ...
+# (node:74603) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: real SQLite host rejects premature archive and remains byte-identical after cold reopening
+ok 5 - real SQLite host rejects premature archive and remains byte-identical after cold reopening
+  ---
+  duration_ms: 1228.158187
+  type: 'test'
+  ...
+# Subtest: Mind meal confirmation is not triggered by evidence older than an archived global cursor
+ok 6 - Mind meal confirmation is not triggered by evidence older than an archived global cursor
+  ---
+  duration_ms: 1.4703
+  type: 'test'
+  ...
+# Subtest: expired timed offers archive without a refusal signal or reused ID
+ok 7 - expired timed offers archive without a refusal signal or reused ID
+  ---
+  duration_ms: 4.818302
+  type: 'test'
+  ...
+# Subtest: withdrawn timed offers preserve receipt identity without refusal or food movement
+ok 8 - withdrawn timed offers preserve receipt identity without refusal or food movement
+  ---
+  duration_ms: 5.198963
+  type: 'test'
+  ...
+# (node:74604) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# LOCAL_REQUEST_PROOF {"req":{"actorId":"nora","food":"bread","hungerAfter":null,"id":"food-request-local-286","kind":"AID_REQUEST","minute":644,"otherId":"lea"},"withdrawn":{"createdAt":645,"expiresAt":660,"from":"lea","id":"offer-aid-local-286","kind":"bread","resolvedAt":645,"status":"WITHDRAWN","to":"nora"},"expired":{"actorId":"nora","food":"bread","hungerAfter":null,"id":"food-request-local-305","kind":"AID_REQUEST","minute":661,"otherId":"lea"},"refused":{"actorId":"nora","food":"bread","hungerAfter":null,"id":"food-request-local-337","kind":"AID_REQUEST","minute":677,"otherId":"lea"},"accepted":{"createdAt":693,"expiresAt":708,"from":"lea","id":"offer-aid-local-353","kind":"bread","resolvedAt":693,"status":"ACCEPTED","to":"nora"},"autoWithdrawal":{"createdAt":693,"expiresAt":708,"from":"nora","id":"offer-local-own-need","kind":"bread","resolvedAt":693,"status":"WITHDRAWN","to":"lea"},"memory":[{"domain":"CONTACT","partnerId":"lea","recordId":"autocontact_196","outcome":"COMPLETED","role":"RECIPIENT","minute":689,"sourceEventId":"ai-living-world-main:346","perceptionEventId":"ai-living-world-main:349","memoryEventId":"ai-living-world-main:350"},{"domain":"FOOD_AID","partnerId":"lea","recordId":null,"outcome":"RECEIVED","role":"RECIPIENT","minute":693,"sourceEventId":"ai-living-world-main:355","perceptionEventId":"ai-living-world-main:356","memoryEventId":"ai-living-world-main:357"}],"proof":{"stateHash":"15c8bc8ac00c718aadb387d2ddc70ea31eb4eeb94c789b0f7cad740e48b10667","version":359,"events":359}}
+# Subtest: local request: actual six-resident world, independent dispatcher answer and consent, deadlines, withdrawal, private memory and replay
+ok 9 - local request: actual six-resident world, independent dispatcher answer and consent, deadlines, withdrawal, private memory and replay
+  ---
+  duration_ms: 5709.428668
+  type: 'test'
+  ...
+# Subtest: COOPERATIONREQUEST inherits timed profile, separate storage and cold reopen
+ok 10 - COOPERATIONREQUEST inherits timed profile, separate storage and cold reopen
+  ---
+  duration_ms: 2297.47995
+  type: 'test'
+  ...
+1..10
+# tests 10
+# suites 0
+# pass 10
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 8499.583476

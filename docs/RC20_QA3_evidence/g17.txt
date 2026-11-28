@@ -1,0 +1,46 @@
+TAP version 13
+# Subtest: care movement is limited to the actor’s live reserved fixture, no general commands or spoofed actor
+ok 1 - care movement is limited to the actor’s live reserved fixture, no general commands or spoofed actor
+  ---
+  duration_ms: 2.159325
+  type: 'test'
+  ...
+# Subtest: care reserve, observation, expiry and finish have separate live evidence
+ok 2 - care reserve, observation, expiry and finish have separate live evidence
+  ---
+  duration_ms: 0.607002
+  type: 'test'
+  ...
+# Subtest: Mind movement requires the current actor, trace, kind and exact target
+ok 3 - Mind movement requires the current actor, trace, kind and exact target
+  ---
+  duration_ms: 0.741725
+  type: 'test'
+  ...
+# Subtest: Mind food and social commands use the registered food, partner and receipt/trace
+ok 4 - Mind food and social commands use the registered food, partner and receipt/trace
+  ---
+  duration_ms: 0.485319
+  type: 'test'
+  ...
+# Subtest: goal context is detached, lazy, actor-bound and does not expose a WorldStore
+ok 5 - goal context is detached, lazy, actor-bound and does not expose a WorldStore
+  ---
+  duration_ms: 1.451892
+  type: 'test'
+  ...
+# Subtest: travel execution cannot issue arbitrary actions or interrupt a stale/unassigned route
+ok 6 - travel execution cannot issue arbitrary actions or interrupt a stale/unassigned route
+  ---
+  duration_ms: 0.831389
+  type: 'test'
+  ...
+1..6
+# tests 6
+# suites 0
+# pass 6
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 17.8737

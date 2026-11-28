@@ -1,0 +1,140 @@
+{
+  "schema": "alw.visual.proposal.marketplace",
+  "version": 1,
+  "status": "VISUAL_PROPOSAL_NOT_CONSTRUCTED",
+  "id": "dorfplatz",
+  "seed": 93,
+  "width": 36,
+  "height": 24,
+  "style": "rustic",
+  "material": "oak",
+  "corridor": {
+    "x": 0,
+    "y": 10,
+    "w": 36,
+    "h": 4
+  },
+  "stalls": [
+    {
+      "id": "dorfplatz-stall-01",
+      "type": "market-stall",
+      "x": 17,
+      "y": 6,
+      "w": 3,
+      "h": 2,
+      "material": "oak",
+      "roof": "linen"
+    },
+    {
+      "id": "dorfplatz-stall-02",
+      "type": "market-stall",
+      "x": 12,
+      "y": 2,
+      "w": 3,
+      "h": 2,
+      "material": "oak",
+      "roof": "wood"
+    },
+    {
+      "id": "dorfplatz-stall-03",
+      "type": "market-stall",
+      "x": 17,
+      "y": 18,
+      "w": 3,
+      "h": 2,
+      "material": "oak",
+      "roof": "wood"
+    },
+    {
+      "id": "dorfplatz-stall-04",
+      "type": "market-stall",
+      "x": 2,
+      "y": 2,
+      "w": 3,
+      "h": 2,
+      "material": "oak",
+      "roof": "canvas"
+    },
+    {
+      "id": "dorfplatz-stall-05",
+      "type": "market-stall",
+      "x": 27,
+      "y": 2,
+      "w": 3,
+      "h": 2,
+      "material": "oak",
+      "roof": "wood"
+    },
+    {
+      "id": "dorfplatz-stall-06",
+      "type": "market-stall",
+      "x": 17,
+      "y": 14,
+      "w": 3,
+      "h": 2,
+      "material": "oak",
+      "roof": "canvas"
+    },
+    {
+      "id": "dorfplatz-stall-07",
+      "type": "market-stall",
+      "x": 22,
+      "y": 18,
+      "w": 3,
+      "h": 2,
+      "material": "oak",
+      "roof": "wood"
+    },
+    {
+      "id": "dorfplatz-stall-08",
+      "type": "market-stall",
+      "x": 22,
+      "y": 2,
+      "w": 3,
+      "h": 2,
+      "material": "oak",
+      "roof": "linen"
+    },
+    {
+      "id": "dorfplatz-stall-09",
+      "type": "market-stall",
+      "x": 7,
+      "y": 14,
+      "w": 3,
+      "h": 2,
+      "material": "oak",
+      "roof": "wood"
+    },
+    {
+      "id": "dorfplatz-stall-10",
+      "type": "market-stall",
+      "x": 2,
+      "y": 14,
+      "w": 3,
+      "h": 2,
+      "material": "oak",
+      "roof": "wood"
+    },
+    {
+      "id": "dorfplatz-stall-11",
+      "type": "market-stall",
+      "x": 12,
+      "y": 6,
+      "w": 3,
+      "h": 2,
+      "material": "oak",
+      "roof": "wood"
+    },
+    {
+      "id": "dorfplatz-stall-12",
+      "type": "market-stall",
+      "x": 7,
+      "y": 2,
+      "w": 3,
+      "h": 2,
+      "material": "oak",
+      "roof": "linen"
+    }
+  ],
+  "description": "Unverbindlicher visueller Marktplatz-Entwurf; Bau benötigt autorisierte Weltaktionen."
+}

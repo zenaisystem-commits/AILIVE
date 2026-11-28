@@ -1,0 +1,52 @@
+TAP version 13
+# Subtest: two branches receive detached, frozen, non-overlapping capabilities
+ok 1 - two branches receive detached, frozen, non-overlapping capabilities
+  ---
+  duration_ms: 1.985954
+  type: 'test'
+  ...
+# Subtest: procurement dispatcher can order only stocked food via its bounded port
+ok 2 - procurement dispatcher can order only stocked food via its bounded port
+  ---
+  duration_ms: 6.970835
+  type: 'test'
+  ...
+# Subtest: household port rejects illicit categories, spoofed identities and malformed commands
+ok 3 - household port rejects illicit categories, spoofed identities and malformed commands
+  ---
+  duration_ms: 0.842326
+  type: 'test'
+  ...
+# Subtest: procurement control allows only four exactly-shaped canonical commands
+ok 4 - procurement control allows only four exactly-shaped canonical commands
+  ---
+  duration_ms: 0.540543
+  type: 'test'
+  ...
+# Subtest: settlement port rejects arbitrary proposals, external categories, and cross-branch authority
+ok 5 - settlement port rejects arbitrary proposals, external categories, and cross-branch authority
+  ---
+  duration_ms: 0.888835
+  type: 'test'
+  ...
+# Subtest: runtime policy cannot grant new reads, commands or jurisdictions
+ok 6 - runtime policy cannot grant new reads, commands or jurisdictions
+  ---
+  duration_ms: 0.25232
+  type: 'test'
+  ...
+# Subtest: read-only decision ports reject arguments outside their explicit query contracts
+ok 7 - read-only decision ports reject arguments outside their explicit query contracts
+  ---
+  duration_ms: 0.479551
+  type: 'test'
+  ...
+1..7
+# tests 7
+# suites 0
+# pass 7
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 20.287678

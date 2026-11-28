@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 2,
+  "purpose": "Navigation only. No duplicated module or runtime configuration.",
+  "authority": "architecture/blocks.json",
+  "dispatcherOwnership": "architecture/contracts/dispatcher-ownership.json",
+  "runtimeProfiles": "simulation/sandbox-web/alpha-home-profile.mjs",
+  "permissions": [
+    "architecture/policies/scoped-authority.json",
+    "architecture/policies/decision-port-scopes.json",
+    "architecture/policies/operational-port-scopes.json"
+  ],
+  "activation": "architecture/policies/activation.json",
+  "currentBaseline": "docs/FIRST_HOME_FREEZE.md",
+  "historicalEvidence": "docs/RC1_RELEASE.md",
+  "runtimeCyclePolicy": "architecture/contracts/runtime-cycles.json"
+}

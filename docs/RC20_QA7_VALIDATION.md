@@ -1,0 +1,17 @@
+# RC20 QA7 — Work commitment conflicts (Freeze OPEN)
+
+## Reproduced defects and scope
+A resident could accept a new paid commission while a workshop order, office lease or garden task was already active. The reverse workshop/garden direction was already blocked by the corresponding domain. Ordinary workshop orders and office leases could also be accepted in either conflicting acquisition order; office reservations could be accepted after a commission. The first three sequence tests failed on QA6 (missing expected rejection). An additional real P07 SQLite integration reproduced the garden/paid-claim problem before the garden correction. A founder-contract fixture verifies that authorized external work cannot override the gate or consume the authorization when rejected. The ordinary workshop and office cases are focused domain-command fixtures, not a fully autonomous office scenario.
+
+## Correction
+A targeted live-command check in `simulation/src/core/domain-v2.ts` reuses `workshopOnDuty`, `gardenActorJob`, the existing office lease records and active livelihood record. It rejects conflicting new commitments with the existing `ACTION_BUSY` code. No new journal fields or event kinds, task manager, dependencies, storage or startup paths. It does not apply to historical receipt reconstruction, cancellations, releases, urgent care or progress of existing work. Other residents remain free to work. This is not a universal mutual exclusion policy for all activities, and no existing conflicting jobs are automatically cancelled.
+
+## Tests
+- Final targeted regression: 119/119, including real P07 garden/paid claim rejection without state/journal/money changes, followed by a different resident claiming the same authorization; SQLite cold reopen preserves both separate assignments. Existing founder-work tests verify 25 minutes, 2400 cents exactly once, idempotent final observation and cold reopen. Existing retail tests verify wages, reserved payroll, refunds, and wallet/cash conservation. No new incident of duplicated wages was reproduced; this release fixes conflicting commitments, not a confirmed double-payment defect.
+- Historical QA6 fixture: construct a real SQLite world with the old permitted garden/paid overlap, open under QA7 with identical proof, then cancel the commission normally; all six offers and original balance restored, no income credited, garden assignment unchanged. See `RC20_QA7_evidence/historical-replay.json`. This is a controlled compatibility test, not a migration or automatic repair.
+- Build with available TypeScript 5.8.3; pinned 5.9.3 not verified. Architecture 441 production source files, no cycles or violations. Runtime fingerprints 155/155; packer unit tests 3/3.
+
+- Independent QA7 free run: 480/2880 minutes, 33/33 samples and both checkpoint proofs identical to QA6, 3590 journal events, two verified SQLite cold reopens. No external AI or manual actor commands. Report remains PARTIAL. The intermediate pre-garden-fix run is excluded.
+
+## Outstanding
+Other conflicting construction, civic, market and office combinations, stale leases, cancelled orders and deliveries, remaining complex movement authority, full current suite and current 48h proof, dedicated green-space, workshop and admission long-run tests, pinned compiler, native device and live-provider acceptance. Do not equate QA7 with the architecture freeze. No live-world databases bundled or modified.

@@ -1,0 +1,6 @@
+...
+----------------------------------------------------------------------
+Ran 3 tests in 0.009s
+
+OK
+Wrote /tmp/tmph89t9b8n/release.zip (9 verified files; 2050 bytes)

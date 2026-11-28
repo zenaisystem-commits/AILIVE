@@ -1,0 +1,15 @@
+# DEV68f3c1 – Biological Reserves
+
+## Contract and architecture
+- Host child `biological-reserves.mjs` uses the existing canonical `advanceNeeds` reducer on detached synthetic actor state. Explicit segments support WORK, TRAVEL, ACTION, LEISURE and REST, bounded to 32 segments / 43200 minutes. All 30 possible residual phases are enumerated when unknown; phases carry across segment boundaries. Values clamp through the domain reducer. Reference flags <=30 energy and >=85 stress mirror existing work-admission reference points, not the actor-specific home recovery condition or full work eligibility. No probability, actual actor decision, eligibility grant or medical interpretation.
+- Explicit REST scenarios do **not** represent actual protected home WAIT recovery. WAIT depends on canonical position, commitments, home configuration, time and traits and is therefore excluded. No assumption that local walking is canonical TRAVEL. No interpolation of actual recovery, future stress events, or effective productivity. Missing or invalid data stays UNKNOWN. No engine, permissions, activation, world state, laws, save format or ranking changes.
+- Existing Verification child `task-feasibility-evidence.mjs` records two hypothetical uninterrupted activity scenarios (all TRAVEL / all WORK) over the same existing direct-route collection/delivery estimate. These are illustrative alternatives, not guaranteed bounds of actual outcomes. No live dispatcher modification. Existing selection and welfare metrics remain comparable. The existing research profile and trace gate protect this observation. Basket acquisition/return still excluded from the observer's direct route scenario.
+- This generic preview is a reusable dependency for later work, training, household activity and timing assessments. Existing work-capabilities and decision-strategies are not replaced. No new architecture block. No new state or queue.
+
+## Next gates
+1. Measure actual actor activity segments, including local WAIT drift and protected home recovery, using canonical audit and receipts. Calibrate against real before/after needs values; no invented rate or future entitlement.
+2. Compare plausible activity plans and bounded timing alternatives using known completion evidence; do not infer idle time from movement alone. Test finite deferral only in an isolated pilot with adequate edible stock, a demonstrably available alternative, emergency fallback and no preemption.
+3. Only after calibration and welfare/replay tests, consider individual decisions and gradual productivity effects. Existing rates, work rights, hunger and home care rules remain authoritative. No mortality activation.
+4. Continue finance, crisis, learning and governance milestones independently of logistics. Full QUICK/FULL, multiple seeds, 24/72h and Mac/GUI/GitHub remain separate gates.
+
+Reproduce: `node simulation/scripts/verify-alpha-maintenance-freerun.mjs --minutes 240 --max-seconds 100 --seed 73 --basket-research PREDICTIVE --feasibility-trace --welfare-trace --selection-trace --report /tmp/reserves.json`.

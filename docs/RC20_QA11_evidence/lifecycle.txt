@@ -1,0 +1,504 @@
+TAP version 13
+# (node:50555) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: V4 remembers a blocked destination from an actual failed local step
+ok 1 - V4 remembers a blocked destination from an actual failed local step
+  ---
+  duration_ms: 30.989678
+  type: 'test'
+  ...
+# Subtest: V4 tries a different reachable activity and cools down failed destination
+ok 2 - V4 tries a different reachable activity and cools down failed destination
+  ---
+  duration_ms: 26.889243
+  type: 'test'
+  ...
+# Subtest: V3 retains historical behavior and does not create recovery state
+ok 3 - V3 retains historical behavior and does not create recovery state
+  ---
+  duration_ms: 7.869893
+  type: 'test'
+  ...
+# Subtest: saved navigation V3 and V2 seeds are selected verbatim; V4 is only for new worlds
+ok 4 - saved navigation V3 and V2 seeds are selected verbatim; V4 is only for new worlds
+  ---
+  duration_ms: 193.541827
+  type: 'test'
+  ...
+# (node:50556) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: V3 contact archive preserves recent pair history and active invitations, rejects old IDs
+ok 5 - V3 contact archive preserves recent pair history and active invitations, rejects old IDs
+  ---
+  duration_ms: 33.366299
+  type: 'test'
+  ...
+# Subtest: archive is host-only and refuses a ledger without eligible closed contacts
+ok 6 - archive is host-only and refuses a ledger without eligible closed contacts
+  ---
+  duration_ms: 10.033218
+  type: 'test'
+  ...
+# Subtest: real host contact-control port refuses premature archive without changing SQLite world
+ok 7 - real host contact-control port refuses premature archive without changing SQLite world
+  ---
+  duration_ms: 301.298393
+  type: 'test'
+  ...
+# (node:50579) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: P07 offline: delayed order, actual transfer and meal, and retained helper preference
+not ok 8 - P07 offline: delayed order, actual transfer and meal, and retained helper preference
+  ---
+  duration_ms: 4631.909617
+  type: 'test'
+  location: '/mnt/data/rc20_qa11_work/AI_Living_World/simulation/sandbox-web/delivery-delay.test.mjs:11:1'
+  failureType: 'testCodeFailure'
+  error: 'A resident actually received and ate a portion'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  operator: '=='
+  stack: |-
+    TestContext.<anonymous> (file:///mnt/data/rc20_qa11_work/AI_Living_World/simulation/sandbox-web/delivery-delay.test.mjs:39:10)
+    process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+# Subtest: a nearby helper may decline and cannot answer twice or transfer anything by declining
+ok 9 - a nearby helper may decline and cannot answer twice or transfer anything by declining
+  ---
+  duration_ms: 2.280423
+  type: 'test'
+  ...
+# (node:50590) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: one persistent world buys finite food with reserved funds, travel time and a confirmed delivery
+ok 10 - one persistent world buys finite food with reserved funds, travel time and a confirmed delivery
+  ---
+  duration_ms: 4115.285296
+  type: 'test'
+  ...
+# Subtest: purchase and cancellation respect budget, stock, authority and event conservation
+ok 11 - purchase and cancellation respect budget, stock, authority and event conservation
+  ---
+  duration_ms: 1.525386
+  type: 'test'
+  ...
+# Subtest: main household procurement excludes the cottage resident’s private carried food
+ok 12 - main household procurement excludes the cottage resident’s private carried food
+  ---
+  duration_ms: 0.707885
+  type: 'test'
+  ...
+# (node:50601) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: finite initial resources; actual gardening uses one tool per observed minute and speeds work; breakage falls back to manual
+ok 13 - finite initial resources; actual gardening uses one tool per observed minute and speeds work; breakage falls back to manual
+  ---
+  duration_ms: 36.460359
+  type: 'test'
+  ...
+# Subtest: craft: requires carried components, exclusive station, consecutive minutes, atomic consumption, output in hands
+ok 14 - craft: requires carried components, exclusive station, consecutive minutes, atomic consumption, output in hands
+  ---
+  duration_ms: 13.568242
+  type: 'test'
+  ...
+# Subtest: repair consumes one matching kit, restores the same tool; private materials cannot be used for community repair
+ok 15 - repair consumes one matching kit, restores the same tool; private materials cannot be used for community repair
+  ---
+  duration_ms: 8.819665
+  type: 'test'
+  ...
+# Subtest: SQLite activation survives strict journal replay without duplicate starter stock
+ok 16 - SQLite activation survives strict journal replay without duplicate starter stock
+  ---
+  duration_ms: 229.153049
+  type: 'test'
+  ...
+# Subtest: paid order uses the same discretionary allowance as furniture; finite delivery and owner pickup
+ok 17 - paid order uses the same discretionary allowance as furniture; finite delivery and owner pickup
+  ---
+  duration_ms: 7.090052
+  type: 'test'
+  ...
+# Subtest: DEV68b diagnosis is observed, exclusive, invalidated by wear; repair requires the exact matching part
+ok 18 - DEV68b diagnosis is observed, exclusive, invalidated by wear; repair requires the exact matching part
+  ---
+  duration_ms: 12.314034
+  type: 'test'
+  ...
+# Subtest: DEV68b preventive maintenance consumes supplies, repairs only part of wear; screwdriver at zero is irreparable
+ok 19 - DEV68b preventive maintenance consumes supplies, repairs only part of wear; screwdriver at zero is irreparable
+  ---
+  duration_ms: 4.846496
+  type: 'test'
+  ...
+# Subtest: DEV68b procedure selection distinguishes lubrication, sharpening and replacement; legacy catalogue prices unchanged
+ok 20 - DEV68b procedure selection distinguishes lubrication, sharpening and replacement; legacy catalogue prices unchanged
+  ---
+  duration_ms: 0.304338
+  type: 'test'
+  ...
+# Subtest: DEV68c paid raw stock to distinct intermediate components to finished tool, no duplication on cancellation
+ok 21 - DEV68c paid raw stock to distinct intermediate components to finished tool, no duplication on cancellation
+  ---
+  duration_ms: 9.368711
+  type: 'test'
+  ...
+# Subtest: DEV68c irreversible salvage needs current write-off diagnosis, consumes the whole tool once, conserves ownership
+ok 22 - DEV68c irreversible salvage needs current write-off diagnosis, consumes the whole tool once, conserves ownership
+  ---
+  duration_ms: 7.389342
+  type: 'test'
+  ...
+# Subtest: DEV68c rejects mixed owner recipes; no activation stock or legacy order changes
+ok 23 - DEV68c rejects mixed owner recipes; no activation stock or legacy order changes
+  ---
+  duration_ms: 5.93305
+  type: 'test'
+  ...
+# Subtest: DEV68c autonomous planner avoids surplus output and chooses intermediate for a concrete missing tool
+ok 24 - DEV68c autonomous planner avoids surplus output and chooses intermediate for a concrete missing tool
+  ---
+  duration_ms: 33.168024
+  type: 'test'
+  ...
+# Subtest: DEV68d sale requires both residents, preserves material identity and transfers only existing daily allowance
+ok 25 - DEV68d sale requires both residents, preserves material identity and transfers only existing daily allowance
+  ---
+  duration_ms: 4.16637
+  type: 'test'
+  ...
+# Subtest: DEV68d loan allows actual garden wear without ownership transfer, prohibits gift/storage and stops use on due date
+ok 26 - DEV68d loan allows actual garden wear without ownership transfer, prohibits gift/storage and stops use on due date
+  ---
+  duration_ms: 3.815112
+  type: 'test'
+  ...
+# Subtest: DEV68d expired or declined offers release item, no funds or ownership change; insufficient funds rejects atomic sale
+ok 27 - DEV68d expired or declined offers release item, no funds or ownership change; insufficient funds rejects atomic sale
+  ---
+  duration_ms: 4.164919
+  type: 'test'
+  ...
+# Subtest: DEV68d borrower uses tool in actual credited garden work; no wear at first uncredited observation
+ok 28 - DEV68d borrower uses tool in actual credited garden work; no wear at first uncredited observation
+  ---
+  duration_ms: 4.099971
+  type: 'test'
+  ...
+# Subtest: DEV68d directed relationship and prior late returns affect willingness; expired offers are projected accurately
+ok 29 - DEV68d directed relationship and prior late returns affect willingness; expired offers are projected accurately
+  ---
+  duration_ms: 3.962734
+  type: 'test'
+  ...
+# Subtest: DEV68d personal wallets preserve combined cash and existing market accounting
+ok 30 - DEV68d personal wallets preserve combined cash and existing market accounting
+  ---
+  duration_ms: 5.697495
+  type: 'test'
+  ...
+# Subtest: DEV68d2 craft service reserves customer allowance, protects components, preserves ownership and pays only after handover
+ok 31 - DEV68d2 craft service reserves customer allowance, protects components, preserves ownership and pays only after handover
+  ---
+  duration_ms: 7.943407
+  type: 'test'
+  ...
+# Subtest: DEV68d2 interrupted service returns unconsumed property and refunds the fee; no duplicated work
+ok 32 - DEV68d2 interrupted service returns unconsumed property and refunds the fee; no duplicated work
+  ---
+  duration_ms: 6.81021
+  type: 'test'
+  ...
+# Subtest: DEV68d2 repair service preserves original identity and cannot be used while held for return
+ok 33 - DEV68d2 repair service preserves original identity and cannot be used while held for return
+  ---
+  duration_ms: 7.511285
+  type: 'test'
+  ...
+# Subtest: DEV68d2 declined and expired offers unlock items; insufficient budget cannot accept
+ok 34 - DEV68d2 declined and expired offers unlock items; insufficient budget cannot accept
+  ---
+  duration_ms: 8.632253
+  type: 'test'
+  ...
+# Subtest: DEV68d2 personal wallet escrow conserves total cash across acceptance, completion and settlement
+ok 35 - DEV68d2 personal wallet escrow conserves total cash across acceptance, completion and settlement
+  ---
+  duration_ms: 5.365957
+  type: 'test'
+  ...
+# Subtest: DEV68d2 autonomous runtime accepts an eligible local offer on a later tick and starts the authorized work at the bench
+ok 36 - DEV68d2 autonomous runtime accepts an eligible local offer on a later tick and starts the authorized work at the bench
+  ---
+  duration_ms: 3.834652
+  type: 'test'
+  ...
+# Subtest: DEV68e actual use wears furniture, defunct furniture stays physical, repair requires reserved hammer and real minutes
+ok 37 - DEV68e actual use wears furniture, defunct furniture stays physical, repair requires reserved hammer and real minutes
+  ---
+  duration_ms: 151.711779
+  type: 'test'
+  ...
+# Subtest: DEV68e maintenance interruption preserves wear, grants no repair and frees tool reservation
+ok 38 - DEV68e maintenance interruption preserves wear, grants no repair and frees tool reservation
+  ---
+  duration_ms: 84.880267
+  type: 'test'
+  ...
+# Subtest: DEV68e2 workbench wears only on credited minutes; no start if remaining capacity insufficient; interruption keeps wear and parts
+ok 39 - DEV68e2 workbench wears only on credited minutes; no start if remaining capacity insufficient; interruption keeps wear and parts
+  ---
+  duration_ms: 6.989841
+  type: 'test'
+  ...
+# Subtest: DEV68e2 failed workbench can be recovered without a tool, no free restoration on abort; hammer halves time and is reserved
+ok 40 - DEV68e2 failed workbench can be recovered without a tool, no free restoration on abort; hammer halves time and is reserved
+  ---
+  duration_ms: 5.98583
+  type: 'test'
+  ...
+# Subtest: DEV68e2 stove maintenance requires physical kitchen presence and uses a carried screwdriver
+ok 41 - DEV68e2 stove maintenance requires physical kitchen presence and uses a carried screwdriver
+  ---
+  duration_ms: 3.815713
+  type: 'test'
+  ...
+# Subtest: DEV68e3 pump wear is limited to observed physical pumping; exact capacity and water balance
+ok 42 - DEV68e3 pump wear is limited to observed physical pumping; exact capacity and water balance
+  ---
+  duration_ms: 8.744261
+  type: 'test'
+  ...
+# Subtest: DEV68e3 empty pump denies extraction, maintenance is physical, exclusive and consumes tool wear
+ok 43 - DEV68e3 empty pump denies extraction, maintenance is physical, exclusive and consumes tool wear
+  ---
+  duration_ms: 6.226773
+  type: 'test'
+  ...
+# Subtest: DEV68e3 pump activation is persisted and replays without resetting other equipment
+ok 44 - DEV68e3 pump activation is persisted and replays without resetting other equipment
+  ---
+  duration_ms: 248.892759
+  type: 'test'
+  ...
+# Subtest: DEV68e3 no-water emergency permits manual pump recovery despite unavailable hygiene and toilet
+ok 45 - DEV68e3 no-water emergency permits manual pump recovery despite unavailable hygiene and toilet
+  ---
+  duration_ms: 5.692518
+  type: 'test'
+  ...
+# Subtest: DEV68e3b shared computer: paid minutes and paid tool orders wear it; no work or purchase at zero; repair restores access
+ok 46 - DEV68e3b shared computer: paid minutes and paid tool orders wear it; no work or purchase at zero; repair restores access
+  ---
+  duration_ms: 6.67055
+  type: 'test'
+  ...
+# Subtest: DEV68e3b computer manual maintenance needs actual desk and consecutive minutes; no wear from failed orders
+ok 47 - DEV68e3b computer manual maintenance needs actual desk and consecutive minutes; no wear from failed orders
+  ---
+  duration_ms: 6.352141
+  type: 'test'
+  ...
+# Subtest: DEV68e3c door wear is tied to successful state changes; zero permits opening but not closing; older events remain unchanged
+ok 48 - DEV68e3c door wear is tied to successful state changes; zero permits opening but not closing; older events remain unchanged
+  ---
+  duration_ms: 8.355836
+  type: 'test'
+  ...
+# Subtest: DEV68e3c repair consumes one physical kit only on completion; cancellation releases it and private access is enforced
+ok 49 - DEV68e3c repair consumes one physical kit only on completion; cancellation releases it and private access is enforced
+  ---
+  duration_ms: 7.694071
+  type: 'test'
+  ...
+# Subtest: DEV68e3c manual door repair reserves material, accepts a newly registered door and does not require a tool
+ok 50 - DEV68e3c manual door repair reserves material, accepts a newly registered door and does not require a tool
+  ---
+  duration_ms: 6.707486
+  type: 'test'
+  ...
+# Subtest: DEV68e3d communal replenishment requires actual shortage, unanimous approval, protected funds and physical delivery
+ok 51 - DEV68e3d communal replenishment requires actual shortage, unanimous approval, protected funds and physical delivery
+  ---
+  duration_ms: 42.542232
+  type: 'test'
+  ...
+# Subtest: overdue loan frees a full owner hand with existing storage and returns the same tool
+ok 52 - overdue loan frees a full owner hand with existing storage and returns the same tool
+  ---
+  duration_ms: 11.350714
+  type: 'test'
+  ...
+# Subtest: service return retries another held item when the first is reserved; refund waits for actual return
+ok 53 - service return retries another held item when the first is reserved; refund waits for actual return
+  ---
+  duration_ms: 8.67058
+  type: 'test'
+  ...
+# (node:50612) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: garden break keeps verified minutes, an actual meal frees the actor, and work resumes
+ok 54 - garden break keeps verified minutes, an actual meal frees the actor, and work resumes
+  ---
+  duration_ms: 11.522483
+  type: 'test'
+  ...
+# Subtest: paid work yields for food/care without cancelling an already credited commission
+ok 55 - paid work yields for food/care without cancelling an already credited commission
+  ---
+  duration_ms: 1.245184
+  type: 'test'
+  ...
+# Subtest: a carrier still delivers the last food when there is nothing to eat yet
+ok 56 - a carrier still delivers the last food when there is nothing to eat yet
+  ---
+  duration_ms: 4.653034
+  type: 'test'
+  ...
+# Subtest: existing world journal reopens unchanged after a real paused worker eats
+ok 57 - existing world journal reopens unchanged after a real paused worker eats
+  ---
+  duration_ms: 4056.179374
+  type: 'test'
+  ...
+# Subtest: garden worker tries a valid plot neighbor rather than illegally working from two tiles away
+ok 58 - garden worker tries a valid plot neighbor rather than illegally working from two tiles away
+  ---
+  duration_ms: 8.427414
+  type: 'test'
+  ...
+# Subtest: Mind and offline dispatch agree when a garden plot is occupied but a neighbor is reachable
+ok 59 - Mind and offline dispatch agree when a garden plot is occupied but a neighbor is reachable
+  ---
+  duration_ms: 10.743671
+  type: 'test'
+  ...
+# Subtest: station approach excludes another resident reserved destination
+ok 60 - station approach excludes another resident reserved destination
+  ---
+  duration_ms: 0.748296
+  type: 'test'
+  ...
+# Subtest: returning borrowed soap waits for the active job instead of pulling a worker off the P07 desk
+ok 61 - returning borrowed soap waits for the active job instead of pulling a worker off the P07 desk
+  ---
+  duration_ms: 7.75358
+  type: 'test'
+  ...
+# Subtest: water source that becomes empty produces authorized cancellation instead of repeated empty pumping
+ok 62 - water source that becomes empty produces authorized cancellation instead of repeated empty pumping
+  ---
+  duration_ms: 0.878643
+  type: 'test'
+  ...
+# Subtest: a paused full canister can physically change hands and resume delivery
+ok 63 - a paused full canister can physically change hands and resume delivery
+  ---
+  duration_ms: 2.368896
+  type: 'test'
+  ...
+# Subtest: household can try another valid food if the first purchase is rejected
+ok 64 - household can try another valid food if the first purchase is rejected
+  ---
+  duration_ms: 10.379913
+  type: 'test'
+  ...
+# Subtest: water failure reason is validated against the source and survives the canonical event
+ok 65 - water failure reason is validated against the source and survives the canonical event
+  ---
+  duration_ms: 0.79734
+  type: 'test'
+  ...
+# Subtest: garden releases a long-inaccessible elective job instead of holding it indefinitely
+ok 66 - garden releases a long-inaccessible elective job instead of holding it indefinitely
+  ---
+  duration_ms: 3.352947
+  type: 'test'
+  ...
+# Subtest: purpose-driven property dispatch suppresses speculative loans but preserves physical recovery
+ok 67 - purpose-driven property dispatch suppresses speculative loans but preserves physical recovery
+  ---
+  duration_ms: 11.321491
+  type: 'test'
+  ...
+# Subtest: normal water refill respects personal reservations, emergency and carried cargo do not
+ok 68 - normal water refill respects personal reservations, emergency and carried cargo do not
+  ---
+  duration_ms: 0.591971
+  type: 'test'
+  ...
+# Subtest: a completed legacy loan must not reclaim a newly borrowed workshop material
+ok 69 - a completed legacy loan must not reclaim a newly borrowed workshop material
+  ---
+  duration_ms: 3.147567
+  type: 'test'
+  ...
+# Subtest: multi-room care before cottage construction starts the actual reserved second room
+ok 70 - multi-room care before cottage construction starts the actual reserved second room
+  ---
+  duration_ms: 1.290272
+  type: 'test'
+  ...
+# Subtest: multi-room care cancellation releases only the real owner lease before cottage construction
+ok 71 - multi-room care cancellation releases only the real owner lease before cottage construction
+  ---
+  duration_ms: 0.380082
+  type: 'test'
+  ...
+# Subtest: multi-room care expires, can be reassigned, and charges only a completed session
+ok 72 - multi-room care expires, can be reassigned, and charges only a completed session
+  ---
+  duration_ms: 0.916159
+  type: 'test'
+  ...
+# (node:50634) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: journalled movement interruption only clears current route, preserves tile/task and survives reopen
+ok 73 - journalled movement interruption only clears current route, preserves tile/task and survives reopen
+  ---
+  duration_ms: 449.770661
+  type: 'test'
+  ...
+# Subtest: P07 host interrupts a real work walk for reachable food then starts a real kitchen route
+ok 74 - P07 host interrupts a real work walk for reachable food then starts a real kitchen route
+  ---
+  duration_ms: 12236.342542
+  type: 'test'
+  ...
+# Subtest: a last-food delivery or non-task journey is not stopped for an impossible meal
+ok 75 - a last-food delivery or non-task journey is not stopped for an impossible meal
+  ---
+  duration_ms: 39.091301
+  type: 'test'
+  ...
+# Subtest: construction assignment interrupts its own approach, not the subsequent kitchen detour
+ok 76 - construction assignment interrupts its own approach, not the subsequent kitchen detour
+  ---
+  duration_ms: 39.201959
+  type: 'test'
+  ...
+# Subtest: a retained historical paused construction assignment can yield on its actual approach
+ok 77 - a retained historical paused construction assignment can yield on its actual approach
+  ---
+  duration_ms: 37.744143
+  type: 'test'
+  ...
+# Subtest: closed-door construction waypoint is recognized, but unrelated movement is not stopped for rest
+ok 78 - closed-door construction waypoint is recognized, but unrelated movement is not stopped for rest
+  ---
+  duration_ms: 0.862014
+  type: 'test'
+  ...
+1..78
+# tests 78
+# suites 0
+# pass 77
+# fail 1
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 19858.265343

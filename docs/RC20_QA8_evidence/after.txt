@@ -1,0 +1,24 @@
+TAP version 13
+# (node:46358) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: overdue loan frees a full owner hand with existing storage and returns the same tool
+ok 1 - overdue loan frees a full owner hand with existing storage and returns the same tool
+  ---
+  duration_ms: 52.552434
+  type: 'test'
+  ...
+# Subtest: service return retries another held item when the first is reserved; refund waits for actual return
+ok 2 - service return retries another held item when the first is reserved; refund waits for actual return
+  ---
+  duration_ms: 11.076684
+  type: 'test'
+  ...
+1..2
+# tests 2
+# suites 0
+# pass 2
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 248.959582

@@ -1,0 +1,158 @@
+{
+  "pixelsPerTile": 96,
+  "assets": [
+    {
+      "id": "rug-kilim",
+      "file": "rug-kilim.png",
+      "sha256": "f3a64a4ae8d3a31f05aed27ddf250385bd2ff81367b79f69b0a85929150ab452",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "collision": false,
+      "layer": "floor",
+      "label": "Kelim in Rostrot",
+      "width": 672,
+      "height": 480,
+      "use": "Teppich im Wohnzimmer"
+    },
+    {
+      "id": "runner-indigo",
+      "file": "runner-indigo.png",
+      "sha256": "5f573505c6cb0b0838d8c62025aeda4efc13e27c37f2823f0bed28b3494ea740",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "collision": false,
+      "layer": "floor",
+      "label": "Indigoblauer Läufer",
+      "width": 384,
+      "height": 144,
+      "use": "Boden der Diele"
+    },
+    {
+      "id": "lamp-linen",
+      "file": "lamp-linen.png",
+      "sha256": "242ff2b2c08a9fdcc0df0445421584c95f2fc240924e6719a67f31c6de71dce1",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "collision": false,
+      "layer": "fixture",
+      "light": {
+        "radius": 5.2,
+        "color": [
+          255,
+          215,
+          159
+        ],
+        "outdoor": false
+      },
+      "label": "Leinenschirm auf Messingfuß",
+      "width": 96,
+      "height": 144,
+      "use": "Licht in belegten Wohn- und Schlafräumen"
+    },
+    {
+      "id": "lantern-copper",
+      "file": "lantern-copper.png",
+      "sha256": "be94dce5ef726e725c755cfb93ce9d50e69fe4cb9ef72c7074ee3a47216a86e9",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "collision": false,
+      "layer": "fixture",
+      "light": {
+        "radius": 4.6,
+        "color": [
+          255,
+          184,
+          107
+        ],
+        "outdoor": true
+      },
+      "label": "Kupferlaterne",
+      "width": 96,
+      "height": 120,
+      "use": "Licht am Hauseingang"
+    },
+    {
+      "id": "planter-fern",
+      "file": "planter-fern.png",
+      "sha256": "73cfae35880ca72bfee96d20b08723e93f99dd6ccdacd379f61952152f74c4b6",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "collision": false,
+      "layer": "object",
+      "label": "Farn im Tontopf",
+      "width": 144,
+      "height": 144,
+      "use": "Grün an der Diele"
+    },
+    {
+      "id": "paving-stone",
+      "file": "paving-stone.png",
+      "sha256": "2a5c03df9f3c5d126f07b18305c938257379559e51fd57d1dc6a265b8a2b6394",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "collision": false,
+      "layer": "ground",
+      "label": "Sandsteinpflaster",
+      "width": 192,
+      "height": 192,
+      "use": "Weg ab der Haustür"
+    },
+    {
+      "id": "raised-bed-rim",
+      "file": "raised-bed-rim.png",
+      "sha256": "25e75e0e08d5d635ad36240203c8679ae0e71d22a3bfaf4cf05343a3750a4af6",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "collision": false,
+      "layer": "object",
+      "label": "Beetrahmen aus Lärche",
+      "width": 576,
+      "height": 192,
+      "use": "Einfassung vorhandener Gartenbeete"
+    },
+    {
+      "id": "fence-oak",
+      "file": "fence-oak.png",
+      "sha256": "5ed16edceada2b6eb3ed2b75e815fdf255b7a3df72f0196d2de32127b16339cd",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "collision": false,
+      "layer": "boundary",
+      "label": "Eichenzaun",
+      "width": 384,
+      "height": 96,
+      "use": "Vorhandene südliche Grundstücksgrenze"
+    },
+    {
+      "id": "maple-crown",
+      "file": "maple-crown.png",
+      "sha256": "579c0a6f3926691da978d93ba3a9d82c7f22540fa40d264e46f4556ef60cc3f2",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "collision": false,
+      "layer": "canopy",
+      "label": "Ahornkrone im Herbst",
+      "width": 288,
+      "height": 288,
+      "use": "Krone des vorhandenen Hofbaums"
+    }
+  ]
+}

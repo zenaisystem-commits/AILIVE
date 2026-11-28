@@ -1,0 +1,61 @@
+TAP version 13
+# (node:48972) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: WORK reconciles accepted commission if activation was not journaled
+not ok 1 - WORK reconciles accepted commission if activation was not journaled
+  ---
+  duration_ms: 404.249013
+  type: 'test'
+  location: '/mnt/data/rc20_qa10_work/AI_Living_World/simulation/sandbox-web/intent-work-lifecycle.test.mjs:11:49'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    + actual - expected
+    
+    + 'REGISTERED'
+    - 'ACTIVE'
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 'ACTIVE'
+  actual: 'REGISTERED'
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///mnt/data/rc20_qa10_work/AI_Living_World/simulation/sandbox-web/intent-work-lifecycle.test.mjs:33:37)
+    process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+# Subtest: WORK reconciles completed commission if activation was not journaled
+not ok 2 - WORK reconciles completed commission if activation was not journaled
+  ---
+  duration_ms: 4275.457493
+  type: 'test'
+  location: '/mnt/data/rc20_qa10_work/AI_Living_World/simulation/sandbox-web/intent-work-lifecycle.test.mjs:11:49'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    + actual - expected
+    
+    + undefined
+    - 'CONFIRMED'
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 'CONFIRMED'
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///mnt/data/rc20_qa10_work/AI_Living_World/simulation/sandbox-web/intent-work-lifecycle.test.mjs:34:94)
+    process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+1..2
+# tests 2
+# suites 0
+# pass 0
+# fail 2
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 4947.654416

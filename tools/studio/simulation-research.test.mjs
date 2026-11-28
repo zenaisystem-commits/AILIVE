@@ -1,0 +1,14 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {mkdtempSync,mkdirSync,writeFileSync,rmSync} from 'node:fs';
+import {tmpdir} from 'node:os';
+import {join} from 'node:path';
+import {simulationFindings} from './simulation-research.mjs';
+import {runInventory} from './run-inventory.mjs';
+import {saveResearch,researchInventory} from './research-store.mjs';
+const run={id:'run-test',status:'VERIFIED',reportPresent:true,samples:3,pantryMin:10,waterMin:12,daily:[],warnings:[]};
+test('no inference from missing data or empty warning list',()=>{assert.deepEqual(simulationFindings({...run,reportPresent:false,samples:null,pantryMin:0,waterMin:0}),[]);assert.deepEqual(simulationFindings(run),[]);});
+test('life signals are observations; technical signals are hypotheses; duplicates are bounded',()=>{const f=simulationFindings({...run,warnings:[{code:'HIGH_HUNGER',minute:481},{code:'HIGH_HUNGER',minute:483},{code:'CLOCK_ERROR',minute:484},{code:'UNKNOWN_SECRET',minute:1}]});assert.equal(f.length,2);assert.equal(f[0].fields.kind,'observation');assert.equal(f[0].source.minute,483);assert.equal(f[1].fields.kind,'bug');assert.ok(!JSON.stringify(f).includes('UNKNOWN_SECRET'));});
+test('repeated minima are sampled windows, not continuous duration or separate incidents',()=>{const f=simulationFindings({...run,waterMin:0,daily:[{samples:3,water:0},{samples:2,water:0},{samples:0,water:0},{samples:1,water:null}]});assert.equal(f.length,2);assert.match(f[1].fields.notes,/2 von 3/);assert.match(f[1].fields.notes,/Keine Aussage über Dauer/);assert.ok(f.every(x=>x.fields.kind==='observation'));});
+test('unverified and truncated reports expose limitations, not claims of loss',()=>{const f=simulationFindings({...run,status:'UNVERIFIED',truncated:true});assert.equal(f.length,2);assert.equal(f[0].fields.kind,'bug');assert.match(f[0].fields.notes,/weder Datenverlust/);assert.equal(f[1].fields.kind,'observation');});
+test('actual projection and explicitly saved draft use existing validated source links',t=>{const root=mkdtempSync(join(tmpdir(),'alw-research-'));t.after(()=>rmSync(root,{recursive:true,force:true}));const dir=join(root,'logs','alpha-watchdog','run-test');mkdirSync(dir,{recursive:true});writeFileSync(join(dir,'status.json'),JSON.stringify({phase:'running',warnings:[{code:'HIGH_HUNGER',minute:481}],private:'not exposed'}));const r=runInventory(root).runs[0];assert.equal(r.findings.length,1);assert.equal(researchInventory(root).items.length,0);const {source,fields}=r.findings[0];const item=saveResearch(root,{id:null,revision:0,source,fields});assert.equal(item.fields.kind,'observation');assert.equal(researchInventory(root).items.length,1);assert.deepEqual(item.source,source);assert.ok(!JSON.stringify(r).includes('not exposed'));});

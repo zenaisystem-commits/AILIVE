@@ -1,0 +1,42 @@
+# Erster eigener Alpha-Test (DEV70d19)
+
+Ziel: dieselbe dauerhafte Alpha-Welt beobachten, geordnet beenden und wieder öffnen. Keine neue Experimentierwelt, keine KI-Kosten, keine Eingriffe in Ressourcen oder Entscheidungen.
+
+## Start
+
+1. ZIP in einen eigenen Ordner entpacken. Falls du bereits eine Welt hast: vorhandene Installation und private Daten separat sichern. Nicht darüber entpacken, nicht automatisch migrieren.
+2. Node.js 22.16 oder neuer verwenden. Auf dem Mac `Starten.command` doppelklicken, unter Linux `bash Starten.command`. Das Startterminal offen lassen.
+3. Im Studio `Hilfe & Sicherheit → Sicherheitsprüfung starten`. Nur wenn keine blockierenden Probleme vorliegen, weiter.
+4. `Simulation → Ohne externe KI starten`. Danach `Welt öffnen`. Für einen ersten realen Tag kann unter `Einstellungen → Simulation: Tempo und Budgets → Offline · Dauerwelt` optional 6× oder 60× eingestellt werden; die erste Sichtprüfung möglichst in Echtzeit. Änderungen vor dem Start speichern. Kein externer Provider nötig.
+
+## Beobachten, nicht steuern
+
+- Anfang: sechs Bewohner, Uhrzeit, Haushaltsgeld und Wasser-/Lebensmittelvorräte notieren.
+- Nach 1–2 Simulationsstunden: Bewegung, Bedürfnisse, Aufgaben und Erreichbarkeit prüfen.
+- Nach 8 Stunden: Einkäufe/Transporte, Erwerbsarbeit und Gartenbeete anschauen.
+- Nach 24 Stunden: Entwicklung der Vorräte, Schlaf/Erholung, Einnahmen und aufgeschobene Aufgaben betrachten.
+- Bei einem Fehler: Zeitpunkt, betroffene Figur, sichtbare Tätigkeit und Symptom aufschreiben. Ein Screenshot ohne private Schlüssel ist hilfreich. Keine Ressourcen hinzufügen, nur um ein Symptom verschwinden zu lassen.
+
+## Stoppen, sichern und wieder öffnen
+
+Im Hauptmenü `Simulation beenden`, bis der Abschluss bestätigt ist. Ein geschlossener Browser-Tab beendet den Prozess nicht. Unter `Spielstände → Sicherung erstellen` sichern. Anschließend dieselbe Installation und `Ohne externe KI starten` nutzen; keine neue Welt anlegen. Uhrzeit, Bewohner und Ressourcen sollen plausibel fortgesetzt werden. Unter `Auswertung` stehen Beobachtungsberichte zur Verfügung. Keine privaten Ordner, Datenbanken oder API-Schlüssel öffentlich teilen.
+
+## Was blockiert die Alpha?
+
+- Start nicht möglich, Prozessabsturz, nicht wiederherstellbarer Spielstand, ungültige Buchung oder nachgewiesene permanente Aktionsblockade: kritische Fehler melden.
+- Hunger, knappe Vorräte, finanzielle Verluste oder nicht sofort erledigte freiwillige Arbeiten sind zunächst Beobachtungen. Erst die Ursache entscheidet über einen Fix.
+- V2-Gründerregeln, Stadtbau, vollständige Unternehmenssimulation, Live-LLM und langfristige Wirtschaft sind nicht Teil dieses ersten Freigabeziels.
+
+## Kurze Meldung für den nächsten Durchgang
+
+```text
+Version: DEV70d19
+Gerät / Betriebssystem / Node-Version:
+Profil: Alpha Home, offline
+Tempo:
+Simulationsminute / Uhrzeit:
+Bewohner:
+Erwartetes Verhalten:
+Tatsächlich beobachtet:
+Nach Neustart weiterhin vorhanden? (ja/nein/nicht geprüft)
+```

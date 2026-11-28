@@ -1,0 +1,126 @@
+RC7 extracted base: targeted regression before first-use UI changes
+# Subtest: local browser assets, token-protected clock controls and journal-backed automated ticks
+ok 1 - local browser assets, token-protected clock controls and journal-backed automated ticks
+# Subtest: public journal field at has precedence; time is always a real simulated clock
+ok 2 - public journal field at has precedence; time is always a real simulated clock
+# Subtest: descriptions distinguish requests, confirmed moves and blocked outcomes without inventing actions
+ok 3 - descriptions distinguish requests, confirmed moves and blocked outcomes without inventing actions
+# Subtest: room plaques use short labels and never exceed available width
+ok 4 - room plaques use short labels and never exceed available width
+# Subtest: read-only chronicle filters classify real public event types
+ok 5 - read-only chronicle filters classify real public event types
+# Subtest: alpha inspector distinguishes observed activity, unconfirmed intention and contact outcome
+ok 6 - alpha inspector distinguishes observed activity, unconfirmed intention and contact outcome
+# Subtest: Alpha life view defaults to observation, keeps legacy views and separates developer visibility from write authority
+ok 7 - Alpha life view defaults to observation, keeps legacy views and separates developer visibility from write authority
+# Subtest: cottage procurement journal distinguishes a request, approval and withdrawal without implying delivery
+ok 8 - cottage procurement journal distinguishes a request, approval and withdrawal without implying delivery
+# Subtest: home overview separates kitchen, garden, depot, cargo and water; no invented totals
+ok 9 - home overview separates kitchen, garden, depot, cargo and water; no invented totals
+# Subtest: home overview preserves unknown data, empty stocks and inactive work separately
+ok 10 - home overview preserves unknown data, empty stocks and inactive work separately
+# Subtest: observation signals distinguish unavailable measurements, distribution and shortage without diagnosing a defect
+ok 11 - observation signals distinguish unavailable measurements, distribution and shortage without diagnosing a defect
+# Subtest: public evidence filters by actor, category and routine and reports total coverage separately
+ok 12 - public evidence filters by actor, category and routine and reports total coverage separately
+# Subtest: session samples keep unknowns and zero separate, replace same-minute revisions and isolate worlds or rollbacks
+ok 13 - session samples keep unknowns and zero separate, replace same-minute revisions and isolate worlds or rollbacks
+# Subtest: personal chronology isolates actors and bounds the loaded public excerpt
+ok 14 - personal chronology isolates actors and bounds the loaded public excerpt
+# Subtest: individual hunger uses actual person value; unknown values are not zero
+ok 15 - individual hunger uses actual person value; unknown values are not zero
+# Subtest: private dossier response cannot survive selection, token, world or public-mode changes
+ok 16 - private dossier response cannot survive selection, token, world or public-mode changes
+# Subtest: directed network preserves signed values, unknown edges and contact outcomes separately
+ok 17 - directed network preserves signed values, unknown edges and contact outcomes separately
+# Subtest: network excludes self and unknown residents, rejects malformed values and invalid contacts
+ok 18 - network excludes self and unknown residents, rejects malformed values and invalid contacts
+# Subtest: world observation draft has bounded explicit provenance and no raw/private data
+ok 19 - world observation draft has bounded explicit provenance and no raw/private data
+# Subtest: signal and journal evidence are separate and derive only from current public projection
+ok 20 - signal and journal evidence are separate and derive only from current public projection
+# Subtest: draft parser rejects forged shape, bad identifiers, duplicate parameters and oversize inputs
+ok 21 - draft parser rejects forged shape, bad identifiers, duplicate parameters and oversize inputs
+# Subtest: decision records show only documented stages and reasons; no speculative pairing
+ok 22 - decision records show only documented stages and reasons; no speculative pairing
+# Subtest: decision projection does not replace missing reasons or timestamps with guesses
+ok 23 - decision projection does not replace missing reasons or timestamps with guesses
+# Subtest: all public launcher modes reject unsupported Node before launching any operation
+ok 24 - all public launcher modes reject unsupported Node before launching any operation
+# Subtest: browser failure reports manual fallback once and never repeats private URL
+ok 25 - browser failure reports manual fallback once and never repeats private URL
+# Subtest: real alpha launch, isolated persistent profile, authenticated inspector, crash after commit, restart and verified backup restore
+ok 26 - real alpha launch, isolated persistent profile, authenticated inspector, crash after commit, restart and verified backup restore
+# Subtest: unassisted observation launcher advances automatically, blocks HTTP writes and persists a restartable journal
+ok 27 - unassisted observation launcher advances automatically, blocks HTTP writes and persists a restartable journal
+# Subtest: external watchdog stops a genuinely frozen Alpha process and preserves committed world
+ok 28 - external watchdog stops a genuinely frozen Alpha process and preserves committed world
+# Subtest: share export uses numeric allowlist, preserves source and separates incomplete runs
+ok 29 - share export uses numeric allowlist, preserves source and separates incomplete runs
+# Subtest: no observations gives explicit error; malformed and symlink parts are marked partial without exporting paths
+ok 30 - no observations gives explicit error; malformed and symlink parts are marked partial without exporting paths
+# Subtest: unknown or injected fields are not copied
+ok 31 - unknown or injected fields are not copied
+# Subtest: operation refuses concurrent world and unlocks after successful or partial export
+ok 32 - operation refuses concurrent world and unlocks after successful or partial export
+# Subtest: public help lists test report mode
+ok 33 - public help lists test report mode
+# Subtest: release candidate label is exported without suffix or malformed markup
+ok 34 - release candidate label is exported without suffix or malformed markup
+# Subtest: one public launcher; help and invalid options
+ok 35 - one public launcher; help and invalid options
+# Subtest: public launcher starts and resumes supervised Alpha with local developer sidecar
+ok 36 - public launcher starts and resumes supervised Alpha with local developer sidecar
+# Subtest: default routing uses saved choices, environment keys override, explicit offline bypasses all; no remote calls
+ok 37 - default routing uses saved choices, environment keys override, explicit offline bypasses all; no remote calls
+# Subtest: automatic backups opt in, persist, respect interval, storage, failure backoff and generation limit
+ok 38 - automatic backups opt in, persist, respect interval, storage, failure backoff and generation limit
+# Subtest: restore guard fails closed on missing old world or dangling marker
+ok 39 - restore guard fails closed on missing old world or dangling marker
+# Subtest: idle worker starts existing backup command, records completion and avoids duplicate runs
+ok 40 - idle worker starts existing backup command, records completion and avoids duplicate runs
+# Subtest: pending restore visible and blocks ordinary starts through Studio
+ok 41 - pending restore visible and blocks ordinary starts through Studio
+# Subtest: Studio displays the current project release and rejects malformed version markup
+ok 42 - Studio displays the current project release and rejects malformed version markup
+# Subtest: local menu: authentication, origin and host checks, fixed commands, settings and operating lock
+ok 43 - local menu: authentication, origin and host checks, fixed commands, settings and operating lock
+# Subtest: real starter: idle, offline Alpha, safe stop, isolated sandbox, diagnosis, backup, report, exit
+ok 44 - real starter: idle, offline Alpha, safe stop, isolated sandbox, diagnosis, backup, report, exit
+# Subtest: project credentials persist across menu restarts, migration is explicit, project isolation and no disclosure
+ok 45 - project credentials persist across menu restarts, migration is explicit, project isolation and no disclosure
+# Subtest: provider probe is a visible busy operation and cannot be interrupted by menu exit
+ok 46 - provider probe is a visible busy operation and cannot be interrupted by menu exit
+# Subtest: operation records survive a restart and never claim an unconfirmed operation completed
+ok 47 - operation records survive a restart and never claim an unconfirmed operation completed
+# Subtest: unsafe store refuses writes and is not repaired or traversed
+ok 48 - unsafe store refuses writes and is not repaired or traversed
+# Subtest: damaged record, incomplete world and operation lock are distinguished
+ok 49 - damaged record, incomplete world and operation lock are distinguished
+# Subtest: real subprocess failure recorded through authenticated Studio API; no raw output in incident record
+ok 50 - real subprocess failure recorded through authenticated Studio API; no raw output in incident record
+# Subtest: synchronous spawn failure remains documented
+ok 51 - synchronous spawn failure remains documented
+# Subtest: stopped world is detected while diagnostic process is still alive
+ok 52 - stopped world is detected while diagnostic process is still alive
+# tests 52
+# pass 52
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 39499.036348
+
+Architecture: 412 production source files checked, 29 permitted dependency edges, no boundary violations.
+Project contract OK: one world, stable layout schemas, clean entrypoints, active status and explicit open gates.
+Dispatcher ownership OK: 10 named action entrypoints, 671 source files scanned; no alternate production owners.
+Scoped authority OK: governance leaf limited to constructionState, frame, governanceControl, governanceState, livelihoodState, npc; host connection verified.
+Decision port boundaries OK: settlement + procurement have scoped world views.
+Operational ports OK: market, construction and supplier dispatchers are scoped.
+Build fingerprint OK (129 modules)
+
+Chromium simulated transport: PASS (three widths, first-use navigation and no POST, research handoff).
+Packer: 3/3 tests PASS.
+Direct browser loopback: ERR_BLOCKED_BY_ADMINISTRATOR.
+
+After RC8 UI/version change: 5/5 Studio integration tests PASS (including actual offline start, stop, sandbox, backup, report, exit).

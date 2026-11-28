@@ -1,0 +1,64 @@
+{
+  "scope": "Long-run processes started from DEV70d15 extracted tree before DEV70d16 changes; tree edited in parallel; not immutable-tree DEV70d16 acceptance. Partial SQLite projections are not strict replay proof.",
+  "targetMinutes": 4320,
+  "runs": [
+    {
+      "seed": 17,
+      "lastCompletedSampleMinutes": 4320,
+      "lastCompletedSampleEvents": 30071,
+      "result": "INCOMPLETE",
+      "reopensVerifiedFromFinalReport": 0,
+      "lastReadOnlyProjection": {
+        "elapsed": 4320,
+        "version": 30071,
+        "population": 7,
+        "tank": 70,
+        "well": 130,
+        "deposited": 110,
+        "balanceCents": 33240,
+        "cottageOccupied": false,
+        "harvested": 8,
+        "stateHashStoredNotVerified": "06a95e1841b12c40c769be98a84f8f1a65ddbcc919b9291e1ead1471deb63c90"
+      }
+    },
+    {
+      "seed": 41,
+      "lastCompletedSampleMinutes": 4320,
+      "lastCompletedSampleEvents": 29369,
+      "result": "INCOMPLETE",
+      "reopensVerifiedFromFinalReport": 0,
+      "lastReadOnlyProjection": {
+        "elapsed": 4320,
+        "version": 29369,
+        "population": 6,
+        "tank": 61,
+        "well": 140,
+        "deposited": 100,
+        "balanceCents": 59040,
+        "cottageOccupied": false,
+        "harvested": 8,
+        "stateHashStoredNotVerified": "fef9ea167b6df779d84fb8dd01074cba019019bc3fe764148d18a0ed0ab0d69e"
+      }
+    },
+    {
+      "seed": 73,
+      "lastCompletedSampleMinutes": 4320,
+      "lastCompletedSampleEvents": 31275,
+      "result": "INCOMPLETE",
+      "reopensVerifiedFromFinalReport": 0,
+      "lastReadOnlyProjection": {
+        "elapsed": 4320,
+        "version": 31275,
+        "population": 7,
+        "tank": 70,
+        "well": 130,
+        "deposited": 110,
+        "balanceCents": 13440,
+        "cottageOccupied": false,
+        "harvested": 8,
+        "stateHashStoredNotVerified": "99cb4b949cc0149b80cdcd1808e88a700b591e586c0e31f449274269d873d13a"
+      }
+    }
+  ],
+  "note": "All three reached 4320 elapsed simulation minutes. Final strict replay was not completed within this development turn; remaining processes were stopped after consistent SQLite backup. Retained local test copies passed SQLite quick_check, not full journal replay. No background runs continue. Test databases are not part of release."
+}

@@ -1,0 +1,196 @@
+{
+  "schemaVersion": 1,
+  "description": "Statische Modulgrenzen der aktiven AI Living World. Rechte werden beim Architekturcheck erzwungen; Konfiguration hat keine Schreibrechte auf die Welt.",
+  "blocks": [
+    {
+      "id": "domain",
+      "root": "simulation/src/core",
+      "mayImport": [
+        "domain"
+      ]
+    },
+    {
+      "id": "read-models",
+      "root": "simulation/src/read-models",
+      "mayImport": [
+        "read-models",
+        "domain"
+      ]
+    },
+    {
+      "id": "contracts",
+      "root": "simulation/src/application",
+      "mayImport": [
+        "contracts",
+        "domain",
+        "read-models"
+      ]
+    },
+    {
+      "id": "persistence",
+      "root": "simulation/adapters",
+      "mayImport": [
+        "persistence",
+        "domain",
+        "read-models"
+      ]
+    },
+    {
+      "id": "public-api",
+      "root": "simulation/index.mjs",
+      "mayImport": [
+        "persistence",
+        "domain",
+        "contracts"
+      ]
+    },
+    {
+      "id": "host",
+      "root": "simulation/sandbox-web",
+      "mayImport": [
+        "host",
+        "domain",
+        "read-models",
+        "public-api",
+        "renderer",
+        "persistence"
+      ]
+    },
+    {
+      "id": "mind",
+      "root": "mind",
+      "mayImport": [
+        "mind"
+      ]
+    },
+    {
+      "id": "renderer",
+      "root": "render",
+      "mayImport": [
+        "renderer"
+      ]
+    },
+    {
+      "id": "dashboard",
+      "root": "dashboard",
+      "mayImport": [
+        "dashboard",
+        "renderer"
+      ]
+    },
+    {
+      "id": "launcher",
+      "root": "launcher.mjs",
+      "mayImport": [
+        "host",
+        "mind",
+        "tools",
+        "operation-lease"
+      ]
+    },
+    {
+      "id": "tools",
+      "root": "tools",
+      "mayImport": [
+        "tools",
+        "renderer",
+        "operation-lease"
+      ]
+    },
+    {
+      "id": "verification",
+      "root": "simulation/scripts",
+      "mayImport": [
+        "verification",
+        "domain",
+        "read-models",
+        "persistence",
+        "host",
+        "public-api",
+        "renderer",
+        "mind",
+        "operation-lease"
+      ]
+    },
+    {
+      "id": "tests",
+      "root": "simulation/tests",
+      "mayImport": [
+        "tests",
+        "domain",
+        "read-models",
+        "persistence",
+        "host",
+        "public-api",
+        "mind"
+      ]
+    },
+    {
+      "id": "operation-lease",
+      "root": "tools/operation-lock.mjs",
+      "mayImport": [
+        "operation-lease"
+      ]
+    }
+  ],
+  "privateModules": {
+    "simulation/adapters/sqlite.mjs": [
+      "simulation/adapters/living-core.mjs"
+    ],
+    "simulation/adapters/world-metadata.mjs": [
+      "simulation/sandbox-web/house-seed-compat.mjs",
+      "simulation/sandbox-web/world-identity.mjs"
+    ],
+    "simulation/sandbox-web/world-writer.mjs": [
+      "simulation/sandbox-web/server.mjs"
+    ],
+    "simulation/sandbox-web/scoped-world-port.mjs": [
+      "simulation/sandbox-web/server.mjs"
+    ],
+    "simulation/sandbox-web/decision-world-ports.mjs": [
+      "simulation/sandbox-web/server.mjs"
+    ],
+    "simulation/sandbox-web/capability-scope.mjs": [
+      "simulation/sandbox-web/scoped-world-port.mjs",
+      "simulation/sandbox-web/decision-world-ports.mjs"
+    ],
+    "simulation/sandbox-web/operational-world-ports.mjs": [
+      "simulation/sandbox-web/server.mjs"
+    ],
+    "tools/studio/journal-research.mjs": [
+      "tools/studio/menu-server.mjs",
+      "tools/studio/research-jobs.mjs"
+    ],
+    "simulation/sandbox-web/host-action-boundaries.mjs": [
+      "simulation/sandbox-web/server.mjs"
+    ],
+    "tools/operation-lock.mjs": [
+      "tools/alpha-operation.mjs",
+      "tools/alpha-watchdog.mjs",
+      "tools/alpha-hosted.mjs",
+      "launcher.mjs",
+      "simulation/scripts/alpha-save-admin.mjs"
+    ],
+    "simulation/sandbox-web/http-authority.mjs": [
+      "simulation/sandbox-web/server.mjs"
+    ]
+  },
+  "sqliteAccess": [
+    "simulation/adapters/sqlite.mjs",
+    "simulation/adapters/world-metadata.mjs",
+    "simulation/sandbox-web/world-writer.mjs",
+    "mind/llm-sqlite-cache.mjs",
+    "mind/alpha-gemini-budget.mjs",
+    "simulation/scripts/check-p07-transition.mjs",
+    "simulation/scripts/verify-governance-freerun.mjs",
+    "simulation/scripts/verify-water-recovery.mjs",
+    "tools/studio/journal-research.mjs"
+  ],
+  "browserImportAliases": [
+    {
+      "from": "dashboard/dashboard.js",
+      "prefix": "./render/",
+      "targetRoot": "render/"
+    }
+  ]
+}

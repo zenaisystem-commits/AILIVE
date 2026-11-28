@@ -1,0 +1,48 @@
+TAP version 13
+# (node:46684) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: purchase archive preserves receipts for delayed and open orders, spending and stock
+ok 1 - purchase archive preserves receipts for delayed and open orders, spending and stock
+  ---
+  duration_ms: 5.278111
+  type: 'test'
+  ...
+# Subtest: daily outside market production stays a paid, delayed opportunity; SQLite cold reopen agrees
+ok 2 - daily outside market production stays a paid, delayed opportunity; SQLite cold reopen agrees
+  ---
+  duration_ms: 610.492283
+  type: 'test'
+  ...
+# Subtest: host offers market production only when the cycle is due and there is space
+ok 3 - host offers market production only when the cycle is due and there is space
+  ---
+  duration_ms: 0.414313
+  type: 'test'
+  ...
+# Subtest: daily restock is quantity-limited, validated and never bypasses market capacity
+ok 4 - daily restock is quantity-limited, validated and never bypasses market capacity
+  ---
+  duration_ms: 0.398901
+  type: 'test'
+  ...
+# Subtest: household spending may use actually earned income beyond opening budget
+ok 5 - household spending may use actually earned income beyond opening budget
+  ---
+  duration_ms: 0.55783
+  type: 'test'
+  ...
+# Subtest: cancelled delayed order restores escrow; versioned stale delivery and duplicate cancellation cannot affect a new order
+ok 6 - cancelled delayed order restores escrow; versioned stale delivery and duplicate cancellation cannot affect a new order
+  ---
+  duration_ms: 2102.029466
+  type: 'test'
+  ...
+1..6
+# tests 6
+# suites 0
+# pass 6
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 2911.379057

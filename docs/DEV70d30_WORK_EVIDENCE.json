@@ -1,0 +1,353 @@
+{
+  "scope": "Read-only projection of verified isolated fixture; not a separate replay",
+  "elapsedMinutes": 2850,
+  "proof": {
+    "stateHash": "256ea00ff6a8d36135fa430682077cfaf2edef170cbd0d46460501d8c890a01f",
+    "version": 18380,
+    "events": 18380
+  },
+  "garden": {
+    "harvested": 7,
+    "stored": 7,
+    "consumed": 0,
+    "produce": {
+      "lettuce": 3,
+      "radish": 4
+    }
+  },
+  "livelihood": {
+    "availableOffers": 0,
+    "active": null,
+    "earnedCents": 19200,
+    "recurring": {
+      "archivedCompleted": 0,
+      "day": 2
+    },
+    "completed": [
+      {
+        "acceptedAt": 562,
+        "actorId": "lea",
+        "completedAt": 860,
+        "creditedMinutes": 25,
+        "id": "commission-723",
+        "lastCreditedAt": 860,
+        "payCents": 2400
+      },
+      {
+        "acceptedAt": 885,
+        "actorId": "mia",
+        "completedAt": 972,
+        "creditedMinutes": 25,
+        "id": "commission-2912",
+        "lastCreditedAt": 972,
+        "payCents": 2400
+      },
+      {
+        "acceptedAt": 1028,
+        "actorId": "sarah",
+        "completedAt": 1105,
+        "creditedMinutes": 25,
+        "id": "commission-3880",
+        "lastCreditedAt": 1105,
+        "payCents": 2400
+      },
+      {
+        "acceptedAt": 1143,
+        "actorId": "nora",
+        "completedAt": 1240,
+        "creditedMinutes": 25,
+        "id": "commission-4862",
+        "lastCreditedAt": 1240,
+        "payCents": 2400
+      },
+      {
+        "acceptedAt": 1242,
+        "actorId": "jonas",
+        "completedAt": 1331,
+        "creditedMinutes": 25,
+        "id": "commission-5641",
+        "lastCreditedAt": 1331,
+        "payCents": 2400
+      },
+      {
+        "acceptedAt": 1394,
+        "actorId": "tim",
+        "completedAt": 1438,
+        "creditedMinutes": 25,
+        "id": "commission-6739",
+        "lastCreditedAt": 1438,
+        "payCents": 2400
+      },
+      {
+        "acceptedAt": 1441,
+        "actorId": "lea",
+        "completedAt": 1580,
+        "creditedMinutes": 25,
+        "id": "commission-7066",
+        "lastCreditedAt": 1580,
+        "payCents": 2400
+      },
+      {
+        "acceptedAt": 2880,
+        "actorId": "sarah",
+        "completedAt": 3005,
+        "creditedMinutes": 25,
+        "id": "commission-16067",
+        "lastCreditedAt": 3005,
+        "payCents": 2400
+      }
+    ]
+  },
+  "newEvents": [
+    {
+      "seq": 16665,
+      "type": "LivelihoodMinuteConfirmedV2",
+      "simMinute": 2981,
+      "actorId": null,
+      "payload": {
+        "atMinute": 2981,
+        "commissionId": "commission-16067"
+      }
+    },
+    {
+      "seq": 16669,
+      "type": "LivelihoodMinuteConfirmedV2",
+      "simMinute": 2982,
+      "actorId": null,
+      "payload": {
+        "atMinute": 2982,
+        "commissionId": "commission-16067"
+      }
+    },
+    {
+      "seq": 16673,
+      "type": "LivelihoodMinuteConfirmedV2",
+      "simMinute": 2983,
+      "actorId": null,
+      "payload": {
+        "atMinute": 2983,
+        "commissionId": "commission-16067"
+      }
+    },
+    {
+      "seq": 16677,
+      "type": "LivelihoodMinuteConfirmedV2",
+      "simMinute": 2984,
+      "actorId": null,
+      "payload": {
+        "atMinute": 2984,
+        "commissionId": "commission-16067"
+      }
+    },
+    {
+      "seq": 16681,
+      "type": "LivelihoodMinuteConfirmedV2",
+      "simMinute": 2985,
+      "actorId": null,
+      "payload": {
+        "atMinute": 2985,
+        "commissionId": "commission-16067"
+      }
+    },
+    {
+      "seq": 16686,
+      "type": "LivelihoodMinuteConfirmedV2",
+      "simMinute": 2986,
+      "actorId": null,
+      "payload": {
+        "atMinute": 2986,
+        "commissionId": "commission-16067"
+      }
+    },
+    {
+      "seq": 16691,
+      "type": "LivelihoodMinuteConfirmedV2",
+      "simMinute": 2987,
+      "actorId": null,
+      "payload": {
+        "atMinute": 2987,
+        "commissionId": "commission-16067"
+      }
+    },
+    {
+      "seq": 16696,
+      "type": "LivelihoodMinuteConfirmedV2",
+      "simMinute": 2988,
+      "actorId": null,
+      "payload": {
+        "atMinute": 2988,
+        "commissionId": "commission-16067"
+      }
+    },
+    {
+      "seq": 16700,
+      "type": "LivelihoodMinuteConfirmedV2",
+      "simMinute": 2989,
+      "actorId": null,
+      "payload": {
+        "atMinute": 2989,
+        "commissionId": "commission-16067"
+      }
+    },
+    {
+      "seq": 16710,
+      "type": "LivelihoodMinuteConfirmedV2",
+      "simMinute": 2990,
+      "actorId": null,
+      "payload": {
+        "atMinute": 2990,
+        "commissionId": "commission-16067"
+      }
+    },
+    {
+      "seq": 16714,
+      "type": "LivelihoodMinuteConfirmedV2",
+      "simMinute": 2991,
+      "actorId": null,
+      "payload": {
+        "atMinute": 2991,
+        "commissionId": "commission-16067"
+      }
+    },
+    {
+      "seq": 16718,
+      "type": "LivelihoodMinuteConfirmedV2",
+      "simMinute": 2992,
+      "actorId": null,
+      "payload": {
+        "atMinute": 2992,
+        "commissionId": "commission-16067"
+      }
+    },
+    {
+      "seq": 16722,
+      "type": "LivelihoodMinuteConfirmedV2",
+      "simMinute": 2993,
+      "actorId": null,
+      "payload": {
+        "atMinute": 2993,
+        "commissionId": "commission-16067"
+      }
+    },
+    {
+      "seq": 16726,
+      "type": "LivelihoodMinuteConfirmedV2",
+      "simMinute": 2994,
+      "actorId": null,
+      "payload": {
+        "atMinute": 2994,
+        "commissionId": "commission-16067"
+      }
+    },
+    {
+      "seq": 16730,
+      "type": "LivelihoodMinuteConfirmedV2",
+      "simMinute": 2995,
+      "actorId": null,
+      "payload": {
+        "atMinute": 2995,
+        "commissionId": "commission-16067"
+      }
+    },
+    {
+      "seq": 16740,
+      "type": "LivelihoodMinuteConfirmedV2",
+      "simMinute": 2996,
+      "actorId": null,
+      "payload": {
+        "atMinute": 2996,
+        "commissionId": "commission-16067"
+      }
+    },
+    {
+      "seq": 16746,
+      "type": "LivelihoodMinuteConfirmedV2",
+      "simMinute": 2997,
+      "actorId": null,
+      "payload": {
+        "atMinute": 2997,
+        "commissionId": "commission-16067"
+      }
+    },
+    {
+      "seq": 16750,
+      "type": "LivelihoodMinuteConfirmedV2",
+      "simMinute": 2998,
+      "actorId": null,
+      "payload": {
+        "atMinute": 2998,
+        "commissionId": "commission-16067"
+      }
+    },
+    {
+      "seq": 16754,
+      "type": "LivelihoodMinuteConfirmedV2",
+      "simMinute": 2999,
+      "actorId": null,
+      "payload": {
+        "atMinute": 2999,
+        "commissionId": "commission-16067"
+      }
+    },
+    {
+      "seq": 16764,
+      "type": "LivelihoodMinuteConfirmedV2",
+      "simMinute": 3000,
+      "actorId": null,
+      "payload": {
+        "atMinute": 3000,
+        "commissionId": "commission-16067"
+      }
+    },
+    {
+      "seq": 16768,
+      "type": "LivelihoodMinuteConfirmedV2",
+      "simMinute": 3001,
+      "actorId": null,
+      "payload": {
+        "atMinute": 3001,
+        "commissionId": "commission-16067"
+      }
+    },
+    {
+      "seq": 16778,
+      "type": "LivelihoodMinuteConfirmedV2",
+      "simMinute": 3002,
+      "actorId": null,
+      "payload": {
+        "atMinute": 3002,
+        "commissionId": "commission-16067"
+      }
+    },
+    {
+      "seq": 16788,
+      "type": "LivelihoodMinuteConfirmedV2",
+      "simMinute": 3003,
+      "actorId": null,
+      "payload": {
+        "atMinute": 3003,
+        "commissionId": "commission-16067"
+      }
+    },
+    {
+      "seq": 16792,
+      "type": "LivelihoodMinuteConfirmedV2",
+      "simMinute": 3004,
+      "actorId": null,
+      "payload": {
+        "atMinute": 3004,
+        "commissionId": "commission-16067"
+      }
+    },
+    {
+      "seq": 16796,
+      "type": "LivelihoodCompletedV2",
+      "simMinute": 3005,
+      "actorId": null,
+      "payload": {
+        "atMinute": 3005,
+        "commissionId": "commission-16067"
+      }
+    }
+  ]
+}

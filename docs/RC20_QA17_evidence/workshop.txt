@@ -1,0 +1,88 @@
+TAP version 13
+# Subtest: a material need becomes a physical, journalled supply before starting work
+ok 1 - a material need becomes a physical, journalled supply before starting work
+  ---
+  duration_ms: 45.282099
+  type: 'test'
+  ...
+# Subtest: carried material and unfinished work survive simulated cold reopen
+ok 2 - carried material and unfinished work survive simulated cold reopen
+  ---
+  duration_ms: 24.063335
+  type: 'test'
+  ...
+# Subtest: urgent needs block fresh elective supply and never create free stock
+ok 3 - urgent needs block fresh elective supply and never create free stock
+  ---
+  duration_ms: 1.151433
+  type: 'test'
+  ...
+# Subtest: existing output suppresses unnecessary work and no buildings means no work
+ok 4 - existing output suppresses unnecessary work and no buildings means no work
+  ---
+  duration_ms: 1.162359
+  type: 'test'
+  ...
+# Subtest: unrelated carried items are never treated as workshop supply
+ok 5 - unrelated carried items are never treated as workshop supply
+  ---
+  duration_ms: 0.349105
+  type: 'test'
+  ...
+# Subtest: two arbitrary workstations never steal or redirect one another's in-flight cargo
+ok 6 - two arbitrary workstations never steal or redirect one another's in-flight cargo
+  ---
+  duration_ms: 2.840756
+  type: 'test'
+  ...
+# Subtest: generic logistics rejects invalid partial quantities before domain execution
+ok 7 - generic logistics rejects invalid partial quantities before domain execution
+  ---
+  duration_ms: 0.649027
+  type: 'test'
+  ...
+# Subtest: practice mode does not collect material without own study; with evidence the existing logistics and completion run
+ok 8 - practice mode does not collect material without own study; with evidence the existing logistics and completion run
+  ---
+  duration_ms: 4.789238
+  type: 'test'
+  ...
+# Subtest: optional learning delays a voluntary retry but not the baseline or pending cargo delivery
+ok 9 - optional learning delays a voluntary retry but not the baseline or pending cargo delivery
+  ---
+  duration_ms: 1.663293
+  type: 'test'
+  ...
+# Subtest: canonical recipe experience can alter material-source worker selection but never urgent needs
+ok 10 - canonical recipe experience can alter material-source worker selection but never urgent needs
+  ---
+  duration_ms: 1.13021
+  type: 'test'
+  ...
+# Subtest: V2 initiative respects cooldown, completion cap and projects reduced duration through continuation
+ok 11 - V2 initiative respects cooldown, completion cap and projects reduced duration through continuation
+  ---
+  duration_ms: 20.416277
+  type: 'test'
+  ...
+# Subtest: a completed shipment cannot redirect a later unrelated loan of the same physical item
+ok 12 - a completed shipment cannot redirect a later unrelated loan of the same physical item
+  ---
+  duration_ms: 1.125073
+  type: 'test'
+  ...
+# Subtest: home practice only returns a newly produced set carried by its actual maker
+ok 13 - home practice only returns a newly produced set carried by its actual maker
+  ---
+  duration_ms: 0.80408
+  type: 'test'
+  ...
+1..13
+# tests 13
+# suites 0
+# pass 13
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 227.728032

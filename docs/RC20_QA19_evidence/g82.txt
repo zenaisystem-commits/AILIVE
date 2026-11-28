@@ -1,0 +1,50 @@
+TAP version 13
+# Subtest: share export uses numeric allowlist, preserves source and separates incomplete runs
+ok 1 - share export uses numeric allowlist, preserves source and separates incomplete runs
+  ---
+  duration_ms: 31.835696
+  type: 'test'
+  ...
+# Subtest: no observations gives explicit error; malformed and symlink parts are marked partial without exporting paths
+ok 2 - no observations gives explicit error; malformed and symlink parts are marked partial without exporting paths
+  ---
+  duration_ms: 6.136614
+  type: 'test'
+  ...
+# Subtest: unknown or injected fields are not copied
+ok 3 - unknown or injected fields are not copied
+  ---
+  duration_ms: 0.324779
+  type: 'test'
+  ...
+Testbericht: /tmp/alw-share-GueSbv/logs/alpha-share/export-UQTRzl/ALPHA_TESTBERICHT.json
+Status: CLOSED · 1 Lauf/Läufe. Nur diese JSON-Datei nach eigener Prüfung teilen.
+Testbericht: /tmp/alw-share-GueSbv/logs/alpha-share/export-qhSDTX/ALPHA_TESTBERICHT.json
+Status: PARTIAL_OR_ERROR · 2 Lauf/Läufe. Nur diese JSON-Datei nach eigener Prüfung teilen.
+# Subtest: operation refuses concurrent world and unlocks after successful or partial export
+ok 4 - operation refuses concurrent world and unlocks after successful or partial export
+  ---
+  duration_ms: 16.437144
+  type: 'test'
+  ...
+# Subtest: public help lists test report mode
+ok 5 - public help lists test report mode
+  ---
+  duration_ms: 136.549272
+  type: 'test'
+  ...
+# Subtest: release candidate label is exported without suffix or malformed markup
+ok 6 - release candidate label is exported without suffix or malformed markup
+  ---
+  duration_ms: 27.874835
+  type: 'test'
+  ...
+1..6
+# tests 6
+# suites 0
+# pass 6
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 227.448054

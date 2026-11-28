@@ -1,0 +1,17 @@
+{
+  "historicalProof": {
+    "stateHash": "e0d94eabd3a123ef7729a20eec20e34bbecfbd4370a068e8179974d7dcac4a7d",
+    "version": 10,
+    "events": 10
+  },
+  "reopenedIdentically": true,
+  "existingOverlapResolvedByNormalCancellation": true,
+  "earnedCents": 0,
+  "availableOffers": 6,
+  "remainingGardenActor": "lea",
+  "finalProof": {
+    "stateHash": "04cf48b2526d25aea04322730c181c06981579113860130df2eadbeadabb93d6",
+    "version": 11,
+    "events": 11
+  }
+}

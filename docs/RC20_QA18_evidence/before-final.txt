@@ -1,0 +1,186 @@
+TAP version 13
+# (node:71031) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: construction: active phase only permits the canonical destination
+not ok 1 - construction: active phase only permits the canonical destination
+  ---
+  duration_ms: 57.728837
+  type: 'test'
+  location: '/mnt/data/rc20_qa17_work/AI_Living_World/simulation/sandbox-web/active-purpose-ports.test.mjs:38:39'
+  failureType: 'testCodeFailure'
+  error: 'Missing expected exception.'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+    code: 'OPERATIONAL_COMMAND_INVALID'
+  operator: 'throws'
+  stack: |-
+    TestContext.<anonymous> (file:///mnt/data/rc20_qa17_work/AI_Living_World/simulation/sandbox-web/active-purpose-ports.test.mjs:41:9)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.start (node:internal/test_runner/test:944:17)
+    startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17)
+  ...
+# Subtest: visitor: active phase only permits the canonical destination
+not ok 2 - visitor: active phase only permits the canonical destination
+  ---
+  duration_ms: 19.291635
+  type: 'test'
+  location: '/mnt/data/rc20_qa17_work/AI_Living_World/simulation/sandbox-web/active-purpose-ports.test.mjs:38:39'
+  failureType: 'testCodeFailure'
+  error: 'Missing expected exception.'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+    code: 'OPERATIONAL_COMMAND_INVALID'
+  operator: 'throws'
+  stack: |-
+    TestContext.<anonymous> (file:///mnt/data/rc20_qa17_work/AI_Living_World/simulation/sandbox-web/active-purpose-ports.test.mjs:41:9)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+# Subtest: work continuation: active phase only permits the canonical destination
+not ok 3 - work continuation: active phase only permits the canonical destination
+  ---
+  duration_ms: 15.725639
+  type: 'test'
+  location: '/mnt/data/rc20_qa17_work/AI_Living_World/simulation/sandbox-web/active-purpose-ports.test.mjs:38:39'
+  failureType: 'testCodeFailure'
+  error: 'Missing expected exception.'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+    code: 'OPERATIONAL_COMMAND_INVALID'
+  operator: 'throws'
+  stack: |-
+    TestContext.<anonymous> (file:///mnt/data/rc20_qa17_work/AI_Living_World/simulation/sandbox-web/active-purpose-ports.test.mjs:41:9)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: furnishing collection: active phase only permits the canonical destination
+not ok 4 - furnishing collection: active phase only permits the canonical destination
+  ---
+  duration_ms: 17.810983
+  type: 'test'
+  location: '/mnt/data/rc20_qa17_work/AI_Living_World/simulation/sandbox-web/active-purpose-ports.test.mjs:38:39'
+  failureType: 'testCodeFailure'
+  error: 'Missing expected exception.'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+    code: 'OPERATIONAL_COMMAND_INVALID'
+  operator: 'throws'
+  stack: |-
+    TestContext.<anonymous> (file:///mnt/data/rc20_qa17_work/AI_Living_World/simulation/sandbox-web/active-purpose-ports.test.mjs:41:9)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: furnishing placement: active phase only permits the canonical destination
+not ok 5 - furnishing placement: active phase only permits the canonical destination
+  ---
+  duration_ms: 19.730136
+  type: 'test'
+  location: '/mnt/data/rc20_qa17_work/AI_Living_World/simulation/sandbox-web/active-purpose-ports.test.mjs:38:39'
+  failureType: 'testCodeFailure'
+  error: 'Missing expected exception.'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+    code: 'OPERATIONAL_COMMAND_INVALID'
+  operator: 'throws'
+  stack: |-
+    TestContext.<anonymous> (file:///mnt/data/rc20_qa17_work/AI_Living_World/simulation/sandbox-web/active-purpose-ports.test.mjs:41:9)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: furnishing use: active phase only permits the canonical destination
+not ok 6 - furnishing use: active phase only permits the canonical destination
+  ---
+  duration_ms: 16.573257
+  type: 'test'
+  location: '/mnt/data/rc20_qa17_work/AI_Living_World/simulation/sandbox-web/active-purpose-ports.test.mjs:38:39'
+  failureType: 'testCodeFailure'
+  error: 'Missing expected exception.'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+    code: 'OPERATIONAL_COMMAND_INVALID'
+  operator: 'throws'
+  stack: |-
+    TestContext.<anonymous> (file:///mnt/data/rc20_qa17_work/AI_Living_World/simulation/sandbox-web/active-purpose-ports.test.mjs:41:9)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: maintenance active repair or equipment job does not authorize travel
+not ok 7 - maintenance active repair or equipment job does not authorize travel
+  ---
+  duration_ms: 15.769655
+  type: 'test'
+  location: '/mnt/data/rc20_qa17_work/AI_Living_World/simulation/sandbox-web/active-purpose-ports.test.mjs:43:1'
+  failureType: 'testCodeFailure'
+  error: 'Missing expected exception.'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+    code: 'OPERATIONAL_COMMAND_INVALID'
+  operator: 'throws'
+  stack: |-
+    TestContext.<anonymous> (file:///mnt/data/rc20_qa17_work/AI_Living_World/simulation/sandbox-web/active-purpose-ports.test.mjs:46:9)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: maintenance preparation restricts unrelated moves while retaining storage and equipment approach
+not ok 8 - maintenance preparation restricts unrelated moves while retaining storage and equipment approach
+  ---
+  duration_ms: 16.039933
+  type: 'test'
+  location: '/mnt/data/rc20_qa17_work/AI_Living_World/simulation/sandbox-web/active-purpose-ports.test.mjs:51:1'
+  failureType: 'testCodeFailure'
+  error: 'Missing expected exception.'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+    code: 'OPERATIONAL_COMMAND_INVALID'
+  operator: 'throws'
+  stack: |-
+    TestContext.<anonymous> (file:///mnt/data/rc20_qa17_work/AI_Living_World/simulation/sandbox-web/active-purpose-ports.test.mjs:54:9)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+1..8
+# tests 8
+# suites 0
+# pass 0
+# fail 8
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 392.995102

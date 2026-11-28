@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "scope": "isolated-in-memory-domain-fixtures",
+  "probes": [
+    {
+      "id": "recipe-coverage",
+      "status": "CONFIRMED",
+      "evidence": {
+        "combinations": 4096,
+        "old": 2776,
+        "expanded": 3616,
+        "recipes": 12
+      },
+      "next": "Measure actual harvest variety; combinations are not empirical frequency."
+    },
+    {
+      "id": "furniture-physical-collision",
+      "status": "CONFIRMED",
+      "evidence": {
+        "productId": "loft-full-bed",
+        "status": "PLACED",
+        "footprint": {
+          "w": 2,
+          "h": 2
+        },
+        "blocking": true,
+        "pathIntoFootprint": null
+      },
+      "next": "Physical private-room footprint and access confirmed; general public geometry remains open."
+    },
+    {
+      "id": "furniture-use",
+      "status": "CONFIRMED",
+      "evidence": {
+        "productId": "loft-full-bed",
+        "receipt": {
+          "actorId": "lea",
+          "at": 595,
+          "minutes": 25,
+          "outcome": "COMPLETED"
+        },
+        "energyBefore": 70,
+        "energyAfter": 82
+      },
+      "next": "Extend the private, exclusive use contract to shared slots, storage and resource-bearing stations."
+    },
+    {
+      "id": "parallel-garden-work",
+      "status": "LIMIT",
+      "evidence": {
+        "secondResidentResult": "GARDEN_ASSIGN_UNAVAILABLE",
+        "plots": 2,
+        "activeJob": "y-garden-1"
+      },
+      "next": "Replace global work lease with per-bed leases and validate parallel harvest/transport."
+    },
+    {
+      "id": "typed-seed-stock",
+      "status": "LIMIT",
+      "evidence": {
+        "seedRepresentation": "number",
+        "seedCount": 6,
+        "selectedCrop": "lettuce"
+      },
+      "next": "Introduce seed lots per crop and explicit seed saving, purchase, consumption."
+    },
+    {
+      "id": "competing-meal-ingredients",
+      "status": "CONFIRMED",
+      "evidence": {
+        "secondResidentResult": "GARDEN_MEAL_UNAVAILABLE",
+        "remaining": 2,
+        "unchangedAfterDenial": true
+      },
+      "next": "Repeat against timed cooking leases once introduced."
+    },
+    {
+      "id": "cooking-duration",
+      "status": "LIMIT",
+      "evidence": {
+        "receipt": "ATE",
+        "recipeId": "tomatoOnion",
+        "workLease": false
+      },
+      "next": "Separate start, work minutes, interrupted ingredients, finished meal and actual eating."
+    },
+    {
+      "id": "real-object-visual",
+      "status": "CONFIRMED",
+      "evidence": {
+        "carry": "property-toolbox"
+      },
+      "next": "Project future use poses only from confirmed actions."
+    }
+  ]
+}

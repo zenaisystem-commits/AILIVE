@@ -1,0 +1,54 @@
+(node:74326) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+TAP version 13
+# Subtest: leisure requires explicit opt-in and actor-scoped eligible offer; never synthesizes a command
+ok 1 - leisure requires explicit opt-in and actor-scoped eligible offer; never synthesizes a command
+  ---
+  duration_ms: 3.40255
+  type: 'test'
+  ...
+# Subtest: acute needs and own recent outcome gate both leisure goals; another resident does not
+ok 2 - acute needs and own recent outcome gate both leisure goals; another resident does not
+  ---
+  duration_ms: 0.555566
+  type: 'test'
+  ...
+# Subtest: rest requires actual own protected rest, contiguous 30 minutes and an energy gain
+ok 3 - rest requires actual own protected rest, contiguous 30 minutes and an energy gain
+  ---
+  duration_ms: 14.131593
+  type: 'test'
+  ...
+# Subtest: rest fails away from the owned bed, at night or if urgent care takes priority
+ok 4 - rest fails away from the owned bed, at night or if urgent care takes priority
+  ---
+  duration_ms: 13.264519
+  type: 'test'
+  ...
+# Subtest: social confirmation requires the exact canonically completed own contact; invitation or unrelated contact is not success
+ok 5 - social confirmation requires the exact canonically completed own contact; invitation or unrelated contact is not success
+  ---
+  duration_ms: 4.565629
+  type: 'test'
+  ...
+# Subtest: V2 waits for a delayed canonical accrual, never fabricates energy, and preserves V1
+ok 6 - V2 waits for a delayed canonical accrual, never fabricates energy, and preserves V1
+  ---
+  duration_ms: 3.25645
+  type: 'test'
+  ...
+# Subtest: V2 cannot extend beyond 42 protected minutes or skip an observation
+ok 7 - V2 cannot extend beyond 42 protected minutes or skip an observation
+  ---
+  duration_ms: 11.393953
+  type: 'test'
+  ...
+1..7
+# tests 7
+# suites 0
+# pass 7
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 63.711873

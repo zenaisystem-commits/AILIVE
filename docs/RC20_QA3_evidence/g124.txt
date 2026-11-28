@@ -1,0 +1,88 @@
+
+> @ai-living-world/simulation@2.0.0 test:residency:fast
+> node --test sandbox-web/residency-prospects.test.mjs sandbox-web/admission-evidence.test.mjs sandbox-web/external-visitor-contract.test.mjs
+
+TAP version 13
+# (node:40322) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: P07 admission evidence uses two actual cycles and counts only recurring pay
+ok 1 - P07 admission evidence uses two actual cycles and counts only recurring pay
+  ---
+  duration_ms: 2.344618
+  type: 'test'
+  ...
+# Subtest: the P07 operator state exposes the free bed and pending supply evidence
+ok 2 - the P07 operator state exposes the free bed and pending supply evidence
+  ---
+  duration_ms: 249.863914
+  type: 'test'
+  ...
+# Subtest: admission readiness remains blocked when supply history is not yet measurable
+ok 3 - admission readiness remains blocked when supply history is not yet measurable
+  ---
+  duration_ms: 0.500914
+  type: 'test'
+  ...
+# Subtest: journaled courtyard visit updates only visit evidence, never admission authorization
+ok 4 - journaled courtyard visit updates only visit evidence, never admission authorization
+  ---
+  duration_ms: 0.426792
+  type: 'test'
+  ...
+# Subtest: an actual housing offer temporarily excludes the room from *other* open capacity, without assigning any resident
+ok 5 - an actual housing offer temporarily excludes the room from *other* open capacity, without assigning any resident
+  ---
+  duration_ms: 0.418059
+  type: 'test'
+  ...
+# Subtest: only a verified modern arrival generates a private visit memory
+ok 6 - only a verified modern arrival generates a private visit memory
+  ---
+  duration_ms: 1.948031
+  type: 'test'
+  ...
+# Subtest: host may interrupt only for accepted real visit, not a declined or pending invitation
+ok 7 - host may interrupt only for accepted real visit, not a declined or pending invitation
+  ---
+  duration_ms: 0.448685
+  type: 'test'
+  ...
+# Subtest: actual past meetings improve rank; rejection lowers it without forging meetings
+ok 8 - actual past meetings improve rank; rejection lowers it without forging meetings
+  ---
+  duration_ms: 0.655807
+  type: 'test'
+  ...
+# Subtest: V2 invitation is a voluntary scoped mandate followed by a separate authorized action
+ok 9 - V2 invitation is a voluntary scoped mandate followed by a separate authorized action
+  ---
+  duration_ms: 0.652983
+  type: 'test'
+  ...
+# Subtest: outside people are prospects only after a real meeting; no rights or housing assigned
+ok 10 - outside people are prospects only after a real meeting; no rights or housing assigned
+  ---
+  duration_ms: 6.853142
+  type: 'test'
+  ...
+# Subtest: outside person can decline; community can reject; another verified visit allows reconsideration
+ok 11 - outside person can decline; community can reject; another verified visit allows reconsideration
+  ---
+  duration_ms: 0.389146
+  type: 'test'
+  ...
+# Subtest: optional candidacy proposal requires available resident and no standing application
+ok 12 - optional candidacy proposal requires available resident and no standing application
+  ---
+  duration_ms: 0.347883
+  type: 'test'
+  ...
+1..12
+# tests 12
+# suites 0
+# pass 12
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 546.152937

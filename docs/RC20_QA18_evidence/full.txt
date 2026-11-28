@@ -1,0 +1,215 @@
+
+▶ Runtime-Fingerabdruck
+✓ PASS · 0.1 s
+
+▶ Architekturgrenzen
+✓ PASS · 0.1 s
+
+▶ Architektur-Kernvertrag und Gegenproben
+✓ PASS · 0.3 s · 19/19 Tests
+
+▶ Kanonische Regelbausteine und kompatible Exporte
+✓ PASS · 0.4 s · 26/26 Tests
+
+▶ Exklusive Entscheidungs-Einstiegspunkte
+✓ PASS · 0.2 s
+
+▶ Berechtigte und gesperrte Dispatcher-Imports
+✓ PASS · 0.2 s · 9/9 Tests
+
+▶ Aktivierungsrichtlinien und schreibfreie Schnittstellen
+✓ PASS · 0.1 s · 6/6 Tests
+
+▶ Gebundene Befugnisse, getrennte Weltports und verweigerte Fremdbefehle
+✓ PASS · 0.1 s · 7/7 Tests
+
+▶ Statische Zuständigkeitsgrenze und Missbrauchs-Gegenproben
+✓ PASS · 0.1 s · 4/4 Tests
+
+▶ Abgeschirmte Siedlungs- und Beschaffungszweige
+✓ PASS · 0.1 s · 7/7 Tests
+
+▶ Statische Siedlungs- und Beschaffungsgrenzen
+✓ PASS · 0.1 s · 4/4 Tests
+
+▶ Markt, Bauausfuehrung und Lieferanten: eingeschraenkte Befugnisse
+✓ PASS · 0.1 s · 12/12 Tests
+
+▶ Wasser, Eigentum, Lebensmittel und read-only Routenberater
+✓ PASS · 3.1 s · 17/17 Tests
+
+▶ Mahlzeiten, Kochen, soziale Hilfe und begrenzte Callbacks
+✓ PASS · 0.1 s · 6/6 Tests
+
+▶ Erwerbsarbeit, Garten, Wartung und Werkstatt
+✓ PASS · 0.1 s · 10/10 Tests
+
+▶ Werkzeugrückgabe, Dienstabbruch und Bestellstornierung
+✓ PASS · 4.1 s · 47/47 Tests
+
+▶ Einrichtung und Aufnahme: begrenzte Zuständigkeiten
+✓ PASS · 0.2 s · 5/5 Tests
+
+▶ Mind, Pflege, Wegunterbrechung, Absichtslebenszyklus und Planungskontext
+✓ PASS · 4.4 s · 18/18 Tests
+
+▶ Mind: Gesprächs-, Arbeits- und Gartenbelege nach SQLite-Neustart
+✓ PASS · 40.8 s · 9/9 Tests
+
+▶ Statische Grenzen der operativen Dispatcher
+✓ PASS · 0.2 s · 11/11 Tests
+
+▶ Welt: Bewegungen und Bauanimationen
+✓ PASS · 0.9 s · 27/27 Tests
+
+▶ Einrichtung: Kauf, Rechte, Lieferung und Replay
+✓ PASS · 27.4 s · 8/8 Tests
+
+▶ Einrichtung: Nutzung, Zeitnachweis und Unterbrechung
+✓ PASS · 1.4 s · 5/5 Tests
+
+▶ Einrichtung: Kollision, Raumzugang und sichere Platzierung
+✓ PASS · 1.0 s · 5/5 Tests
+
+▶ Nahrungsanbau: Sorten, Wachstum, Pflege und Ernte
+✓ PASS · 0.7 s · 14/14 Tests
+
+▶ Betriebssperre und historische Direktstarts
+✓ PASS · 2.2 s · 3/3 Tests
+
+▶ Einheitliche Weltbenennung und kompatible Einstiegspunkte
+✓ PASS · 0.0 s
+
+▶ Generische Orts-, Bau-, Lager-, Transport- und Arbeitsvertraege
+✓ PASS · 3.6 s · 144/144 Tests
+
+▶ Freiwillige Arbeit, Lohnreservierung und Geldbilanz
+✓ PASS · 0.1 s · 3/3 Tests
+
+▶ Gebaeude, Betrieb und realer Arbeitsvorrat
+✓ PASS · 0.8 s · 8/8 Tests
+
+▶ Stadtterrain: Anschluss, Navigationsgrenzen und SQLite-Replay
+✓ PASS · 1.5 s · 4/4 Tests
+
+▶ Stadtteil- und Grundstücksregister: Journal, Rechte, Manipulation und Neustart
+✓ PASS · 0.9 s · 2/2 Tests
+
+▶ Stadtgrundstücke: gültige Standorte, Identität und verweigerte Schreibrechte
+✓ PASS · 0.9 s · 4/4 Tests
+
+▶ Bewohnerinitiative für reale Stadtgrundstücke ohne vorgegebenen Bauvorschlag
+✓ PASS · 6.7 s · 1/1 Tests
+
+▶ Freiwillige Bauarbeit über lange Stadtwege ohne erfundene Routen
+✓ PASS · 0.4 s · 3/3 Tests
+
+▶ Öffentliche Freiflächen: Vermessung und Baurechte
+✓ PASS · 0.6 s · 2/2 Tests
+
+▶ Öffentliche Gestaltungsvarianten: Persönlichkeit, Ressourcen und weitere Parks
+✓ PASS · 0.2 s · 5/5 Tests
+
+▶ Öffentliche Pflanzungen: knappe Samen, belegte Arbeit, Pflege, Wachstum und Verwelken
+✓ PASS · 0.6 s · 7/7 Tests
+
+▶ Tests des Testläufers
+✓ PASS · 2.6 s · 9/9 Tests
+
+▶ Zielbeobachtung und Neustartsicherheit
+✓ PASS · 1.9 s · 1/1 Tests
+
+▶ AP06.5c: Aktivitaetskoordination, Wegursprung, Zweckbindung und Vergleich
+✓ PASS · 8.0 s · 43/43 Tests
+
+▶ DEV68f3b2: Adaptive Versorgung, Türabkürzungen, Aufgabenkontinuität und Reiseunterbrechung
+✗ INTERRUPTED · 2.8 s
+st: explicit preview is still read-only when stored basket is unavailable to the dispatcher
+ok 39 - explicit preview is still read-only when stored basket is unavailable to the dispatcher
+  ---
+  duration_ms: 0.840455
+  type: 'test'
+  ...
+# Subtest: return provenance recognizes only current successful shared-cabinet acquisition
+ok 40 - return provenance recognizes only current successful shared-cabinet acquisition
+  ---
+  duration_ms: 0.531931
+  type: 'test'
+  ...
+# Subtest: acquisition requires third explicit gate; timeout releases before retrying and return respects needs
+ok 41 - acquisition requires third explicit gate; timeout releases before retrying and return respects needs
+  ---
+  duration_ms: 2.15369
+  type: 'test'
+  ...
+# Subtest: custody pilot opens a short independent return window, with hard fallbacks
+ok 42 - custody pilot opens a short independent return window, with hard fallbacks
+  ---
+  duration_ms: 12.276241
+  type: 'test'
+  ...
+# (node:73606) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: explicit basket cargo wears once, conserves food, locks custody and can be deposited even when worn out
+ok 43 - explicit basket cargo wears once, conserves food, locks custody and can be deposited even when worn out
+  ---
+  duration_ms: 38.740437
+  type: 'test'
+  ...
+# Subtest: historical profile rejects explicit basket and old pickup receipt is unchanged
+ok 44 - historical profile rejects explicit basket and old pickup receipt is unchanged
+  ---
+  duration_ms: 8.131012
+  type: 'test'
+  ...
+# Subtest: rejects not carried basket without mutation
+ok 45 - rejects not carried basket without mutation
+  ---
+  duration_ms: 7.846363
+  type: 'test'
+  ...
+# Subtest: rejects carried by another basket without mutation
+ok 46 - rejects carried by another basket without mutation
+  ---
+  duration_ms: 6.665985
+  type: 'test'
+  ...
+# Subtest: rejects defective basket without mutation
+ok 47 - rejects defective basket without mutation
+  ---
+  duration_ms: 5.705688
+  type: 'test'
+  ...
+# Subtest: rejects private without permission basket without mutation
+ok 48 - rejects private without permission basket without mutation
+  ---
+  duration_ms: 6.146211
+  type: 'test'
+  ...
+# Subtest: no gain: finite stock prevents wear or implicit fallback
+ok 49 - no gain: finite stock prevents wear or implicit fallback
+  ---
+  duration_ms: 8.855945
+  type: 'test'
+  ...
+# Subtest: valid loan can be used, expired loan cannot start a new load
+ok 50 - valid loan can be used, expired loan cannot start a new load
+  ---
+  duration_ms: 7.74514
+  type: 'test'
+  ...
+# Subtest: invalid pilot flag cannot open a new world
+ok 51 - invalid pilot flag cannot open a new world
+  ---
+  duration_ms: 8.028077
+  type: 'test'
+  ...
+# Subtest: reserved basket is denied without mutation
+ok 52 - reserved basket is denied without mutation
+  ---
+  duration_ms: 4.964611
+  type: 'test'
+  ...
+
+
+Ergebnis: INTERRUPTED · 119.9 s · /mnt/data/rc20_qa18_work/AI_Living_World/test-reports/2026-11-26T21-34-38-138Z-71839-full.json

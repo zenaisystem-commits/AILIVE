@@ -1,0 +1,237 @@
+{
+  "baseline": {
+    "status": "PASS_INVARIANTS",
+    "seed": 17,
+    "wallSeconds": 33.11,
+    "final": {
+      "minute": 840,
+      "events": 2761,
+      "food": {
+        "apple": 2,
+        "bread": 3
+      },
+      "foodSupply": {
+        "task": {
+          "actorId": "jonas",
+          "food": "apple",
+          "phase": "COLLECT",
+          "pickedAt": null,
+          "quantity": 0,
+          "startedAt": 768
+        },
+        "history": [
+          {
+            "actorId": "jonas",
+            "food": "bread",
+            "id": "food-supply-984",
+            "kind": "ASSIGNED",
+            "minute": 600,
+            "quantity": 0
+          },
+          {
+            "actorId": "jonas",
+            "food": "bread",
+            "id": "food-supply-1541",
+            "kind": "PICKED_UP",
+            "minute": 677,
+            "quantity": 4
+          },
+          {
+            "actorId": "jonas",
+            "food": "bread",
+            "id": "food-supply-2187",
+            "kind": "DELIVERED",
+            "minute": 765,
+            "quantity": 4
+          },
+          {
+            "actorId": "jonas",
+            "food": "apple",
+            "id": "food-supply-2209",
+            "kind": "ASSIGNED",
+            "minute": 768,
+            "quantity": 0
+          }
+        ],
+        "remaining": {
+          "apple": 48,
+          "bread": 44
+        },
+        "delivered": {
+          "apple": 0,
+          "bread": 4
+        }
+      },
+      "gardenLiveness": [
+        {
+          "plotId": "y-garden-1",
+          "actorId": "sarah",
+          "phase": "TEND",
+          "ageMinutes": 50,
+          "unobservedMinutes": 50,
+          "workedMinutes": 0,
+          "leaseExpired": false,
+          "distance": 32,
+          "context": "park",
+          "activity": "WAIT",
+          "rest": null,
+          "blocks": [
+            "ACTIVE_ROUTE",
+            "NOT_AT_STATION"
+          ]
+        },
+        {
+          "plotId": "y-garden-2",
+          "actorId": "mia",
+          "phase": "PLANT",
+          "ageMinutes": 300,
+          "unobservedMinutes": 155,
+          "workedMinutes": 1,
+          "leaseExpired": false,
+          "distance": 25,
+          "context": "park",
+          "activity": "WAIT",
+          "rest": null,
+          "blocks": [
+            "CARE",
+            "ACTIVE_ROUTE",
+            "NOT_AT_STATION"
+          ]
+        }
+      ],
+      "plots": [
+        {
+          "id": "y-garden-1",
+          "crop": "radish",
+          "plantedAt": 745,
+          "tendedAt": null
+        },
+        {
+          "id": "y-garden-2",
+          "crop": "lettuce",
+          "plantedAt": null,
+          "tendedAt": null
+        }
+      ]
+    }
+  },
+  "dev68f3b2": {
+    "status": "PASS_INVARIANTS",
+    "seed": 17,
+    "wallSeconds": 34.81,
+    "final": {
+      "minute": 840,
+      "events": 2635,
+      "food": {
+        "apple": 3,
+        "bread": 3
+      },
+      "foodSupply": {
+        "task": {
+          "actorId": "jonas",
+          "food": "apple",
+          "phase": "COLLECT",
+          "pickedAt": null,
+          "quantity": 0,
+          "startedAt": 769
+        },
+        "history": [
+          {
+            "actorId": "jonas",
+            "food": "bread",
+            "id": "food-supply-976",
+            "kind": "ASSIGNED",
+            "minute": 600,
+            "quantity": 0
+          },
+          {
+            "actorId": "jonas",
+            "food": "bread",
+            "id": "food-supply-1462",
+            "kind": "PICKED_UP",
+            "minute": 677,
+            "quantity": 4
+          },
+          {
+            "actorId": "jonas",
+            "food": "bread",
+            "id": "food-supply-2101",
+            "kind": "DELIVERED",
+            "minute": 766,
+            "quantity": 4
+          },
+          {
+            "actorId": "jonas",
+            "food": "apple",
+            "id": "food-supply-2123",
+            "kind": "ASSIGNED",
+            "minute": 769,
+            "quantity": 0
+          }
+        ],
+        "remaining": {
+          "apple": 48,
+          "bread": 44
+        },
+        "delivered": {
+          "apple": 0,
+          "bread": 4
+        }
+      },
+      "gardenLiveness": [
+        {
+          "plotId": "y-garden-1",
+          "actorId": "sarah",
+          "phase": "TEND",
+          "ageMinutes": 52,
+          "unobservedMinutes": 52,
+          "workedMinutes": 0,
+          "leaseExpired": false,
+          "distance": 33,
+          "context": "park",
+          "activity": "WAIT",
+          "rest": null,
+          "blocks": [
+            "ACTIVE_ROUTE",
+            "NOT_AT_STATION"
+          ]
+        },
+        {
+          "plotId": "y-garden-2",
+          "actorId": "tim",
+          "phase": "TEND",
+          "ageMinutes": 92,
+          "unobservedMinutes": 92,
+          "workedMinutes": 0,
+          "leaseExpired": false,
+          "distance": 1,
+          "context": "park",
+          "activity": "WAIT",
+          "rest": null,
+          "blocks": [
+            "CARE"
+          ]
+        }
+      ],
+      "plots": [
+        {
+          "id": "y-garden-1",
+          "crop": "radish",
+          "plantedAt": 748,
+          "tendedAt": null
+        },
+        {
+          "id": "y-garden-2",
+          "crop": "lettuce",
+          "plantedAt": 697,
+          "tendedAt": null
+        }
+      ]
+    }
+  },
+  "comparison": {
+    "exact_repeat_sample_equality": true,
+    "bread_transport_faster": false,
+    "complete_quick_gate": "INCOMPLETE_EXTERNAL_300_SECOND_LIMIT"
+  }
+}

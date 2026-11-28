@@ -1,0 +1,12 @@
+{
+  "elapsedMinutes": 480,
+  "identicalSamples": 33,
+  "totalSamples": 33,
+  "identicalCheckpoints": 2,
+  "totalCheckpoints": 2,
+  "lastProof": {
+    "stateHash": "22ef35c1f10b65444856ee69cd473ce28ed6634f4cf3e52d41120ebe5caf522d",
+    "version": 3590,
+    "events": 3590
+  }
+}

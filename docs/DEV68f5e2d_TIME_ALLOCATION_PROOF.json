@@ -1,0 +1,1902 @@
+{
+  "schemaVersion": 1,
+  "gate": "NO_WELFARE_PROMOTION",
+  "source": "Archived DEV68f5e2b SOCIAL and DEV68f5e2c INFRASTRUCTURE, no fresh simulations",
+  "targetedTests": 69,
+  "newTests": 5,
+  "architectureProductionFiles": 398,
+  "pairs": [
+    {
+      "schemaVersion": 1,
+      "seed": 17,
+      "control": {
+        "seed": 17,
+        "mode": "SOCIAL",
+        "minutes": 480,
+        "start": 480,
+        "ids": [
+          "jonas",
+          "lea",
+          "mia",
+          "nora",
+          "sarah",
+          "tim"
+        ],
+        "thresholds": {
+          "foodPolicy": 78,
+          "highHunger": 85,
+          "bladder": 85,
+          "lowHygiene": 43,
+          "lowEnergy": 30,
+          "highStress": 85
+        },
+        "occupation": {
+          "TRAVEL": 1946,
+          "WAIT_ROUTE": 137,
+          "CARE": 42,
+          "WAIT_CARE": 70,
+          "REST_WINDOW": 0,
+          "DAY_RECOVERY": 0,
+          "SUPPLY": 8,
+          "GARDEN": 219,
+          "WORK": 108,
+          "PRACTICE": 0,
+          "STUDY": 0,
+          "EXPLORATION": 0,
+          "SOCIAL_COMMITMENT": 0,
+          "ACTION_OTHER": 0,
+          "WAIT_INTENT": 0,
+          "WAIT_UNKNOWN": 350,
+          "UNKNOWN": 0
+        },
+        "actorVisits": {
+          "CONTACT_COMMITMENT": 0,
+          "MISSING_ACTOR": 0,
+          "PENDING_INTENT": 1135,
+          "PLANNER_REACHED": 1745,
+          "RESERVED_BY_WORKSHOP": 0
+        },
+        "welfare": {
+          "anyCritical": 961,
+          "bladder": 92,
+          "foodPolicy": 192,
+          "highHunger": 8,
+          "highStress": 0,
+          "lowEnergy": 0,
+          "lowHygiene": 861,
+          "recovery": 0
+        },
+        "actors": {
+          "jonas": {
+            "occupation": {
+              "TRAVEL": 376,
+              "WAIT_ROUTE": 39,
+              "CARE": 3,
+              "WAIT_CARE": 9,
+              "REST_WINDOW": 0,
+              "DAY_RECOVERY": 0,
+              "SUPPLY": 5,
+              "GARDEN": 0,
+              "WORK": 0,
+              "PRACTICE": 0,
+              "STUDY": 0,
+              "EXPLORATION": 0,
+              "SOCIAL_COMMITMENT": 0,
+              "ACTION_OTHER": 0,
+              "WAIT_INTENT": 0,
+              "WAIT_UNKNOWN": 48,
+              "UNKNOWN": 0
+            },
+            "goalVisits": {
+              "RESERVED_BY_WORKSHOP": 0,
+              "MISSING_ACTOR": 0,
+              "PENDING_INTENT": 57,
+              "CONTACT_COMMITMENT": 0,
+              "PLANNER_REACHED": 423
+            },
+            "welfare": {
+              "foodPolicy": 48,
+              "highHunger": 0,
+              "bladder": 0,
+              "lowHygiene": 56,
+              "lowEnergy": 0,
+              "highStress": 0,
+              "recovery": 0,
+              "anyCritical": 56
+            }
+          },
+          "lea": {
+            "occupation": {
+              "TRAVEL": 333,
+              "WAIT_ROUTE": 22,
+              "CARE": 9,
+              "WAIT_CARE": 2,
+              "REST_WINDOW": 0,
+              "DAY_RECOVERY": 0,
+              "SUPPLY": 0,
+              "GARDEN": 6,
+              "WORK": 104,
+              "PRACTICE": 0,
+              "STUDY": 0,
+              "EXPLORATION": 0,
+              "SOCIAL_COMMITMENT": 0,
+              "ACTION_OTHER": 0,
+              "WAIT_INTENT": 0,
+              "WAIT_UNKNOWN": 4,
+              "UNKNOWN": 0
+            },
+            "goalVisits": {
+              "RESERVED_BY_WORKSHOP": 0,
+              "MISSING_ACTOR": 0,
+              "PENDING_INTENT": 187,
+              "CONTACT_COMMITMENT": 0,
+              "PLANNER_REACHED": 293
+            },
+            "welfare": {
+              "foodPolicy": 24,
+              "highHunger": 0,
+              "bladder": 0,
+              "lowHygiene": 125,
+              "lowEnergy": 0,
+              "highStress": 0,
+              "recovery": 0,
+              "anyCritical": 125
+            }
+          },
+          "mia": {
+            "occupation": {
+              "TRAVEL": 326,
+              "WAIT_ROUTE": 22,
+              "CARE": 9,
+              "WAIT_CARE": 2,
+              "REST_WINDOW": 0,
+              "DAY_RECOVERY": 0,
+              "SUPPLY": 0,
+              "GARDEN": 57,
+              "WORK": 4,
+              "PRACTICE": 0,
+              "STUDY": 0,
+              "EXPLORATION": 0,
+              "SOCIAL_COMMITMENT": 0,
+              "ACTION_OTHER": 0,
+              "WAIT_INTENT": 0,
+              "WAIT_UNKNOWN": 60,
+              "UNKNOWN": 0
+            },
+            "goalVisits": {
+              "RESERVED_BY_WORKSHOP": 0,
+              "MISSING_ACTOR": 0,
+              "PENDING_INTENT": 226,
+              "CONTACT_COMMITMENT": 0,
+              "PLANNER_REACHED": 254
+            },
+            "welfare": {
+              "foodPolicy": 0,
+              "highHunger": 0,
+              "bladder": 0,
+              "lowHygiene": 156,
+              "lowEnergy": 0,
+              "highStress": 0,
+              "recovery": 0,
+              "anyCritical": 156
+            }
+          },
+          "nora": {
+            "occupation": {
+              "TRAVEL": 323,
+              "WAIT_ROUTE": 37,
+              "CARE": 3,
+              "WAIT_CARE": 17,
+              "REST_WINDOW": 0,
+              "DAY_RECOVERY": 0,
+              "SUPPLY": 2,
+              "GARDEN": 44,
+              "WORK": 0,
+              "PRACTICE": 0,
+              "STUDY": 0,
+              "EXPLORATION": 0,
+              "SOCIAL_COMMITMENT": 0,
+              "ACTION_OTHER": 0,
+              "WAIT_INTENT": 0,
+              "WAIT_UNKNOWN": 54,
+              "UNKNOWN": 0
+            },
+            "goalVisits": {
+              "RESERVED_BY_WORKSHOP": 0,
+              "MISSING_ACTOR": 0,
+              "PENDING_INTENT": 274,
+              "CONTACT_COMMITMENT": 0,
+              "PLANNER_REACHED": 206
+            },
+            "welfare": {
+              "foodPolicy": 67,
+              "highHunger": 8,
+              "bladder": 52,
+              "lowHygiene": 174,
+              "lowEnergy": 0,
+              "highStress": 0,
+              "recovery": 0,
+              "anyCritical": 234
+            }
+          },
+          "sarah": {
+            "occupation": {
+              "TRAVEL": 337,
+              "WAIT_ROUTE": 13,
+              "CARE": 9,
+              "WAIT_CARE": 2,
+              "REST_WINDOW": 0,
+              "DAY_RECOVERY": 0,
+              "SUPPLY": 1,
+              "GARDEN": 0,
+              "WORK": 0,
+              "PRACTICE": 0,
+              "STUDY": 0,
+              "EXPLORATION": 0,
+              "SOCIAL_COMMITMENT": 0,
+              "ACTION_OTHER": 0,
+              "WAIT_INTENT": 0,
+              "WAIT_UNKNOWN": 118,
+              "UNKNOWN": 0
+            },
+            "goalVisits": {
+              "RESERVED_BY_WORKSHOP": 0,
+              "MISSING_ACTOR": 0,
+              "PENDING_INTENT": 53,
+              "CONTACT_COMMITMENT": 0,
+              "PLANNER_REACHED": 427
+            },
+            "welfare": {
+              "foodPolicy": 53,
+              "highHunger": 0,
+              "bladder": 40,
+              "lowHygiene": 188,
+              "lowEnergy": 0,
+              "highStress": 0,
+              "recovery": 0,
+              "anyCritical": 228
+            }
+          },
+          "tim": {
+            "occupation": {
+              "TRAVEL": 251,
+              "WAIT_ROUTE": 4,
+              "CARE": 9,
+              "WAIT_CARE": 38,
+              "REST_WINDOW": 0,
+              "DAY_RECOVERY": 0,
+              "SUPPLY": 0,
+              "GARDEN": 112,
+              "WORK": 0,
+              "PRACTICE": 0,
+              "STUDY": 0,
+              "EXPLORATION": 0,
+              "SOCIAL_COMMITMENT": 0,
+              "ACTION_OTHER": 0,
+              "WAIT_INTENT": 0,
+              "WAIT_UNKNOWN": 66,
+              "UNKNOWN": 0
+            },
+            "goalVisits": {
+              "RESERVED_BY_WORKSHOP": 0,
+              "MISSING_ACTOR": 0,
+              "PENDING_INTENT": 338,
+              "CONTACT_COMMITMENT": 0,
+              "PLANNER_REACHED": 142
+            },
+            "welfare": {
+              "foodPolicy": 0,
+              "highHunger": 0,
+              "bladder": 0,
+              "lowHygiene": 162,
+              "lowEnergy": 0,
+              "highStress": 0,
+              "recovery": 0,
+              "anyCritical": 162
+            }
+          }
+        },
+        "checks": {
+          "connectNoOpportunity": 960,
+          "connectCarePriority": 743,
+          "studyNoOpportunity": 960,
+          "studyRegistered": 1,
+          "workshopNoInterestedWorker": 480
+        },
+        "transport": {
+          "windows": [
+            {
+              "actorId": "jonas",
+              "food": "bread",
+              "start": 600,
+              "end": 781,
+              "intervals": 181,
+              "outcome": "DELIVERED",
+              "pickedAt": 692,
+              "delivered": 8,
+              "careSignal": 0
+            },
+            {
+              "actorId": "sarah",
+              "food": "apple",
+              "start": 797,
+              "end": 960,
+              "intervals": 163,
+              "outcome": "OPEN",
+              "pickedAt": 878,
+              "delivered": 0,
+              "careSignal": 0
+            }
+          ],
+          "observedTaskMinutes": 344,
+          "deliveredUnits": 8,
+          "completedDeliveries": 1,
+          "released": 0,
+          "open": 1
+        }
+      },
+      "pilot": {
+        "seed": 17,
+        "mode": "INFRASTRUCTURE",
+        "minutes": 480,
+        "start": 480,
+        "ids": [
+          "jonas",
+          "lea",
+          "mia",
+          "nora",
+          "sarah",
+          "tim"
+        ],
+        "thresholds": {
+          "foodPolicy": 78,
+          "highHunger": 85,
+          "bladder": 85,
+          "lowHygiene": 43,
+          "lowEnergy": 30,
+          "highStress": 85
+        },
+        "occupation": {
+          "TRAVEL": 1911,
+          "WAIT_ROUTE": 118,
+          "CARE": 36,
+          "WAIT_CARE": 72,
+          "REST_WINDOW": 0,
+          "DAY_RECOVERY": 0,
+          "SUPPLY": 10,
+          "GARDEN": 213,
+          "WORK": 108,
+          "PRACTICE": 0,
+          "STUDY": 0,
+          "EXPLORATION": 0,
+          "SOCIAL_COMMITMENT": 0,
+          "ACTION_OTHER": 0,
+          "WAIT_INTENT": 0,
+          "WAIT_UNKNOWN": 412,
+          "UNKNOWN": 0
+        },
+        "actorVisits": {
+          "CONTACT_COMMITMENT": 0,
+          "MISSING_ACTOR": 0,
+          "PENDING_INTENT": 1124,
+          "PLANNER_REACHED": 1756,
+          "RESERVED_BY_WORKSHOP": 0
+        },
+        "welfare": {
+          "anyCritical": 965,
+          "bladder": 92,
+          "foodPolicy": 191,
+          "highHunger": 8,
+          "highStress": 0,
+          "lowEnergy": 0,
+          "lowHygiene": 865,
+          "recovery": 0
+        },
+        "actors": {
+          "jonas": {
+            "occupation": {
+              "TRAVEL": 405,
+              "WAIT_ROUTE": 48,
+              "CARE": 3,
+              "WAIT_CARE": 9,
+              "REST_WINDOW": 0,
+              "DAY_RECOVERY": 0,
+              "SUPPLY": 8,
+              "GARDEN": 0,
+              "WORK": 0,
+              "PRACTICE": 0,
+              "STUDY": 0,
+              "EXPLORATION": 0,
+              "SOCIAL_COMMITMENT": 0,
+              "ACTION_OTHER": 0,
+              "WAIT_INTENT": 0,
+              "WAIT_UNKNOWN": 7,
+              "UNKNOWN": 0
+            },
+            "goalVisits": {
+              "RESERVED_BY_WORKSHOP": 0,
+              "MISSING_ACTOR": 0,
+              "PENDING_INTENT": 57,
+              "CONTACT_COMMITMENT": 0,
+              "PLANNER_REACHED": 423
+            },
+            "welfare": {
+              "foodPolicy": 48,
+              "highHunger": 0,
+              "bladder": 0,
+              "lowHygiene": 56,
+              "lowEnergy": 0,
+              "highStress": 0,
+              "recovery": 0,
+              "anyCritical": 56
+            }
+          },
+          "lea": {
+            "occupation": {
+              "TRAVEL": 284,
+              "WAIT_ROUTE": 10,
+              "CARE": 9,
+              "WAIT_CARE": 2,
+              "REST_WINDOW": 0,
+              "DAY_RECOVERY": 0,
+              "SUPPLY": 0,
+              "GARDEN": 0,
+              "WORK": 104,
+              "PRACTICE": 0,
+              "STUDY": 0,
+              "EXPLORATION": 0,
+              "SOCIAL_COMMITMENT": 0,
+              "ACTION_OTHER": 0,
+              "WAIT_INTENT": 0,
+              "WAIT_UNKNOWN": 71,
+              "UNKNOWN": 0
+            },
+            "goalVisits": {
+              "RESERVED_BY_WORKSHOP": 0,
+              "MISSING_ACTOR": 0,
+              "PENDING_INTENT": 81,
+              "CONTACT_COMMITMENT": 0,
+              "PLANNER_REACHED": 399
+            },
+            "welfare": {
+              "foodPolicy": 23,
+              "highHunger": 0,
+              "bladder": 0,
+              "lowHygiene": 125,
+              "lowEnergy": 0,
+              "highStress": 0,
+              "recovery": 0,
+              "anyCritical": 125
+            }
+          },
+          "mia": {
+            "occupation": {
+              "TRAVEL": 315,
+              "WAIT_ROUTE": 34,
+              "CARE": 9,
+              "WAIT_CARE": 2,
+              "REST_WINDOW": 0,
+              "DAY_RECOVERY": 0,
+              "SUPPLY": 0,
+              "GARDEN": 57,
+              "WORK": 0,
+              "PRACTICE": 0,
+              "STUDY": 0,
+              "EXPLORATION": 0,
+              "SOCIAL_COMMITMENT": 0,
+              "ACTION_OTHER": 0,
+              "WAIT_INTENT": 0,
+              "WAIT_UNKNOWN": 63,
+              "UNKNOWN": 0
+            },
+            "goalVisits": {
+              "RESERVED_BY_WORKSHOP": 0,
+              "MISSING_ACTOR": 0,
+              "PENDING_INTENT": 232,
+              "CONTACT_COMMITMENT": 0,
+              "PLANNER_REACHED": 248
+            },
+            "welfare": {
+              "foodPolicy": 0,
+              "highHunger": 0,
+              "bladder": 0,
+              "lowHygiene": 148,
+              "lowEnergy": 0,
+              "highStress": 0,
+              "recovery": 0,
+              "anyCritical": 148
+            }
+          },
+          "nora": {
+            "occupation": {
+              "TRAVEL": 290,
+              "WAIT_ROUTE": 15,
+              "CARE": 3,
+              "WAIT_CARE": 18,
+              "REST_WINDOW": 0,
+              "DAY_RECOVERY": 0,
+              "SUPPLY": 0,
+              "GARDEN": 151,
+              "WORK": 0,
+              "PRACTICE": 0,
+              "STUDY": 0,
+              "EXPLORATION": 0,
+              "SOCIAL_COMMITMENT": 0,
+              "ACTION_OTHER": 0,
+              "WAIT_INTENT": 0,
+              "WAIT_UNKNOWN": 3,
+              "UNKNOWN": 0
+            },
+            "goalVisits": {
+              "RESERVED_BY_WORKSHOP": 0,
+              "MISSING_ACTOR": 0,
+              "PENDING_INTENT": 477,
+              "CONTACT_COMMITMENT": 0,
+              "PLANNER_REACHED": 3
+            },
+            "welfare": {
+              "foodPolicy": 67,
+              "highHunger": 8,
+              "bladder": 52,
+              "lowHygiene": 174,
+              "lowEnergy": 0,
+              "highStress": 0,
+              "recovery": 0,
+              "anyCritical": 234
+            }
+          },
+          "sarah": {
+            "occupation": {
+              "TRAVEL": 342,
+              "WAIT_ROUTE": 1,
+              "CARE": 9,
+              "WAIT_CARE": 3,
+              "REST_WINDOW": 0,
+              "DAY_RECOVERY": 0,
+              "SUPPLY": 0,
+              "GARDEN": 5,
+              "WORK": 4,
+              "PRACTICE": 0,
+              "STUDY": 0,
+              "EXPLORATION": 0,
+              "SOCIAL_COMMITMENT": 0,
+              "ACTION_OTHER": 0,
+              "WAIT_INTENT": 0,
+              "WAIT_UNKNOWN": 116,
+              "UNKNOWN": 0
+            },
+            "goalVisits": {
+              "RESERVED_BY_WORKSHOP": 0,
+              "MISSING_ACTOR": 0,
+              "PENDING_INTENT": 129,
+              "CONTACT_COMMITMENT": 0,
+              "PLANNER_REACHED": 351
+            },
+            "welfare": {
+              "foodPolicy": 53,
+              "highHunger": 0,
+              "bladder": 40,
+              "lowHygiene": 190,
+              "lowEnergy": 0,
+              "highStress": 0,
+              "recovery": 0,
+              "anyCritical": 230
+            }
+          },
+          "tim": {
+            "occupation": {
+              "TRAVEL": 275,
+              "WAIT_ROUTE": 10,
+              "CARE": 3,
+              "WAIT_CARE": 38,
+              "REST_WINDOW": 0,
+              "DAY_RECOVERY": 0,
+              "SUPPLY": 2,
+              "GARDEN": 0,
+              "WORK": 0,
+              "PRACTICE": 0,
+              "STUDY": 0,
+              "EXPLORATION": 0,
+              "SOCIAL_COMMITMENT": 0,
+              "ACTION_OTHER": 0,
+              "WAIT_INTENT": 0,
+              "WAIT_UNKNOWN": 152,
+              "UNKNOWN": 0
+            },
+            "goalVisits": {
+              "RESERVED_BY_WORKSHOP": 0,
+              "MISSING_ACTOR": 0,
+              "PENDING_INTENT": 148,
+              "CONTACT_COMMITMENT": 0,
+              "PLANNER_REACHED": 332
+            },
+            "welfare": {
+              "foodPolicy": 0,
+              "highHunger": 0,
+              "bladder": 0,
+              "lowHygiene": 172,
+              "lowEnergy": 0,
+              "highStress": 0,
+              "recovery": 0,
+              "anyCritical": 172
+            }
+          }
+        },
+        "checks": {
+          "connectNoOpportunity": 996,
+          "connectCarePriority": 722,
+          "studyNoOpportunity": 995,
+          "studyRegistered": 1,
+          "workshopNoInterestedWorker": 480
+        },
+        "transport": {
+          "windows": [
+            {
+              "actorId": "jonas",
+              "food": "bread",
+              "start": 600,
+              "end": 699,
+              "intervals": 99,
+              "outcome": "DELIVERED",
+              "pickedAt": 656,
+              "delivered": 8,
+              "careSignal": 0
+            },
+            {
+              "actorId": "jonas",
+              "food": "apple",
+              "start": 709,
+              "end": 808,
+              "intervals": 99,
+              "outcome": "DELIVERED",
+              "pickedAt": 763,
+              "delivered": 4,
+              "careSignal": 0
+            }
+          ],
+          "observedTaskMinutes": 198,
+          "deliveredUnits": 12,
+          "completedDeliveries": 2,
+          "released": 0,
+          "open": 0
+        }
+      },
+      "occupationDelta": {
+        "ACTION_OTHER": 0,
+        "CARE": -6,
+        "DAY_RECOVERY": 0,
+        "EXPLORATION": 0,
+        "GARDEN": -6,
+        "PRACTICE": 0,
+        "REST_WINDOW": 0,
+        "SOCIAL_COMMITMENT": 0,
+        "STUDY": 0,
+        "SUPPLY": 2,
+        "TRAVEL": -35,
+        "UNKNOWN": 0,
+        "WAIT_CARE": 2,
+        "WAIT_INTENT": 0,
+        "WAIT_ROUTE": -19,
+        "WAIT_UNKNOWN": 62,
+        "WORK": 0
+      },
+      "goalVisitDelta": {
+        "CONTACT_COMMITMENT": 0,
+        "MISSING_ACTOR": 0,
+        "PENDING_INTENT": -11,
+        "PLANNER_REACHED": 11,
+        "RESERVED_BY_WORKSHOP": 0
+      },
+      "welfareDelta": {
+        "anyCritical": 4,
+        "bladder": 0,
+        "foodPolicy": -1,
+        "highHunger": 0,
+        "highStress": 0,
+        "lowEnergy": 0,
+        "lowHygiene": 4,
+        "recovery": 0
+      },
+      "checkDelta": {
+        "connectCarePriority": -21,
+        "connectNoOpportunity": 36,
+        "studyNoOpportunity": 35,
+        "studyRegistered": 0,
+        "workshopNoInterestedWorker": 0
+      },
+      "actors": {
+        "jonas": {
+          "occupationDelta": {
+            "ACTION_OTHER": 0,
+            "CARE": 0,
+            "DAY_RECOVERY": 0,
+            "EXPLORATION": 0,
+            "GARDEN": 0,
+            "PRACTICE": 0,
+            "REST_WINDOW": 0,
+            "SOCIAL_COMMITMENT": 0,
+            "STUDY": 0,
+            "SUPPLY": 3,
+            "TRAVEL": 29,
+            "UNKNOWN": 0,
+            "WAIT_CARE": 0,
+            "WAIT_INTENT": 0,
+            "WAIT_ROUTE": 9,
+            "WAIT_UNKNOWN": -41,
+            "WORK": 0
+          },
+          "goalVisitDelta": {
+            "CONTACT_COMMITMENT": 0,
+            "MISSING_ACTOR": 0,
+            "PENDING_INTENT": 0,
+            "PLANNER_REACHED": 0,
+            "RESERVED_BY_WORKSHOP": 0
+          },
+          "welfareDelta": {
+            "anyCritical": 0,
+            "bladder": 0,
+            "foodPolicy": 0,
+            "highHunger": 0,
+            "highStress": 0,
+            "lowEnergy": 0,
+            "lowHygiene": 0,
+            "recovery": 0
+          }
+        },
+        "lea": {
+          "occupationDelta": {
+            "ACTION_OTHER": 0,
+            "CARE": 0,
+            "DAY_RECOVERY": 0,
+            "EXPLORATION": 0,
+            "GARDEN": -6,
+            "PRACTICE": 0,
+            "REST_WINDOW": 0,
+            "SOCIAL_COMMITMENT": 0,
+            "STUDY": 0,
+            "SUPPLY": 0,
+            "TRAVEL": -49,
+            "UNKNOWN": 0,
+            "WAIT_CARE": 0,
+            "WAIT_INTENT": 0,
+            "WAIT_ROUTE": -12,
+            "WAIT_UNKNOWN": 67,
+            "WORK": 0
+          },
+          "goalVisitDelta": {
+            "CONTACT_COMMITMENT": 0,
+            "MISSING_ACTOR": 0,
+            "PENDING_INTENT": -106,
+            "PLANNER_REACHED": 106,
+            "RESERVED_BY_WORKSHOP": 0
+          },
+          "welfareDelta": {
+            "anyCritical": 0,
+            "bladder": 0,
+            "foodPolicy": -1,
+            "highHunger": 0,
+            "highStress": 0,
+            "lowEnergy": 0,
+            "lowHygiene": 0,
+            "recovery": 0
+          }
+        },
+        "mia": {
+          "occupationDelta": {
+            "ACTION_OTHER": 0,
+            "CARE": 0,
+            "DAY_RECOVERY": 0,
+            "EXPLORATION": 0,
+            "GARDEN": 0,
+            "PRACTICE": 0,
+            "REST_WINDOW": 0,
+            "SOCIAL_COMMITMENT": 0,
+            "STUDY": 0,
+            "SUPPLY": 0,
+            "TRAVEL": -11,
+            "UNKNOWN": 0,
+            "WAIT_CARE": 0,
+            "WAIT_INTENT": 0,
+            "WAIT_ROUTE": 12,
+            "WAIT_UNKNOWN": 3,
+            "WORK": -4
+          },
+          "goalVisitDelta": {
+            "CONTACT_COMMITMENT": 0,
+            "MISSING_ACTOR": 0,
+            "PENDING_INTENT": 6,
+            "PLANNER_REACHED": -6,
+            "RESERVED_BY_WORKSHOP": 0
+          },
+          "welfareDelta": {
+            "anyCritical": -8,
+            "bladder": 0,
+            "foodPolicy": 0,
+            "highHunger": 0,
+            "highStress": 0,
+            "lowEnergy": 0,
+            "lowHygiene": -8,
+            "recovery": 0
+          }
+        },
+        "nora": {
+          "occupationDelta": {
+            "ACTION_OTHER": 0,
+            "CARE": 0,
+            "DAY_RECOVERY": 0,
+            "EXPLORATION": 0,
+            "GARDEN": 107,
+            "PRACTICE": 0,
+            "REST_WINDOW": 0,
+            "SOCIAL_COMMITMENT": 0,
+            "STUDY": 0,
+            "SUPPLY": -2,
+            "TRAVEL": -33,
+            "UNKNOWN": 0,
+            "WAIT_CARE": 1,
+            "WAIT_INTENT": 0,
+            "WAIT_ROUTE": -22,
+            "WAIT_UNKNOWN": -51,
+            "WORK": 0
+          },
+          "goalVisitDelta": {
+            "CONTACT_COMMITMENT": 0,
+            "MISSING_ACTOR": 0,
+            "PENDING_INTENT": 203,
+            "PLANNER_REACHED": -203,
+            "RESERVED_BY_WORKSHOP": 0
+          },
+          "welfareDelta": {
+            "anyCritical": 0,
+            "bladder": 0,
+            "foodPolicy": 0,
+            "highHunger": 0,
+            "highStress": 0,
+            "lowEnergy": 0,
+            "lowHygiene": 0,
+            "recovery": 0
+          }
+        },
+        "sarah": {
+          "occupationDelta": {
+            "ACTION_OTHER": 0,
+            "CARE": 0,
+            "DAY_RECOVERY": 0,
+            "EXPLORATION": 0,
+            "GARDEN": 5,
+            "PRACTICE": 0,
+            "REST_WINDOW": 0,
+            "SOCIAL_COMMITMENT": 0,
+            "STUDY": 0,
+            "SUPPLY": -1,
+            "TRAVEL": 5,
+            "UNKNOWN": 0,
+            "WAIT_CARE": 1,
+            "WAIT_INTENT": 0,
+            "WAIT_ROUTE": -12,
+            "WAIT_UNKNOWN": -2,
+            "WORK": 4
+          },
+          "goalVisitDelta": {
+            "CONTACT_COMMITMENT": 0,
+            "MISSING_ACTOR": 0,
+            "PENDING_INTENT": 76,
+            "PLANNER_REACHED": -76,
+            "RESERVED_BY_WORKSHOP": 0
+          },
+          "welfareDelta": {
+            "anyCritical": 2,
+            "bladder": 0,
+            "foodPolicy": 0,
+            "highHunger": 0,
+            "highStress": 0,
+            "lowEnergy": 0,
+            "lowHygiene": 2,
+            "recovery": 0
+          }
+        },
+        "tim": {
+          "occupationDelta": {
+            "ACTION_OTHER": 0,
+            "CARE": -6,
+            "DAY_RECOVERY": 0,
+            "EXPLORATION": 0,
+            "GARDEN": -112,
+            "PRACTICE": 0,
+            "REST_WINDOW": 0,
+            "SOCIAL_COMMITMENT": 0,
+            "STUDY": 0,
+            "SUPPLY": 2,
+            "TRAVEL": 24,
+            "UNKNOWN": 0,
+            "WAIT_CARE": 0,
+            "WAIT_INTENT": 0,
+            "WAIT_ROUTE": 6,
+            "WAIT_UNKNOWN": 86,
+            "WORK": 0
+          },
+          "goalVisitDelta": {
+            "CONTACT_COMMITMENT": 0,
+            "MISSING_ACTOR": 0,
+            "PENDING_INTENT": -190,
+            "PLANNER_REACHED": 190,
+            "RESERVED_BY_WORKSHOP": 0
+          },
+          "welfareDelta": {
+            "anyCritical": 10,
+            "bladder": 0,
+            "foodPolicy": 0,
+            "highHunger": 0,
+            "highStress": 0,
+            "lowEnergy": 0,
+            "lowHygiene": 10,
+            "recovery": 0
+          }
+        }
+      },
+      "transportDelta": {
+        "taskMinutes": -146,
+        "deliveredUnits": 4,
+        "completedDeliveries": 1
+      },
+      "limitations": "Archived matched-seed comparisons, not new runs. Exclusive activity proxy deltas balance; task windows overlap occupation and include unfinished tasks. Goal checks are not unique minutes across goals. WAIT_UNKNOWN is not leisure. Differences cannot identify where individual saved minutes causally went."
+    },
+    {
+      "schemaVersion": 1,
+      "seed": 73,
+      "control": {
+        "seed": 73,
+        "mode": "SOCIAL",
+        "minutes": 480,
+        "start": 480,
+        "ids": [
+          "jonas",
+          "lea",
+          "mia",
+          "nora",
+          "sarah",
+          "tim"
+        ],
+        "thresholds": {
+          "foodPolicy": 78,
+          "highHunger": 85,
+          "bladder": 85,
+          "lowHygiene": 43,
+          "lowEnergy": 30,
+          "highStress": 85
+        },
+        "occupation": {
+          "TRAVEL": 1927,
+          "WAIT_ROUTE": 124,
+          "CARE": 43,
+          "WAIT_CARE": 87,
+          "REST_WINDOW": 0,
+          "DAY_RECOVERY": 0,
+          "SUPPLY": 108,
+          "GARDEN": 110,
+          "WORK": 206,
+          "PRACTICE": 0,
+          "STUDY": 0,
+          "EXPLORATION": 0,
+          "SOCIAL_COMMITMENT": 0,
+          "ACTION_OTHER": 0,
+          "WAIT_INTENT": 0,
+          "WAIT_UNKNOWN": 275,
+          "UNKNOWN": 0
+        },
+        "actorVisits": {
+          "CONTACT_COMMITMENT": 0,
+          "MISSING_ACTOR": 0,
+          "PENDING_INTENT": 1049,
+          "PLANNER_REACHED": 1831,
+          "RESERVED_BY_WORKSHOP": 0
+        },
+        "welfare": {
+          "anyCritical": 842,
+          "bladder": 109,
+          "foodPolicy": 191,
+          "highHunger": 8,
+          "highStress": 0,
+          "lowEnergy": 0,
+          "lowHygiene": 725,
+          "recovery": 0
+        },
+        "actors": {
+          "jonas": {
+            "occupation": {
+              "TRAVEL": 350,
+              "WAIT_ROUTE": 24,
+              "CARE": 4,
+              "WAIT_CARE": 26,
+              "REST_WINDOW": 0,
+              "DAY_RECOVERY": 0,
+              "SUPPLY": 37,
+              "GARDEN": 0,
+              "WORK": 0,
+              "PRACTICE": 0,
+              "STUDY": 0,
+              "EXPLORATION": 0,
+              "SOCIAL_COMMITMENT": 0,
+              "ACTION_OTHER": 0,
+              "WAIT_INTENT": 0,
+              "WAIT_UNKNOWN": 39,
+              "UNKNOWN": 0
+            },
+            "goalVisits": {
+              "RESERVED_BY_WORKSHOP": 0,
+              "MISSING_ACTOR": 0,
+              "PENDING_INTENT": 61,
+              "CONTACT_COMMITMENT": 0,
+              "PLANNER_REACHED": 419
+            },
+            "welfare": {
+              "foodPolicy": 48,
+              "highHunger": 0,
+              "bladder": 0,
+              "lowHygiene": 52,
+              "lowEnergy": 0,
+              "highStress": 0,
+              "recovery": 0,
+              "anyCritical": 52
+            }
+          },
+          "lea": {
+            "occupation": {
+              "TRAVEL": 351,
+              "WAIT_ROUTE": 40,
+              "CARE": 9,
+              "WAIT_CARE": 2,
+              "REST_WINDOW": 0,
+              "DAY_RECOVERY": 0,
+              "SUPPLY": 69,
+              "GARDEN": 4,
+              "WORK": 0,
+              "PRACTICE": 0,
+              "STUDY": 0,
+              "EXPLORATION": 0,
+              "SOCIAL_COMMITMENT": 0,
+              "ACTION_OTHER": 0,
+              "WAIT_INTENT": 0,
+              "WAIT_UNKNOWN": 5,
+              "UNKNOWN": 0
+            },
+            "goalVisits": {
+              "RESERVED_BY_WORKSHOP": 0,
+              "MISSING_ACTOR": 0,
+              "PENDING_INTENT": 239,
+              "CONTACT_COMMITMENT": 0,
+              "PLANNER_REACHED": 241
+            },
+            "welfare": {
+              "foodPolicy": 0,
+              "highHunger": 0,
+              "bladder": 0,
+              "lowHygiene": 95,
+              "lowEnergy": 0,
+              "highStress": 0,
+              "recovery": 0,
+              "anyCritical": 95
+            }
+          },
+          "mia": {
+            "occupation": {
+              "TRAVEL": 353,
+              "WAIT_ROUTE": 26,
+              "CARE": 9,
+              "WAIT_CARE": 4,
+              "REST_WINDOW": 0,
+              "DAY_RECOVERY": 0,
+              "SUPPLY": 2,
+              "GARDEN": 57,
+              "WORK": 0,
+              "PRACTICE": 0,
+              "STUDY": 0,
+              "EXPLORATION": 0,
+              "SOCIAL_COMMITMENT": 0,
+              "ACTION_OTHER": 0,
+              "WAIT_INTENT": 0,
+              "WAIT_UNKNOWN": 29,
+              "UNKNOWN": 0
+            },
+            "goalVisits": {
+              "RESERVED_BY_WORKSHOP": 0,
+              "MISSING_ACTOR": 0,
+              "PENDING_INTENT": 215,
+              "CONTACT_COMMITMENT": 0,
+              "PLANNER_REACHED": 265
+            },
+            "welfare": {
+              "foodPolicy": 0,
+              "highHunger": 0,
+              "bladder": 0,
+              "lowHygiene": 132,
+              "lowEnergy": 0,
+              "highStress": 0,
+              "recovery": 0,
+              "anyCritical": 132
+            }
+          },
+          "nora": {
+            "occupation": {
+              "TRAVEL": 355,
+              "WAIT_ROUTE": 22,
+              "CARE": 9,
+              "WAIT_CARE": 20,
+              "REST_WINDOW": 0,
+              "DAY_RECOVERY": 0,
+              "SUPPLY": 0,
+              "GARDEN": 44,
+              "WORK": 0,
+              "PRACTICE": 0,
+              "STUDY": 0,
+              "EXPLORATION": 0,
+              "SOCIAL_COMMITMENT": 0,
+              "ACTION_OTHER": 0,
+              "WAIT_INTENT": 0,
+              "WAIT_UNKNOWN": 30,
+              "UNKNOWN": 0
+            },
+            "goalVisits": {
+              "RESERVED_BY_WORKSHOP": 0,
+              "MISSING_ACTOR": 0,
+              "PENDING_INTENT": 316,
+              "CONTACT_COMMITMENT": 0,
+              "PLANNER_REACHED": 164
+            },
+            "welfare": {
+              "foodPolicy": 67,
+              "highHunger": 8,
+              "bladder": 52,
+              "lowHygiene": 137,
+              "lowEnergy": 0,
+              "highStress": 0,
+              "recovery": 0,
+              "anyCritical": 197
+            }
+          },
+          "sarah": {
+            "occupation": {
+              "TRAVEL": 286,
+              "WAIT_ROUTE": 7,
+              "CARE": 9,
+              "WAIT_CARE": 2,
+              "REST_WINDOW": 0,
+              "DAY_RECOVERY": 0,
+              "SUPPLY": 0,
+              "GARDEN": 5,
+              "WORK": 0,
+              "PRACTICE": 0,
+              "STUDY": 0,
+              "EXPLORATION": 0,
+              "SOCIAL_COMMITMENT": 0,
+              "ACTION_OTHER": 0,
+              "WAIT_INTENT": 0,
+              "WAIT_UNKNOWN": 171,
+              "UNKNOWN": 0
+            },
+            "goalVisits": {
+              "RESERVED_BY_WORKSHOP": 0,
+              "MISSING_ACTOR": 0,
+              "PENDING_INTENT": 124,
+              "CONTACT_COMMITMENT": 0,
+              "PLANNER_REACHED": 356
+            },
+            "welfare": {
+              "foodPolicy": 53,
+              "highHunger": 0,
+              "bladder": 40,
+              "lowHygiene": 150,
+              "lowEnergy": 0,
+              "highStress": 0,
+              "recovery": 0,
+              "anyCritical": 190
+            }
+          },
+          "tim": {
+            "occupation": {
+              "TRAVEL": 232,
+              "WAIT_ROUTE": 5,
+              "CARE": 3,
+              "WAIT_CARE": 33,
+              "REST_WINDOW": 0,
+              "DAY_RECOVERY": 0,
+              "SUPPLY": 0,
+              "GARDEN": 0,
+              "WORK": 206,
+              "PRACTICE": 0,
+              "STUDY": 0,
+              "EXPLORATION": 0,
+              "SOCIAL_COMMITMENT": 0,
+              "ACTION_OTHER": 0,
+              "WAIT_INTENT": 0,
+              "WAIT_UNKNOWN": 1,
+              "UNKNOWN": 0
+            },
+            "goalVisits": {
+              "RESERVED_BY_WORKSHOP": 0,
+              "MISSING_ACTOR": 0,
+              "PENDING_INTENT": 94,
+              "CONTACT_COMMITMENT": 0,
+              "PLANNER_REACHED": 386
+            },
+            "welfare": {
+              "foodPolicy": 23,
+              "highHunger": 0,
+              "bladder": 17,
+              "lowHygiene": 159,
+              "lowEnergy": 0,
+              "highStress": 0,
+              "recovery": 0,
+              "anyCritical": 176
+            }
+          }
+        },
+        "checks": {
+          "connectNoOpportunity": 1003,
+          "connectCarePriority": 788,
+          "studyNoOpportunity": 1002,
+          "studyRegistered": 1,
+          "workshopNoInterestedWorker": 480
+        },
+        "transport": {
+          "windows": [
+            {
+              "actorId": "lea",
+              "food": "bread",
+              "start": 564,
+              "end": 684,
+              "intervals": 120,
+              "outcome": "RELEASED",
+              "pickedAt": null,
+              "delivered": 0,
+              "careSignal": 114
+            },
+            {
+              "actorId": "jonas",
+              "food": "bread",
+              "start": 685,
+              "end": 842,
+              "intervals": 157,
+              "outcome": "DELIVERED",
+              "pickedAt": 748,
+              "delivered": 4,
+              "careSignal": 0
+            },
+            {
+              "actorId": "jonas",
+              "food": "apple",
+              "start": 845,
+              "end": 960,
+              "intervals": 115,
+              "outcome": "OPEN",
+              "pickedAt": null,
+              "delivered": 0,
+              "careSignal": 51
+            }
+          ],
+          "observedTaskMinutes": 392,
+          "deliveredUnits": 4,
+          "completedDeliveries": 1,
+          "released": 1,
+          "open": 1
+        }
+      },
+      "pilot": {
+        "seed": 73,
+        "mode": "INFRASTRUCTURE",
+        "minutes": 480,
+        "start": 480,
+        "ids": [
+          "jonas",
+          "lea",
+          "mia",
+          "nora",
+          "sarah",
+          "tim"
+        ],
+        "thresholds": {
+          "foodPolicy": 78,
+          "highHunger": 85,
+          "bladder": 85,
+          "lowHygiene": 43,
+          "lowEnergy": 30,
+          "highStress": 85
+        },
+        "occupation": {
+          "TRAVEL": 1949,
+          "WAIT_ROUTE": 177,
+          "CARE": 43,
+          "WAIT_CARE": 85,
+          "REST_WINDOW": 0,
+          "DAY_RECOVERY": 0,
+          "SUPPLY": 79,
+          "GARDEN": 112,
+          "WORK": 163,
+          "PRACTICE": 0,
+          "STUDY": 0,
+          "EXPLORATION": 0,
+          "SOCIAL_COMMITMENT": 0,
+          "ACTION_OTHER": 0,
+          "WAIT_INTENT": 1,
+          "WAIT_UNKNOWN": 271,
+          "UNKNOWN": 0
+        },
+        "actorVisits": {
+          "CONTACT_COMMITMENT": 0,
+          "MISSING_ACTOR": 0,
+          "PENDING_INTENT": 1029,
+          "PLANNER_REACHED": 1851,
+          "RESERVED_BY_WORKSHOP": 0
+        },
+        "welfare": {
+          "anyCritical": 873,
+          "bladder": 109,
+          "foodPolicy": 191,
+          "highHunger": 8,
+          "highStress": 0,
+          "lowEnergy": 0,
+          "lowHygiene": 756,
+          "recovery": 0
+        },
+        "actors": {
+          "jonas": {
+            "occupation": {
+              "TRAVEL": 349,
+              "WAIT_ROUTE": 56,
+              "CARE": 4,
+              "WAIT_CARE": 26,
+              "REST_WINDOW": 0,
+              "DAY_RECOVERY": 0,
+              "SUPPLY": 4,
+              "GARDEN": 0,
+              "WORK": 0,
+              "PRACTICE": 0,
+              "STUDY": 0,
+              "EXPLORATION": 0,
+              "SOCIAL_COMMITMENT": 0,
+              "ACTION_OTHER": 0,
+              "WAIT_INTENT": 0,
+              "WAIT_UNKNOWN": 41,
+              "UNKNOWN": 0
+            },
+            "goalVisits": {
+              "RESERVED_BY_WORKSHOP": 0,
+              "MISSING_ACTOR": 0,
+              "PENDING_INTENT": 87,
+              "CONTACT_COMMITMENT": 0,
+              "PLANNER_REACHED": 393
+            },
+            "welfare": {
+              "foodPolicy": 48,
+              "highHunger": 0,
+              "bladder": 0,
+              "lowHygiene": 52,
+              "lowEnergy": 0,
+              "highStress": 0,
+              "recovery": 0,
+              "anyCritical": 52
+            }
+          },
+          "lea": {
+            "occupation": {
+              "TRAVEL": 335,
+              "WAIT_ROUTE": 53,
+              "CARE": 9,
+              "WAIT_CARE": 2,
+              "REST_WINDOW": 0,
+              "DAY_RECOVERY": 0,
+              "SUPPLY": 69,
+              "GARDEN": 6,
+              "WORK": 0,
+              "PRACTICE": 0,
+              "STUDY": 0,
+              "EXPLORATION": 0,
+              "SOCIAL_COMMITMENT": 0,
+              "ACTION_OTHER": 0,
+              "WAIT_INTENT": 1,
+              "WAIT_UNKNOWN": 5,
+              "UNKNOWN": 0
+            },
+            "goalVisits": {
+              "RESERVED_BY_WORKSHOP": 0,
+              "MISSING_ACTOR": 0,
+              "PENDING_INTENT": 231,
+              "CONTACT_COMMITMENT": 0,
+              "PLANNER_REACHED": 249
+            },
+            "welfare": {
+              "foodPolicy": 0,
+              "highHunger": 0,
+              "bladder": 0,
+              "lowHygiene": 95,
+              "lowEnergy": 0,
+              "highStress": 0,
+              "recovery": 0,
+              "anyCritical": 95
+            }
+          },
+          "mia": {
+            "occupation": {
+              "TRAVEL": 339,
+              "WAIT_ROUTE": 32,
+              "CARE": 9,
+              "WAIT_CARE": 3,
+              "REST_WINDOW": 0,
+              "DAY_RECOVERY": 0,
+              "SUPPLY": 0,
+              "GARDEN": 57,
+              "WORK": 0,
+              "PRACTICE": 0,
+              "STUDY": 0,
+              "EXPLORATION": 0,
+              "SOCIAL_COMMITMENT": 0,
+              "ACTION_OTHER": 0,
+              "WAIT_INTENT": 0,
+              "WAIT_UNKNOWN": 40,
+              "UNKNOWN": 0
+            },
+            "goalVisits": {
+              "RESERVED_BY_WORKSHOP": 0,
+              "MISSING_ACTOR": 0,
+              "PENDING_INTENT": 215,
+              "CONTACT_COMMITMENT": 0,
+              "PLANNER_REACHED": 265
+            },
+            "welfare": {
+              "foodPolicy": 0,
+              "highHunger": 0,
+              "bladder": 0,
+              "lowHygiene": 129,
+              "lowEnergy": 0,
+              "highStress": 0,
+              "recovery": 0,
+              "anyCritical": 129
+            }
+          },
+          "nora": {
+            "occupation": {
+              "TRAVEL": 361,
+              "WAIT_ROUTE": 26,
+              "CARE": 3,
+              "WAIT_CARE": 19,
+              "REST_WINDOW": 0,
+              "DAY_RECOVERY": 0,
+              "SUPPLY": 6,
+              "GARDEN": 44,
+              "WORK": 0,
+              "PRACTICE": 0,
+              "STUDY": 0,
+              "EXPLORATION": 0,
+              "SOCIAL_COMMITMENT": 0,
+              "ACTION_OTHER": 0,
+              "WAIT_INTENT": 0,
+              "WAIT_UNKNOWN": 21,
+              "UNKNOWN": 0
+            },
+            "goalVisits": {
+              "RESERVED_BY_WORKSHOP": 0,
+              "MISSING_ACTOR": 0,
+              "PENDING_INTENT": 281,
+              "CONTACT_COMMITMENT": 0,
+              "PLANNER_REACHED": 199
+            },
+            "welfare": {
+              "foodPolicy": 67,
+              "highHunger": 8,
+              "bladder": 52,
+              "lowHygiene": 174,
+              "lowEnergy": 0,
+              "highStress": 0,
+              "recovery": 0,
+              "anyCritical": 234
+            }
+          },
+          "sarah": {
+            "occupation": {
+              "TRAVEL": 296,
+              "WAIT_ROUTE": 5,
+              "CARE": 9,
+              "WAIT_CARE": 2,
+              "REST_WINDOW": 0,
+              "DAY_RECOVERY": 0,
+              "SUPPLY": 0,
+              "GARDEN": 5,
+              "WORK": 0,
+              "PRACTICE": 0,
+              "STUDY": 0,
+              "EXPLORATION": 0,
+              "SOCIAL_COMMITMENT": 0,
+              "ACTION_OTHER": 0,
+              "WAIT_INTENT": 0,
+              "WAIT_UNKNOWN": 163,
+              "UNKNOWN": 0
+            },
+            "goalVisits": {
+              "RESERVED_BY_WORKSHOP": 0,
+              "MISSING_ACTOR": 0,
+              "PENDING_INTENT": 121,
+              "CONTACT_COMMITMENT": 0,
+              "PLANNER_REACHED": 359
+            },
+            "welfare": {
+              "foodPolicy": 53,
+              "highHunger": 0,
+              "bladder": 40,
+              "lowHygiene": 150,
+              "lowEnergy": 0,
+              "highStress": 0,
+              "recovery": 0,
+              "anyCritical": 190
+            }
+          },
+          "tim": {
+            "occupation": {
+              "TRAVEL": 269,
+              "WAIT_ROUTE": 5,
+              "CARE": 9,
+              "WAIT_CARE": 33,
+              "REST_WINDOW": 0,
+              "DAY_RECOVERY": 0,
+              "SUPPLY": 0,
+              "GARDEN": 0,
+              "WORK": 163,
+              "PRACTICE": 0,
+              "STUDY": 0,
+              "EXPLORATION": 0,
+              "SOCIAL_COMMITMENT": 0,
+              "ACTION_OTHER": 0,
+              "WAIT_INTENT": 0,
+              "WAIT_UNKNOWN": 1,
+              "UNKNOWN": 0
+            },
+            "goalVisits": {
+              "RESERVED_BY_WORKSHOP": 0,
+              "MISSING_ACTOR": 0,
+              "PENDING_INTENT": 94,
+              "CONTACT_COMMITMENT": 0,
+              "PLANNER_REACHED": 386
+            },
+            "welfare": {
+              "foodPolicy": 23,
+              "highHunger": 0,
+              "bladder": 17,
+              "lowHygiene": 156,
+              "lowEnergy": 0,
+              "highStress": 0,
+              "recovery": 0,
+              "anyCritical": 173
+            }
+          }
+        },
+        "checks": {
+          "connectNoOpportunity": 993,
+          "connectCarePriority": 819,
+          "studyNoOpportunity": 992,
+          "studyRegistered": 1,
+          "workshopNoInterestedWorker": 480
+        },
+        "transport": {
+          "windows": [
+            {
+              "actorId": "lea",
+              "food": "bread",
+              "start": 564,
+              "end": 684,
+              "intervals": 120,
+              "outcome": "RELEASED",
+              "pickedAt": null,
+              "delivered": 0,
+              "careSignal": 114
+            },
+            {
+              "actorId": "jonas",
+              "food": "bread",
+              "start": 685,
+              "end": 761,
+              "intervals": 76,
+              "outcome": "DELIVERED",
+              "pickedAt": 712,
+              "delivered": 4,
+              "careSignal": 0
+            },
+            {
+              "actorId": "jonas",
+              "food": "apple",
+              "start": 764,
+              "end": 876,
+              "intervals": 112,
+              "outcome": "DELIVERED",
+              "pickedAt": 825,
+              "delivered": 4,
+              "careSignal": 0
+            }
+          ],
+          "observedTaskMinutes": 308,
+          "deliveredUnits": 8,
+          "completedDeliveries": 2,
+          "released": 1,
+          "open": 0
+        }
+      },
+      "occupationDelta": {
+        "ACTION_OTHER": 0,
+        "CARE": 0,
+        "DAY_RECOVERY": 0,
+        "EXPLORATION": 0,
+        "GARDEN": 2,
+        "PRACTICE": 0,
+        "REST_WINDOW": 0,
+        "SOCIAL_COMMITMENT": 0,
+        "STUDY": 0,
+        "SUPPLY": -29,
+        "TRAVEL": 22,
+        "UNKNOWN": 0,
+        "WAIT_CARE": -2,
+        "WAIT_INTENT": 1,
+        "WAIT_ROUTE": 53,
+        "WAIT_UNKNOWN": -4,
+        "WORK": -43
+      },
+      "goalVisitDelta": {
+        "CONTACT_COMMITMENT": 0,
+        "MISSING_ACTOR": 0,
+        "PENDING_INTENT": -20,
+        "PLANNER_REACHED": 20,
+        "RESERVED_BY_WORKSHOP": 0
+      },
+      "welfareDelta": {
+        "anyCritical": 31,
+        "bladder": 0,
+        "foodPolicy": 0,
+        "highHunger": 0,
+        "highStress": 0,
+        "lowEnergy": 0,
+        "lowHygiene": 31,
+        "recovery": 0
+      },
+      "checkDelta": {
+        "connectCarePriority": 31,
+        "connectNoOpportunity": -10,
+        "studyNoOpportunity": -10,
+        "studyRegistered": 0,
+        "workshopNoInterestedWorker": 0
+      },
+      "actors": {
+        "jonas": {
+          "occupationDelta": {
+            "ACTION_OTHER": 0,
+            "CARE": 0,
+            "DAY_RECOVERY": 0,
+            "EXPLORATION": 0,
+            "GARDEN": 0,
+            "PRACTICE": 0,
+            "REST_WINDOW": 0,
+            "SOCIAL_COMMITMENT": 0,
+            "STUDY": 0,
+            "SUPPLY": -33,
+            "TRAVEL": -1,
+            "UNKNOWN": 0,
+            "WAIT_CARE": 0,
+            "WAIT_INTENT": 0,
+            "WAIT_ROUTE": 32,
+            "WAIT_UNKNOWN": 2,
+            "WORK": 0
+          },
+          "goalVisitDelta": {
+            "CONTACT_COMMITMENT": 0,
+            "MISSING_ACTOR": 0,
+            "PENDING_INTENT": 26,
+            "PLANNER_REACHED": -26,
+            "RESERVED_BY_WORKSHOP": 0
+          },
+          "welfareDelta": {
+            "anyCritical": 0,
+            "bladder": 0,
+            "foodPolicy": 0,
+            "highHunger": 0,
+            "highStress": 0,
+            "lowEnergy": 0,
+            "lowHygiene": 0,
+            "recovery": 0
+          }
+        },
+        "lea": {
+          "occupationDelta": {
+            "ACTION_OTHER": 0,
+            "CARE": 0,
+            "DAY_RECOVERY": 0,
+            "EXPLORATION": 0,
+            "GARDEN": 2,
+            "PRACTICE": 0,
+            "REST_WINDOW": 0,
+            "SOCIAL_COMMITMENT": 0,
+            "STUDY": 0,
+            "SUPPLY": 0,
+            "TRAVEL": -16,
+            "UNKNOWN": 0,
+            "WAIT_CARE": 0,
+            "WAIT_INTENT": 1,
+            "WAIT_ROUTE": 13,
+            "WAIT_UNKNOWN": 0,
+            "WORK": 0
+          },
+          "goalVisitDelta": {
+            "CONTACT_COMMITMENT": 0,
+            "MISSING_ACTOR": 0,
+            "PENDING_INTENT": -8,
+            "PLANNER_REACHED": 8,
+            "RESERVED_BY_WORKSHOP": 0
+          },
+          "welfareDelta": {
+            "anyCritical": 0,
+            "bladder": 0,
+            "foodPolicy": 0,
+            "highHunger": 0,
+            "highStress": 0,
+            "lowEnergy": 0,
+            "lowHygiene": 0,
+            "recovery": 0
+          }
+        },
+        "mia": {
+          "occupationDelta": {
+            "ACTION_OTHER": 0,
+            "CARE": 0,
+            "DAY_RECOVERY": 0,
+            "EXPLORATION": 0,
+            "GARDEN": 0,
+            "PRACTICE": 0,
+            "REST_WINDOW": 0,
+            "SOCIAL_COMMITMENT": 0,
+            "STUDY": 0,
+            "SUPPLY": -2,
+            "TRAVEL": -14,
+            "UNKNOWN": 0,
+            "WAIT_CARE": -1,
+            "WAIT_INTENT": 0,
+            "WAIT_ROUTE": 6,
+            "WAIT_UNKNOWN": 11,
+            "WORK": 0
+          },
+          "goalVisitDelta": {
+            "CONTACT_COMMITMENT": 0,
+            "MISSING_ACTOR": 0,
+            "PENDING_INTENT": 0,
+            "PLANNER_REACHED": 0,
+            "RESERVED_BY_WORKSHOP": 0
+          },
+          "welfareDelta": {
+            "anyCritical": -3,
+            "bladder": 0,
+            "foodPolicy": 0,
+            "highHunger": 0,
+            "highStress": 0,
+            "lowEnergy": 0,
+            "lowHygiene": -3,
+            "recovery": 0
+          }
+        },
+        "nora": {
+          "occupationDelta": {
+            "ACTION_OTHER": 0,
+            "CARE": -6,
+            "DAY_RECOVERY": 0,
+            "EXPLORATION": 0,
+            "GARDEN": 0,
+            "PRACTICE": 0,
+            "REST_WINDOW": 0,
+            "SOCIAL_COMMITMENT": 0,
+            "STUDY": 0,
+            "SUPPLY": 6,
+            "TRAVEL": 6,
+            "UNKNOWN": 0,
+            "WAIT_CARE": -1,
+            "WAIT_INTENT": 0,
+            "WAIT_ROUTE": 4,
+            "WAIT_UNKNOWN": -9,
+            "WORK": 0
+          },
+          "goalVisitDelta": {
+            "CONTACT_COMMITMENT": 0,
+            "MISSING_ACTOR": 0,
+            "PENDING_INTENT": -35,
+            "PLANNER_REACHED": 35,
+            "RESERVED_BY_WORKSHOP": 0
+          },
+          "welfareDelta": {
+            "anyCritical": 37,
+            "bladder": 0,
+            "foodPolicy": 0,
+            "highHunger": 0,
+            "highStress": 0,
+            "lowEnergy": 0,
+            "lowHygiene": 37,
+            "recovery": 0
+          }
+        },
+        "sarah": {
+          "occupationDelta": {
+            "ACTION_OTHER": 0,
+            "CARE": 0,
+            "DAY_RECOVERY": 0,
+            "EXPLORATION": 0,
+            "GARDEN": 0,
+            "PRACTICE": 0,
+            "REST_WINDOW": 0,
+            "SOCIAL_COMMITMENT": 0,
+            "STUDY": 0,
+            "SUPPLY": 0,
+            "TRAVEL": 10,
+            "UNKNOWN": 0,
+            "WAIT_CARE": 0,
+            "WAIT_INTENT": 0,
+            "WAIT_ROUTE": -2,
+            "WAIT_UNKNOWN": -8,
+            "WORK": 0
+          },
+          "goalVisitDelta": {
+            "CONTACT_COMMITMENT": 0,
+            "MISSING_ACTOR": 0,
+            "PENDING_INTENT": -3,
+            "PLANNER_REACHED": 3,
+            "RESERVED_BY_WORKSHOP": 0
+          },
+          "welfareDelta": {
+            "anyCritical": 0,
+            "bladder": 0,
+            "foodPolicy": 0,
+            "highHunger": 0,
+            "highStress": 0,
+            "lowEnergy": 0,
+            "lowHygiene": 0,
+            "recovery": 0
+          }
+        },
+        "tim": {
+          "occupationDelta": {
+            "ACTION_OTHER": 0,
+            "CARE": 6,
+            "DAY_RECOVERY": 0,
+            "EXPLORATION": 0,
+            "GARDEN": 0,
+            "PRACTICE": 0,
+            "REST_WINDOW": 0,
+            "SOCIAL_COMMITMENT": 0,
+            "STUDY": 0,
+            "SUPPLY": 0,
+            "TRAVEL": 37,
+            "UNKNOWN": 0,
+            "WAIT_CARE": 0,
+            "WAIT_INTENT": 0,
+            "WAIT_ROUTE": 0,
+            "WAIT_UNKNOWN": 0,
+            "WORK": -43
+          },
+          "goalVisitDelta": {
+            "CONTACT_COMMITMENT": 0,
+            "MISSING_ACTOR": 0,
+            "PENDING_INTENT": 0,
+            "PLANNER_REACHED": 0,
+            "RESERVED_BY_WORKSHOP": 0
+          },
+          "welfareDelta": {
+            "anyCritical": -3,
+            "bladder": 0,
+            "foodPolicy": 0,
+            "highHunger": 0,
+            "highStress": 0,
+            "lowEnergy": 0,
+            "lowHygiene": -3,
+            "recovery": 0
+          }
+        }
+      },
+      "transportDelta": {
+        "taskMinutes": -84,
+        "deliveredUnits": 4,
+        "completedDeliveries": 1
+      },
+      "limitations": "Archived matched-seed comparisons, not new runs. Exclusive activity proxy deltas balance; task windows overlap occupation and include unfinished tasks. Goal checks are not unique minutes across goals. WAIT_UNKNOWN is not leisure. Differences cannot identify where individual saved minutes causally went."
+    }
+  ]
+}

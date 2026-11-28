@@ -1,0 +1,339 @@
+{
+  "schemaVersion": 1,
+  "scope": "33 named registered entrypoints; 32 port-bound, 1 detached planning context; not an exhaustive host capability proof",
+  "counts": {
+    "NAMED_PORT": 32,
+    "DETACHED_PLANNING_CONTEXT": 1,
+    "RAW_WORLD": 0
+  },
+  "dispatchers": [
+    {
+      "symbol": "dispatchGovernance",
+      "owner": "simulation/sandbox-web/governance-policy.mjs",
+      "firstArguments": [
+        "governancePort"
+      ],
+      "status": "NAMED_PORT"
+    },
+    {
+      "symbol": "dispatchSettlementDecisions",
+      "owner": "simulation/sandbox-web/settlement-decisions.mjs",
+      "firstArguments": [
+        "settlementPort"
+      ],
+      "status": "NAMED_PORT"
+    },
+    {
+      "symbol": "planResidentGoalPilot",
+      "owner": "simulation/sandbox-web/resident-goal-pilot.mjs",
+      "firstArguments": [
+        "{...context (createGoalPlanningContext)"
+      ],
+      "status": "DETACHED_PLANNING_CONTEXT"
+    },
+    {
+      "symbol": "dispatchConstruction",
+      "owner": "simulation/sandbox-web/construction-policy.mjs",
+      "firstArguments": [
+        "constructionPort"
+      ],
+      "status": "NAMED_PORT"
+    },
+    {
+      "symbol": "dispatchCivicGreen",
+      "owner": "simulation/sandbox-web/civic-green-policy.mjs",
+      "firstArguments": [
+        "civicGreenPort"
+      ],
+      "status": "NAMED_PORT"
+    },
+    {
+      "symbol": "dispatchResidentFood",
+      "owner": "simulation/sandbox-web/resident-food-policy.mjs",
+      "firstArguments": [
+        "residentMealPort"
+      ],
+      "status": "NAMED_PORT"
+    },
+    {
+      "symbol": "dispatchGardenExport",
+      "owner": "simulation/sandbox-web/garden-policy.mjs",
+      "firstArguments": [
+        "gardenExportPort"
+      ],
+      "status": "NAMED_PORT"
+    },
+    {
+      "symbol": "dispatchHouseholdProcurement",
+      "owner": "simulation/sandbox-web/household-procurement-policy.mjs",
+      "firstArguments": [
+        "procurementPort"
+      ],
+      "status": "NAMED_PORT"
+    },
+    {
+      "symbol": "dispatchExternalInvitation",
+      "owner": "simulation/sandbox-web/external-visitor-policy.mjs",
+      "firstArguments": [
+        "visitorPort"
+      ],
+      "status": "NAMED_PORT"
+    },
+    {
+      "symbol": "dispatchResidencyDecisions",
+      "owner": "simulation/sandbox-web/residency-prospect-policy.mjs",
+      "firstArguments": [
+        "residencyDecisionPort"
+      ],
+      "status": "NAMED_PORT"
+    },
+    {
+      "symbol": "dispatchSocialFood",
+      "owner": "simulation/sandbox-web/social-food-dispatch.mjs",
+      "firstArguments": [
+        "socialFoodPort"
+      ],
+      "status": "NAMED_PORT",
+      "scopedCallback": "socialFoodSubmit"
+    },
+    {
+      "symbol": "dispatchFoodAid",
+      "owner": "simulation/sandbox-web/food-aid-policy.mjs",
+      "firstArguments": [
+        "foodAidPort"
+      ],
+      "status": "NAMED_PORT",
+      "scopedCallback": "foodAidSubmit"
+    },
+    {
+      "symbol": "dispatchWater",
+      "owner": "simulation/sandbox-web/house-supply-policy.mjs",
+      "firstArguments": [
+        "waterPort"
+      ],
+      "status": "NAMED_PORT"
+    },
+    {
+      "symbol": "dispatchCatchmentDecision",
+      "owner": "simulation/sandbox-web/house-supply-policy.mjs",
+      "firstArguments": [
+        "catchmentPort"
+      ],
+      "status": "NAMED_PORT"
+    },
+    {
+      "symbol": "dispatchWaterCatchment",
+      "owner": "simulation/sandbox-web/house-supply-policy.mjs",
+      "firstArguments": [
+        "catchmentPort"
+      ],
+      "status": "NAMED_PORT"
+    },
+    {
+      "symbol": "dispatchProperty",
+      "owner": "simulation/sandbox-web/house-supply-policy.mjs",
+      "firstArguments": [
+        "propertyPort"
+      ],
+      "status": "NAMED_PORT"
+    },
+    {
+      "symbol": "dispatchFoodSupply",
+      "owner": "simulation/sandbox-web/food-supply-policy.mjs",
+      "firstArguments": [
+        "foodSupplyPort",
+        "foodSupplyPort"
+      ],
+      "status": "NAMED_PORT"
+    },
+    {
+      "symbol": "dispatchCookingProgress",
+      "owner": "simulation/sandbox-web/resident-food-policy.mjs",
+      "firstArguments": [
+        "cookingPort"
+      ],
+      "status": "NAMED_PORT"
+    },
+    {
+      "symbol": "dispatchFoodNeeds",
+      "owner": "simulation/sandbox-web/need-decisions.mjs",
+      "firstArguments": [
+        "foodNeedsPort"
+      ],
+      "status": "NAMED_PORT"
+    },
+    {
+      "symbol": "dispatchLivelihood",
+      "owner": "simulation/sandbox-web/livelihood-policy.mjs",
+      "firstArguments": [
+        "livelihoodPort"
+      ],
+      "status": "NAMED_PORT"
+    },
+    {
+      "symbol": "refreshLivelihoodOffers",
+      "owner": "simulation/sandbox-web/livelihood-policy.mjs",
+      "firstArguments": [
+        "livelihoodOffersPort"
+      ],
+      "status": "NAMED_PORT"
+    },
+    {
+      "symbol": "dispatchGarden",
+      "owner": "simulation/sandbox-web/garden-policy.mjs",
+      "firstArguments": [
+        "gardenPort"
+      ],
+      "status": "NAMED_PORT"
+    },
+    {
+      "symbol": "dispatchWorkContinuations",
+      "owner": "simulation/sandbox-web/work-continuation-policy.mjs",
+      "firstArguments": [
+        "workContinuationPort"
+      ],
+      "status": "NAMED_PORT"
+    },
+    {
+      "symbol": "dispatchMaintenance",
+      "owner": "simulation/sandbox-web/maintenance-policy.mjs",
+      "firstArguments": [
+        "maintenancePort"
+      ],
+      "status": "NAMED_PORT"
+    },
+    {
+      "symbol": "dispatchWorkshopInitiatives",
+      "owner": "simulation/sandbox-web/workshop-initiative-policy.mjs",
+      "firstArguments": [
+        "workshopPort"
+      ],
+      "status": "NAMED_PORT"
+    },
+    {
+      "symbol": "dispatchSupplierResponses",
+      "owner": "simulation/sandbox-web/settlement-development.mjs",
+      "firstArguments": [
+        "supplierPort"
+      ],
+      "status": "NAMED_PORT"
+    },
+    {
+      "symbol": "dispatchLocalMarket",
+      "owner": "simulation/sandbox-web/local-market-policy.mjs",
+      "firstArguments": [
+        "marketPort"
+      ],
+      "status": "NAMED_PORT"
+    },
+    {
+      "symbol": "dispatchVisitorHostApproach",
+      "owner": "simulation/sandbox-web/external-visitor-policy.mjs",
+      "firstArguments": [
+        "visitorPort"
+      ],
+      "status": "NAMED_PORT"
+    },
+    {
+      "symbol": "dispatchVisitorPeerContact",
+      "owner": "simulation/sandbox-web/external-visitor-policy.mjs",
+      "firstArguments": [
+        "visitorPort"
+      ],
+      "status": "NAMED_PORT"
+    },
+    {
+      "symbol": "dispatchResidencyDiscussion",
+      "owner": "simulation/sandbox-web/residency-prospect-policy.mjs",
+      "firstArguments": [
+        "residencyDiscussionPort"
+      ],
+      "status": "NAMED_PORT"
+    },
+    {
+      "symbol": "dispatchFurnishings",
+      "owner": "simulation/sandbox-web/furnishing-policy.mjs",
+      "firstArguments": [
+        "furnishingPort"
+      ],
+      "status": "NAMED_PORT"
+    },
+    {
+      "symbol": "dispatchFurnishingUses",
+      "owner": "simulation/sandbox-web/furnishing-policy.mjs",
+      "firstArguments": [
+        "furnishingUsePort"
+      ],
+      "status": "NAMED_PORT"
+    },
+    {
+      "symbol": "dispatchCottageSupply",
+      "owner": "simulation/sandbox-web/cottage-policy.mjs",
+      "firstArguments": [
+        "cottagePort"
+      ],
+      "status": "NAMED_PORT"
+    }
+  ],
+  "additionalHostBoundaries": [
+    {
+      "name": "CareExecution",
+      "rights": [
+        "CARE_RESERVE",
+        "CARE_START",
+        "CARE_FINISH",
+        "MOVE_LOCAL to own live reserved fixture",
+        "due care review",
+        "due observation"
+      ]
+    },
+    {
+      "name": "TravelExecution",
+      "rights": [
+        "INTERRUPT_LOCAL for current actor route and existing travel interruption policy"
+      ]
+    },
+    {
+      "name": "MindExecution",
+      "rights": [
+        "LIFE_EAT",
+        "LIFE_TAKE",
+        "INVITE_CONTACT",
+        "MOVE_LOCAL"
+      ],
+      "conditions": "Current actor-bound intent, trace, kind, target, food or partner as applicable; canonical validation remains final."
+    }
+  ],
+  "retainedTrustedHostPaths": [
+    {
+      "scope": "world lifecycle",
+      "owner": "server.mjs openWorld / dispatchMinute / enableSharedEquipment",
+      "rights": "one-time domain feature activation and existing migration/initialization commands"
+    },
+    {
+      "scope": "archive",
+      "owner": "server.mjs archiveGardenHistory/archiveLifeHistory/archiveContactHistory/archiveCommunityHistory",
+      "rights": "bounded canonical maintenance and evidence protection"
+    },
+    {
+      "scope": "visitor/residency control",
+      "owner": "server.mjs dispatchMinute",
+      "rights": "visitorProgressDue -> visitorControl; residencyProspectDue -> residencyProspectControl; roomDecisionDue -> reviewRoomOffer"
+    },
+    {
+      "scope": "intent ledger",
+      "owner": "cognition-bridge.mjs IntentQueue",
+      "rights": "register, consume, reconcile, settle via canonical COGNITION_INTENT; no second queue"
+    },
+    {
+      "scope": "eligibility and read projections",
+      "owner": "server.mjs host closures and projection helpers",
+      "rights": "read-oriented current world checks; not yet universally read-port narrowed"
+    },
+    {
+      "scope": "HTTP/API",
+      "owner": "server.mjs authenticated routes",
+      "rights": "existing public contracts, actor and domain validation; exhaustive authority review pending"
+    }
+  ]
+}

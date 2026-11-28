@@ -1,0 +1,66 @@
+TAP version 13
+# (node:46323) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: overdue loan frees a full owner hand with existing storage and returns the same tool
+not ok 1 - overdue loan frees a full owner hand with existing storage and returns the same tool
+  ---
+  duration_ms: 65.680951
+  type: 'test'
+  location: '/mnt/data/rc20_qa8_work/AI_Living_World/simulation/sandbox-web/maintenance.test.mjs:327:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly deep-equal:
+    + actual - expected
+    
+    + []
+    - [
+    -   'lea'
+    - ]
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+    0: 'lea'
+  actual:
+  operator: 'deepStrictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///mnt/data/rc20_qa8_work/AI_Living_World/simulation/sandbox-web/maintenance.test.mjs:336:9)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+# Subtest: service return retries another held item when the first is reserved; refund waits for actual return
+not ok 2 - service return retries another held item when the first is reserved; refund waits for actual return
+  ---
+  duration_ms: 18.870172
+  type: 'test'
+  location: '/mnt/data/rc20_qa8_work/AI_Living_World/simulation/sandbox-web/maintenance.test.mjs:346:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly deep-equal:
+    + actual - expected
+    
+    + []
+    - [
+    -   'lea'
+    - ]
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+    0: 'lea'
+  actual:
+  operator: 'deepStrictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///mnt/data/rc20_qa8_work/AI_Living_World/simulation/sandbox-web/maintenance.test.mjs:360:9)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+1..2
+# tests 2
+# suites 0
+# pass 0
+# fail 2
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 347.79072

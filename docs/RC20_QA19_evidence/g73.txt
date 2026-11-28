@@ -1,0 +1,72 @@
+(node:74768) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+TAP version 13
+# Subtest: reservation, settlement and cancellation are different and not double charged
+ok 1 - reservation, settlement and cancellation are different and not double charged
+  ---
+  duration_ms: 3.267333
+  type: 'test'
+  ...
+# Subtest: unclassified movements not fabricated as consumption or income
+ok 2 - unclassified movements not fabricated as consumption or income
+  ---
+  duration_ms: 0.18559
+  type: 'test'
+  ...
+# Subtest: earned world income not attributed to a private or shared account
+ok 3 - earned world income not attributed to a private or shared account
+  ---
+  duration_ms: 0.148244
+  type: 'test'
+  ...
+# Subtest: interrupted commission is not a lost wage or certain cancellation
+ok 4 - interrupted commission is not a lost wage or certain cancellation
+  ---
+  duration_ms: 0.275046
+  type: 'test'
+  ...
+# Subtest: archive gap and ledger mismatch not silently reconciled
+ok 5 - archive gap and ledger mismatch not silently reconciled
+  ---
+  duration_ms: 0.209667
+  type: 'test'
+  ...
+# Subtest: duplicate receipts, changed receipts, stale sequence and foreign world rejected
+ok 6 - duplicate receipts, changed receipts, stale sequence and foreign world rejected
+  ---
+  duration_ms: 0.485043
+  type: 'test'
+  ...
+# Subtest: private wallet counters detached and no assumed income or identity
+ok 7 - private wallet counters detached and no assumed income or identity
+  ---
+  duration_ms: 0.69593
+  type: 'test'
+  ...
+# Subtest: shared projection does not read private wallet port or return identities
+ok 8 - shared projection does not read private wallet port or return identities
+  ---
+  duration_ms: 0.183668
+  type: 'test'
+  ...
+# Subtest: real SQLite: order, cancel, order, delivery, interrupted work and cold reopen
+ok 9 - real SQLite: order, cancel, order, delivery, interrupted work and cold reopen
+  ---
+  duration_ms: 2791.770252
+  type: 'test'
+  ...
+# Subtest: real SQLite: a physically completed commission produces actual income, not a promise
+ok 10 - real SQLite: a physically completed commission produces actual income, not a promise
+  ---
+  duration_ms: 2264.710073
+  type: 'test'
+  ...
+1..10
+# tests 10
+# suites 0
+# pass 10
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 5082.507921

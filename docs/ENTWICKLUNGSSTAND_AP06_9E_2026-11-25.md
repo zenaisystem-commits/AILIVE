@@ -1,0 +1,9 @@
+# Entwicklungsstand – AP06.9e (25.11.2026)
+
+Qualitative Schätzung, keine gemessene Fertigstellungsquote: technische Basis 80 %, erste spielbare Lebenssimulation 65 %, langfristige Gesamtidee 40 %, ausgereifte skalierbare Simulation 25 %. Die historische 50-%-Schwelle (zweiter autonomer Haushalt und Interaktion) bleibt offen. Die Prozentwerte sind nicht additiv. Die aktuellen Kurzlaufnachweise ersetzen keine mehrtägige Gesamtintegration.
+
+**Belegt:** eine kanonische Welt mit SQLite und Replay, Grundversorgung, Bewegungen, echte Handels- und Bauereignisse, private Erfahrung und freiwillige Praxis mit Zeitgewinn in früheren freien Tagesläufen, einzelne akzeptierte soziale Begegnungen und tatsächliche freiwillige Erholung. Aktuell optionale Interessenregeln im kontrollierten Integrationstest nachgewiesen. Frühere Stadtbau- und Marktbelege verwenden teilweise vorbereitete Ausgangsbedingungen; keine freie Stadtgründung ohne Automatismen bewiesen.
+
+**Offen:** neue Piloten sind nicht standardmäßig im Launcher aktiv; drei freie 60-Minuten-Referenzen und historischer 180-Minuten-Nachweis belegen keine dauerhaft autonome Gesellschaft; Interesse über mehrere Tage, Sarahs Ruhefehler, FULL, 72h pro Seed, 7 Tage, zweiter Haushalt mit eigenem Alltag, echte LLM-Provider, Mac-Browser und Lasttests. Das historische QUICK 474/474 gehört AP06.9d, die neue AP06.9e hat 10 gezielte Tests und 8 Gates bestanden.
+
+**Nächster Produktmeilenstein:** eine klar bezeichnete optionale Alpha-Testkonfiguration für eine neue isolierte Welt (kein bestehender Spielstand wird migriert); mit sämtlichen ausgewählten Lebensregeln, nachvollziehbarer UI und Schutz des alten Standardmodus. Nach Ruhefehlerbehebung und erneuter Performance-Profilierung 24h/72h je Seed, FULL, Mac-Abnahme. Danach zweiter Haushalt und reale gemeinsame Dienste als 50-%-Gate. Kein zwingendes Stadtwachstum; Entscheidungstakt nur nach messbarem Bedarf verändern.

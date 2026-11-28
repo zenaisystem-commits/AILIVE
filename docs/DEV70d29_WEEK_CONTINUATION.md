@@ -1,0 +1,7 @@
+# DEV70d29 — First Home: recurring commission offer
+
+Feature freeze. Continued the same isolated ALPHA_HOME_V1 seed 17 fixture at 2160 minutes. Clean PARTIAL_TIME_BUDGET pause at 2400/10080 minutes, 16067 journal events, 161 samples, 13 cold reopens. All 145 previous samples and checkpoint proofs match DEV70d28. Ten report tests, three livelihood tests and seven architecture/build gates passed. No active process. No runtime or dependency changes. Fixture remains outside distribution.
+
+Livelihood: 168.00 EUR cumulative income; recurring state {'archivedCompleted': 0, 'day': 2}; active commission {'acceptedAt': 2880, 'actorId': 'sarah', 'creditedMinutes': 0, 'id': 'commission-16067', 'lastCreditedAt': 2880}; available offers 0. The evidence file includes the actual renewal and acceptance events after the prior checkpoint. Acceptance is not completion; no income without verified work. Garden: 7 harvested, 7 stored, 0 consumed; produce {'lettuce': 3, 'radish': 4}. Household cash 755.60 EUR; fridge 9, depot 76, tank 68. Samples every 15 simulation minutes. Full 48h/week, live LLM and practical Mac/browser acceptance remain open. The week is a research target, not a prerequisite for the first user alpha test.
+
+Evidence: DEV70d29_RENEWAL_EVIDENCE.json, DEV70d29_WEEK_PROGRESS.json, DEV70d29_WEEK_SUMMARY.json. Continue with DEV70d23_WEEK_RUN.md; do not reset the fixture or the user world.

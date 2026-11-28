@@ -1,0 +1,7 @@
+
+> @ai-living-world/simulation@2.0.0 test:goal-pilot:compare
+> node scripts/verify-goal-pilot.mjs
+
+(node:61446) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+{"status":"PASS","model":"P5_SINGLE_RESIDENT_FOOD_GOAL_PILOT","caveat":"One seed and one resident only; the default game logic is unchanged.","baseline":{"pilotEnabled":false,"seed":17,"layout":"P07","minutes":100,"firstMealAfterMinutes":null,"finalHunger":72,"meals":0,"realFoodTaken":0,"breadStockChange":3,"confirmedPilotIntents":0,"worldVersion":851,"finalMinute":580,"verified":true,"stateHash":"f4666d7b8d6543c5e9defca3d31d5ff041342607ea7301e47e443c8227b47a57"},"pilot":{"pilotEnabled":true,"seed":17,"layout":"P07","minutes":100,"firstMealAfterMinutes":78,"finalHunger":36,"meals":1,"realFoodTaken":1,"breadStockChange":4,"confirmedPilotIntents":1,"worldVersion":868,"finalMinute":580,"verified":true,"stateHash":"48d5b6bc8d5e78e26f47265821dc1fb368e5ee97ce073aab5f289a58296b3455"}}

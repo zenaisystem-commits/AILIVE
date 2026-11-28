@@ -1,0 +1,42 @@
+
+> @ai-living-world/simulation@2.0.0 test:city-terrain
+> node --test sandbox-web/city-terrain-bridge.integration.test.mjs sandbox-web/map-expansion.test.mjs
+
+TAP version 13
+# (node:37349) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: city atelier proposes, but cannot build: canonical terrain expansion is explicit, replay-safe, navigable and repeatable
+ok 1 - city atelier proposes, but cannot build: canonical terrain expansion is explicit, replay-safe, navigable and repeatable
+  ---
+  duration_ms: 946.728509
+  type: 'test'
+  ...
+# Subtest: city terrain rejects geometry that cannot be produced safely without granting construction rights
+ok 2 - city terrain rejects geometry that cannot be produced safely without granting construction rights
+  ---
+  duration_ms: 67.48479
+  type: 'test'
+  ...
+# Subtest: historical V1 map events remain unsealed while new V2 events seal the frontier
+ok 3 - historical V1 map events remain unsealed while new V2 events seal the frontier
+  ---
+  duration_ms: 74.017058
+  type: 'test'
+  ...
+# (node:37350) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: the map accepts host-supplied bounds and a passage, without adding objects or lots
+ok 4 - the map accepts host-supplied bounds and a passage, without adding objects or lots
+  ---
+  duration_ms: 1389.78171
+  type: 'test'
+  ...
+1..4
+# tests 4
+# suites 0
+# pass 4
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1790.9275

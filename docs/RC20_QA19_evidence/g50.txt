@@ -1,0 +1,24 @@
+(node:74446) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+TAP version 13
+# Subtest: only matching outstanding future order can be delayed
+ok 1 - only matching outstanding future order can be delayed
+  ---
+  duration_ms: 2.201228
+  type: 'test'
+  ...
+# Subtest: due, late, invalid time and missing comparison cannot trigger intervention
+ok 2 - due, late, invalid time and missing comparison cannot trigger intervention
+  ---
+  duration_ms: 0.169625
+  type: 'test'
+  ...
+1..2
+# tests 2
+# suites 0
+# pass 2
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 9.123442

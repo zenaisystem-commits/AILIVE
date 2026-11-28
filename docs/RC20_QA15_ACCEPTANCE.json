@@ -1,0 +1,61 @@
+{
+  "release": "RC20 QA15",
+  "runtimeFingerprint": "7403cb82d0b7965d14963547f5b19fbbf4b6f3986192d51cfb886d8947c38ec4",
+  "regressionGroups": 127,
+  "regressionTests": 1712,
+  "extraPortAndNavigationTests": 59,
+  "extraBoundaryTests": 23,
+  "offlineMinutes": 2400,
+  "offlineTarget": 2880,
+  "events": 15892,
+  "samples": 161,
+  "checkpoints": 10,
+  "greenStatus": "PASS",
+  "greenExit": 0,
+  "admissionStatus": "INCOMPLETE",
+  "admissionExit": 143,
+  "admissionMilestone": {
+    "stage": "admitted",
+    "personId": "emil",
+    "admittedAt": 3395,
+    "sequence": 20332,
+    "arrival": {
+      "x": 77,
+      "y": 39
+    },
+    "bed": "vacant-bed",
+    "voters": [
+      "jonas",
+      "lea",
+      "mia",
+      "nora",
+      "sarah",
+      "tim"
+    ],
+    "water": {
+      "dailyDemand": 48,
+      "renewableLimit": 60,
+      "rechargePerDay": 60,
+      "extractionPerDay": 60,
+      "readyInHouse": 57,
+      "atSource": 110,
+      "dailyDeficit": 0
+    }
+  },
+  "movementProbeAccepted": [
+    "Market",
+    "FoodSupply",
+    "FoodNeeds",
+    "Workshop"
+  ],
+  "movementProbeRejected": [
+    "Construction",
+    "Visitor",
+    "Maintenance",
+    "WorkContinuation",
+    "Furnishing",
+    "FurnishingUse"
+  ],
+  "compiler": "5.8.3 available; 5.9.3 registry DNS failure",
+  "freeze": "OPEN"
+}

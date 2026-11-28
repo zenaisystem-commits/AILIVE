@@ -1,0 +1,66 @@
+(node:76830) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+TAP version 13
+# Subtest: AP06 audit rejects unknown, duplicate and invalid arguments
+ok 1 - AP06 audit rejects unknown, duplicate and invalid arguments
+  ---
+  duration_ms: 1.516241
+  type: 'test'
+  ...
+# Subtest: AP06 smoke: all six residents, no commanded practice and strict SQLite reopen
+ok 2 - AP06 smoke: all six residents, no commanded practice and strict SQLite reopen
+  ---
+  duration_ms: 1203.772046
+  type: 'test'
+  ...
+# Subtest: host diagnostic read/reset is not a world action
+ok 3 - host diagnostic read/reset is not a world action
+  ---
+  duration_ms: 648.800411
+  type: 'test'
+  ...
+# Subtest: AP06.3 curiosity is opt-in, V4-only and can reopen without migration
+ok 4 - AP06.3 curiosity is opt-in, V4-only and can reopen without migration
+  ---
+  duration_ms: 982.621703
+  type: 'test'
+  ...
+# Subtest: AP06.5 coordinated pilot retains a verified journal and trusted movement attribution
+ok 5 - AP06.5 coordinated pilot retains a verified journal and trusted movement attribution
+  ---
+  duration_ms: 1740.979951
+  type: 'test'
+  ...
+# Subtest: AP06.5b purpose-driven pilot is explicit and preserves canonical reopen
+ok 6 - AP06.5b purpose-driven pilot is explicit and preserves canonical reopen
+  ---
+  duration_ms: 1763.720335
+  type: 'test'
+  ...
+# Subtest: AP06.9 separates simulation and repeatable strict audit without changing the world
+ok 7 - AP06.9 separates simulation and repeatable strict audit without changing the world
+  ---
+  duration_ms: 4817.756938
+  type: 'test'
+  ...
+# Subtest: AP06.9 rejects paths outside generated fixture folders
+ok 8 - AP06.9 rejects paths outside generated fixture folders
+  ---
+  duration_ms: 0.496907
+  type: 'test'
+  ...
+# Subtest: AP06.9b resumes separate closed segments with identical evidence and rejects modified checkpoints
+ok 9 - AP06.9b resumes separate closed segments with identical evidence and rejects modified checkpoints
+  ---
+  duration_ms: 3515.969261
+  type: 'test'
+  ...
+1..9
+# tests 9
+# suites 0
+# pass 9
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 14730.381648

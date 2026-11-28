@@ -1,0 +1,26 @@
+
+> @ai-living-world/simulation@2.0.0 test:garden-cycle:resume
+> node --test scripts/verify-garden-cycle-resume.test.mjs
+
+TAP version 13
+# Subtest: 72h garden requirement keeps a valid short checkpoint PARTIAL and resumes same world
+ok 1 - 72h garden requirement keeps a valid short checkpoint PARTIAL and resumes same world
+  ---
+  duration_ms: 2034.355135
+  type: 'test'
+  ...
+# Subtest: full harvest proof refuses durations shorter than real two-day growth
+ok 2 - full harvest proof refuses durations shorter than real two-day growth
+  ---
+  duration_ms: 338.053545
+  type: 'test'
+  ...
+1..2
+# tests 2
+# suites 0
+# pass 2
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 2554.734162

@@ -1,0 +1,340 @@
+{
+  "source_zip": "Archiv.zip",
+  "entries": [
+    {
+      "index": 0,
+      "source": "Agent%20Image%20-%20Seamless%20tileable%20floor%20texture%20of%20dark%20walnut%20wide-plank%20flooring_%20straight%20orthograp.png",
+      "sha256": "eddeca1c9303fe206f4f5dbd58543073bfa6086656fdf72c03e4c998cf17e488",
+      "output": "render/textures/walnut-floor.png",
+      "type": "floor",
+      "size": [
+        768,
+        768
+      ],
+      "status": "ready"
+    },
+    {
+      "index": 1,
+      "source": "Agent%20Image%20-%20Seamless%20tileable%20bathroom%20floor%20texture%20of%20light%20off-white%20and%20pale%20grey-beige%20cerami.png",
+      "sha256": "a30a8a49a222453abecfd564bf0f8818c11251a2ddbe463585b41365a016ed0f",
+      "output": "render/textures/bathroom-floor.png",
+      "type": "floor",
+      "size": [
+        768,
+        768
+      ],
+      "status": "ready"
+    },
+    {
+      "index": 2,
+      "source": "p07-media-5x1.png",
+      "sha256": "e027daee425e2119ee66c49fbc0f23d7f34398f80a031f8bb393ea1645bce89b",
+      "output": "render/sprites/p08-living-media.png",
+      "type": "sprite",
+      "size": [
+        480,
+        96
+      ],
+      "status": "ready_existing_alpha"
+    },
+    {
+      "index": 3,
+      "source": "Agent%20Image%20-%20Single%20mature%20deciduous%20tree%20seen%20from%20directly%20above%20a%20round_%20dense_%20full%20canopy%20of%20l.png",
+      "sha256": "ccb58130698e3d8906e3cf2ceba30a85d5ff66e2b1dada696160096e239a4693",
+      "output": "render/sprites/p08-yard-tree.png",
+      "type": "sprite",
+      "size": [
+        96,
+        96
+      ],
+      "mask": {
+        "background": [
+          254,
+          30,
+          251
+        ],
+        "threshold": 43,
+        "source_bounds": [
+          138,
+          133,
+          1897,
+          1916
+        ]
+      },
+      "transparentFraction": 0.3693576388888889,
+      "status": "ready"
+    },
+    {
+      "index": 6,
+      "source": "Agent%20Image%20-%20Single%20round%20village%20courtyard%20well%20seen%20from%20directly%20above%20thick%20ring%20of%20light%20grey.png",
+      "sha256": "bca5ed07b53d0d8a5a2701e72daf6e88ab81df4414173bb58974257acf220ec1",
+      "output": "render/sprites/p08-yard-well.png",
+      "type": "sprite",
+      "size": [
+        192,
+        192
+      ],
+      "mask": {
+        "background": [
+          252,
+          55,
+          253
+        ],
+        "threshold": 43,
+        "source_bounds": [
+          150,
+          158,
+          1898,
+          1894
+        ]
+      },
+      "transparentFraction": 0.3408474392361111,
+      "status": "ready"
+    },
+    {
+      "index": 8,
+      "source": "Agent%20Image%20-%20Single%20long%20raised%20garden%20bed_%20exactly%203%20to%201%20length-to-width%20proportion_%20framed%20by%20we.png",
+      "sha256": "db6161cf28f6d7ab46a27eee22e20d0933f4746097c2507a29cbe2a24e6a3a44",
+      "output": "render/sprites/p08-yard-gardenbed.png",
+      "type": "sprite",
+      "size": [
+        576,
+        192
+      ],
+      "mask": {
+        "background": [
+          252,
+          3,
+          249
+        ],
+        "threshold": 43,
+        "source_bounds": [
+          100,
+          254,
+          3078,
+          1084
+        ]
+      },
+      "transparentFraction": 0.3536060474537037,
+      "status": "ready"
+    },
+    {
+      "index": 9,
+      "source": "Agent%20Image%20-%20Single%20very%20long_%20narrow%20modern%20rectangular%20coffee%20table_%20exactly%203%20to%201%20length-to-wid.png",
+      "sha256": "30c838d268140db7fbab5a143b6714cdb8f99e3b8995496c66f2b99d1022bd5a",
+      "output": "render/sprites/p08-living-coffee.png",
+      "type": "sprite",
+      "size": [
+        288,
+        96
+      ],
+      "mask": {
+        "background": [
+          250,
+          46,
+          242
+        ],
+        "threshold": 43,
+        "source_bounds": [
+          97,
+          189,
+          3071,
+          1155
+        ]
+      },
+      "transparentFraction": 0.2009548611111111,
+      "status": "ready"
+    },
+    {
+      "index": 10,
+      "source": "Agent%20Image%20-%20Single%20freestanding%20modern%20coat%20rack%20seen%20from%20directly%20above%20a%20round%20dark%20walnut%20base.png",
+      "sha256": "8609db247a22635d969114f551ee218a4a090945e736c2ec460b5df68b7c6c3e",
+      "output": "render/sprites/p08-entrance-coatrack.png",
+      "type": "sprite",
+      "size": [
+        96,
+        96
+      ],
+      "mask": {
+        "background": [
+          253,
+          2,
+          245
+        ],
+        "threshold": 43,
+        "source_bounds": [
+          446,
+          357,
+          1600,
+          1692
+        ]
+      },
+      "transparentFraction": 0.4959852430555556,
+      "status": "ready"
+    },
+    {
+      "index": 11,
+      "source": "Agent%20Image%20-%20Single%20modern%20round%20bar%20stool%20with%20a%20light%20oak%20wooden%20seat%20and%20thin%20matte%20black%20metal.png",
+      "sha256": "4b6a06f909a85acd8ee6301a44f78d3890be0297b5362be17333f9985379de39",
+      "output": "render/sprites/p08-kitchen-stool.png",
+      "type": "sprite",
+      "size": [
+        96,
+        96
+      ],
+      "mask": {
+        "background": [
+          253,
+          59,
+          252
+        ],
+        "threshold": 43,
+        "source_bounds": [
+          280,
+          280,
+          1769,
+          1769
+        ]
+      },
+      "transparentFraction": 0.3445095486111111,
+      "status": "ready"
+    },
+    {
+      "index": 12,
+      "source": "Agent_Image_-_Single_modern_square_armchair_with_rounded_corners__upholstered_in_warm_terracotta_bou.png",
+      "sha256": "7bcd719e9f826de029c0517c78ca5252e059151b684cd90ceae6c1db9cf2a1fe",
+      "output": "render/sprites/p08-living-armchair.png",
+      "type": "sprite",
+      "size": [
+        96,
+        96
+      ],
+      "mask": {
+        "background": [
+          232,
+          72,
+          215
+        ],
+        "threshold": 43,
+        "source_bounds": [
+          293,
+          296,
+          1755,
+          1735
+        ]
+      },
+      "transparentFraction": 0.22645399305555555,
+      "status": "ready"
+    },
+    {
+      "index": 13,
+      "source": "Agent_Image_-_Single_modern_double_bed_with_23_proportions__made_up_with_a_soft_sage-green_linen_duv.png",
+      "sha256": "bdc78a6a7ceb900519a3040bbaecc08596e0b7a3d59e409bb1fff70e8237caac",
+      "output": "render/sprites/p08-vacant-bed.png",
+      "type": "sprite",
+      "size": [
+        192,
+        288
+      ],
+      "mask": {
+        "background": [
+          177,
+          70,
+          124
+        ],
+        "threshold": 21,
+        "source_bounds": [
+          196,
+          527,
+          1504,
+          2023
+        ]
+      },
+      "transparentFraction": 0.4239366319444444,
+      "status": "ready"
+    },
+    {
+      "index": 14,
+      "source": "Agent_Image_-_Single_round_stainless_steel_and_matte_graphite_kitchen_water_tank_seen_from_above_cir.png",
+      "sha256": "9673ba92b82e4311edcf738970586d03672d06e7a8476e460099ee479c1d68fa",
+      "output": "render/sprites/p08-kitchen-tank.png",
+      "type": "sprite",
+      "size": [
+        96,
+        96
+      ],
+      "mask": {
+        "background": [
+          253,
+          2,
+          252
+        ],
+        "threshold": 43,
+        "source_bounds": [
+          223,
+          224,
+          1826,
+          1952
+        ]
+      },
+      "transparentFraction": 0.4074435763888889,
+      "status": "ready"
+    },
+    {
+      "index": 15,
+      "source": "Agent%20Image%20-%20Single%20extremely%20long_%20thin%20low%20media%20console_%20exactly%205%20to%201%20length-to-depth%20proporti.png",
+      "sha256": "934dcf64a2c19c6b9c656f2664b270329ced465e97271dc1e239b3a0c2d737d0",
+      "output": "docs/asset-sources/p08-living-media-alt.png",
+      "type": "sprite",
+      "size": [
+        480,
+        96
+      ],
+      "mask": {
+        "background": [
+          252,
+          3,
+          249
+        ],
+        "threshold": 43,
+        "source_bounds": [
+          136,
+          251,
+          3031,
+          1091
+        ]
+      },
+      "transparentFraction": 0.45245225694444446,
+      "status": "alternative_not_runtime"
+    },
+    {
+      "index": 16,
+      "source": "Agent%20Image%20-%20Single%20small%20modern%20entryway%20bench_%20square_%20light%20oak%20slatted%20seat%20with%20a%20thin%20black%20m.png",
+      "sha256": "8813bbf572b1a27aa7ab02447ccd06419a21c92e25a71512dc624109c391dbeb",
+      "output": "render/sprites/p08-entrance-bench.png",
+      "type": "sprite",
+      "size": [
+        96,
+        96
+      ],
+      "mask": {
+        "background": [
+          236,
+          61,
+          229
+        ],
+        "threshold": 43,
+        "source_bounds": [
+          576,
+          616,
+          1443,
+          1432
+        ]
+      },
+      "transparentFraction": 0.2710503472222222,
+      "status": "ready"
+    }
+  ],
+  "authoringPixelsPerTile": 96,
+  "productionNotes": "Cosmetic only; never changes world state or geometry. Damaged input textures are excluded."
+}

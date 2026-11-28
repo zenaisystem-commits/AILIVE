@@ -1,0 +1,16 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {previewDailyTaskPlanning as preview} from './daily-task-planning.mjs';
+import {forecastTaskWindow} from './task-feasibility.mjs';
+const base={hunger:40,bladder:10,hygiene:95,energy:85,stress:15,recoveryRequired:false,mealAvailable:true,collection:80,delivery:79,returnCost:10,leaseRemaining:120};
+const p=(x={})=>preview({...base,...x});
+test('fixed offsets use same lease and do not credit wait as recovery',()=>{const r=p();assert.equal(r.status,'SCENARIOS_ONLY');assert.deepEqual(r.alternatives.map(a=>a.collectionAt),[80,95,110]);assert.deepEqual(r.alternatives.map(a=>a.leaseSlack),[40,25,10]);assert.deepEqual(r.alternatives.map(a=>a.delayedCollectionAt),[100,115,130]);assert.deepEqual(r.alternatives.map(a=>a.returnAt),[169,184,199]);assert.equal(r.alternatives[1].kind,'WAIT_WITHOUT_CONFIRMED_RELIEF');assert.equal(r.reserves.travel.segments.at(-1).elapsed,169);});
+test('delay cannot silently renew collection lease',()=>{const r=p({leaseRemaining:95});assert.ok(r.alternatives[1].flags.includes('COLLECTION_LEASE_AT_RISK'));assert.ok(r.alternatives[2].flags.includes('COLLECTION_LEASE_AT_RISK'));});
+test('need exposure is monotone under extra waiting without relief',()=>{const r=p({bladder:61,hunger:71,hygiene:50});for(const f of r.alternatives[0].flags)assert.ok(r.alternatives[2].flags.includes(f));});
+test('care must be confirmed before reassessment, no guessed duration or release',()=>{const r=p({bladder:72,hygiene:44});assert.deepEqual(r.conditional,[{kind:'REASSESS_AFTER_CONFIRMED_CARE',status:'REQUIRES_FRESH_EVIDENCE',duration:null,mayReleaseAssignment:false}]);});
+test('food, care and recovery remain separate alternatives',()=>{const r=p({hunger:78,mealAvailable:false,careActive:true,recoveryRequired:true});assert.deepEqual(r.conditional.map(c=>c.kind),['REASSESS_AFTER_CONFIRMED_CARE','REASSESS_AFTER_CONFIRMED_FOOD','REASSESS_AFTER_CONFIRMED_RECOVERY']);assert.ok(r.alternatives.every(a=>a.flags.includes('NO_CURRENT_MEAL')));});
+test('missing facts stay unknown',()=>{for(const bad of [{collection:null},{hunger:undefined},{leaseRemaining:-1},{energy:NaN}])assert.equal(p(bad).status,'UNKNOWN');});
+test('current forecast unchanged for zero offset',()=>{assert.deepEqual(forecastTaskWindow(base),forecastTaskWindow({...base,startDelay:0}));});
+test('invalid delay fails closed',()=>{for(const d of [-1,1.5,Infinity,null])assert.equal(forecastTaskWindow({...base,startDelay:d}).status,'UNKNOWN');});
+test('preview is pure and deterministic',()=>{const input=structuredClone(base);Object.freeze(input);assert.deepEqual(preview(input),preview(input));assert.deepEqual(input,base);});
+test('risk of collecting after deadline is not confused with delivery after deadline',()=>{const r=p({collection:20,delivery:200,leaseRemaining:60});assert.ok(r.alternatives.every(a=>!a.flags.includes('COLLECTION_LEASE_AT_RISK')));});

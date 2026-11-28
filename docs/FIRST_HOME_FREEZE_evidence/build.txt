@@ -1,0 +1,2 @@
+Version 5.8.3
+Fresh 5.8.3 build byte-identical to shipped dist

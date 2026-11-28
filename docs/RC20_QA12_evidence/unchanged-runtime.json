@@ -1,0 +1,10 @@
+{
+  "qa11Entries": 2098,
+  "changedEntries": [
+    "AI_Living_World/simulation/sandbox-web/delivery-delay.test.mjs",
+    "AI_Living_World/simulation/sandbox-web/food-supply-priority.test.mjs"
+  ],
+  "codeFingerprint": "7403cb82d0b7965d14963547f5b19fbbf4b6f3986192d51cfb886d8947c38ec4",
+  "preservedSamples": 33,
+  "preservedCheckpoints": 2
+}

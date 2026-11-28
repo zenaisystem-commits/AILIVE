@@ -1,0 +1,19 @@
+
+> @ai-living-world/simulation@2.0.0 test:city-civic:freerun
+> node --test --test-name-pattern='offline residents autonomously' sandbox-web/city-civic-autonomy.integration.test.mjs
+
+TAP version 13
+# (node:62403) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# civic-progress 0 {"built":false}
+# civic-progress 180 {"built":false}
+# civic-progress 360 {"built":false,"active":"yard-tool-shed-v1","status":"ASSIGNED","work":0}
+# civic-progress 540 {"built":false,"active":"yard-tool-shed-v1","status":"WORKING","work":98}
+# civic-progress 720 {"built":true,"active":"courtyard-market-stall-v1","status":"ORDERED","work":0}
+# civic-progress 900 {"built":true,"active":"courtyard-market-stall-v1","status":"PAUSED","work":0}
+# civic-progress 1080 {"built":true,"active":"courtyard-market-stall-v1","status":"PAUSED","work":0}
+# civic-progress 1260 {"built":true,"active":"courtyard-market-stall-v1","status":"PAUSED","work":0}
+# civic-progress 1440 {"built":true,"active":"courtyard-market-stall-v1","status":"WORKING","work":4}
+# civic-progress 1620 {"built":true,"active":"courtyard-market-stall-v1","status":"ASSIGNED","work":124}
+# civic-progress 1800 {"built":true,"active":"courtyard-market-stall-v1","status":"COMPLETED","work":150}
+# civic-progress 1980 {"built":true,"active":"courtyard-market-stall-v1","status":"COMPLETED","work":150}

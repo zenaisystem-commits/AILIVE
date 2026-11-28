@@ -1,0 +1,4 @@
+
+> @ai-living-world/simulation@2.0.0 build
+> tsc --project tsconfig.json
+

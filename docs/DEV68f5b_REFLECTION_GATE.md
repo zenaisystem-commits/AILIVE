@@ -1,0 +1,14 @@
+# DEV68f5b – Reflective Strategy Formation
+
+## Scope and authority
+The existing actor-owned experience projection now recognizes namespaced recipe IDs (e.g. `assembly:candle-set`), fixing a V5a filter defect. `practice-reflection.mjs` derives a read-only, revisable hypothesis from that trusted projection; not a second memory, persisted belief, skill grant, trait update, or action selector. No external model needed. The host projection is trusted input, not an authentication mechanism for arbitrary caller-created records. The research trace is developer-only, not shared NPC knowledge. Standard dispatch and all core modules unchanged.
+
+## Experimental policy V1
+- Separate exact recipe and remembered context, never pool different actors, recipes or contexts. Context is a coarse location, not proof of identical conditions. A completion only proves a completed practice episode; a cancellation does not prove inability or reveal cause.
+- Count at most one observation per simulated minute in each group; opposed outcomes at the same minute remain ambiguous. Retain evidence IDs. Conflicting projected sources suppress provisional conclusions. No evidence means no hypothesis, not failure.
+- Use up to eight practice episodes from bounded owner recall, maximum age seven days. Weights 3 for age below one day, 2 below three days, 1 thereafter. Two latest distinct minutes with the same outcome and absolute weighted margin >=3 in that direction permit only a PROVISIONAL strategy. Recent opposite evidence suspends it; later evidence can restore or reverse it. Age can weaken a hypothesis without inventing new events. No probabilities or causal certainty inferred. All thresholds are experimental.
+- Strategies: KEEP_OPEN; CONSIDER_REPEAT_WHEN_ELIGIBLE; REVIEW_BEFORE_RETRY. No new action, cancellation, skill, retry rule, global resource or authority. Existing meal and workshop policies remain independently unchanged. Limited coverage/saturation propagated; older omitted evidence may change conclusions.
+- `--practice-reflection-trace` in isolated research free-run computes from the same individual experience snapshot and verifies identical output on cold reopen. No change to normal UI or default choices.
+
+## Validation and next gate
+See `DEV68f5b_REFLECTION_PROOF.json` for actual test and run results. Reversal, time fading and ambiguity tested with controlled input fixtures; real house-workbench test observes an actual private completed recipe and no premature conclusion. No autonomous changed behavior or real multi-episode reversal claimed. Next: measure repeated canonical outcomes under representative contexts, then an isolated opt-in, bounded preference in existing opportunity evaluation; preserve safety, availability, recipe caps and existing learning. Personality-dependent interpretation and trait development remain separate subsequent gates. Longrun, multiseed, QUICK/FULL, GUI/Mac and GitHub open.

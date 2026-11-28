@@ -1,0 +1,70 @@
+TAP version 13
+# Subtest: fixed offsets use same lease and do not credit wait as recovery
+ok 1 - fixed offsets use same lease and do not credit wait as recovery
+  ---
+  duration_ms: 4.291979
+  type: 'test'
+  ...
+# Subtest: delay cannot silently renew collection lease
+ok 2 - delay cannot silently renew collection lease
+  ---
+  duration_ms: 19.724622
+  type: 'test'
+  ...
+# Subtest: need exposure is monotone under extra waiting without relief
+ok 3 - need exposure is monotone under extra waiting without relief
+  ---
+  duration_ms: 0.992414
+  type: 'test'
+  ...
+# Subtest: care must be confirmed before reassessment, no guessed duration or release
+ok 4 - care must be confirmed before reassessment, no guessed duration or release
+  ---
+  duration_ms: 0.42517
+  type: 'test'
+  ...
+# Subtest: food, care and recovery remain separate alternatives
+ok 5 - food, care and recovery remain separate alternatives
+  ---
+  duration_ms: 0.341494
+  type: 'test'
+  ...
+# Subtest: missing facts stay unknown
+ok 6 - missing facts stay unknown
+  ---
+  duration_ms: 0.205229
+  type: 'test'
+  ...
+# Subtest: current forecast unchanged for zero offset
+ok 7 - current forecast unchanged for zero offset
+  ---
+  duration_ms: 0.317238
+  type: 'test'
+  ...
+# Subtest: invalid delay fails closed
+ok 8 - invalid delay fails closed
+  ---
+  duration_ms: 0.155084
+  type: 'test'
+  ...
+# Subtest: preview is pure and deterministic
+ok 9 - preview is pure and deterministic
+  ---
+  duration_ms: 1.219385
+  type: 'test'
+  ...
+# Subtest: risk of collecting after deadline is not confused with delivery after deadline
+ok 10 - risk of collecting after deadline is not confused with delivery after deadline
+  ---
+  duration_ms: 0.621505
+  type: 'test'
+  ...
+1..10
+# tests 10
+# suites 0
+# pass 10
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 50.317066

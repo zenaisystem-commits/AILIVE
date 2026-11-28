@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "authority": "READ_ONLY_NO_WORLD_WRITES",
+  "source": "CANONICAL_DOMAIN_LIFE_HISTORY",
+  "permittedEvidence": ["LIFE_EAT_COMPLETED"],
+  "minimumDistinctSuccessfulMeals": 2,
+  "maxAgeMinutes": 2880,
+  "defaultNewMode": "OFF",
+  "noNewActions": true,
+  "strategies": [
+    {
+      "id": "CONSERVE_STRONGER_FOOD",
+      "owner": "simulation/sandbox-web/resident-food-policy.mjs",
+      "candidateActions": ["LIFE_EAT", "LIFE_TAKE"],
+      "policy": "simulation/sandbox-web/meal-strategy-learning.mjs",
+      "authority": "EXISTING_DOMAIN_PREPARE_APPLY"
+    },
+    {
+      "id": "LOWER_PURCHASE_PRICE",
+      "owner": "simulation/sandbox-web/local-market-policy.mjs",
+      "candidateActions": ["MARKET_BUY"],
+      "policy": "simulation/sandbox-web/meal-strategy-learning.mjs",
+      "authority": "EXISTING_DOMAIN_PREPARE_APPLY"
+    }
+  ],
+  "invariants": [
+    "ACTOR_SCOPED_CANONICAL_OUTCOMES_ONLY",
+    "CONTRARY_RESULT_INVALIDATES_PREFERENCE",
+    "UNDERLYING_ACTIONS_UNCHANGED",
+    "RESOURCE_AND_HUNGER_SAFETY_BEFORE_EVIDENCE",
+    "REPLAY_FROM_WORLD_JOURNAL",
+    "READ_ONLY_STRATEGY_PROJECTION"
+  ]
+}

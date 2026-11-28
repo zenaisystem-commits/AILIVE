@@ -1,0 +1,555 @@
+TAP version 13
+# Subtest: config
+    # Subtest: resolves API key only from environment
+    ok 1 - resolves API key only from environment
+      ---
+      duration_ms: 3.88792
+      type: 'test'
+      ...
+    # Subtest: sanitizes sensitive patterns
+    ok 2 - sanitizes sensitive patterns
+      ---
+      duration_ms: 0.598431
+      type: 'test'
+      ...
+    # Subtest: has correct model pricing
+    ok 3 - has correct model pricing
+      ---
+      duration_ms: 0.15937
+      type: 'test'
+      ...
+    1..3
+ok 1 - config
+  ---
+  duration_ms: 5.611424
+  type: 'suite'
+  ...
+# Subtest: CostManager
+    # Subtest: starts with full budget
+    ok 1 - starts with full budget
+      ---
+      duration_ms: 0.269195
+      type: 'test'
+      ...
+    # Subtest: reserves budget before API call
+    ok 2 - reserves budget before API call
+      ---
+      duration_ms: 0.473322
+      type: 'test'
+      ...
+    # Subtest: rejects reservation when budget insufficient
+    ok 3 - rejects reservation when budget insufficient
+      ---
+      duration_ms: 0.103386
+      type: 'test'
+      ...
+    # Subtest: settles reservation with actual usage
+    ok 4 - settles reservation with actual usage
+      ---
+      duration_ms: 0.295614
+      type: 'test'
+      ...
+    # Subtest: cancels reservation without spending
+    ok 5 - cancels reservation without spending
+      ---
+      duration_ms: 0.231098
+      type: 'test'
+      ...
+    # Subtest: hard-stops at $2.00 budget
+    ok 6 - hard-stops at $2.00 budget
+      ---
+      duration_ms: 0.19263
+      type: 'test'
+      ...
+    # Subtest: tracks model statistics accurately
+    ok 7 - tracks model statistics accurately
+      ---
+      duration_ms: 5.860835
+      type: 'test'
+      ...
+    # Subtest: produces a correct report
+    ok 8 - produces a correct report
+      ---
+      duration_ms: 0.266551
+      type: 'test'
+      ...
+    1..8
+ok 2 - CostManager
+  ---
+  duration_ms: 8.136449
+  type: 'suite'
+  ...
+# Subtest: ModelRouter
+    # Subtest: prefers local solutions for deterministic tasks
+    ok 1 - prefers local solutions for deterministic tasks
+      ---
+      duration_ms: 0.256226
+      type: 'test'
+      ...
+    # Subtest: selects cheapest capable model for simple API tasks
+    ok 2 - selects cheapest capable model for simple API tasks
+      ---
+      duration_ms: 0.247983
+      type: 'test'
+      ...
+    # Subtest: selects stronger model for complex tasks
+    ok 3 - selects stronger model for complex tasks
+      ---
+      duration_ms: 0.120972
+      type: 'test'
+      ...
+    # Subtest: reports budget exhaustion
+    ok 4 - reports budget exhaustion
+      ---
+      duration_ms: 0.072549
+      type: 'test'
+      ...
+    # Subtest: incorporates success history into scoring
+    ok 5 - incorporates success history into scoring
+      ---
+      duration_ms: 0.170236
+      type: 'test'
+      ...
+    1..5
+ok 3 - ModelRouter
+  ---
+  duration_ms: 1.071693
+  type: 'suite'
+  ...
+# Subtest: discovery
+    # Subtest: discovers project blocks and test commands
+    ok 1 - discovers project blocks and test commands
+      ---
+      duration_ms: 35.63424
+      type: 'test'
+      ...
+    1..1
+ok 4 - discovery
+  ---
+  duration_ms: 35.723345
+  type: 'suite'
+  ...
+# Subtest: Verifier
+    # Subtest: passes architecture check on clean project
+    ok 1 - passes architecture check on clean project
+      ---
+      duration_ms: 389.290155
+      type: 'test'
+      ...
+    # Subtest: passes build fingerprint check
+    ok 2 - passes build fingerprint check
+      ---
+      duration_ms: 183.083454
+      type: 'test'
+      ...
+    # Subtest: rejects suspicious test paths
+    ok 3 - rejects suspicious test paths
+      ---
+      duration_ms: 0.191267
+      type: 'test'
+      ...
+    1..3
+ok 5 - Verifier
+  ---
+  duration_ms: 572.819448
+  type: 'suite'
+  ...
+# Subtest: RadiumClient
+    # Subtest: reports unavailable when no API key
+    ok 1 - reports unavailable when no API key
+      ---
+      duration_ms: 0.162074
+      type: 'test'
+      ...
+    # Subtest: throws on unknown model
+    ok 2 - throws on unknown model
+      ---
+      duration_ms: 0.90458
+      type: 'test'
+      ...
+    1..2
+ok 6 - RadiumClient
+  ---
+  duration_ms: 1.170169
+  type: 'suite'
+  ...
+# Subtest: missing isolation does not execute anything
+ok 7 - missing isolation does not execute anything
+  ---
+  duration_ms: 1.126535
+  type: 'test'
+  ...
+# Subtest: only local pinned image and exact target allowed
+ok 8 - only local pinned image and exact target allowed
+  ---
+  duration_ms: 0.641886
+  type: 'test'
+  ...
+# Subtest: source and candidate fingerprints checked before Docker invocation
+ok 9 - source and candidate fingerprints checked before Docker invocation
+  ---
+  duration_ms: 0.302425
+  type: 'test'
+  ...
+# Subtest: baseline and candidate compared in two isolated trials, no automatic approval
+ok 10 - baseline and candidate compared in two isolated trials, no automatic approval
+  ---
+  duration_ms: 696.08669
+  type: 'test'
+  ...
+# Subtest: baseline failure prevents candidate execution
+ok 11 - baseline failure prevents candidate execution
+  ---
+  duration_ms: 288.762988
+  type: 'test'
+  ...
+# Subtest: candidate failure and timeout distinguished; cleanup attempted
+ok 12 - candidate failure and timeout distinguished; cleanup attempted
+  ---
+  duration_ms: 544.499536
+  type: 'test'
+  ...
+# Subtest: fixed commands reject arbitrary plans
+ok 13 - fixed commands reject arbitrary plans
+  ---
+  duration_ms: 0.640583
+  type: 'test'
+  ...
+# Subtest: snapshot skips runtime state and credentials; rejects symlinks
+ok 14 - snapshot skips runtime state and credentials; rejects symlinks
+  ---
+  duration_ms: 2.571957
+  type: 'test'
+  ...
+# Subtest: zero exit without a complete TAP summary cannot be treated as a pass
+ok 15 - zero exit without a complete TAP summary cannot be treated as a pass
+  ---
+  duration_ms: 0.328434
+  type: 'test'
+  ...
+# Subtest: trusted incident scenario compared separately from regression; working guard is not a reproduced bug
+ok 16 - trusted incident scenario compared separately from regression; working guard is not a reproduced bug
+  ---
+  duration_ms: 193.545945
+  type: 'test'
+  ...
+# Subtest: synthetic failure then pass stays review-only; invalid or incomplete incident result does not greenlight
+ok 17 - synthetic failure then pass stays review-only; invalid or incomplete incident result does not greenlight
+  ---
+  duration_ms: 363.114009
+  type: 'test'
+  ...
+# [Coding-Agent] HIGH_HUNGER: LOCAL_OBSERVATION
+# [Coding-Agent] HEARTBEAT_TIMEOUT: REQUEST_RESERVED
+# [Coding-Agent] HEARTBEAT_TIMEOUT: REVIEW_REQUIRED
+# [Coding-Agent] HEARTBEAT_TIMEOUT: REVIEW_REQUIRED
+# [Coding-Agent] HEARTBEAT_TIMEOUT: REQUEST_RESERVED
+# [Coding-Agent] HEARTBEAT_TIMEOUT: REVIEW_REQUIRED
+# [Coding-Agent] HEARTBEAT_TIMEOUT: REVIEW_REQUIRED
+# [Coding-Agent] HEARTBEAT_TIMEOUT: DUPLICATE_SOURCE_INCIDENT
+# [Coding-Agent] HEARTBEAT_TIMEOUT: BUDGET_EXHAUSTED
+# [Coding-Agent] HEARTBEAT_TIMEOUT: REQUEST_RESERVED
+# [Coding-Agent] HEARTBEAT_TIMEOUT: INVESTIGATION_FAILED
+# [Coding-Agent] HEARTBEAT_TIMEOUT: DUPLICATE_SOURCE_INCIDENT
+# [Coding-Agent] HEARTBEAT_TIMEOUT: REQUEST_RESERVED
+# [Coding-Agent] HEARTBEAT_TIMEOUT: SYNTAX_REJECTED
+# [Coding-Agent] HEARTBEAT_TIMEOUT: INVESTIGATION_FAILED
+# Externer Beobachtungswächter: /tmp/alw-dev-agent-W0hs5Q/logs/alpha-watchdog/run-5CyoY4
+# Subtest: life signals recorded locally; no model calls and unknown codes ignored
+ok 18 - life signals recorded locally; no model calls and unknown codes ignored
+  ---
+  duration_ms: 45.085844
+  type: 'test'
+  ...
+# Subtest: technical evidence creates inert exact-anchor proposal and does not change source
+ok 19 - technical evidence creates inert exact-anchor proposal and does not change source
+  ---
+  duration_ms: 154.763644
+  type: 'test'
+  ...
+# Subtest: restart deduplicates source incident and persists reservation
+ok 20 - restart deduplicates source incident and persists reservation
+  ---
+  duration_ms: 178.026711
+  type: 'test'
+  ...
+# Subtest: budget blocked before external call, no implicit fallback
+ok 21 - budget blocked before external call, no implicit fallback
+  ---
+  duration_ms: 4.245062
+  type: 'test'
+  ...
+# Subtest: failed request still reserves budget and is not retried after restart
+ok 22 - failed request still reserves budget and is not retried after restart
+  ---
+  duration_ms: 15.931283
+  type: 'test'
+  ...
+# Subtest: invalid syntax is rejected and no candidate saved
+ok 23 - invalid syntax is rejected and no candidate saved
+  ---
+  duration_ms: 90.271988
+  type: 'test'
+  ...
+# Subtest: ambiguous anchor rejected and model may decline edit
+ok 24 - ambiguous anchor rejected and model may decline edit
+  ---
+  duration_ms: 0.467883
+  type: 'test'
+  ...
+# Subtest: corrupt budget fails closed
+ok 25 - corrupt budget fails closed
+  ---
+  duration_ms: 4.870883
+  type: 'test'
+  ...
+# [Coding-Agent] HEARTBEAT_TIMEOUT: REQUEST_RESERVED
+# [Coding-Agent] HEARTBEAT_TIMEOUT: ANALYSIS_ONLY
+# [Coding-Agent] HEARTBEAT_TIMEOUT: REQUEST_RESERVED
+# [Coding-Agent] HEARTBEAT_TIMEOUT: REVIEW_REQUIRED
+# [Coding-Agent] HEARTBEAT_TIMEOUT: REVIEW_REQUIRED
+# [Coding-Agent] HEARTBEAT_TIMEOUT: REQUEST_RESERVED
+# [Coding-Agent] HEARTBEAT_TIMEOUT: REVIEW_REQUIRED
+# [Coding-Agent] HEARTBEAT_TIMEOUT: REVIEW_REQUIRED
+# Subtest: real supervisor forwards live warning and terminal failure; sidecar receives no Gemini key
+ok 26 - real supervisor forwards live warning and terminal failure; sidecar receives no Gemini key
+  ---
+  duration_ms: 289.14268
+  type: 'test'
+  ...
+# Subtest: Radium-compatible HTTP request uses only typed evidence and selected source
+ok 27 - Radium-compatible HTTP request uses only typed evidence and selected source
+  ---
+  duration_ms: 16.135841
+  type: 'test'
+  ...
+# Subtest: opt-in verifier receives inert candidate; proposal persists and remains review-only
+ok 28 - opt-in verifier receives inert candidate; proposal persists and remains review-only
+  ---
+  duration_ms: 130.580865
+  type: 'test'
+  ...
+# Subtest: review bundle retains exact original and candidate fingerprints without installing or approving
+ok 29 - review bundle retains exact original and candidate fingerprints without installing or approving
+  ---
+  duration_ms: 76.758489
+  type: 'test'
+  ...
+# [Coding-Agent] HEARTBEAT_TIMEOUT: REQUEST_RESERVED
+# [Coding-Agent] HEARTBEAT_TIMEOUT: REQUEST_RESERVED
+# [Coding-Agent] HEARTBEAT_TIMEOUT: REQUEST_RESERVED
+# [Coding-Agent] HEARTBEAT_TIMEOUT: REVIEW_REQUIRED
+# [Coding-Agent] HEARTBEAT_TIMEOUT: REVIEW_REQUIRED
+# [Coding-Agent] HEARTBEAT_TIMEOUT: REQUEST_RESERVED
+# [Coding-Agent] HEARTBEAT_TIMEOUT: REQUEST_RESERVED
+# [Coding-Agent] HEARTBEAT_TIMEOUT: ANALYSIS_ONLY
+# [Coding-Agent] HEARTBEAT_TIMEOUT: DUPLICATE_SOURCE_INCIDENT
+# [Coding-Agent] HEARTBEAT_TIMEOUT: REQUEST_RESERVED
+# [Coding-Agent] HEARTBEAT_TIMEOUT: REQUEST_RESERVED
+# [Coding-Agent] HEARTBEAT_TIMEOUT: ANALYSIS_ONLY
+# [Coding-Agent] HEARTBEAT_TIMEOUT: REQUEST_RESERVED
+# [Coding-Agent] HEARTBEAT_TIMEOUT: INVESTIGATION_FAILED
+# [Coding-Agent] HEARTBEAT_TIMEOUT: REQUEST_RESERVED
+# [Coding-Agent] HEARTBEAT_TIMEOUT: INVESTIGATION_FAILED
+# [Coding-Agent] HEARTBEAT_TIMEOUT: REQUEST_RESERVED
+# [Coding-Agent] HEARTBEAT_TIMEOUT: INVESTIGATION_FAILED
+# [Coding-Agent] HEARTBEAT_TIMEOUT: REQUEST_RESERVED
+# [Coding-Agent] HEARTBEAT_TIMEOUT: INVESTIGATION_FAILED
+# [Coding-Agent] HEARTBEAT_TIMEOUT: REQUEST_RESERVED
+# [Coding-Agent] HEARTBEAT_TIMEOUT: INVESTIGATION_FAILED
+# [Coding-Agent] HEARTBEAT_TIMEOUT: REQUEST_RESERVED
+# [Coding-Agent] HEARTBEAT_TIMEOUT: INVESTIGATION_FAILED
+# [Coding-Agent] HEARTBEAT_TIMEOUT: REQUEST_RESERVED
+# [Coding-Agent] HEARTBEAT_TIMEOUT: INVESTIGATION_FAILED
+# [Coding-Agent] HEARTBEAT_TIMEOUT: REQUEST_RESERVED
+# [Coding-Agent] HEARTBEAT_TIMEOUT: BUDGET_EXHAUSTED
+# [Coding-Agent] HEARTBEAT_TIMEOUT: REQUEST_RESERVED
+# [Coding-Agent] HEARTBEAT_TIMEOUT: REQUEST_RESERVED
+# [Coding-Agent] HEARTBEAT_TIMEOUT: REQUEST_RESERVED
+# [Coding-Agent] HEARTBEAT_TIMEOUT: INVESTIGATION_ROUND_LIMIT
+# [Coding-Agent] HEARTBEAT_TIMEOUT: REQUEST_RESERVED
+# [Coding-Agent] HEARTBEAT_TIMEOUT: REQUEST_RESERVED
+# [Coding-Agent] HEARTBEAT_TIMEOUT: INVESTIGATION_FAILED
+# [Coding-Agent] HEARTBEAT_TIMEOUT: REQUEST_RESERVED
+# [Coding-Agent] HEARTBEAT_TIMEOUT: INVESTIGATION_FAILED
+# [Coding-Agent] HEARTBEAT_TIMEOUT: REQUEST_RESERVED
+# [Coding-Agent] HEARTBEAT_TIMEOUT: REQUEST_RESERVED
+# [Coding-Agent] HEARTBEAT_TIMEOUT: INVESTIGATION_FAILED
+# [Coding-Agent] HEARTBEAT_TIMEOUT: REQUEST_RESERVED
+# [Coding-Agent] HEARTBEAT_TIMEOUT: REQUEST_RESERVED
+# [Coding-Agent] HEARTBEAT_TIMEOUT: ANALYSIS_ONLY
+# [Coding-Agent] HEARTBEAT_TIMEOUT: DUPLICATE_SOURCE_INCIDENT
+# Subtest: model independently requests two further sources in successive rounds and proposes edit outside initial shortlist
+ok 30 - model independently requests two further sources in successive rounds and proposes edit outside initial shortlist
+  ---
+  duration_ms: 102.802408
+  type: 'test'
+  ...
+# Subtest: expanded scope reused after restart and changed extra source permits new investigation
+ok 31 - expanded scope reused after restart and changed extra source permits new investigation
+  ---
+  duration_ms: 60.089287
+  type: 'test'
+  ...
+# Subtest: unsafe, repeated, mixed or unknown requests never trigger further paid calls
+ok 32 - unsafe, repeated, mixed or unknown requests never trigger further paid calls
+  ---
+  duration_ms: 91.099301
+  type: 'test'
+  ...
+# Subtest: changed or symlink-replaced source is not disclosed
+ok 33 - changed or symlink-replaced source is not disclosed
+  ---
+  duration_ms: 8.795836
+  type: 'test'
+  ...
+# Subtest: every round must reserve budget before request
+ok 34 - every round must reserve budget before request
+  ---
+  duration_ms: 10.342059
+  type: 'test'
+  ...
+# Subtest: third-round request cannot trigger fourth request or proposal
+ok 35 - third-round request cannot trigger fourth request or proposal
+  ---
+  duration_ms: 11.921444
+  type: 'test'
+  ...
+# Subtest: stale previously disclosed source blocks proposal even if final target unchanged
+ok 36 - stale previously disclosed source blocks proposal even if final target unchanged
+  ---
+  duration_ms: 10.187888
+  type: 'test'
+  ...
+# Subtest: cannot target an available but undisclosed source
+ok 37 - cannot target an available but undisclosed source
+  ---
+  duration_ms: 9.811602
+  type: 'test'
+  ...
+# Subtest: model may return key in edit but it is never written to a candidate
+ok 38 - model may return key in edit but it is never written to a candidate
+  ---
+  duration_ms: 20.497429
+  type: 'test'
+  ...
+# Subtest: unchanged incomplete expanded scope is not re-billed after restart
+ok 39 - unchanged incomplete expanded scope is not re-billed after restart
+  ---
+  duration_ms: 42.680833
+  type: 'test'
+  ...
+# [Coding-Agent] HEARTBEAT_TIMEOUT: REQUEST_RESERVED
+# [Coding-Agent] HEARTBEAT_TIMEOUT: REVIEW_REQUIRED
+# [Coding-Agent] HEARTBEAT_TIMEOUT: REVIEW_REQUIRED
+# [Coding-Agent] HEARTBEAT_TIMEOUT: REQUEST_RESERVED
+# [Coding-Agent] HEARTBEAT_TIMEOUT: INVESTIGATION_FAILED
+# [Coding-Agent] HEARTBEAT_TIMEOUT: NO_SOURCE_MATCH
+# Subtest: discovers unrelated project structure, imports and package test capabilities; cache updates on edit and deletion
+ok 40 - discovers unrelated project structure, imports and package test capabilities; cache updates on edit and deletion
+  ---
+  duration_ms: 28.747723
+  type: 'test'
+  ...
+# Subtest: does not index runtime, secrets, symlinks, tests or its own code
+ok 41 - does not index runtime, secrets, symlinks, tests or its own code
+  ---
+  duration_ms: 4.604713
+  type: 'test'
+  ...
+# Subtest: model can choose a lower ranked source; no edit to live code
+ok 42 - model can choose a lower ranked source; no edit to live code
+  ---
+  duration_ms: 59.415044
+  type: 'test'
+  ...
+# Subtest: model cannot select arbitrary file or edit agent itself
+ok 43 - model cannot select arbitrary file or edit agent itself
+  ---
+  duration_ms: 11.525309
+  type: 'test'
+  ...
+# Subtest: no relevant source means no paid request
+ok 44 - no relevant source means no paid request
+  ---
+  duration_ms: 4.403821
+  type: 'test'
+  ...
+# Subtest: exact incident identifiers outrank noisy generic matches even beyond shortlist size
+ok 45 - exact incident identifiers outrank noisy generic matches even beyond shortlist size
+  ---
+  duration_ms: 14.223646
+  type: 'test'
+  ...
+# [Coding-Agent] HEARTBEAT_TIMEOUT: REQUEST_RESERVED
+# [Coding-Agent] HEARTBEAT_TIMEOUT: ANALYSIS_ONLY
+# [Coding-Agent] HEARTBEAT_TIMEOUT: DUPLICATE_SOURCE_INCIDENT
+# [Coding-Agent] HEARTBEAT_TIMEOUT: REQUEST_RESERVED
+# [Coding-Agent] HEARTBEAT_TIMEOUT: ANALYSIS_ONLY
+# [Coding-Agent] HEARTBEAT_TIMEOUT: REQUEST_RESERVED
+# [Coding-Agent] HEARTBEAT_TIMEOUT: ANALYSIS_ONLY
+# [Coding-Agent] HEARTBEAT_TIMEOUT: DUPLICATE_SOURCE_INCIDENT
+# [Coding-Agent] HEARTBEAT_TIMEOUT: REQUEST_RESERVED
+# [Coding-Agent] HEARTBEAT_TIMEOUT: ANALYSIS_ONLY
+# [Coding-Agent] HEARTBEAT_TIMEOUT: DUPLICATE_SOURCE_INCIDENT
+# [Coding-Agent] HEARTBEAT_TIMEOUT: REQUEST_RESERVED
+# [Coding-Agent] HEARTBEAT_TIMEOUT: INVESTIGATION_STALE
+# Subtest: dependency graph resolves transitive relative imports and invalidates only scoped source or contracts
+ok 46 - dependency graph resolves transitive relative imports and invalidates only scoped source or contracts
+  ---
+  duration_ms: 22.996065
+  type: 'test'
+  ...
+# Subtest: restart retains hypothesis locally, unchanged or unrelated source does not cost another request, changed dependency allows new bounded investigation
+ok 47 - restart retains hypothesis locally, unchanged or unrelated source does not cost another request, changed dependency allows new bounded investigation
+  ---
+  duration_ms: 99.975607
+  type: 'test'
+  ...
+# Subtest: unresolved dependency retains a local hypothesis but never marks it current
+ok 48 - unresolved dependency retains a local hypothesis but never marks it current
+  ---
+  duration_ms: 42.415043
+  type: 'test'
+  ...
+# Subtest: offline reuse returns only local finding without model calls
+ok 49 - offline reuse returns only local finding without model calls
+  ---
+  duration_ms: 11.485479
+  type: 'test'
+  ...
+# Subtest: source dependency changes while model runs, finding is not marked current or persisted
+ok 50 - source dependency changes while model runs, finding is not marked current or persisted
+  ---
+  duration_ms: 15.46332
+  type: 'test'
+  ...
+# Subtest: corrupt or symlink memory is unavailable, never overwritten or used as authority
+ok 51 - corrupt or symlink memory is unavailable, never overwritten or used as authority
+  ---
+  duration_ms: 1.52982
+  type: 'test'
+  ...
+# (node:75292) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: Radium discovers the current host contract, selects a real action and journals the result
+ok 52 - Radium discovers the current host contract, selects a real action and journals the result
+  ---
+  duration_ms: 6350.860046
+  type: 'test'
+  ...
+# Subtest: Radium stops at an unsupported host contract and cannot call the provider on an insufficient budget
+ok 53 - Radium stops at an unsupported host contract and cannot call the provider on an insufficient budget
+  ---
+  duration_ms: 18.463457
+  type: 'test'
+  ...
+1..53
+# tests 69
+# suites 6
+# pass 69
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 9390.809627

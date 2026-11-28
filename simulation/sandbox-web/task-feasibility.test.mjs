@@ -1,0 +1,15 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {forecastTaskWindow} from './task-feasibility.mjs';
+const base={hunger:40,bladder:10,hygiene:95,energy:85,stress:15,recoveryRequired:false,mealAvailable:true,collection:60,delivery:70,leaseRemaining:120};
+const p=(changes={})=>forecastTaskWindow({...base,...changes});
+test('safe scenario is not a guarantee and inputs are unchanged',()=>{const input=structuredClone(base);assert.equal(forecastTaskWindow(input).status,'NO_RISK_IN_SCENARIO');assert.deepEqual(input,base);});
+test('current hunger and care triggers use existing thresholds',()=>{const r=p({hunger:78,bladder:73,hygiene:43});for(const v of Object.values(r.windows))assert.deepEqual(v,{earliest:0,latest:0});assert.equal(r.flags.length,3);});
+test('unknown fractional phase is represented as interval',()=>{const r=p({hunger:77,bladder:72,hygiene:44});assert.deepEqual(r.windows,{hunger:{earliest:1,latest:30},bladder:{earliest:1,latest:15},hygiene:{earliest:1,latest:25}});});
+test('lease equality cannot be counted as safe',()=>assert.ok(p({collection:120}).flags.includes('COLLECTION_LEASE_AT_RISK')));
+test('nominally reachable depot can exceed lease with delay',()=>assert.ok(p({collection:100}).flags.includes('COLLECTION_LEASE_DELAY_RISK')));
+test('possible threshold crossing in delayed but not nominal route',()=>{const r=p({hunger:73,collection:50,delivery:55});assert.equal(r.crossings.hunger.delivery,'POSSIBLE_DELAY');});
+test('return leg has its own need horizon',()=>{const r=p({bladder:64,collection:30,delivery:30,returnCost:100});assert.equal(r.crossings.bladder.delivery,'OUTSIDE_SCENARIO');assert.equal(r.crossings.bladder.return,'WITHIN_NOMINAL');});
+test('meal shortage is recorded, not treated as a reason to prohibit emergency work',()=>assert.ok(p({hunger:78,mealAvailable:false}).flags.includes('NO_CURRENT_MEAL')));
+test('energy/stress and existing recovery are reported as current observations',()=>{const r=p({energy:20,stress:85,recoveryRequired:true});assert.ok(['LOW_ENERGY_NOW','HIGH_STRESS_NOW','RECOVERY_NOW'].every(x=>r.flags.includes(x)));});
+for(const change of [{collection:null},{leaseRemaining:-1},{delivery:Infinity},{hunger:undefined},{bladder:101},{energy:null},{recoveryRequired:undefined},{mealAvailable:undefined}])test(`missing/invalid evidence stays unknown: ${JSON.stringify(change)}`,()=>assert.equal(p(change).status,'UNKNOWN'));

@@ -1,0 +1,37 @@
+{
+  "status": "PASS",
+  "beforeBudget": 800,
+  "afterPurchaseBudget": 150,
+  "purchase": {
+    "actorId": "lea",
+    "at": 627,
+    "delivered": false,
+    "due": 717,
+    "fund": "EARNED",
+    "id": "tool-order-332",
+    "kind": "trowel",
+    "price": 650
+  },
+  "craft": {
+    "actorId": "lea",
+    "id": "tool-receipt-863",
+    "inputs": [
+      "tool-start-5",
+      "tool-start-6"
+    ],
+    "kind": "CRAFT",
+    "minute": 993,
+    "target": "tool-made-863"
+  },
+  "halfwayJournal": {
+    "stateHash": "f7d1994c642155e206754fb958d5765e394e03f144b496d5ea1c95ceaebea2d2",
+    "version": 842,
+    "events": 842
+  },
+  "journal": {
+    "stateHash": "9293984bf09c40eeb70f1d2c20ac218b6a6a3cf5bc310bb36aa2185cbc825562",
+    "version": 863,
+    "events": 863
+  },
+  "simMinute": 993
+}

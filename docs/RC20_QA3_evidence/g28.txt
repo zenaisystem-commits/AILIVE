@@ -1,0 +1,60 @@
+(node:37285) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+TAP version 13
+# Subtest: the canonical grocery has real cost, larger stock, reachable internal anchors and one staff slot
+ok 1 - the canonical grocery has real cost, larger stock, reachable internal anchors and one staff slot
+  ---
+  duration_ms: 1.422477
+  type: 'test'
+  ...
+# Subtest: a grocery satisfies the existing retail construction need without an automatic duplicate stall
+ok 2 - a grocery satisfies the existing retail construction need without an automatic duplicate stall
+  ---
+  duration_ms: 0.479781
+  type: 'test'
+  ...
+# Subtest: the real Alpha read endpoint reports actual commissions without fabricating jobs or buildings
+ok 3 - the real Alpha read endpoint reports actual commissions without fabricating jobs or buildings
+  ---
+  duration_ms: 431.397621
+  type: 'test'
+  ...
+# Subtest: two retail buildings expose separate stock and shift capacity, not new employment contracts
+ok 4 - two retail buildings expose separate stock and shift capacity, not new employment contracts
+  ---
+  duration_ms: 1.162226
+  type: 'test'
+  ...
+# Subtest: new grocery cannot reserve a canonical well even when the UI is bypassed
+ok 5 - new grocery cannot reserve a canonical well even when the UI is bypassed
+  ---
+  duration_ms: 5.564603
+  type: 'test'
+  ...
+# Subtest: urban foundation connects real residents, desks, admission, business and cash without creating offices or taxes
+ok 6 - urban foundation connects real residents, desks, admission, business and cash without creating offices or taxes
+  ---
+  duration_ms: 301.075086
+  type: 'test'
+  ...
+# Subtest: restock reasons expose all current gates and preserve the original dispatch contract
+ok 7 - restock reasons expose all current gates and preserve the original dispatch contract
+  ---
+  duration_ms: 0.87862
+  type: 'test'
+  ...
+# Subtest: founding and later residents have independent observed activities, no automatic profession or office
+ok 8 - founding and later residents have independent observed activities, no automatic profession or office
+  ---
+  duration_ms: 0.231067
+  type: 'test'
+  ...
+1..8
+# tests 8
+# suites 0
+# pass 8
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 882.726072

@@ -1,0 +1,171 @@
+{
+  "status": "PARTIAL_FREEZE_OPEN",
+  "priorQA1AcceptedGroups": 121,
+  "plannedGroups": 125,
+  "remainingSevenPassedOnQA2": 7,
+  "remainingSevenPassedAcrossVersions": 7,
+  "note": "Historical and current runtime evidence deliberately not merged into a full release pass. QA1 has a real failure in group 113, fixed in QA2. Complete QA2 suite must be rerun.",
+  "attempts": [
+    {
+      "number": 108,
+      "id": "grocery-construction",
+      "label": "Lebensmittelladen: bezahlte Baustoffe, Bauarbeit und Kaltstart",
+      "attempts": [
+        {
+          "runtime": "QA1",
+          "exitCode": 0,
+          "status": "PASS",
+          "tests": 1,
+          "passed": 1,
+          "failed": 0,
+          "evidence": "RC20_QA2_group_108_QA1.txt"
+        },
+        {
+          "runtime": "QA2",
+          "exitCode": 0,
+          "status": "PASS",
+          "tests": 1,
+          "passed": 1,
+          "failed": 0,
+          "evidence": "RC20_QA2_group_108_QA2.txt"
+        }
+      ]
+    },
+    {
+      "number": 109,
+      "id": "city-autonomy-freerun",
+      "label": "Autonome Stadt: freier Bauzyklus vom Bedarf bis Fertigstellung mit Kaltstart",
+      "attempts": [
+        {
+          "runtime": "QA1",
+          "exitCode": 0,
+          "status": "PASS",
+          "tests": 1,
+          "passed": 1,
+          "failed": 0,
+          "evidence": "RC20_QA2_group_109_QA1.txt"
+        },
+        {
+          "runtime": "QA2",
+          "exitCode": 0,
+          "status": "PASS",
+          "tests": 1,
+          "passed": 1,
+          "failed": 0,
+          "evidence": "RC20_QA2_group_109_QA2.txt"
+        }
+      ]
+    },
+    {
+      "number": 110,
+      "id": "civic-freerun",
+      "label": "Autonomer Stadtplatz: zwei freie Bauzyklen, Zustimmungen, Kosten und Kaltstart",
+      "attempts": [
+        {
+          "runtime": "QA2",
+          "exitCode": 0,
+          "status": "PASS",
+          "tests": 1,
+          "passed": 1,
+          "failed": 0,
+          "evidence": "RC20_QA2_group_110_QA2.txt"
+        }
+      ]
+    },
+    {
+      "number": 111,
+      "id": "workshop-p15",
+      "label": "Autonomer Werkstatt-Produktionszyklus inkl. SQLite-Neustart",
+      "attempts": [
+        {
+          "runtime": "QA1",
+          "exitCode": 0,
+          "status": "PASS",
+          "tests": 1,
+          "passed": 1,
+          "failed": 0,
+          "evidence": "RC20_QA2_group_111_QA1.txt"
+        },
+        {
+          "runtime": "QA2",
+          "exitCode": 0,
+          "status": "PASS",
+          "tests": 1,
+          "passed": 1,
+          "failed": 0,
+          "evidence": "RC20_QA2_group_111_QA2.txt"
+        }
+      ]
+    },
+    {
+      "number": 112,
+      "id": "workshop-practice-v4",
+      "label": "V4: persönliche Praxis, realer Bau, V1/V2-Lernvergleich und Kaltstart",
+      "attempts": [
+        {
+          "runtime": "QA2",
+          "exitCode": 0,
+          "status": "PASS",
+          "tests": 1,
+          "passed": 1,
+          "failed": 0,
+          "evidence": "RC20_QA2_group_112_QA2.txt"
+        }
+      ]
+    },
+    {
+      "number": 113,
+      "id": "house-practice-v4",
+      "label": "V4: Haus-Werkbank, reale Logistik ohne Neubau und Kaltstart",
+      "attempts": [
+        {
+          "runtime": "QA1",
+          "exitCode": 1,
+          "status": "FAIL",
+          "tests": 1,
+          "passed": 0,
+          "failed": 1,
+          "evidence": "RC20_QA2_group_113_QA1.txt"
+        },
+        {
+          "runtime": "QA2",
+          "exitCode": 0,
+          "status": "PASS",
+          "tests": 1,
+          "passed": 1,
+          "failed": 0,
+          "evidence": "RC20_QA2_group_113_QA2.txt"
+        }
+      ]
+    },
+    {
+      "number": 120,
+      "id": "market-integration",
+      "label": "Echter lokaler Marktverkauf: Bau, Waren, Geld, Essen und SQLite-Kaltstart",
+      "attempts": [
+        {
+          "runtime": "QA2",
+          "exitCode": 0,
+          "status": "PASS",
+          "tests": 1,
+          "passed": 1,
+          "failed": 0,
+          "evidence": "RC20_QA2_group_120_QA2.txt"
+        }
+      ]
+    }
+  ],
+  "changedRuntimeFiles": [
+    "simulation/sandbox-web/operational-world-ports.mjs"
+  ],
+  "changedTestFiles": [
+    "simulation/sandbox-web/work-world-ports.test.mjs"
+  ],
+  "focusedPortTests": 42,
+  "fourHourSamplesEqual": true,
+  "fourHourProofEqual": true,
+  "allCurrentSamplesMatchPrior": true,
+  "eightHourProofEqual": true,
+  "priorRuntimeFingerprint": "7f7db2617d232050cee1152d580d7ae8173d8c8afb3ce2bd051715bc25bfd339",
+  "currentRuntimeFingerprint": "117f6c582bbf0145f4758e1481ae92d35530e291df8e0e79e2f33d644bb4121c"
+}

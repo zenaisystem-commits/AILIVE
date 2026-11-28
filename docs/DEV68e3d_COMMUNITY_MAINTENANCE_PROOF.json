@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "proposalId": "maintenance-kit-proof",
+  "votes": {
+    "jonas": "YES",
+    "lea": "YES",
+    "mia": "YES",
+    "nora": "YES",
+    "sarah": "YES",
+    "tim": "YES"
+  },
+  "priceCents": 250,
+  "balanceBefore": 60000,
+  "balanceAfter": 59750,
+  "orderId": "tool-order-1307",
+  "orderedBy": "lea",
+  "collectedBy": "tim",
+  "repairedBy": "tim",
+  "door": "front-door",
+  "condition": 120,
+  "materialConsumed": 1,
+  "midwayJournal": {
+    "stateHash": "2efb9b8199123cee819f48e30503517c76581f04d6ba68dc51369c5bab55b9fd",
+    "version": 1307,
+    "events": 1307
+  },
+  "journal": {
+    "stateHash": "da34aafa4da2178e1fcb793359febffa6645cb128381e5730b92bd69a2dd4301",
+    "version": 2045,
+    "events": 2045
+  }
+}

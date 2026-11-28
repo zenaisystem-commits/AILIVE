@@ -1,0 +1,56 @@
+
+> @ai-living-world/simulation@2.0.0 test:external-visits:fast
+> node --test sandbox-web/external-visitor-contract.test.mjs && node --test --test-name-pattern=outside.contact sandbox-web/external-visitors.test.mjs
+
+TAP version 13
+# Subtest: only a verified modern arrival generates a private visit memory
+ok 1 - only a verified modern arrival generates a private visit memory
+  ---
+  duration_ms: 1.328439
+  type: 'test'
+  ...
+# Subtest: host may interrupt only for accepted real visit, not a declined or pending invitation
+ok 2 - host may interrupt only for accepted real visit, not a declined or pending invitation
+  ---
+  duration_ms: 0.253912
+  type: 'test'
+  ...
+# Subtest: actual past meetings improve rank; rejection lowers it without forging meetings
+ok 3 - actual past meetings improve rank; rejection lowers it without forging meetings
+  ---
+  duration_ms: 0.446452
+  type: 'test'
+  ...
+# Subtest: V2 invitation is a voluntary scoped mandate followed by a separate authorized action
+ok 4 - V2 invitation is a voluntary scoped mandate followed by a separate authorized action
+  ---
+  duration_ms: 0.441594
+  type: 'test'
+  ...
+1..4
+# tests 4
+# suites 0
+# pass 4
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 72.614767
+TAP version 13
+# (node:40293) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: an outside contact may refuse without arriving, entering a home or consuming household capacity
+ok 1 - an outside contact may refuse without arriving, entering a home or consuming household capacity
+  ---
+  duration_ms: 869.091471
+  type: 'test'
+  ...
+1..1
+# tests 1
+# suites 0
+# pass 1
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1176.13064

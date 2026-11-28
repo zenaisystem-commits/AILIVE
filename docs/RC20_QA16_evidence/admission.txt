@@ -1,0 +1,10 @@
+(node:66060) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+{"stage":"admitted","personId":"emil","admittedAt":3395,"sequence":20332,"arrival":{"x":77,"y":39},"bed":"vacant-bed","voters":["jonas","lea","mia","nora","sarah","tim"],"water":{"dailyDemand":48,"renewableLimit":60,"rechargePerDay":60,"extractionPerDay":60,"readyInHouse":60,"atSource":80,"dailyDeficit":0}}
+{"stage":"resident-life","simMinute":4538,"version":29254,"minutes":240,"seconds":52.22,"rssMiB":354,"heapMiB":69}
+{"stage":"resident-life","simMinute":4778,"version":30897,"minutes":480,"seconds":106.88,"rssMiB":360,"heapMiB":101}
+{"stage":"resident-life","simMinute":5018,"version":32687,"minutes":720,"seconds":167.07,"rssMiB":370,"heapMiB":118}
+{"stage":"resident-life","simMinute":5258,"version":34667,"minutes":960,"seconds":237.39,"rssMiB":373,"heapMiB":112}
+{"stage":"resident-life","simMinute":5498,"version":36476,"minutes":1200,"seconds":300.53,"rssMiB":373,"heapMiB":130}
+{"stage":"resident-life","simMinute":5738,"version":38379,"minutes":1440,"seconds":366.09,"rssMiB":347,"heapMiB":59}
+{"stage":"resident-life","simMinute":5978,"version":39721,"minutes":1680,"seconds":428.36,"rssMiB":397,"heapMiB":227}

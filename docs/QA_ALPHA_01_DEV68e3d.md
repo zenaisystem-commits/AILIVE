@@ -1,0 +1,18 @@
+# DEV68e3d – Community Funding & Responsibility / QA
+Basis: DEV68e3c. Erste Ausbaustufe: gemeinschaftliche Materialbeschaffung für Türen.
+
+## Umsetzung
+- Neuer kanonischer Bewohnerbefehl `TOOL_COMMUNITY_ORDER`. Nur bei tatsächlichem Wartungsbedarf einer gemeinsamen Tür (Zustand <=60), ohne noch verfügbares gemeinsames Reparaturmaterial und ohne ausstehende gemeinsame Lieferung. Keine Änderung alter Bestellereignisse.
+- Bestehender CommunityConsent-Vorschlag `Wartungsmaterial|v1|repairkit|1`: einstimmige Zustimmung der aktuellen Bewohner, nur Initiator darf ihn einmalig einlösen. Kauf am erreichbaren funktionierenden Computer; vorhandene Bestellgrenzen und 90 Minuten Lieferzeit. 250 Cent aus Haushalt, geschützte dynamische Lebensmittelreserve wie bei Gemeinschaftsmöbeln (ggf. Cottage-Startkapital zusätzlich). Kein Geldabzug vom persönlichen Marktkonto, kein neuer Geldtopf.
+- Lieferung bleibt Gemeinschaftseigentum. Ein berechtigter anderer Bewohner des Haupthaushalts kann abholen, lagern oder an der Tür verwenden. Verbrauch nur über vorhandenen Reparaturvertrag. Kein Material für private Türen aus dem gemeinsamen Bestand.
+- Autonome Policy: erkennt Knappheit, initiiert Vorschlag, bewertet Stimmen mit Lebensmittelreserve und individueller Unsicherheitstoleranz, steuert Computer/Abholung an. Bestehende Wartungs- und Bedürfnisprioritäten gelten. Inspektor zeigt letzte gemeinsame Bestellungen mit Status. Keine neuen Grafikdateien.
+
+## Tests
+- TypeScript-Build erfolgreich; gezielte Regression 106/106 in elf Suiten (maintenance, furnishing-use, operational-world-ports, resident-task-arbiter, cooperative-navigation, city-construction.contract, cooking, water-station-access, livelihood, workshop-production, community-history-archive). Neuer Domain-Test: zwei echte Materialverbräuche, Nachfrage, Ablehnung, fehlende Zustimmung, falscher Besteller, zu wenig Haushaltsmittel, einmalige Ausgabe, Lieferfrist, Abholung durch Tim, Lagerung, Reparatur und erneute Verwendung des Vorschlags verweigert. Konten-/Property-Validierung erfolgreich. Verschleißzustände kontrolliert gesetzt.
+- Architecture-/Dispatcher-/Scoped-/Decision-/Operational-Gates bestanden. Syntaxchecks für Policy und Dashboard bestanden.
+
+## Grenzen
+Keine eigene Wartungsrücklage, Vergütung, dauerhafte Zuständigkeit, private Materialnachbestellung oder Materialbeschaffung für andere Geräte. Nur gemeinsame Türreparaturen und eine Einheit pro Bestellung. Bestehender Vorschlagsdeckel (32) kann langfristig die Beschaffung begrenzen; abgeschlossene genehmigte Vorschläge bleiben erhalten. Abwesenheit des Initiators oder fehlende Stimmen können einen Beschluss offen lassen. Autonome Initiative und vollständiger freier Dauerlauf noch nicht nachgewiesen. Keine vollständige System-, Mac-, Browser- oder Launcher-Abnahme. Vor Update sichern.
+
+## Abschließender Integrationsnachweis
+- Zusätzliche gezielte Wiederholungsprüfung nach Policy-/Inspektor-Anpassung: 51/51 Tests. SQLite-Skript `simulation/scripts/verify-community-maintenance.mjs` erfolgreich: zwei vorhandene Reparaturkits an der Haustür verbraucht; dritter Wartungsbedarf durch bestätigte Betätigungen erzeugt. Sechs einzelne Stimmen, Lea bestellt für 250 Cent (Haushalt 60000 -> 59750), Neustart mit ausstehender Lieferung bei 1307 Ereignissen. Reguläre Lebensmittel-Nachversorgung für Tim erforderlich, Abholung durch Tim, manuelle Reparatur auf 120/120, ein Material verbraucht. Abschließender Neustart: Property, Haushaltszustand und Journalbeleg identisch, 2045 Ereignisse. Kontrollierter Test, nicht autonom. Beschleunigte Betätigungen ohne separate Arbeitsdauer. Nachweis: `docs/DEV68e3d_COMMUNITY_MAINTENANCE_PROOF.json`.

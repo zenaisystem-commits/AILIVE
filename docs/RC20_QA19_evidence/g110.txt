@@ -1,0 +1,8 @@
+TAP version 13
+# (node:80001) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# GROCERY progress 0 MATERIALS_READY 0
+# GROCERY progress 100 ASSIGNED 0
+# GROCERY progress 200 WORKING 50
+# GROCERY progress 300 WORKING 98
+# GROCERY progress 400 WORKING 198

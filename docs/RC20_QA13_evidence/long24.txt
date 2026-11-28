@@ -1,0 +1,4 @@
+(node:61870) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+minute=1440/2880 events=10660 food={"apple":5,"bread":1} hunger=54,46,30,37,56,63 elapsed=145s
+Test fixture retained: /tmp/alw-alpha-week-rc20-qa11

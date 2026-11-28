@@ -1,0 +1,242 @@
+{
+  "seed": 73,
+  "researchMode": "PILOT",
+  "status": "PASS_INVARIANTS",
+  "elapsedMinutes": 240,
+  "samplesEqualToArchivedC3Prefix": true,
+  "sampleCount": 17,
+  "checkpointEqualToArchivedC3": true,
+  "verifiedCheckpoints": [
+    {
+      "elapsedMinutes": 240,
+      "proof": {
+        "stateHash": "e6c0bac97ce4b16b7606e5522b2de1f1a18a1b4a641832b7f1c3df11eb4e6140",
+        "version": 1733,
+        "events": 1733
+      },
+      "coldReopen": true
+    }
+  ],
+  "forecast": {
+    "schemaVersion": 1,
+    "observations": [
+      {
+        "minute": 564,
+        "actorId": "lea",
+        "food": "bread",
+        "startedAt": 564,
+        "assignedReceipt": "food-supply-738",
+        "selected": {
+          "actorId": "lea",
+          "task": "FOOD_SUPPLY",
+          "activeGoal": true,
+          "forecast": {
+            "status": "RISK_OBSERVED",
+            "horizons": {
+              "collection": 80,
+              "delivery": 159,
+              "return": 159
+            },
+            "delayHorizons": {
+              "collection": 100,
+              "delivery": 199,
+              "return": 199
+            },
+            "leaseRemaining": 120,
+            "windows": {
+              "hunger": {
+                "earliest": 841,
+                "latest": 870
+              },
+              "bladder": {
+                "earliest": 1,
+                "latest": 15
+              },
+              "hygiene": {
+                "earliest": 26,
+                "latest": 50
+              }
+            },
+            "crossings": {
+              "hunger": {
+                "collection": "OUTSIDE_SCENARIO",
+                "delivery": "OUTSIDE_SCENARIO",
+                "return": "OUTSIDE_SCENARIO"
+              },
+              "bladder": {
+                "collection": "WITHIN_NOMINAL",
+                "delivery": "WITHIN_NOMINAL",
+                "return": "WITHIN_NOMINAL"
+              },
+              "hygiene": {
+                "collection": "WITHIN_NOMINAL",
+                "delivery": "WITHIN_NOMINAL",
+                "return": "WITHIN_NOMINAL"
+              }
+            },
+            "flags": [
+              "BLADDER_DELIVERY_RISK",
+              "HYGIENE_DELIVERY_RISK"
+            ],
+            "current": {
+              "energy": 73,
+              "stress": 24,
+              "recoveryRequired": false,
+              "mealAvailable": true
+            },
+            "method": "uninterrupted drift; unknown phase bounds; illustrative 25% route delay; energy/stress current only; no success probability"
+          }
+        },
+        "alternatives": [],
+        "basketHeld": false,
+        "recentRelease": null,
+        "method": "direct depot/fridge scenario at first observation; excludes acquisition/return costs; alternatives are physical comparisons, not eligible volunteers",
+        "outcome": {
+          "kind": "RELEASED",
+          "minute": 684,
+          "receipt": "food-supply-1458",
+          "elapsed": 120
+        }
+      },
+      {
+        "minute": 685,
+        "actorId": "jonas",
+        "food": "bread",
+        "startedAt": 685,
+        "assignedReceipt": "food-supply-1466",
+        "selected": {
+          "actorId": "jonas",
+          "task": "FOOD_SUPPLY",
+          "activeGoal": true,
+          "forecast": {
+            "status": "NO_RISK_IN_SCENARIO",
+            "horizons": {
+              "collection": 64,
+              "delivery": 143,
+              "return": 143
+            },
+            "delayHorizons": {
+              "collection": 80,
+              "delivery": 179,
+              "return": 179
+            },
+            "leaseRemaining": 120,
+            "windows": {
+              "hunger": {
+                "earliest": 841,
+                "latest": 870
+              },
+              "bladder": {
+                "earliest": 1081,
+                "latest": 1095
+              },
+              "hygiene": {
+                "earliest": 201,
+                "latest": 225
+              }
+            },
+            "crossings": {
+              "hunger": {
+                "collection": "OUTSIDE_SCENARIO",
+                "delivery": "OUTSIDE_SCENARIO",
+                "return": "OUTSIDE_SCENARIO"
+              },
+              "bladder": {
+                "collection": "OUTSIDE_SCENARIO",
+                "delivery": "OUTSIDE_SCENARIO",
+                "return": "OUTSIDE_SCENARIO"
+              },
+              "hygiene": {
+                "collection": "OUTSIDE_SCENARIO",
+                "delivery": "OUTSIDE_SCENARIO",
+                "return": "OUTSIDE_SCENARIO"
+              }
+            },
+            "flags": [],
+            "current": {
+              "energy": 61,
+              "stress": 26,
+              "recoveryRequired": false,
+              "mealAvailable": true
+            },
+            "method": "uninterrupted drift; unknown phase bounds; illustrative 25% route delay; energy/stress current only; no success probability"
+          }
+        },
+        "alternatives": [
+          {
+            "actorId": "sarah",
+            "task": null,
+            "activeGoal": false,
+            "forecast": {
+              "status": "RISK_OBSERVED",
+              "horizons": {
+                "collection": 75,
+                "delivery": 155,
+                "return": 155
+              },
+              "delayHorizons": {
+                "collection": 94,
+                "delivery": 194,
+                "return": 194
+              },
+              "leaseRemaining": 120,
+              "windows": {
+                "hunger": {
+                  "earliest": 781,
+                  "latest": 810
+                },
+                "bladder": {
+                  "earliest": 976,
+                  "latest": 990
+                },
+                "hygiene": {
+                  "earliest": 0,
+                  "latest": 0
+                }
+              },
+              "crossings": {
+                "hunger": {
+                  "collection": "OUTSIDE_SCENARIO",
+                  "delivery": "OUTSIDE_SCENARIO",
+                  "return": "OUTSIDE_SCENARIO"
+                },
+                "bladder": {
+                  "collection": "OUTSIDE_SCENARIO",
+                  "delivery": "OUTSIDE_SCENARIO",
+                  "return": "OUTSIDE_SCENARIO"
+                },
+                "hygiene": {
+                  "collection": "WITHIN_NOMINAL",
+                  "delivery": "WITHIN_NOMINAL",
+                  "return": "WITHIN_NOMINAL"
+                }
+              },
+              "flags": [
+                "HYGIENE_DELIVERY_RISK"
+              ],
+              "current": {
+                "energy": 70,
+                "stress": 30,
+                "recoveryRequired": false,
+                "mealAvailable": true
+              },
+              "method": "uninterrupted drift; unknown phase bounds; illustrative 25% route delay; energy/stress current only; no success probability"
+            }
+          }
+        ],
+        "basketHeld": false,
+        "recentRelease": {
+          "actorId": "lea",
+          "food": "bread",
+          "id": "food-supply-1458",
+          "kind": "RELEASED",
+          "minute": 684,
+          "quantity": 0
+        },
+        "method": "direct depot/fridge scenario at first observation; excludes acquisition/return costs; alternatives are physical comparisons, not eligible volunteers",
+        "outcome": null
+      }
+    ]
+  },
+  "wallSeconds": 31.43
+}

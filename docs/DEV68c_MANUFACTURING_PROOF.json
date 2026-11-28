@@ -1,0 +1,57 @@
+{
+  "status": "PASS",
+  "beforeBudget": 800,
+  "afterPurchaseBudget": 420,
+  "wood": "tool-order-334",
+  "steel": "tool-order-761",
+  "handle": "tool-made-1287",
+  "blade": "tool-made-1323",
+  "product": "tool-made-1365",
+  "receipts": [
+    {
+      "actorId": "lea",
+      "id": "tool-receipt-1287",
+      "inputs": [
+        "tool-order-334"
+      ],
+      "kind": "CRAFT",
+      "minute": 1303,
+      "recipe": "handle",
+      "target": "tool-made-1287"
+    },
+    {
+      "actorId": "lea",
+      "id": "tool-receipt-1323",
+      "inputs": [
+        "tool-order-761"
+      ],
+      "kind": "CRAFT",
+      "minute": 1313,
+      "recipe": "blade",
+      "target": "tool-made-1323"
+    },
+    {
+      "actorId": "lea",
+      "id": "tool-receipt-1365",
+      "inputs": [
+        "tool-made-1287",
+        "tool-made-1323"
+      ],
+      "kind": "CRAFT",
+      "minute": 1325,
+      "recipe": "trowel",
+      "target": "tool-made-1365"
+    }
+  ],
+  "midwayJournal": {
+    "stateHash": "c6bfe8dea6d7fa184d48d5e534180f03ca5fc997b14458574615c2eb842c0a37",
+    "version": 1300,
+    "events": 1300
+  },
+  "journal": {
+    "stateHash": "fc4556283a41f38637faacbc1460b3f176ff66066cc4a0708b5326e7886f389f",
+    "version": 1365,
+    "events": 1365
+  },
+  "simMinute": 1325
+}

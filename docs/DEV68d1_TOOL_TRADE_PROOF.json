@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "product": "tool-order-334",
+  "contract": {
+    "acceptedAt": 1000,
+    "closedAt": 1000,
+    "duration": 60,
+    "expires": 1015,
+    "id": "tool-trade-871",
+    "itemId": "tool-order-334",
+    "kind": "LOAN",
+    "offeredAt": 1000,
+    "ownerId": "lea",
+    "price": 0,
+    "recipientId": "tim",
+    "status": "RETURNED"
+  },
+  "activeJournal": {
+    "stateHash": "a8390a5c4eb5eaab4e83d8b858411faf06ff1a87a597efe70879c37cec13fe56",
+    "version": 872,
+    "events": 872
+  },
+  "journal": {
+    "stateHash": "d2245b5832b70ec3094a1328e28e6759d05753ac182a163e9bfa935a9b1b5ecc",
+    "version": 873,
+    "events": 873
+  },
+  "simMinute": 1000
+}

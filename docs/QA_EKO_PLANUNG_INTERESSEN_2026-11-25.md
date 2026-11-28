@@ -1,0 +1,15 @@
+# AP06.9c/d – Aufruflokale Planung und Interessenprojektion
+
+## Umsetzung
+- `domain-local-space.ts`: `localPathSearch` ist eine private, synchrone, auf eine Leseentscheidung beschränkte Pfadsuche. `localPath` bleibt als öffentliche Einzelabfrage erhalten. `nextLocalPlan` erstellt das aktuelle personenbezogene Raster erst bei der ersten Suche und verwendet es nur innerhalb desselben Aufrufs erneut. Ruheziele, soziale Versammlung und allgemeine Landmarks nutzen unverändertes BFS, dieselben Sperren, Belegungen, Privaträume und Pflegegrenzen. Ankunft und soziale Kandidatenprüfung verwenden je ein lokal erzeugtes Raster. Kein Cache über Entscheidungen, kein neues Weltfeld, keine geänderte Policy.
+- `resident-interests.mjs`: Die gemeinsamen eigenen gültigen Erinnerungen werden einmal pro Projektion gefiltert und stabil sortiert. Rezept-Themen werden aus dem unveränderlichen Rezept-/Objektkatalog einmal pro Modul abgeleitet. Kategoriebezogene Deduplikation, Quellenreihenfolge, Zeitverfall, Grenzen und Gewichtung bleiben identisch. Recall selbst unverändert; keine privaten Daten außerhalb der bestehenden Schnittstelle.
+- Zwei zusätzliche Tests in bereits registrierten Prüfdateien: Türänderung zwischen Planungsaufrufen, unveränderter Zustand; Kategorie-Deduplikation, neue/abgelaufene Erinnerungen, unveränderte Eingabe.
+
+## Abnahme
+47 gezielte Fach-/Regressionstests PASS; ein echter V4-Küchen-Integrationstest separat PASS (Interessenwert +2 und gleiches Profil nach Neustart). Acht Architektur-/Runtime-/Vertragsprüfungen PASS. Build Node 22.16.0, TypeScript 5.8.3 (Lockfile 5.9.3), 127 Module. Drei freie 60-Minuten-Läufe open-interests Seeds 17/41/73: OBSERVED, striktes Replay und Kaltstart; alle 19 geprüften Felder einschließlich Proof, Zeitbudget, Erinnerungen, Interessen, Bewegungsbericht und Outcomes identisch zu den verifizierten historischen AP06.9c-Berichten. Diese Kurzläufe enthalten noch keine freie Interessenentwicklung; der separate kontrollierte Integrationstest ergänzt dies. Keine frische gepaarte Gesamtzeitmessung, deshalb keine Aussage über die Gesamtbeschleunigung.
+
+## Mikromessung
+`node simulation/scripts/benchmark-planning-interests.mjs /pfad/zum/gebauten/AP06.9c`. Sieben abwechselnde Messblöcke nach Warmup, identische synthetische Zustände/Erinnerungen, unveränderte Eingaben und Ergebnisse geprüft. Median lokale Planung 2425,02 → 468,97 µs (−80,7 %); Interessenprojektion 31,42 → 17,78 µs (−43,4 %). Drei Planungssituationen, eine 64-Erinnerungen-Fixture, 200 bzw. 2000 Aufrufe pro Block. Keine Messung der Recall-Kosten, anderer Populationsgrößen oder der Gesamt-Engine; gemeinsam genutzte Umgebung. Rohberichte `docs/verification/ap06-9cd/`.
+
+## Offen
+AP06.9d: wiederholte Recall-Aufrufe und gemeinsame Erfahrungsgrundlagen messen, nur bei nachgewiesenem Nutzen weiter ändern. Host-Routenvorschau unverändert; kein längerlebiger Geometriecache. AP06.9e: Replay/SQLite. QUICK, FULL, Mehrtage, größere Bevölkerung, Mac und Crash-Abnahme weiterhin offen. Keine Änderung des Standardstarts. Vor dem nächsten umfangreichen Refactoring QUICK/FULL und längere Vergleiche priorisieren.

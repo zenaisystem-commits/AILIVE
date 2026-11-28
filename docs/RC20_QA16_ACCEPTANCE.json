@@ -1,0 +1,59 @@
+{
+  "release": "RC20 QA16",
+  "runtimeFingerprint": "7403cb82d0b7965d14963547f5b19fbbf4b6f3986192d51cfb886d8947c38ec4",
+  "regressionGroups": 127,
+  "regressionTests": 1712,
+  "offlineMinutes": 2880,
+  "offlineTarget": 2880,
+  "events": 18175,
+  "samples": 193,
+  "checkpoints": 12,
+  "greenStatus": "PASS (QA15, unchanged runtime)",
+  "admissionStatus": "INCOMPLETE",
+  "admissionExit": 143,
+  "admissionMilestone": {
+    "stage": "admitted",
+    "personId": "emil",
+    "admittedAt": 3395,
+    "sequence": 20332,
+    "arrival": {
+      "x": 77,
+      "y": 39
+    },
+    "bed": "vacant-bed",
+    "voters": [
+      "jonas",
+      "lea",
+      "mia",
+      "nora",
+      "sarah",
+      "tim"
+    ],
+    "water": {
+      "dailyDemand": 48,
+      "renewableLimit": 60,
+      "rechargePerDay": 60,
+      "extractionPerDay": 60,
+      "readyInHouse": 60,
+      "atSource": 80,
+      "dailyDeficit": 0
+    }
+  },
+  "lastReportedResidentLife": {
+    "stage": "resident-life",
+    "simMinute": 5978,
+    "version": 39721,
+    "minutes": 1680,
+    "seconds": 428.36,
+    "rssMiB": 397,
+    "heapMiB": 227
+  },
+  "minutesAfterAdmission": 2583,
+  "dailyEvidence": [],
+  "verifiedAdmission": [],
+  "optionalChromiumTests": 3,
+  "compiler": "5.8.3 available; 5.9.3 not available offline",
+  "freeze": "OPEN",
+  "internalMovementPurposeGaps": 4,
+  "activePhaseReview": "foodSupply collection/delivery and foodNeeds: legal and unrelated destinations both committed; not fixed"
+}

@@ -1,0 +1,41 @@
+{
+  "status": "PASS",
+  "material": "tool-order-334",
+  "contract": {
+    "acceptedAt": 1000,
+    "clientId": "lea",
+    "closedAt": 1117,
+    "expires": 1015,
+    "fund": "EARNED",
+    "id": "tool-service-872",
+    "inputs": [
+      "tool-order-334"
+    ],
+    "kind": "CRAFT",
+    "offeredAt": 1000,
+    "output": "tool-made-989",
+    "price": 200,
+    "status": "COMPLETED",
+    "target": "handle",
+    "workerId": "tim"
+  },
+  "activeJournal": {
+    "stateHash": "3d2f3427f74404951619bfd29b8500565c2e620e67272c61baa0630e9ed834b1",
+    "version": 977,
+    "events": 977
+  },
+  "journal": {
+    "stateHash": "a14e416456fd76d13abc250e37f026b07731fad97f83409656cb807e4e01dbb9",
+    "version": 1073,
+    "events": 1073
+  },
+  "simMinute": 1117,
+  "budgets": {
+    "jonas": 0,
+    "lea": 460,
+    "mia": 0,
+    "nora": 0,
+    "sarah": 0,
+    "tim": 200
+  }
+}

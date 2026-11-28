@@ -1,0 +1,17 @@
+import type { Seed, WorldState, DomainEvent, Action, Origin, Prepared } from './types.js';
+import { isDomainState } from './domain-v2.js';
+import type { DomainSeedV3, DomainStateV2, DomainEventV2, DomainAction } from './domain-v2.js';
+export type SimulationState = WorldState | DomainStateV2;
+export type SimulationSeed = Seed | DomainSeedV3;
+export type SimulationEvent = DomainEvent | DomainEventV2;
+export { isDomainState };
+export declare function validateSeed(s: SimulationSeed): void;
+export declare function initialState(s: SimulationSeed): SimulationState;
+export declare function applyEvent(s: SimulationState | null, e: SimulationEvent, genesis?: DomainSeedV3): SimulationState;
+export declare function replay(events: SimulationEvent[], base?: SimulationState | null, verifiedGenesis?: DomainSeedV3): SimulationState;
+export declare function validateScheduler(s: SimulationState): void;
+export declare function prepareScheduler(s: SimulationState, seed?: number, needsVersion?: 1 | 2): import("./types.js").Change;
+export declare function nextSchedulerChanges(s: SimulationState): import("./types.js").Change[];
+export declare function prepare(s: SimulationState, a: Action | DomainAction): Prepared;
+export declare function authorize(s: SimulationState, a: Action | DomainAction, p: Prepared, origin: Origin, mandateId?: string): boolean;
+export declare function timeEffects(s: SimulationState, to: number): import("./types.js").Change[];

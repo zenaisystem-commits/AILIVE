@@ -1,0 +1,19 @@
+{
+  "qa10ElapsedMinutes": 465,
+  "qa9ElapsedMinutes": 480,
+  "identicalSamples": 32,
+  "verifiedCheckpoints": [
+    {
+      "elapsedMinutes": 240,
+      "proof": {
+        "stateHash": "3313218421113d21705bf09d102821b2afa30880507de0c578fee719f0a922ea",
+        "version": 1809,
+        "events": 1809
+      },
+      "coldReopen": true
+    }
+  ],
+  "fullyVerifiedMinutes": 240,
+  "status": "PARTIAL_TIME_BUDGET",
+  "secondSegmentInterrupted": true
+}

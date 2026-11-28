@@ -1,0 +1,411 @@
+
+### fingerprint: Runtime-Fingerabdruck
+Build fingerprint OK (159 modules)
+
+### architecture: Architekturgrenzen
+Architecture: 465 production source files checked, 32 permitted dependency edges, no boundary violations.
+Runtime cycles: 0 groups, 0 modules; 0 violations. Acyclic runtime required.
+
+### architecture-contract-tests: Architektur-Kernvertrag und Gegenproben
+✔ current project respects architecture manifest (160.680868ms)
+✔ legal read-model domain import is allowed (15.705651ms)
+✔ domain cannot import host or persistence (19.085872ms)
+✔ host policies cannot touch raw SQLite or WorldStore (13.800515ms)
+✔ unregistered browser import and generated paths cannot silently bypass checks (14.242862ms)
+✔ browser imports are resolved through the documented HTTP asset alias (14.758644ms)
+✔ compiled runtime imports need a real TypeScript source in the owning block (33.074782ms)
+✔ new production folders are not silently outside the architecture (22.178681ms)
+✔ critical boundaries are not widened by a policy edit (1.318416ms)
+✔ deleting an entrypoint protection does not open its module (0.608366ms)
+✔ additional privileged importers are explicitly denied (0.621532ms)
+✔ new raw sqlite readers cannot be authorized by editing JSON alone (0.524514ms)
+✔ narrowing critical permissions remains possible (0.348114ms)
+✔ water recovery diagnostic access is exact, not a directory-wide permission (0.367788ms)
+✔ compiled runtime requires zero cycles; editing allowances cannot waive the gate (20.325204ms)
+✔ current compiled runtime is acyclic (29.170376ms)
+✔ host action capabilities cannot be imported by arbitrary production policies (0.497338ms)
+✔ current host wiring and negative generic submit / raw NPC bypasses (3.414173ms)
+✔ HTTP admission ownership cannot be widened or removed in architecture configuration (1.936654ms)
+ℹ tests 19
+ℹ suites 0
+ℹ pass 19
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 372.998661
+
+### domain-rule-boundaries: Kanonische Regelbausteine und kompatible Exporte
+✔ capabilities delegates previewRegisteredEffects to domain-action-rules (133.047775ms)
+✔ capabilities delegates recentActionExecutions to domain-action-history (1.165996ms)
+✔ capabilities delegates activeExecutions, runningAction to domain-action-state (0.712155ms)
+✔ city-construction delegates cityBuildProposal, parseCityBuildProposal to city-build-identity (2.053284ms)
+✔ domain-construction delegates constructionOnDuty, constructionBlock to domain-construction-worker-policy (20.871371ms)
+✔ domain-contacts delegates contactBusy to domain-contact-activity (1.015931ms)
+✔ domain-cottage delegates COTTAGE_START_CENTS, cottageMember, cottageHouse, cottageEscrow to domain-cottage-state (0.789611ms)
+✔ domain-furnishings delegates furnishingSpent, communityReserve, earnedAllowance to domain-furnishing-finance (37.156083ms)
+✔ domain-garden delegates GARDEN_EXPORT_UNIT_CENTS_V1, gardenExportedUnits, gardenExportIncome, gardenJobs, gardenActorJob, gardenPlotJob to domain-garden-state (20.205304ms)
+✔ domain-household delegates MARKET_CYCLE_MINUTES, MARKET_DAILY_OUTPUT to domain-market-supply-rules (7.431075ms)
+✔ domain-household delegates UNIT_PRICES_CENTS, DELIVERY_MINUTES, activeDeliveryDelay to domain-household-rules (0.60005ms)
+✔ domain-life delegates FOOD_RELIEF to domain-food-relief (6.109584ms)
+✔ domain-life delegates HUNGER_POINT_MINUTES, lifeHunger to domain-life-needs (0.525104ms)
+✔ domain-livelihood delegates COMMISSION_COUNT, WORKSTATIONS, workDeskForRevision, atSharedComputer, atPhysicalDesk to domain-workplace-state (13.200414ms)
+✔ domain-local-market delegates openBuildingMarket to domain-market-opening (42.098102ms)
+✔ domain-local-space delegates localPath to local-space-path (0.852759ms)
+✔ domain-local-space delegates directSight to local-space-geometry (1.291495ms)
+✔ domain-maintenance delegates TOOL_CATALOG, toolCapacity, EQUIPMENT_MAX, toolSpent, toolBusy, toolReserved, supplyBasketWear, toolTradeNet, activeToolContract, activeToolService, toolServiceNet, toolServiceEscrow, toolTradeLocked, equipmentState, registerMaintenanceDoor, doorCanClose, doorWear, equipmentAvailable, equipmentWear, applyToolWear, furnishingHammer to domain-tool-state (0.906153ms)
+✔ domain-memory delegates effectiveDomainProfile to domain-effective-profile (7.692601ms)
+✔ domain-visits delegates hasWorkTasks, hasWorkChoice, hasMeasuredRest, hasWorkFairness, hasSingleFairRelease, hasTemporalConsistencyV8, hasIndividualBehaviorV9 to domain-visit-versions (0.597903ms)
+✔ domain-water delegates WATER_CATCHMENT_SUMMARY, waterFlow to domain-water-rules (3.540865ms)
+✔ domain-water delegates workingOnWaterCatchment, waterStationPresent to domain-water-state (0.473464ms)
+✔ domain-workshop delegates workshopOnDuty to domain-workshop-state (5.036029ms)
+✔ domain-world-interactions delegates recordWorldObjectCompletion to domain-object-completion (0.660726ms)
+✔ scheduler delegates route, travelMinutes to travel-routing (66.861711ms)
+✔ social-opportunity delegates opportunityKinds to social-opportunity-kinds (10.201938ms)
+ℹ tests 26
+ℹ suites 0
+ℹ pass 26
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 425.528265
+
+### dispatcher-ownership: Exklusive Entscheidungs-Einstiegspunkte
+Dispatcher ownership OK: 33 named action entrypoints, 780 source files scanned; no alternate production owners.
+
+### dispatcher-ownership-tests: Berechtigte und gesperrte Dispatcher-Imports
+✔ active project has exactly one permitted producer for its dispatchers (209.992062ms)
+✔ one orchestrator and one provider is allowed (4.299274ms)
+✔ a second caller cannot import world-changing dispatcher (3.469596ms)
+✔ namespace and dynamic provider loading cannot bypass ownership (4.880613ms)
+✔ a missing authoritative import fails even if provider exists (3.808809ms)
+✔ duplicate capability declaration and nonexisting implementation fail (4.599697ms)
+✔ removing a registration cannot hide a real dispatch import (3.300749ms)
+✔ verification exemptions apply to named scripts and exact symbols only (3.963158ms)
+✔ registered decision functions cannot be re-exported by an alternate entry (4.131022ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 9
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 257.686435
+
+### dispatch-gates: Aktivierungsrichtlinien und schreibfreie Schnittstellen
+✔ existing regular launch retains the same decision owners (3.151209ms)
+✔ mind handoff blocks competing automatic settlement, not canonical governance (1.568086ms)
+✔ no government or settlement dispatcher is manufactured in opt-out (0.260791ms)
+✔ need pilot is actor- and layout-gated, not a world permission (0.291904ms)
+✔ unknown policies and invalid contexts fail closed (1.151226ms)
+✔ the decision policy is immutable read-only projection (0.341484ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 18.585984
+
+### scoped-authority: Gebundene Befugnisse, getrennte Weltports und verweigerte Fremdbefehle
+✔ a governance leaf receives detached reads and no raw WorldStore operations (11.778758ms)
+✔ only a voter in the current election may submit a matching ballot action (3.367953ms)
+✔ a cached voting handle loses rights when the active electorate changes (0.625696ms)
+✔ only election lifecycle commands reach the canonical WorldStore (1.044386ms)
+✔ governance policy can complete a normal decision using ONLY its narrow port (1.654796ms)
+✔ jurisdiction and product categories are strict, like police districts and merchant licenses (0.613725ms)
+✔ changed policy cannot silently expand governance permissions (3.075654ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 40.956948
+
+### scoped-authority-check: Statische Zuständigkeitsgrenze und Missbrauchs-Gegenproben
+✔ current governance dispatcher has only explicitly granted world methods (5.573551ms)
+✔ future accidental raw-world access is detected before delivery (4.230333ms)
+✔ direct host bypass is rejected (3.342991ms)
+✔ a permissive replacement policy is rejected (11.612631ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 40.500613
+
+### decision-world-ports: Abgeschirmte Siedlungs- und Beschaffungszweige
+✔ two branches receive detached, frozen, non-overlapping capabilities (5.202103ms)
+✔ procurement dispatcher can order only stocked food via its bounded port (18.069679ms)
+✔ household port rejects illicit categories, spoofed identities and malformed commands (1.915163ms)
+✔ procurement control allows only four exactly-shaped canonical commands (0.983645ms)
+✔ settlement port rejects arbitrary proposals, external categories, and cross-branch authority (1.895051ms)
+✔ runtime policy cannot grant new reads, commands or jurisdictions (0.647484ms)
+✔ read-only decision ports reject arguments outside their explicit query contracts (1.057547ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 41.702875
+
+### decision-port-check: Statische Siedlungs- und Beschaffungsgrenzen
+✔ actual production source is wired only to the two decision ports (4.911817ms)
+✔ accidental access to another branch is caught at build time (4.173823ms)
+✔ raw world wiring is rejected (4.061481ms)
+✔ expansive scope policy cannot become authority (3.183274ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 26.27722
+
+### operational-ports: Markt, Bauausfuehrung und Lieferanten: eingeschraenkte Befugnisse
+✔ three operational leaves have only their own frozen, detached capabilities (4.635092ms)
+✔ market command scope prevents off-catalog sale, actor spoofing and hidden flags (2.26333ms)
+✔ construction controls accept only canonical project operations and valid assigned-worker routes (1.91216ms)
+✔ supplier responder may answer only searched, registered trade contacts with exact request (0.951676ms)
+✔ JSON settings cannot expand operational read methods or commands (0.787871ms)
+✔ operational and decision reads share bounded argument shapes without broadening access (0.456769ms)
+✔ retail employment command is narrowly scoped to actor, site and proposal (0.629949ms)
+✔ construction founder commands are bound to existing commitments, actor and short procurement scope (0.904126ms)
+✔ green port cannot move non-workers, write cottage state or forge another actor (1.757722ms)
+✔ cottage port restricts founder mandate, request ownership and system operations (1.332509ms)
+✔ visitor port limits contact, mandate, movement and meeting operations (2.531976ms)
+✔ mutating a caller-owned policy after port creation cannot expand command permissions (3.67836ms)
+ℹ tests 12
+ℹ suites 0
+ℹ pass 12
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 38.507349
+
+### supply-world-ports: Wasser, Eigentum, Lebensmittel und read-only Routenberater
+✔ construction: active phase only permits the canonical destination (108.22925ms)
+✔ visitor: active phase only permits the canonical destination (79.569343ms)
+✔ work continuation: active phase only permits the canonical destination (67.37876ms)
+✔ furnishing collection: active phase only permits the canonical destination (42.732805ms)
+✔ furnishing placement: active phase only permits the canonical destination (48.495576ms)
+✔ furnishing use: active phase only permits the canonical destination (62.343403ms)
+✔ maintenance active repair or equipment job does not authorize travel (51.480884ms)
+✔ maintenance preparation restricts unrelated moves while retaining storage and equipment approach (110.980073ms)
+✔ real P07 maintenance: cabinet route commits; physically reachable unrelated route does not (427.575208ms)
+✔ real P07 food-supply and meal routes allow only current destinations (3804.30761ms)
+✔ real P07 closed bedroom door permits the depot staging tile and opening, not another door (2297.139998ms)
+✔ water, household loans and food transport cannot borrow each other’s objects (9.842937ms)
+✔ water assignment, relay and control are isolated from catchment project authority (2.255748ms)
+✔ food transport is bound to the task actor and reads detached limited snapshots (2.531189ms)
+✔ verification adviser cannot obtain a writable port or mutate its input and snapshots (1.252207ms)
+✔ water source, tank, relay and catchment movement cannot target unrelated stations (1.800686ms)
+✔ cabinet journeys are bound to the current storage, including the historical P06 approach (1.920389ms)
+✔ household return authority follows the current successful custody record (1.051248ms)
+ℹ tests 18
+ℹ suites 0
+ℹ pass 18
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 6830.509542
+
+### meal-world-ports: Mahlzeiten, Kochen, soziale Hilfe und begrenzte Callbacks
+✔ meal and market rights are separate from transport, employment and aid (5.028326ms)
+✔ cooking may progress only for the active cook; dispatcher retains original idempotency (1.691722ms)
+✔ social callback cannot bypass scopes or forge actors; relationship observations are detached (1.489278ms)
+✔ local voluntary requests and delayed-delivery aid have different scopes and role binding (1.026094ms)
+✔ canonical expected soft rejection is unchanged, unexpected errors propagate (0.654608ms)
+✔ resident meal movement is limited to the resident’s own pantry approach (0.73468ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 22.465443
+
+### work-world-ports: Erwerbsarbeit, Garten, Wartung und Werkstatt
+✔ paid commission and renewal authority are separate, control receipts tied to current job (5.267795ms)
+✔ garden workers may only collect a tool for their current garden phase; export is separate (1.67704ms)
+✔ maintenance cannot complete another resident job or trigger general control or proposal (1.190205ms)
+✔ workshop continuation is actor-owned and cannot start or acquire materials (0.703897ms)
+✔ workshop input receipts bind actor, actual station, material and version; read snapshots detached (2.462697ms)
+✔ paid work and garden moves are restricted to actual work, kitchen or tool stations (1.729491ms)
+✔ house workshop finished output returns only with its canonical actor-owned completion receipt (2.657319ms)
+✔ maintenance dispatcher can make a voluntary repair-material vote using the resident personality (4.711269ms)
+✔ maintenance pickup is bound to the delivered order, not personal ownership of a communal repair kit (1.089242ms)
+✔ workshop return cannot reclaim a delivered product or input after a new unrelated loan (1.095885ms)
+ℹ tests 10
+ℹ suites 0
+ℹ pass 10
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 34.035496
+
+### return-and-order-lifecycle: Werkzeugrückgabe, Dienstabbruch und Bestellstornierung
+✔ finite initial resources; actual gardening uses one tool per observed minute and speeds work; breakage falls back to manual (60.450794ms)
+✔ craft: requires carried components, exclusive station, consecutive minutes, atomic consumption, output in hands (17.675451ms)
+✔ repair consumes one matching kit, restores the same tool; private materials cannot be used for community repair (11.719049ms)
+✔ SQLite activation survives strict journal replay without duplicate starter stock (336.052175ms)
+✔ paid order uses the same discretionary allowance as furniture; finite delivery and owner pickup (8.457167ms)
+✔ DEV68b diagnosis is observed, exclusive, invalidated by wear; repair requires the exact matching part (17.064836ms)
+✔ DEV68b preventive maintenance consumes supplies, repairs only part of wear; screwdriver at zero is irreparable (8.825091ms)
+✔ DEV68b procedure selection distinguishes lubrication, sharpening and replacement; legacy catalogue prices unchanged (0.528485ms)
+✔ DEV68c paid raw stock to distinct intermediate components to finished tool, no duplication on cancellation (25.429016ms)
+✔ DEV68c irreversible salvage needs current write-off diagnosis, consumes the whole tool once, conserves ownership (21.318788ms)
+✔ DEV68c rejects mixed owner recipes; no activation stock or legacy order changes (7.644559ms)
+✔ DEV68c autonomous planner avoids surplus output and chooses intermediate for a concrete missing tool (26.676969ms)
+✔ DEV68d sale requires both residents, preserves material identity and transfers only existing daily allowance (18.313264ms)
+✔ DEV68d loan allows actual garden wear without ownership transfer, prohibits gift/storage and stops use on due date (8.444176ms)
+✔ DEV68d expired or declined offers release item, no funds or ownership change; insufficient funds rejects atomic sale (8.371461ms)
+✔ DEV68d borrower uses tool in actual credited garden work; no wear at first uncredited observation (8.61554ms)
+✔ DEV68d directed relationship and prior late returns affect willingness; expired offers are projected accurately (7.751825ms)
+✔ DEV68d personal wallets preserve combined cash and existing market accounting (7.460969ms)
+✔ DEV68d2 craft service reserves customer allowance, protects components, preserves ownership and pays only after handover (13.192993ms)
+✔ DEV68d2 interrupted service returns unconsumed property and refunds the fee; no duplicated work (8.71856ms)
+✔ DEV68d2 repair service preserves original identity and cannot be used while held for return (11.224703ms)
+✔ DEV68d2 declined and expired offers unlock items; insufficient budget cannot accept (7.767199ms)
+✔ DEV68d2 personal wallet escrow conserves total cash across acceptance, completion and settlement (9.267314ms)
+✔ DEV68d2 autonomous runtime accepts an eligible local offer on a later tick and starts the authorized work at the bench (8.610848ms)
+✔ DEV68e actual use wears furniture, defunct furniture stays physical, repair requires reserved hammer and real minutes (436.917941ms)
+✔ DEV68e maintenance interruption preserves wear, grants no repair and frees tool reservation (228.978118ms)
+✔ DEV68e2 workbench wears only on credited minutes; no start if remaining capacity insufficient; interruption keeps wear and parts (12.388128ms)
+✔ DEV68e2 failed workbench can be recovered without a tool, no free restoration on abort; hammer halves time and is reserved (12.946253ms)
+✔ DEV68e2 stove maintenance requires physical kitchen presence and uses a carried screwdriver (7.144321ms)
+✔ DEV68e3 pump wear is limited to observed physical pumping; exact capacity and water balance (12.740938ms)
+✔ DEV68e3 empty pump denies extraction, maintenance is physical, exclusive and consumes tool wear (9.348741ms)
+✔ DEV68e3 pump activation is persisted and replays without resetting other equipment (464.360055ms)
+✔ DEV68e3 no-water emergency permits manual pump recovery despite unavailable hygiene and toilet (7.837477ms)
+✔ DEV68e3b shared computer: paid minutes and paid tool orders wear it; no work or purchase at zero; repair restores access (10.218223ms)
+✔ DEV68e3b computer manual maintenance needs actual desk and consecutive minutes; no wear from failed orders (7.496565ms)
+✔ DEV68e3c door wear is tied to successful state changes; zero permits opening but not closing; older events remain unchanged (8.608184ms)
+✔ DEV68e3c repair consumes one physical kit only on completion; cancellation releases it and private access is enforced (9.359341ms)
+✔ DEV68e3c manual door repair reserves material, accepts a newly registered door and does not require a tool (11.116327ms)
+✔ DEV68e3d communal replenishment requires actual shortage, unanimous approval, protected funds and physical delivery (67.777111ms)
+✔ overdue loan frees a full owner hand with existing storage and returns the same tool (18.066243ms)
+✔ service return retries another held item when the first is reserved; refund waits for actual return (12.222976ms)
+✔ purchase archive preserves receipts for delayed and open orders, spending and stock (10.480365ms)
+✔ daily outside market production stays a paid, delayed opportunity; SQLite cold reopen agrees (1518.470262ms)
+✔ host offers market production only when the cycle is due and there is space (1.047797ms)
+✔ daily restock is quantity-limited, validated and never bypasses market capacity (1.267205ms)
+✔ household spending may use actually earned income beyond opening budget (1.655012ms)
+✔ cancelled delayed order restores escrow; versioned stale delivery and duplicate cancellation cannot affect a new order (5844.149529ms)
+ℹ tests 47
+ℹ suites 0
+ℹ pass 47
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 7831.679682
+
+### housing-world-ports: Einrichtung und Aufnahme: begrenzte Zuständigkeiten
+✔ design scope allows own private purchase only with live founder mandate; spots are detached (45.238402ms)
+✔ production furnishing dispatcher reaches scoped purchase with unchanged action (36.62543ms)
+✔ delivery, placement and use controls are separated and tied to current order (2.481049ms)
+✔ discussion requires own met visitor, cannot approve admission (6.774032ms)
+✔ admission votes, sponsorship and mandates stay separate from unrelated powers (5.305165ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 142.597747
+
+### host-action-boundaries: Mind, Pflege, Wegunterbrechung, Absichtslebenszyklus und Planungskontext
+✔ care movement is limited to the actor’s live reserved fixture, no general commands or spoofed actor (3.703684ms)
+✔ care reserve, observation, expiry and finish have separate live evidence (1.161242ms)
+✔ Mind movement requires the current actor, trace, kind and exact target (1.081884ms)
+✔ Mind food and social commands use the registered food, partner and receipt/trace (0.725773ms)
+✔ goal context is detached, lazy, actor-bound and does not expose a WorldStore (1.872062ms)
+✔ travel execution cannot issue arbitrary actions or interrupt a stale/unassigned route (1.217462ms)
+✔ registered pantry intent stays executable when the original food is acquired before dispatch, including restart (3007.829486ms)
+✔ registered eat intent is invalidated when its last portion is transferred, not falsely confirmed (4427.375782ms)
+✔ registered pantry intent yields to a different owned food even while original stock remains (1781.663065ms)
+✔ personal nourishment becomes a bounded existing PANTRY chain, with no world command (5.941218ms)
+✔ owned food is preferred over visiting the fridge (0.683443ms)
+✔ urgent care and an existing intention take precedence (0.911885ms)
+✔ a hungry person without reachable food gets NO plan, never imaginary supply (0.486145ms)
+✔ recent unsuccessful food goal cools down only its actor (5.47674ms)
+✔ stale version and foreign actor action are rejected, not registered (1.433577ms)
+✔ specialist or invented actions cannot enter the food executor (0.656568ms)
+✔ a missing pantry item only cools down that food, not a fresh alternative (0.774416ms)
+✔ a stale food source does not block a feasible replacement, but other failures still cool down (0.925433ms)
+ℹ tests 18
+ℹ suites 0
+ℹ pass 18
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 9802.282177
+
+### intent-commit-recovery: Mind: Gesprächs-, Arbeits- und Gartenbelege nach SQLite-Neustart
+✔ GARDEN recovers assignment before activation marker (14880.267913ms)
+✔ GARDEN recovers completed planting before activation marker (21671.400724ms)
+✔ garden receipt recovery excludes foreign, previous, partial and late receipts (0.640895ms)
+✔ WORK reconciles accepted commission if activation was not journaled (24068.346992ms)
+✔ WORK reconciles completed commission if activation was not journaled (30912.13434ms)
+✖ real P07 meeting: two actor-scoped LLM voices, verified journal, replay, restart and later context (12345.093629ms)
+✖ speech is refused without real social appointment, with forged speaker, or unsupported contents (100.114865ms)
+✔ cold reopen reconciles two committed turns via the normal reconciliation pass (47444.947993ms)
+✔ cold reopen reconciles two committed turns via a new decision (27089.822619ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 7
+ℹ fail 2
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 87860.372978
+
+✖ failing tests:
+
+test at simulation/sandbox-web/social-dialogue.integration.test.mjs:36:1
+✖ real P07 meeting: two actor-scoped LLM voices, verified journal, replay, restart and later context (12345.093629ms)
+  [TypeError [Error]: fetch failed] {
+    [cause]: Error: connect EPERM 127.0.0.1:61589 - Local (0.0.0.0:0)
+        at internalConnect (node:net:1468:16)
+        at defaultTriggerAsyncIdScope (node:internal/async_hooks:473:18)
+        at node:net:1791:9
+        at process.processTicksAndRejections (node:internal/process/task_queues:85:11) {
+      errno: -1,
+      code: 'EPERM',
+      syscall: 'connect',
+      address: '127.0.0.1',
+      port: 61589
+    }
+  }
+
+test at simulation/sandbox-web/social-dialogue.integration.test.mjs:83:1
+✖ speech is refused without real social appointment, with forged speaker, or unsupported contents (100.114865ms)
+  [TypeError [Error]: fetch failed] {
+    [cause]: Error: connect EPERM 127.0.0.1:61591 - Local (0.0.0.0:0)
+        at internalConnect (node:net:1468:16)
+        at defaultTriggerAsyncIdScope (node:internal/async_hooks:473:18)
+        at node:net:1791:9
+        at process.processTicksAndRejections (node:internal/process/task_queues:85:11) {
+      errno: -1,
+      code: 'EPERM',
+      syscall: 'connect',
+      address: '127.0.0.1',
+      port: 61591
+    }
+  }

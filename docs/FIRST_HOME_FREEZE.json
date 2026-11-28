@@ -1,0 +1,69 @@
+{
+  "release": "Alpha 0.1 RC20 First Home — Frozen Offline Test Baseline",
+  "basedOn": "RC20 QA20",
+  "architectureLifecycle": "FROZEN",
+  "releaseLifecycle": "CLOSED_AS_OFFLINE_TEST_BASELINE",
+  "strictAcceptance": "OPEN",
+  "scopeDecision": "Freeze architectural baseline and close development iteration by user request; do not waive or mark unverified original acceptance gates as passed; not production/stable certification.",
+  "runtimeFingerprint": "8658cb2abac3d5cf237a7d13ebdea37ebc69e08dcfaad286af987216c4605ab2",
+  "qa20ArchiveSha256": "c476502e6b2feb97086155752597ad68605d84288a6bdad2f5cd8e76338bdeae",
+  "qa20ArchiveManifestSha256": "4d479973af4026a3e67c464025a6874a7a70ee69b706c113812134d8aacdf9f8",
+  "qa20VerifiedFiles": 2420,
+  "frozenFileCount": 1258,
+  "runtimeBuildFingerprintSha256": "45578f50fbe83ef956666302f7c024ea26c4130becdfcdc2374234b193b348f8",
+  "runtimeUnchanged": true,
+  "testsUnchanged": true,
+  "dependenciesUnchanged": true,
+  "onePublicLauncher": "Starten.command",
+  "regression": {
+    "groupsPassed": 126,
+    "groupsPlanned": 127,
+    "passedExecutions": 1727,
+    "remaining": [
+      {
+        "number": 112,
+        "id": "civic-freerun",
+        "status": "INTERRUPTED_SIGTERM"
+      }
+    ]
+  },
+  "offline": {
+    "verifiedMinutes": 2400,
+    "targetMinutes": 2880,
+    "events": 15892,
+    "samples": 161,
+    "coldReopens": 10,
+    "complete": false,
+    "referenceSamplesIdentical": true,
+    "referenceCheckpointHashesIdentical": true,
+    "runInterruptedAfterVerifiedPrefix": true
+  },
+  "rareIntegrations": {
+    "greenSpace": "INCOMPLETE",
+    "admission": "INCOMPLETE",
+    "workshop": "PASS",
+    "market": "PASS",
+    "reference": "QA16 completed historical proof, not current runtime",
+    "admissionObservation": "Emil admitted at minute 3395; all six votes, bed assigned; life log through minute 4200, 805 minutes since admission; full two-day replay not completed.",
+    "civicObservation": "Pergola construction completed in journal at minute 3630, seq 22545; test interrupted before final replay."
+  },
+  "compiler": {
+    "declared": "5.9.3",
+    "verified": "5.8.3",
+    "freshEmitMatchesShipped": true,
+    "pinnedVerified": false,
+    "reason": "registry DNS EAI_AGAIN"
+  },
+  "nativeDevice": "NOT_TESTED",
+  "liveProvider": "NOT_TESTED",
+  "openGates": [
+    "REGRESSION_CIVIC_FREERUN",
+    "CURRENT_RUNTIME_48H",
+    "CURRENT_RUNTIME_GREEN_SPACE",
+    "CURRENT_RUNTIME_ADMISSION_48H",
+    "PINNED_TYPESCRIPT_5_9_3",
+    "NATIVE_TARGET_DEVICE",
+    "LIVE_LLM_PROVIDER",
+    "RESIDUAL_TRUSTED_INTERNAL_AUTHORITY_COVERAGE"
+  ]
+}

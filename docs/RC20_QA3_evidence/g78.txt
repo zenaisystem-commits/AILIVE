@@ -1,0 +1,81 @@
+Externer Beobachtungswächter: /tmp/alw-watchdog-OrumBE/logs/alpha-watchdog/run-Dolzj2
+TAP version 13
+Externer Beobachtungswächter: /tmp/alw-watchdog-1VROnD/logs/alpha-watchdog/run-HGyNox
+# Subtest: clean shutdown preserves independent evidence
+ok 1 - clean shutdown preserves independent evidence
+  ---
+  duration_ms: 136.960688
+  type: 'test'
+  ...
+Externer Beobachtungswächter: /tmp/alw-watchdog-Iu5LNX/logs/alpha-watchdog/run-mduaEs
+# Subtest: frozen child is terminated after missed heartbeat; no restart
+ok 2 - frozen child is terminated after missed heartbeat; no restart
+  ---
+  duration_ms: 1321.519217
+  type: 'test'
+  ...
+Externer Beobachtungswächter: /tmp/alw-watchdog-MPaOGt/logs/alpha-watchdog/run-mzwHY3
+# Subtest: responsive child without simulation progress is stopped distinctly
+ok 3 - responsive child without simulation progress is stopped distinctly
+  ---
+  duration_ms: 561.432158
+  type: 'test'
+  ...
+Externer Beobachtungswächter: /tmp/alw-watchdog-qcTAKX/logs/alpha-watchdog/run-fDm6A7
+Externer Beobachtungswächter: /tmp/alw-watchdog-stJPB3/logs/alpha-watchdog/run-yOEENS
+# Subtest: startup without readiness and child error remain failed
+ok 4 - startup without readiness and child error remain failed
+  ---
+  duration_ms: 352.760322
+  type: 'test'
+  ...
+Externer Beobachtungswächter: /tmp/alw-watchdog-TJtZa1/logs/alpha-watchdog/run-VQba3P
+# Subtest: regressing heartbeat is rejected
+ok 5 - regressing heartbeat is rejected
+  ---
+  duration_ms: 64.882753
+  type: 'test'
+  ...
+Externer Beobachtungswächter: /tmp/alw-watchdog-y1rcZV/logs/alpha-watchdog/run-xMCDhu
+Externer Beobachtungswächter: /tmp/alw-watchdog-SIZs08/logs/alpha-watchdog/run-ice9f1
+# Subtest: zero exit without readiness is not a successful run
+ok 6 - zero exit without readiness is not a successful run
+  ---
+  duration_ms: 43.635236
+  type: 'test'
+  ...
+# Subtest: critical disk space blocks launch without touching world
+ok 7 - critical disk space blocks launch without touching world
+  ---
+  duration_ms: 5.82164
+  type: 'test'
+  ...
+Externer Beobachtungswächter: /tmp/alw-watchdog-Ja4JiP/logs/alpha-watchdog/run-SbwT3H
+# Subtest: disk reserve crossed during live run stops child without restart
+ok 8 - disk reserve crossed during live run stops child without restart
+  ---
+  duration_ms: 323.383067
+  type: 'test'
+  ...
+Externer Beobachtungswächter: /tmp/alw-watchdog-YKj0eV/logs/alpha-watchdog/run-UnXbpn
+# Subtest: unexpected zero exit after readiness is a failure without shutdown handshake
+ok 9 - unexpected zero exit after readiness is a failure without shutdown handshake
+  ---
+  duration_ms: 109.82811
+  type: 'test'
+  ...
+# Subtest: RSS telemetry is sampled and peak stays monotonic
+ok 10 - RSS telemetry is sampled and peak stays monotonic
+  ---
+  duration_ms: 164.297637
+  type: 'test'
+  ...
+1..10
+# tests 10
+# suites 0
+# pass 10
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 3091.730485

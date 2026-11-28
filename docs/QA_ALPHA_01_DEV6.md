@@ -1,0 +1,17 @@
+# Alpha 0.1 DEV.6 – freiwillige Erholung V2 (25.11.2026)
+
+Basis DEV.5, formale Freigabe PARTIAL. Zwei koordinierte Änderungen, keine zusätzliche Energie, keine Änderung von `advanceNeeds`, Grundbedürfnissen, Persistenzformat oder Alpha-Profil. V1-Belegketten behalten die bisherigen 30-Minuten-Regeln; neue Ruhebelege V2 sind auf 30–42 lückenlose beobachtete Minuten begrenzt und benötigen einen tatsächlichen Energiegewinn. Nach 30 Minuten wird nur bei ausstehendem kanonischem Abrechnungsstand und ohne Gewinn weiter beobachtet. Harte Bedarfs-/Aktivitäts-/Kontakt-/Bewegungsgrenzen bleiben bestehen. Nur neue ungeplante Besucher-Peer-Annäherungen werden bei frischer stationärer V2-Ruhebeobachtung ausgesetzt; Einladungen mit bereits bestehender Verpflichtung und notwendige Versorgung bleiben unangetastet. Der 12-Minuten-Puffer entspricht dem P07-Wahrnehmungsintervall, ist ein Pilotparameter und keine allgemeine Garantie.
+
+## Kausaler Nachweis
+Historischer AP06.7 `open-leisure` Seed 73: frische Welten, jeweils 420 simulierte Minuten (480–900). Keine injizierten Zustände/Kommandos. Historischer Adapter lediglich um lesenden needsUpdatedAt ergänzt. Auf die historische Kopie wurden für den A/B-Vergleich nur die V2-Ruheänderung und im letzten Lauf zusätzlich die Peer-Koordinationsänderung übertragen (nicht sämtliche DEV.5-Änderungen). Reproduktionswerkzeug: `simulation/scripts/verify-rest-accrual.mjs`, Argumente Projektwurzel, JSON-Ausgabe, Seed, Minuten, Modus historical/alpha. Historischer Bewegungsbeleg aus `QA_EKO_FREIZEIT_SEED73.json`: Minute 873, seq 3052, `visitor-peer-approach-sarah-visit-emil-833-3051`.
+
+| Stand | Ruhebeginn | Abschluss | Ergebnis | Journalereignisse |
+|---|---:|---:|---|---:|
+| Historisch V1 | 842 | 872 | LEISURE_NO_RECOVERY, Energie 65 | 3247 |
+| Nur V2 Wartefenster | 842 | 873 | LEISURE_REST_INTERRUPTED, Energie 65 | 3248 |
+| V2 + Peer-Koordination | 842 | 878 | LEISURE_REST_COMPLETED_V2, Energie 69 | 3223 |
+
+Im ursprünglichen Lauf beginnt in Minute 873 die Besuchsroute, und erst Minute 874 läuft needsUpdatedAt von 840 auf 870 ohne Gewinn. Mit beiden Änderungen bleibt Sarah geschützt, die kanonische Abrechnung in Minute 878 liefert +4 Energie und bestätigt die Ruhe nach 36 Minuten. Alle drei strikten Replay- und Kaltstart-Prüfungen PASS. Minutenstichproben belegen keine vollständige Aktivität innerhalb einer einzelnen Minute. Der zweite alte Fehler (unterbrochener Weg zum Ruheplatz) ist noch offen.
+
+## Produktprofil und Regression
+DEV.5 gegen endgültiges DEV.6, gemeinsames Alpha-Profil, Seed 73, jeweils 420 Minuten: beide PASS, 2935 Ereignisse, identischer strikter Proof `530ca1af463d7791467cd7c2c106a193858a5e298977d7139ce6ab2ec28fb8d9`. Keine freiwillige Ruheabsicht in diesem Zeitfenster, daher kein freier V2-Wirksamkeitsnachweis im Produktprofil. 21 gezielte Tests (inklusive drei neuer Gegenproben) PASS; neun Architektur-/Vertragsgates PASS; TypeScript-Build mit 5.8.3 und Fingerabdruck 127 Module PASS. Neue Tests prüfen kanonische Erholung, verspäteten Beleg, Zeitgrenze, Versionswechsel, Unterbrechung und actorbezogene frische Koordination. Rohberichte `docs/verification/alpha-dev6/`. Kein neuer QUICK-/FULL-Lauf, keine Mehrtageläufe, kein tatsächlicher Mac-/Browser-Test. Keine formale Alpha-Freigabe. Alte Fixtures mit Laufzeitfingerabdruck nicht versionsübergreifend fortsetzen. Keine Spielstände oder Schlüssel im Paket.

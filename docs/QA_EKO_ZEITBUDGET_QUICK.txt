@@ -1,0 +1,116 @@
+
+▶ Runtime-Fingerabdruck
+✓ PASS · 0.1 s
+
+▶ Architekturgrenzen
+✓ PASS · 0.1 s
+
+▶ Architektur-Kernvertrag und Gegenproben
+✓ PASS · 0.2 s · 13/13 Tests
+
+▶ Exklusive Entscheidungs-Einstiegspunkte
+✓ PASS · 0.1 s
+
+▶ Berechtigte und gesperrte Dispatcher-Imports
+✓ PASS · 0.3 s · 6/6 Tests
+
+▶ Aktivierungsrichtlinien und schreibfreie Schnittstellen
+✓ PASS · 0.2 s · 6/6 Tests
+
+▶ Gebundene Befugnisse, getrennte Weltports und verweigerte Fremdbefehle
+✓ PASS · 0.2 s · 7/7 Tests
+
+▶ Statische Zuständigkeitsgrenze und Missbrauchs-Gegenproben
+✓ PASS · 0.1 s · 4/4 Tests
+
+▶ Abgeschirmte Siedlungs- und Beschaffungszweige
+✓ PASS · 0.1 s · 7/7 Tests
+
+▶ Statische Siedlungs- und Beschaffungsgrenzen
+✓ PASS · 0.1 s · 4/4 Tests
+
+▶ Markt, Bauausfuehrung und Lieferanten: eingeschraenkte Befugnisse
+✓ PASS · 0.1 s · 6/6 Tests
+
+▶ Statische Grenzen fuer Markt, Bau und Lieferanten
+✓ PASS · 0.1 s · 4/4 Tests
+
+▶ Einheitliche Weltbenennung und kompatible Einstiegspunkte
+✓ PASS · 0.1 s
+
+▶ Generische Orts-, Bau-, Lager-, Transport- und Arbeitsvertraege
+✓ PASS · 5.3 s · 128/128 Tests
+
+▶ Stadtterrain: Anschluss, Navigationsgrenzen und SQLite-Replay
+✓ PASS · 2.0 s · 4/4 Tests
+
+▶ Stadtteil- und Grundstücksregister: Journal, Rechte, Manipulation und Neustart
+✓ PASS · 1.3 s · 2/2 Tests
+
+▶ Stadtgrundstücke: gültige Standorte, Identität und verweigerte Schreibrechte
+✓ PASS · 1.2 s · 4/4 Tests
+
+▶ Bewohnerinitiative für reale Stadtgrundstücke ohne vorgegebenen Bauvorschlag
+✓ PASS · 8.4 s · 1/1 Tests
+
+▶ Freiwillige Bauarbeit über lange Stadtwege ohne erfundene Routen
+✓ PASS · 0.3 s · 3/3 Tests
+
+▶ Öffentliche Freiflächen: Vermessung und Baurechte
+✓ PASS · 0.7 s · 2/2 Tests
+
+▶ Öffentliche Gestaltungsvarianten: Persönlichkeit, Ressourcen und weitere Parks
+✓ PASS · 0.3 s · 5/5 Tests
+
+▶ Öffentliche Pflanzungen: knappe Samen, belegte Arbeit, Pflege, Wachstum und Verwelken
+✓ PASS · 0.7 s · 7/7 Tests
+
+▶ Tests des Testläufers
+✓ PASS · 0.4 s · 5/5 Tests
+
+▶ Zielbeobachtung und Neustartsicherheit
+✓ PASS · 1.4 s · 1/1 Tests
+
+▶ AP06: freier Weltlauf, Diagnostik und Kaltstart
+✓ PASS · 3.6 s · 4/4 Tests
+
+▶ Abgleich echter Entscheidungs-Gates, isolierte Welt, SQLite-Kaltstart
+✓ PASS · 3.3 s · 1/1 Tests
+
+▶ Eko: Neugier, eigene Ankunftsbelege und sichere Zielwahl
+✓ PASS · 0.2 s · 14/14 Tests
+
+▶ Eko: freiwillige Erkundung und SQLite-Kaltstart (historische Regel V3)
+✓ PASS · 39.6 s · 2/2 Tests
+
+▶ Eko: strukturierte Entdeckung, bezahlte und unbezahlte Handlung, Replay V4
+✓ PASS · 39.8 s · 2/2 Tests
+
+▶ Eko: reale Mahlzeiten, kausaler A/B-Vergleich und SQLite-Kaltstart
+✓ PASS · 9.2 s · 1/1 Tests
+
+▶ Controller und Mind: reine Regeln und kurze Tests
+✓ PASS · 11.6 s · 89/89 Tests
+
+▶ Controller: reale persönliche Zielketten und SQLite-Replay
+✓ PASS · 21.8 s · 7/7 Tests
+
+▶ Controller: Mehrpersonenziele, Garten und Wahrnehmung
+✓ PASS · 25.4 s · 11/11 Tests
+
+▶ Bedarfsentscheidungen für Essen und Wohnraum
+✓ PASS · 11.1 s · 25/25 Tests
+
+▶ Grundlagen und soziale Versorgung
+✓ PASS · 0.7 s · 8/8 Tests
+
+▶ Gedächtnis, Beziehungen und Planung
+✓ PASS · 3.8 s · 35/35 Tests
+
+▶ Domänengrenzen
+✓ PASS · 0.2 s
+
+▶ Weltidentität und Konfiguration
+✓ PASS · 0.3 s
+
+Ergebnis: PASS · 194.1 s · /mnt/data/ap06d_work/AI_Living_World/test-reports/2026-11-24T21-57-19-023Z-quick.json

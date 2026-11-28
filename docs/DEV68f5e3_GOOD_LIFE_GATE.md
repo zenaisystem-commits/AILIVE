@@ -1,0 +1,19 @@
+# DEV68f5e3 — Good life opportunity pilot
+
+## Scope and policies
+GOODLIFE is an isolated offline research profile inheriting exactly the INFRASTRUCTURE seed and active policies. No new resources, leisure scheduler, entitlement, authority, schema or runtime-core mutation. A stationary actor with an own ACTIVE goalpilot STUDY MOVE_REQUESTED at the exact target and within the existing 30-minute deadline may be included in the existing short-elective reservation projection before observation starts. Existing elective and canonical study preflight must pass. The approach is not protected, emergency/committed supply and care are not relaxed, and no completion is inferred from reservation. Existing short study and rest protections unchanged. Other profiles retain behavior. Marker/path separation is enforced; manual DB copying between GOODLIFE and INFRASTRUCTURE with identical seeds is not detected as a seed mismatch, and is unsupported.
+
+House practice diagnostic records one first blocking reason per considered actor when no candidate is eligible. Missing own study evidence is not lack of interest; cap/cooldown and retry gates remain unchanged. Host-local aggregates only; no memory contents or new actor permissions. Integrated verification collects study failure audits and readiness counts; no new persistent state.
+
+## Evidence
+Seed 73, two eight-hour autonomous runs, no manual actor commands. Both PASS_INVARIANTS, two cold reopens each. All 33 control samples match archived DEV68f5e2c. First 19 samples match between variants, first different sample at minute 765. 3500 vs 3408 journal events. STUDY classified minutes 0→6 (Jonas), registered study goals 1→2, recorded terminal study failures 1→0, no dropped failure diagnostics. Control failure was deadline expiry while walking to a supply destination, not a confirmed causal account of the initial interruption. The six occupation minutes are not proof of two completed canonical memory records; successful outcome receipts were not captured in this run. No workshop practice or social commitments. 2880 readiness checks per world: control MOVEMENT 1227, PENDING_INTENT 1029, NO_OWN_STUDY_EVIDENCE 141; pilot 1144, 983, 125. Other reasons in proof. No change to care rules.
+
+Travel 1949→1877, route waiting 177→118, critical exposure 873→825, high hunger 8→8, empty fridge 0→0. Delivered bread 4→4, apples 4→0; pilot still COLLECT (quantity 0) at end. Basket unavailable 243→395 minutes. No income in either world. A single seed does not establish general welfare improvement. No promotion: balance personal opportunity against supply and basket return liveness before further behavior changes. Earlier four-hour attempt was interrupted before final verification, superseded by completed eight-hour runs.
+
+## Verification
+82 distinct targeted tests across activity coordination, workshop, infrastructure profiles, exploration, intent ledger, social preference, integrated life, reflective practice, resident goals and leisure. Two added tests (arrival boundary/care gate; real profile isolation, equal initial state, diagnostics, reopen). All six release checks required by packer. Full QUICK/FULL and GitHub upload remain open.
+
+Reproduce: `node simulation/scripts/verify-alpha-maintenance-freerun.mjs --seed 73 --basket-research GOODLIFE --minutes 480 --max-seconds 180 --integrated-life-trace --welfare-trace --transport-trace --report /tmp/goodlife.json`; run again with INFRASTRUCTURE for control. Time budget depends on hardware.
+
+## Next
+DEV68f5e3b: capture confirmed study outcomes, examine basket return/collection liveness and study-supply arbitration, multi-seed compare without forced leisure or emergency changes. Retain controlled tool/furniture pickup, care routing and broader social/infrastructure gates. No second active world.

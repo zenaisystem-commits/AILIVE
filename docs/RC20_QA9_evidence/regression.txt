@@ -1,0 +1,638 @@
+TAP version 13
+# (node:47797) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: mind records are journaled, counted, replay-safe and survive a restart of the same world
+ok 1 - mind records are journaled, counted, replay-safe and survive a restart of the same world
+  ---
+  duration_ms: 589.720795
+  type: 'test'
+  ...
+# Subtest: intentions are validated against feasible options and executed through the canonical path
+ok 2 - intentions are validated against feasible options and executed through the canonical path
+  ---
+  duration_ms: 759.549539
+  type: 'test'
+  ...
+# Subtest: domain invariants: only the trusted host may record; rings and counters stay consistent
+ok 3 - domain invariants: only the trusted host may record; rings and counters stay consistent
+  ---
+  duration_ms: 9.019891
+  type: 'test'
+  ...
+# Subtest: stale pantry intent releases only at a free boundary, with no invented meal
+ok 4 - stale pantry intent releases only at a free boundary, with no invented meal
+  ---
+  duration_ms: 1.403522
+  type: 'test'
+  ...
+# Subtest: stale owned-food and superseded pantry intentions wait for a free decision boundary
+ok 5 - stale owned-food and superseded pantry intentions wait for a free decision boundary
+  ---
+  duration_ms: 0.416056
+  type: 'test'
+  ...
+# Subtest: care movement is limited to the actor’s live reserved fixture, no general commands or spoofed actor
+ok 6 - care movement is limited to the actor’s live reserved fixture, no general commands or spoofed actor
+  ---
+  duration_ms: 1.949573
+  type: 'test'
+  ...
+# Subtest: care reserve, observation, expiry and finish have separate live evidence
+ok 7 - care reserve, observation, expiry and finish have separate live evidence
+  ---
+  duration_ms: 0.622707
+  type: 'test'
+  ...
+# Subtest: Mind movement requires the current actor, trace, kind and exact target
+ok 8 - Mind movement requires the current actor, trace, kind and exact target
+  ---
+  duration_ms: 1.114106
+  type: 'test'
+  ...
+# Subtest: Mind food and social commands use the registered food, partner and receipt/trace
+ok 9 - Mind food and social commands use the registered food, partner and receipt/trace
+  ---
+  duration_ms: 0.419461
+  type: 'test'
+  ...
+# Subtest: goal context is detached, lazy, actor-bound and does not expose a WorldStore
+ok 10 - goal context is detached, lazy, actor-bound and does not expose a WorldStore
+  ---
+  duration_ms: 1.966769
+  type: 'test'
+  ...
+# Subtest: travel execution cannot issue arbitrary actions or interrupt a stale/unassigned route
+ok 11 - travel execution cannot issue arbitrary actions or interrupt a stale/unassigned route
+  ---
+  duration_ms: 0.946654
+  type: 'test'
+  ...
+# (node:47819) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: registered pantry intent stays executable when the original food is acquired before dispatch, including restart
+ok 12 - registered pantry intent stays executable when the original food is acquired before dispatch, including restart
+  ---
+  duration_ms: 1807.076939
+  type: 'test'
+  ...
+# Subtest: registered eat intent is invalidated when its last portion is transferred, not falsely confirmed
+ok 13 - registered eat intent is invalidated when its last portion is transferred, not falsely confirmed
+  ---
+  duration_ms: 1425.810694
+  type: 'test'
+  ...
+# Subtest: registered pantry intent yields to a different owned food even while original stock remains
+ok 14 - registered pantry intent yields to a different owned food even while original stock remains
+  ---
+  duration_ms: 875.992622
+  type: 'test'
+  ...
+# (node:47832) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: registered and in-progress intentions survive restart in the SAME world; arrival is not invented
+ok 15 - registered and in-progress intentions survive restart in the SAME world; arrival is not invented
+  ---
+  duration_ms: 5245.91008
+  type: 'test'
+  ...
+# Subtest: cancelled task remains cancelled after restart and no false completion is recorded
+ok 16 - cancelled task remains cancelled after restart and no false completion is recorded
+  ---
+  duration_ms: 713.593743
+  type: 'test'
+  ...
+# Subtest: a social approach cannot claim a real conversation or verified relationship outcome
+ok 17 - a social approach cannot claim a real conversation or verified relationship outcome
+  ---
+  duration_ms: 338.793593
+  type: 'test'
+  ...
+# Subtest: route help spends only the time left on the original intention
+ok 18 - route help spends only the time left on the original intention
+  ---
+  duration_ms: 0.460353
+  type: 'test'
+  ...
+# Subtest: internal help waits for a blocked door and retries the same intention after reopening
+ok 19 - internal help waits for a blocked door and retries the same intention after reopening
+  ---
+  duration_ms: 1599.302436
+  type: 'test'
+  ...
+# Subtest: internal help records a second verified obstruction as failure
+ok 20 - internal help records a second verified obstruction as failure
+  ---
+  duration_ms: 1686.263634
+  type: 'test'
+  ...
+# (node:47850) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: leisure requires explicit opt-in and actor-scoped eligible offer; never synthesizes a command
+ok 21 - leisure requires explicit opt-in and actor-scoped eligible offer; never synthesizes a command
+  ---
+  duration_ms: 2.7453
+  type: 'test'
+  ...
+# Subtest: acute needs and own recent outcome gate both leisure goals; another resident does not
+ok 22 - acute needs and own recent outcome gate both leisure goals; another resident does not
+  ---
+  duration_ms: 0.455605
+  type: 'test'
+  ...
+# Subtest: rest requires actual own protected rest, contiguous 30 minutes and an energy gain
+ok 23 - rest requires actual own protected rest, contiguous 30 minutes and an energy gain
+  ---
+  duration_ms: 8.56084
+  type: 'test'
+  ...
+# Subtest: rest fails away from the owned bed, at night or if urgent care takes priority
+ok 24 - rest fails away from the owned bed, at night or if urgent care takes priority
+  ---
+  duration_ms: 9.692422
+  type: 'test'
+  ...
+# Subtest: social confirmation requires the exact canonically completed own contact; invitation or unrelated contact is not success
+ok 25 - social confirmation requires the exact canonically completed own contact; invitation or unrelated contact is not success
+  ---
+  duration_ms: 2.79792
+  type: 'test'
+  ...
+# Subtest: V2 waits for a delayed canonical accrual, never fabricates energy, and preserves V1
+ok 26 - V2 waits for a delayed canonical accrual, never fabricates energy, and preserves V1
+  ---
+  duration_ms: 3.135567
+  type: 'test'
+  ...
+# Subtest: V2 cannot extend beyond 42 protected minutes or skip an observation
+ok 27 - V2 cannot extend beyond 42 protected minutes or skip an observation
+  ---
+  duration_ms: 2.93146
+  type: 'test'
+  ...
+# Subtest: bounded life receipts pass 1024 verified actions, remember old IDs and preserve social consequences
+ok 28 - bounded life receipts pass 1024 verified actions, remember old IDs and preserve social consequences
+  ---
+  duration_ms: 25.821719
+  type: 'test'
+  ...
+# Subtest: food archival protects pending Mind cursor and new intents store global positions
+ok 29 - food archival protects pending Mind cursor and new intents store global positions
+  ---
+  duration_ms: 11.341684
+  type: 'test'
+  ...
+# Subtest: food supply receipts archive without altering depot sums or active tasks
+ok 30 - food supply receipts archive without altering depot sums or active tasks
+  ---
+  duration_ms: 6.723806
+  type: 'test'
+  ...
+# Subtest: no premature archive, no unverified item transfer, pending offers cannot be removed
+ok 31 - no premature archive, no unverified item transfer, pending offers cannot be removed
+  ---
+  duration_ms: 1.454589
+  type: 'test'
+  ...
+# (node:47861) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: real SQLite host rejects premature archive and remains byte-identical after cold reopening
+ok 32 - real SQLite host rejects premature archive and remains byte-identical after cold reopening
+  ---
+  duration_ms: 475.857724
+  type: 'test'
+  ...
+# Subtest: Mind meal confirmation is not triggered by evidence older than an archived global cursor
+ok 33 - Mind meal confirmation is not triggered by evidence older than an archived global cursor
+  ---
+  duration_ms: 1.021827
+  type: 'test'
+  ...
+# Subtest: expired timed offers archive without a refusal signal or reused ID
+ok 34 - expired timed offers archive without a refusal signal or reused ID
+  ---
+  duration_ms: 5.184871
+  type: 'test'
+  ...
+# Subtest: withdrawn timed offers preserve receipt identity without refusal or food movement
+ok 35 - withdrawn timed offers preserve receipt identity without refusal or food movement
+  ---
+  duration_ms: 5.703181
+  type: 'test'
+  ...
+# Subtest: meal and market rights are separate from transport, employment and aid
+ok 36 - meal and market rights are separate from transport, employment and aid
+  ---
+  duration_ms: 2.439199
+  type: 'test'
+  ...
+# Subtest: cooking may progress only for the active cook; dispatcher retains original idempotency
+ok 37 - cooking may progress only for the active cook; dispatcher retains original idempotency
+  ---
+  duration_ms: 0.953225
+  type: 'test'
+  ...
+# Subtest: social callback cannot bypass scopes or forge actors; relationship observations are detached
+ok 38 - social callback cannot bypass scopes or forge actors; relationship observations are detached
+  ---
+  duration_ms: 1.082228
+  type: 'test'
+  ...
+# Subtest: local voluntary requests and delayed-delivery aid have different scopes and role binding
+ok 39 - local voluntary requests and delayed-delivery aid have different scopes and role binding
+  ---
+  duration_ms: 0.793163
+  type: 'test'
+  ...
+# Subtest: canonical expected soft rejection is unchanged, unexpected errors propagate
+ok 40 - canonical expected soft rejection is unchanged, unexpected errors propagate
+  ---
+  duration_ms: 0.589226
+  type: 'test'
+  ...
+# Subtest: resident meal movement is limited to the resident’s own pantry approach
+ok 41 - resident meal movement is limited to the resident’s own pantry approach
+  ---
+  duration_ms: 0.440974
+  type: 'test'
+  ...
+# (node:47896) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: one resident intent reserves only that resident, not the whole community
+ok 42 - one resident intent reserves only that resident, not the whole community
+  ---
+  duration_ms: 1.221598
+  type: 'test'
+  ...
+# Subtest: only executable Mind work or garden is preferred, without broadening its authority
+ok 43 - only executable Mind work or garden is preferred, without broadening its authority
+  ---
+  duration_ms: 0.194523
+  type: 'test'
+  ...
+# Subtest: local elective arbitration can exclude an actor without excluding everyone
+ok 44 - local elective arbitration can exclude an actor without excluding everyone
+  ---
+  duration_ms: 161.777216
+  type: 'test'
+  ...
+# Subtest: online Mind heartbeat alone never pauses unrelated offline residents
+ok 45 - online Mind heartbeat alone never pauses unrelated offline residents
+  ---
+  duration_ms: 188.134411
+  type: 'test'
+  ...
+# Subtest: OPEN chooses an existing exploration offer, legacy AUTO does not
+ok 46 - OPEN chooses an existing exploration offer, legacy AUTO does not
+  ---
+  duration_ms: 3.70244
+  type: 'test'
+  ...
+# Subtest: verified personal arrival changes later destination; foreign or unproved arrival does not
+ok 47 - verified personal arrival changes later destination; foreign or unproved arrival does not
+  ---
+  duration_ms: 1.642171
+  type: 'test'
+  ...
+# Subtest: arrival cooldown, failed target, urgent needs, low curiosity and pending intentions prevent inappropriate roaming
+ok 48 - arrival cooldown, failed target, urgent needs, low curiosity and pending intentions prevent inappropriate roaming
+  ---
+  duration_ms: 0.630198
+  type: 'test'
+  ...
+# Subtest: invalid, unavailable or already visited targets cannot be fabricated by the planner
+ok 49 - invalid, unavailable or already visited targets cannot be fabricated by the planner
+  ---
+  duration_ms: 0.173401
+  type: 'test'
+  ...
+# Subtest: private remembered location changes a later choice even after the recent intent ring is empty
+ok 50 - private remembered location changes a later choice even after the recent intent ring is empty
+  ---
+  duration_ms: 1.284262
+  type: 'test'
+  ...
+# Subtest: landmark episode uses sight, context and ownership, not the global map; legacy arrivals stay unchanged
+ok 51 - landmark episode uses sight, context and ownership, not the global map; legacy arrivals stay unchanged
+  ---
+  duration_ms: 0.690118
+  type: 'test'
+  ...
+# Subtest: workshop discovery must be an owned, confirmed canonical exploration in the actual workshop
+ok 52 - workshop discovery must be an owned, confirmed canonical exploration in the actual workshop
+  ---
+  duration_ms: 101.763975
+  type: 'test'
+  ...
+# Subtest: OPEN only tries offered work after a personal discovery; curiosity changes selection, not rights
+ok 53 - OPEN only tries offered work after a personal discovery; curiosity changes selection, not rights
+  ---
+  duration_ms: 0.866364
+  type: 'test'
+  ...
+# Subtest: unpaid study is an independent OPEN motive, not a commission or an invented skill
+ok 54 - unpaid study is an independent OPEN motive, not a commission or an invented skill
+  ---
+  duration_ms: 0.779743
+  type: 'test'
+  ...
+# Subtest: structured landmark references, not localized text, control remembered discovery
+ok 55 - structured landmark references, not localized text, control remembered discovery
+  ---
+  duration_ms: 0.919614
+  type: 'test'
+  ...
+# Subtest: shared study catalogue handles distinct landmarks and rejects unrelated or repeated experience
+ok 56 - shared study catalogue handles distinct landmarks and rejects unrelated or repeated experience
+  ---
+  duration_ms: 2.304707
+  type: 'test'
+  ...
+# Subtest: curiosity V2 ranks a short visible novel-object approach; legacy keeps its ordinary distance floor
+ok 57 - curiosity V2 ranks a short visible novel-object approach; legacy keeps its ordinary distance floor
+  ---
+  duration_ms: 0.322996
+  type: 'test'
+  ...
+# Subtest: novel approaches are generic, sight-bound and based only on own structured discoveries
+ok 58 - novel approaches are generic, sight-bound and based only on own structured discoveries
+  ---
+  duration_ms: 3.364032
+  type: 'test'
+  ...
+# Subtest: curiosity V2 keeps alternative genuine observation places for a single object
+ok 59 - curiosity V2 keeps alternative genuine observation places for a single object
+  ---
+  duration_ms: 0.438971
+  type: 'test'
+  ...
+# Subtest: cultivation goal resolves an existing garden offer, not a new action or plot
+ok 60 - cultivation goal resolves an existing garden offer, not a new action or plot
+  ---
+  duration_ms: 3.049999
+  type: 'test'
+  ...
+# Subtest: phases reuse the same domain executor and unsupported phases fail closed
+ok 61 - phases reuse the same domain executor and unsupported phases fail closed
+  ---
+  duration_ms: 0.403518
+  type: 'test'
+  ...
+# Subtest: no offer, foreign domain or invented goal action never becomes a garden task
+ok 62 - no offer, foreign domain or invented goal action never becomes a garden task
+  ---
+  duration_ms: 0.402366
+  type: 'test'
+  ...
+# Subtest: critical hunger, urgent care and open tasks stop voluntary gardening
+ok 63 - critical hunger, urgent care and open tasks stop voluntary gardening
+  ---
+  duration_ms: 0.219771
+  type: 'test'
+  ...
+# Subtest: own, recent verified garden failures cool down only cultivation
+ok 64 - own, recent verified garden failures cool down only cultivation
+  ---
+  duration_ms: 0.269375
+  type: 'test'
+  ...
+# Subtest: invalid requested goals and mixed resident offers cannot register
+ok 65 - invalid requested goals and mixed resident offers cannot register
+  ---
+  duration_ms: 0.662316
+  type: 'test'
+  ...
+# Subtest: AUTO uses goal priority but cannot choose gardening during critical hunger
+ok 66 - AUTO uses goal priority but cannot choose gardening during critical hunger
+  ---
+  duration_ms: 0.437608
+  type: 'test'
+  ...
+# Subtest: AUTO selects food first when available, garden after basic need is satisfied
+ok 67 - AUTO selects food first when available, garden after basic need is satisfied
+  ---
+  duration_ms: 0.258879
+  type: 'test'
+  ...
+# Subtest: verified completed planting adjusts only the gardener’s future CULTIVATE motive
+ok 68 - verified completed planting adjusts only the gardener’s future CULTIVATE motive
+  ---
+  duration_ms: 0.601555
+  type: 'test'
+  ...
+# Subtest: an independently verified harvest memory and an intent receipt are not double scored
+ok 69 - an independently verified harvest memory and an intent receipt are not double scored
+  ---
+  duration_ms: 0.43863
+  type: 'test'
+  ...
+# (node:47929) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: pilot is disabled by default: the ordinary world still runs without goalpilot intents
+ok 70 - pilot is disabled by default: the ordinary world still runs without goalpilot intents
+  ---
+  duration_ms: 247.58897
+  type: 'test'
+  ...
+# Subtest: one opted-in resident initiates a canonical multi-step goal, other actors remain autonomous
+ok 71 - one opted-in resident initiates a canonical multi-step goal, other actors remain autonomous
+  ---
+  duration_ms: 232.518793
+  type: 'test'
+  ...
+# Subtest: P07 goal chain survives SQLite restart and confirms only real TAKE + EAT
+ok 72 - P07 goal chain survives SQLite restart and confirms only real TAKE + EAT
+  ---
+  duration_ms: 5699.484668
+  type: 'test'
+  ...
+# Subtest: invalid opt-in person fails before world creation
+ok 73 - invalid opt-in person fails before world creation
+  ---
+  duration_ms: 0.442125
+  type: 'test'
+  ...
+# Subtest: personal nourishment becomes a bounded existing PANTRY chain, with no world command
+ok 74 - personal nourishment becomes a bounded existing PANTRY chain, with no world command
+  ---
+  duration_ms: 2.462875
+  type: 'test'
+  ...
+# Subtest: owned food is preferred over visiting the fridge
+ok 75 - owned food is preferred over visiting the fridge
+  ---
+  duration_ms: 0.312751
+  type: 'test'
+  ...
+# Subtest: urgent care and an existing intention take precedence
+ok 76 - urgent care and an existing intention take precedence
+  ---
+  duration_ms: 0.173632
+  type: 'test'
+  ...
+# Subtest: a hungry person without reachable food gets NO plan, never imaginary supply
+ok 77 - a hungry person without reachable food gets NO plan, never imaginary supply
+  ---
+  duration_ms: 0.214172
+  type: 'test'
+  ...
+# Subtest: recent unsuccessful food goal cools down only its actor
+ok 78 - recent unsuccessful food goal cools down only its actor
+  ---
+  duration_ms: 0.31242
+  type: 'test'
+  ...
+# Subtest: stale version and foreign actor action are rejected, not registered
+ok 79 - stale version and foreign actor action are rejected, not registered
+  ---
+  duration_ms: 0.418891
+  type: 'test'
+  ...
+# Subtest: specialist or invented actions cannot enter the food executor
+ok 80 - specialist or invented actions cannot enter the food executor
+  ---
+  duration_ms: 0.325349
+  type: 'test'
+  ...
+# Subtest: a missing pantry item only cools down that food, not a fresh alternative
+ok 81 - a missing pantry item only cools down that food, not a fresh alternative
+  ---
+  duration_ms: 0.911421
+  type: 'test'
+  ...
+# Subtest: a stale food source does not block a feasible replacement, but other failures still cool down
+ok 82 - a stale food source does not block a feasible replacement, but other failures still cool down
+  ---
+  duration_ms: 0.494013
+  type: 'test'
+  ...
+# (node:47951) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: multiple opted-in residents require explicit, unique, existing IDs
+ok 83 - multiple opted-in residents require explicit, unique, existing IDs
+  ---
+  duration_ms: 281.836732
+  type: 'test'
+  ...
+# Subtest: two personal meal goals register independently, then verify real meals
+ok 84 - two personal meal goals register independently, then verify real meals
+  ---
+  duration_ms: 5708.780103
+  type: 'test'
+  ...
+# Subtest: simultaneous gardening wishes do not create two conflicting garden intents
+ok 85 - simultaneous gardening wishes do not create two conflicting garden intents
+  ---
+  duration_ms: 2019.996347
+  type: 'test'
+  ...
+# Subtest: reserved garden resources cannot create fake offers or alter the other personal goals
+ok 86 - reserved garden resources cannot create fake offers or alter the other personal goals
+  ---
+  duration_ms: 0.774295
+  type: 'test'
+  ...
+# Subtest: shared-work ordering rotates fairly and deterministically with simulation time
+ok 87 - shared-work ordering rotates fairly and deterministically with simulation time
+  ---
+  duration_ms: 0.291268
+  type: 'test'
+  ...
+# Subtest: garden worker tries a valid plot neighbor rather than illegally working from two tiles away
+ok 88 - garden worker tries a valid plot neighbor rather than illegally working from two tiles away
+  ---
+  duration_ms: 5.718544
+  type: 'test'
+  ...
+# Subtest: Mind and offline dispatch agree when a garden plot is occupied but a neighbor is reachable
+ok 89 - Mind and offline dispatch agree when a garden plot is occupied but a neighbor is reachable
+  ---
+  duration_ms: 7.272371
+  type: 'test'
+  ...
+# Subtest: station approach excludes another resident reserved destination
+ok 90 - station approach excludes another resident reserved destination
+  ---
+  duration_ms: 0.454764
+  type: 'test'
+  ...
+# Subtest: returning borrowed soap waits for the active job instead of pulling a worker off the P07 desk
+ok 91 - returning borrowed soap waits for the active job instead of pulling a worker off the P07 desk
+  ---
+  duration_ms: 4.3404
+  type: 'test'
+  ...
+# Subtest: water source that becomes empty produces authorized cancellation instead of repeated empty pumping
+ok 92 - water source that becomes empty produces authorized cancellation instead of repeated empty pumping
+  ---
+  duration_ms: 0.609026
+  type: 'test'
+  ...
+# Subtest: a paused full canister can physically change hands and resume delivery
+ok 93 - a paused full canister can physically change hands and resume delivery
+  ---
+  duration_ms: 1.599136
+  type: 'test'
+  ...
+# Subtest: household can try another valid food if the first purchase is rejected
+ok 94 - household can try another valid food if the first purchase is rejected
+  ---
+  duration_ms: 7.8759
+  type: 'test'
+  ...
+# Subtest: water failure reason is validated against the source and survives the canonical event
+ok 95 - water failure reason is validated against the source and survives the canonical event
+  ---
+  duration_ms: 0.601145
+  type: 'test'
+  ...
+# Subtest: garden releases a long-inaccessible elective job instead of holding it indefinitely
+ok 96 - garden releases a long-inaccessible elective job instead of holding it indefinitely
+  ---
+  duration_ms: 1.952227
+  type: 'test'
+  ...
+# Subtest: purpose-driven property dispatch suppresses speculative loans but preserves physical recovery
+ok 97 - purpose-driven property dispatch suppresses speculative loans but preserves physical recovery
+  ---
+  duration_ms: 10.50216
+  type: 'test'
+  ...
+# Subtest: normal water refill respects personal reservations, emergency and carried cargo do not
+ok 98 - normal water refill respects personal reservations, emergency and carried cargo do not
+  ---
+  duration_ms: 0.662467
+  type: 'test'
+  ...
+# Subtest: a completed legacy loan must not reclaim a newly borrowed workshop material
+ok 99 - a completed legacy loan must not reclaim a newly borrowed workshop material
+  ---
+  duration_ms: 1.86778
+  type: 'test'
+  ...
+# Subtest: multi-room care before cottage construction starts the actual reserved second room
+ok 100 - multi-room care before cottage construction starts the actual reserved second room
+  ---
+  duration_ms: 1.187277
+  type: 'test'
+  ...
+# Subtest: multi-room care cancellation releases only the real owner lease before cottage construction
+ok 101 - multi-room care cancellation releases only the real owner lease before cottage construction
+  ---
+  duration_ms: 0.292119
+  type: 'test'
+  ...
+# Subtest: multi-room care expires, can be reassigned, and charges only a completed session
+ok 102 - multi-room care expires, can be reassigned, and charges only a completed session
+  ---
+  duration_ms: 0.657669
+  type: 'test'
+  ...
+1..102
+# tests 102
+# suites 0
+# pass 102
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 19964.578015

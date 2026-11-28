@@ -1,0 +1,31 @@
+(node:74541) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+TAP version 13
+autonomous food aid meals before delivery: 0 (observation, not a required encounter)
+# Subtest: P07 offline: delayed delivery respects reservation, deadline and cold replay
+ok 1 - P07 offline: delayed delivery respects reservation, deadline and cold replay
+  ---
+  duration_ms: 16174.884639
+  type: 'test'
+  ...
+# Subtest: a nearby helper may decline and cannot answer twice or transfer anything by declining
+ok 2 - a nearby helper may decline and cannot answer twice or transfer anything by declining
+  ---
+  duration_ms: 1.026544
+  type: 'test'
+  ...
+# Subtest: delayed food aid at a controlled real encounter completes and cold-replays
+ok 3 - delayed food aid at a controlled real encounter completes and cold-replays
+  ---
+  duration_ms: 2450.235749
+  type: 'test'
+  ...
+1..3
+# tests 3
+# suites 0
+# pass 3
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 18657.73871

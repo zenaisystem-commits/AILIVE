@@ -1,0 +1,24 @@
+TAP version 13
+# (node:61847) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# GROCERY progress 0 MATERIALS_READY 0
+# GROCERY progress 100 ASSIGNED 0
+# GROCERY progress 200 WORKING 50
+# GROCERY progress 300 WORKING 98
+# GROCERY progress 400 WORKING 198
+# GROCERY completed 1104 {"structure":"laden-osthof","workMinutes":240,"version":4936,"hash":"0b42a62366777be30db77203e0ac27e7dc2438bb0bb287263f3125cf2709b17d"}
+# Subtest: grocery: paid materials, actual work, stockless opening, operational view and cold restart
+ok 1 - grocery: paid materials, actual work, stockless opening, operational view and cold restart
+  ---
+  duration_ms: 52518.709037
+  type: 'test'
+  ...
+1..1
+# tests 1
+# suites 0
+# pass 1
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 52897.651108

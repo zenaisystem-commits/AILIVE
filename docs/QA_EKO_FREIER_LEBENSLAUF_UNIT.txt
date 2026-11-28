@@ -1,0 +1,308 @@
+TAP version 13
+# Subtest: OPEN chooses an existing exploration offer, legacy AUTO does not
+ok 1 - OPEN chooses an existing exploration offer, legacy AUTO does not
+  ---
+  duration_ms: 5.673535
+  type: 'test'
+  ...
+# Subtest: verified personal arrival changes later destination; foreign or unproved arrival does not
+ok 2 - verified personal arrival changes later destination; foreign or unproved arrival does not
+  ---
+  duration_ms: 0.806105
+  type: 'test'
+  ...
+# Subtest: arrival cooldown, failed target, urgent needs, low curiosity and pending intentions prevent inappropriate roaming
+ok 3 - arrival cooldown, failed target, urgent needs, low curiosity and pending intentions prevent inappropriate roaming
+  ---
+  duration_ms: 0.853016
+  type: 'test'
+  ...
+# Subtest: invalid, unavailable or already visited targets cannot be fabricated by the planner
+ok 4 - invalid, unavailable or already visited targets cannot be fabricated by the planner
+  ---
+  duration_ms: 0.267744
+  type: 'test'
+  ...
+# Subtest: private remembered location changes a later choice even after the recent intent ring is empty
+ok 5 - private remembered location changes a later choice even after the recent intent ring is empty
+  ---
+  duration_ms: 0.494075
+  type: 'test'
+  ...
+# Subtest: landmark episode uses sight, context and ownership, not the global map; legacy arrivals stay unchanged
+ok 6 - landmark episode uses sight, context and ownership, not the global map; legacy arrivals stay unchanged
+  ---
+  duration_ms: 1.082552
+  type: 'test'
+  ...
+# Subtest: workshop discovery must be an owned, confirmed canonical exploration in the actual workshop
+ok 7 - workshop discovery must be an owned, confirmed canonical exploration in the actual workshop
+  ---
+  duration_ms: 80.520076
+  type: 'test'
+  ...
+# Subtest: OPEN only tries offered work after a personal discovery; curiosity changes selection, not rights
+ok 8 - OPEN only tries offered work after a personal discovery; curiosity changes selection, not rights
+  ---
+  duration_ms: 0.768255
+  type: 'test'
+  ...
+# Subtest: unpaid study is an independent OPEN motive, not a commission or an invented skill
+ok 9 - unpaid study is an independent OPEN motive, not a commission or an invented skill
+  ---
+  duration_ms: 0.763038
+  type: 'test'
+  ...
+# Subtest: structured landmark references, not localized text, control remembered discovery
+ok 10 - structured landmark references, not localized text, control remembered discovery
+  ---
+  duration_ms: 0.953955
+  type: 'test'
+  ...
+# Subtest: shared study catalogue handles distinct landmarks and rejects unrelated or repeated experience
+ok 11 - shared study catalogue handles distinct landmarks and rejects unrelated or repeated experience
+  ---
+  duration_ms: 2.374712
+  type: 'test'
+  ...
+# Subtest: personal nourishment becomes a bounded existing PANTRY chain, with no world command
+ok 12 - personal nourishment becomes a bounded existing PANTRY chain, with no world command
+  ---
+  duration_ms: 3.629673
+  type: 'test'
+  ...
+# Subtest: owned food is preferred over visiting the fridge
+ok 13 - owned food is preferred over visiting the fridge
+  ---
+  duration_ms: 0.316087
+  type: 'test'
+  ...
+# Subtest: urgent care and an existing intention take precedence
+ok 14 - urgent care and an existing intention take precedence
+  ---
+  duration_ms: 0.325701
+  type: 'test'
+  ...
+# Subtest: a hungry person without reachable food gets NO plan, never imaginary supply
+ok 15 - a hungry person without reachable food gets NO plan, never imaginary supply
+  ---
+  duration_ms: 0.216106
+  type: 'test'
+  ...
+# Subtest: recent unsuccessful food goal cools down only its actor
+ok 16 - recent unsuccessful food goal cools down only its actor
+  ---
+  duration_ms: 0.368726
+  type: 'test'
+  ...
+# Subtest: stale version and foreign actor action are rejected, not registered
+ok 17 - stale version and foreign actor action are rejected, not registered
+  ---
+  duration_ms: 0.55057
+  type: 'test'
+  ...
+# Subtest: specialist or invented actions cannot enter the food executor
+ok 18 - specialist or invented actions cannot enter the food executor
+  ---
+  duration_ms: 0.724622
+  type: 'test'
+  ...
+# Subtest: hunger without reachable offered food is an unmet goal, never invented food
+ok 19 - hunger without reachable offered food is an unmet goal, never invented food
+  ---
+  duration_ms: 4.276218
+  type: 'test'
+  ...
+# Subtest: urgent hunger outweighs ordinary preferences only when an offered meal exists
+ok 20 - urgent hunger outweighs ordinary preferences only when an offered meal exists
+  ---
+  duration_ms: 0.381335
+  type: 'test'
+  ...
+# Subtest: identical opportunities permit distinct personal motives without changing actions
+ok 21 - identical opportunities permit distinct personal motives without changing actions
+  ---
+  duration_ms: 0.250168
+  type: 'test'
+  ...
+# Subtest: only source-linked, personal, confirmed episodes change a matching goal
+ok 22 - only source-linked, personal, confirmed episodes change a matching goal
+  ---
+  duration_ms: 0.405862
+  type: 'test'
+  ...
+# Subtest: recent failure gives a temporary reason, but cannot suppress urgent nourishment
+ok 23 - recent failure gives a temporary reason, but cannot suppress urgent nourishment
+  ---
+  duration_ms: 0.465241
+  type: 'test'
+  ...
+# Subtest: care precedence is a warning, not a permission to bypass the care system
+ok 24 - care precedence is a warning, not a permission to bypass the care system
+  ---
+  duration_ms: 0.230067
+  type: 'test'
+  ...
+# Subtest: retry guidance is limited to the same partner and revises after a confirmed encounter
+ok 25 - retry guidance is limited to the same partner and revises after a confirmed encounter
+  ---
+  duration_ms: 0.333022
+  type: 'test'
+  ...
+# Subtest: cross-actor or stale actions are rejected, source objects remain untouched
+ok 26 - cross-actor or stale actions are rejected, source objects remain untouched
+  ---
+  duration_ms: 0.651022
+  type: 'test'
+  ...
+# Subtest: community votes are motive-neutral; YES/NO are both preserved
+ok 27 - community votes are motive-neutral; YES/NO are both preserved
+  ---
+  duration_ms: 0.39831
+  type: 'test'
+  ...
+# Subtest: real garden lifecycle opportunities increase completion priority without inventing them
+ok 28 - real garden lifecycle opportunities increase completion priority without inventing them
+  ---
+  duration_ms: 0.662109
+  type: 'test'
+  ...
+# Subtest: A/B: only completed exact-recipe practice can change assignment within the bounded route budget
+ok 29 - A/B: only completed exact-recipe practice can change assignment within the bounded route budget
+  ---
+  duration_ms: 3.585807
+  type: 'test'
+  ...
+# Subtest: replay, duplicate evidence, expired, future and far-away routes remain bounded
+ok 30 - replay, duplicate evidence, expired, future and far-away routes remain bounded
+  ---
+  duration_ms: 0.423469
+  type: 'test'
+  ...
+# Subtest: unsupported or cross-actor candidate contexts fail closed
+ok 31 - unsupported or cross-actor candidate contexts fail closed
+  ---
+  duration_ms: 0.599003
+  type: 'test'
+  ...
+# Subtest: recurring paid commissions use the same bounded completion rule, not accepted jobs or rumors
+ok 32 - recurring paid commissions use the same bounded completion rule, not accepted jobs or rumors
+  ---
+  duration_ms: 0.264428
+  type: 'test'
+  ...
+# Subtest: recipe evidence identifies bounded voluntary and regular completions, without counting observation or interruption
+ok 33 - recipe evidence identifies bounded voluntary and regular completions, without counting observation or interruption
+  ---
+  duration_ms: 7.900883
+  type: 'test'
+  ...
+# Subtest: interruption postpones only own exact recipe retry for thirty simulated minutes
+ok 34 - interruption postpones only own exact recipe retry for thirty simulated minutes
+  ---
+  duration_ms: 0.535818
+  type: 'test'
+  ...
+# Subtest: a material need becomes a physical, journalled supply before starting work
+ok 35 - a material need becomes a physical, journalled supply before starting work
+  ---
+  duration_ms: 44.702355
+  type: 'test'
+  ...
+# Subtest: carried material and unfinished work survive simulated cold reopen
+ok 36 - carried material and unfinished work survive simulated cold reopen
+  ---
+  duration_ms: 23.749412
+  type: 'test'
+  ...
+# Subtest: urgent needs block fresh elective supply and never create free stock
+ok 37 - urgent needs block fresh elective supply and never create free stock
+  ---
+  duration_ms: 1.021076
+  type: 'test'
+  ...
+# Subtest: existing output suppresses unnecessary work and no buildings means no work
+ok 38 - existing output suppresses unnecessary work and no buildings means no work
+  ---
+  duration_ms: 1.847489
+  type: 'test'
+  ...
+# Subtest: unrelated carried items are never treated as workshop supply
+ok 39 - unrelated carried items are never treated as workshop supply
+  ---
+  duration_ms: 0.830419
+  type: 'test'
+  ...
+# Subtest: two arbitrary workstations never steal or redirect one another's in-flight cargo
+ok 40 - two arbitrary workstations never steal or redirect one another's in-flight cargo
+  ---
+  duration_ms: 8.571853
+  type: 'test'
+  ...
+# Subtest: generic logistics rejects invalid partial quantities before domain execution
+ok 41 - generic logistics rejects invalid partial quantities before domain execution
+  ---
+  duration_ms: 1.192003
+  type: 'test'
+  ...
+# Subtest: practice mode does not collect material without own study; with evidence the existing logistics and completion run
+ok 42 - practice mode does not collect material without own study; with evidence the existing logistics and completion run
+  ---
+  duration_ms: 5.571269
+  type: 'test'
+  ...
+# Subtest: optional learning delays a voluntary retry but not the baseline or pending cargo delivery
+ok 43 - optional learning delays a voluntary retry but not the baseline or pending cargo delivery
+  ---
+  duration_ms: 1.769361
+  type: 'test'
+  ...
+# Subtest: canonical recipe experience can alter material-source worker selection but never urgent needs
+ok 44 - canonical recipe experience can alter material-source worker selection but never urgent needs
+  ---
+  duration_ms: 1.247437
+  type: 'test'
+  ...
+# Subtest: V2 initiative respects cooldown, completion cap and projects reduced duration through continuation
+ok 45 - V2 initiative respects cooldown, completion cap and projects reduced duration through continuation
+  ---
+  duration_ms: 25.617282
+  type: 'test'
+  ...
+# (node:7764) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: existing decision-gate ablation is isolated, offline and survives a cold SQLite restart
+ok 46 - existing decision-gate ablation is isolated, offline and survives a cold SQLite restart
+  ---
+  duration_ms: 3010.993311
+  type: 'test'
+  ...
+# (node:7758) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: AP06 audit rejects unknown, duplicate and invalid arguments
+ok 47 - AP06 audit rejects unknown, duplicate and invalid arguments
+  ---
+  duration_ms: 1.405844
+  type: 'test'
+  ...
+# Subtest: AP06 smoke: all six residents, no commanded practice and strict SQLite reopen
+ok 48 - AP06 smoke: all six residents, no commanded practice and strict SQLite reopen
+  ---
+  duration_ms: 1111.079134
+  type: 'test'
+  ...
+# Subtest: host diagnostic read/reset is not a world action
+ok 49 - host diagnostic read/reset is not a world action
+  ---
+  duration_ms: 449.834923
+  type: 'test'
+  ...
+1..49
+# tests 49
+# suites 0
+# pass 49
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 3314.921654

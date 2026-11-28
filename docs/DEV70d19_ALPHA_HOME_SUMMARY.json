@@ -1,0 +1,62 @@
+{
+  "profile": "ALPHA_HOME_V1",
+  "seed": 17,
+  "technicalStatus": "REPORTED_PASS",
+  "requestedMinutes": 1440,
+  "elapsedMinutes": 1440,
+  "events": 9937,
+  "coldReopens": 6,
+  "samples": 97,
+  "food": {
+    "start": 8,
+    "end": 5,
+    "minSampled": 3,
+    "emptySamples": 0
+  },
+  "water": {
+    "start": 80,
+    "end": 60,
+    "minSampled": 49,
+    "emptySamples": 0
+  },
+  "finance": {
+    "startCents": 60000,
+    "endCents": 76360,
+    "earnedDeltaCents": 16800
+  },
+  "maxSampledHunger": 85,
+  "highHungerSamples": 0,
+  "residents": {
+    "jonas": {
+      "maxHunger": 79,
+      "highHungerSamples": 0,
+      "minEnergy": 36
+    },
+    "lea": {
+      "maxHunger": 79,
+      "highHungerSamples": 0,
+      "minEnergy": 51
+    },
+    "mia": {
+      "maxHunger": 77,
+      "highHungerSamples": 0,
+      "minEnergy": 47
+    },
+    "nora": {
+      "maxHunger": 85,
+      "highHungerSamples": 0,
+      "minEnergy": 41
+    },
+    "sarah": {
+      "maxHunger": 81,
+      "highHungerSamples": 0,
+      "minEnergy": 51
+    },
+    "tim": {
+      "maxHunger": 76,
+      "highHungerSamples": 0,
+      "minEnergy": 41
+    }
+  },
+  "scope": "Derived from recorded samples and reported cold-reopen proofs, not an independent replay. Sampled minima are not continuous minima. No welfare pass implied."
+}

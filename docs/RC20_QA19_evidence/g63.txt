@@ -1,0 +1,25 @@
+(node:74636) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+PHYSICAL_COOPERATION_PROOF {"residents":6,"minute":620,"offer":{"createdAt":620,"from":"lea","id":"offer-auto-lea-620-261","kind":"bread","resolvedAt":null,"status":"PENDING","to":"nora"},"accepted":{"createdAt":620,"from":"lea","id":"offer-auto-lea-620-261","kind":"bread","resolvedAt":620,"status":"ACCEPTED","to":"nora"},"hungerBefore":83,"hungerAfter":48,"fridge":{"apple":4,"bread":2},"recipientEvidence":[],"proof":{"stateHash":"d350b5bbae269e331186ea678a3179438f3212a11771726e85d060b4ea5f1ec1","version":266,"events":266}}
+TAP version 13
+# Subtest: physical six-person household: guarded offer, separate consent, actual meal, journal receipt, cold reopen
+ok 1 - physical six-person household: guarded offer, separate consent, actual meal, journal receipt, cold reopen
+  ---
+  duration_ms: 2104.047334
+  type: 'test'
+  ...
+# Subtest: COOPERATION profile inherits the full CONTINUITY seed and can reopen
+ok 2 - COOPERATION profile inherits the full CONTINUITY seed and can reopen
+  ---
+  duration_ms: 2151.706756
+  type: 'test'
+  ...
+1..2
+# tests 2
+# suites 0
+# pass 2
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 4279.751384

@@ -1,0 +1,26 @@
+TAP version 13
+# (node:64311) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# green-free-progress {"elapsed":0,"civicBuilt":false,"seeds":6}
+# green-free-progress {"elapsed":500,"civicBuilt":false,"seeds":4}
+# green-free-progress {"elapsed":1000,"civicBuilt":false,"seeds":4}
+# green-free-progress {"elapsed":1500,"civicBuilt":false,"seeds":4}
+# green-free-progress {"elapsed":2000,"civicBuilt":false,"seeds":4}
+# green-free-progress {"elapsed":2500,"civicBuilt":false,"seeds":4}
+# green-free-progress {"elapsed":3000,"civicBuilt":false,"seeds":4}
+# green-free-success {"minute":3937,"bed":{"lastWorkerId":"lea","plantedAt":3937,"plantingCount":1,"structureId":"pergola-ee8b365516d429ce47959833","tendedAt":null,"tendingCount":0,"x":29,"y":53,"stage":"SEEDLING","name":"Öffentliches Gemüse- und Kräuterbeet","meaning":"VERIFIED_PLANTING_NO_AUTOMATIC_YIELD"},"seeds":3}
+# Subtest: residents can autonomously plant verified public greenery in a constructed quarter and replay it after restart
+ok 1 - residents can autonomously plant verified public greenery in a constructed quarter and replay it after restart
+  ---
+  duration_ms: 537919.477871
+  type: 'test'
+  ...
+1..1
+# tests 1
+# suites 0
+# pass 1
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 538370.61285

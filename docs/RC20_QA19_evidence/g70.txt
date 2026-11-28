@@ -1,0 +1,60 @@
+(node:74735) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+TAP version 13
+# Subtest: wear follows one point per work minute and per order
+ok 1 - wear follows one point per work minute and per order
+  ---
+  duration_ms: 1.553215
+  type: 'test'
+  ...
+# Subtest: exact exhaustion differs from insufficient reserves
+ok 2 - exact exhaustion differs from insufficient reserves
+  ---
+  duration_ms: 0.224509
+  type: 'test'
+  ...
+# Subtest: threshold and invalid input
+ok 3 - threshold and invalid input
+  ---
+  duration_ms: 0.192901
+  type: 'test'
+  ...
+# Subtest: shared elective gate reports first reason without changing need priority
+ok 4 - shared elective gate reports first reason without changing need priority
+  ---
+  duration_ms: 0.779918
+  type: 'test'
+  ...
+# Subtest: maintenance trace cannot be enabled in ordinary world
+ok 5 - maintenance trace cannot be enabled in ordinary world
+  ---
+  duration_ms: 2.49057
+  type: 'test'
+  ...
+# Subtest: new commission preference respects exact remaining wear and existing repair lease
+ok 6 - new commission preference respects exact remaining wear and existing repair lease
+  ---
+  duration_ms: 16.706124
+  type: 'test'
+  ...
+# Subtest: arbiter and work dispatcher both defer new work when sole computer cannot finish
+ok 7 - arbiter and work dispatcher both defer new work when sole computer cannot finish
+  ---
+  duration_ms: 200.869901
+  type: 'test'
+  ...
+# Subtest: maintenance profile is offline, separately bound, and cold-reopens after real host ticks
+ok 8 - maintenance profile is offline, separately bound, and cold-reopens after real host ticks
+  ---
+  duration_ms: 1012.783247
+  type: 'test'
+  ...
+1..8
+# tests 8
+# suites 0
+# pass 8
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1244.476396

@@ -1,0 +1,13 @@
+# DEV68f5e2d — Time allocation and welfare evidence
+
+## Scope
+Verification-only comparison of archived SOCIAL (DEV68f5e2b) and INFRASTRUCTURE (DEV68f5e2c) seed 17/73, 480 minutes each. No fresh world runs, policy change, relocation, resources, authority, or save mutation. Use only PASS_INVARIANTS reports with complete matching windows, actor coverage, thresholds and final cold reopen evidence. Reject incomplete or overlapping task intervals, malformed counts and missing delivery receipts. Keep exclusive occupation budgets, overlapping task windows, goal checks and welfare counts separate. WAIT_UNKNOWN is not voluntary leisure, and NO_INTERESTED_WORKER aggregates readiness, study evidence, retry/cap gates; it is not proof that a resident dislikes craft. No inferred causal allocation of minutes. Source archives retain original checksums at release level; this is a derived analysis, not new journal replay.
+
+## Results
+Seed 17: task windows 344→198 minutes (includes the unfinished control apple haul), travel 1946→1911, route waiting 137→118, unknown waiting 350→412, critical need exposure 961→965. Seed 73: task windows 392→308, travel 1927→1949, route waiting 124→177, unknown waiting 275→271, critical exposure 842→873. Nora's critical exposure rose 37 minutes in seed 73; not a generalized uniform welfare decline. Both pilots delivered 4 additional apples. No observed practice, study or social commitment minutes in any of the four runs, despite one registered study goal per run. All four workshop traces show 480 NO_INTERESTED_WORKER checks. Seed 73 first collection released after 120 minutes in both profiles, care signal 114, no pickup. Signals may overlap; exact cause remains unproven.
+
+## Next gate
+DEV68f5e3: separate voluntary opportunity failures at existing decision ports (ready, discovered/reachable, motives, competing needs, cooldown) and inspect care routing/queues, study registered-to-completion evidence. Prefer one small measured intervention with same-seed benefit comparison, no artificial leisure, no relaxation of urgent care or consent. Dedicated tool/furniture pickup integration at relocated depot remains open; no promotion of LIFE or INFRASTRUCTURE. Existing saves and standard behavior unchanged. Full QUICK/FULL, additional seeds/long runs, GitHub upload remain open.
+
+## Reproduction
+`node --test simulation/scripts/infrastructure-life-comparison.test.mjs` (loads both archived proofs). New module exports `compareInfrastructureLife(control,pilot)`; reports are ordinary JSON, no engine/database connection. Five new tests, 69 targeted tests, 398 production files. Release packer checks all six gates and verifies ZIP hashes.

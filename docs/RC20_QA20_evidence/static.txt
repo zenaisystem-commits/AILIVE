@@ -1,0 +1,10 @@
+Architecture: 441 production source files checked, 32 permitted dependency edges, no boundary violations.
+Runtime cycles: 0 groups, 0 modules; 0 violations. Acyclic runtime required.
+Dispatcher ownership OK: 33 named action entrypoints, 752 source files scanned; no alternate production owners.
+Scoped authority OK: governance leaf limited to constructionState, frame, governanceControl, governanceState, livelihoodState, npc; host connection verified.
+Decision port boundaries OK: settlement + procurement have scoped world views.
+Operational ports OK: twenty-nine dispatchers are scoped.
+Build fingerprint OK (155 modules)
+Project contract OK: one world, stable layout schemas, clean entrypoints, active status and explicit open gates.
+Strategy contract OK: 2 read-only strategies; no authority granted.
+Learning contract: 3 verified read-only sources; no permissions granted.

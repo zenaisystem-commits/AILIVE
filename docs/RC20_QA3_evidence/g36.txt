@@ -1,0 +1,58 @@
+
+> @ai-living-world/simulation@2.0.0 test:city-green:contracts
+> node --test sandbox-web/civic-green.contract.test.mjs sandbox-web/civic-green.boundary.integration.test.mjs
+
+TAP version 13
+# (node:37645) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: real world host authorizes NPC greenery only when public construction exists; no extra resources
+ok 1 - real world host authorizes NPC greenery only when public construction exists; no extra resources
+  ---
+  duration_ms: 165.976992
+  type: 'test'
+  ...
+# Subtest: neighborhood-seating-v1: finite seeds, real worker minutes, stage growth, decay, maintenance, replant
+ok 2 - neighborhood-seating-v1: finite seeds, real worker minutes, stage growth, decay, maintenance, replant
+  ---
+  duration_ms: 3.288095
+  type: 'test'
+  ...
+# Subtest: neighborhood-pergola-v1: finite seeds, real worker minutes, stage growth, decay, maintenance, replant
+ok 3 - neighborhood-pergola-v1: finite seeds, real worker minutes, stage growth, decay, maintenance, replant
+  ---
+  duration_ms: 0.733373
+  type: 'test'
+  ...
+# Subtest: unbuilt or wrong blueprint site is not eligible; food seed reserve cannot be depleted
+ok 4 - unbuilt or wrong blueprint site is not eligible; food seed reserve cannot be depleted
+  ---
+  duration_ms: 0.714835
+  type: 'test'
+  ...
+# Subtest: working without domain presence, interruption and mutated event action is rejected
+ok 5 - working without domain presence, interruption and mutated event action is rejected
+  ---
+  duration_ms: 0.402935
+  type: 'test'
+  ...
+# Subtest: garden conservation counts each planted public bed as a spent finite seed
+ok 6 - garden conservation counts each planted public bed as a spent finite seed
+  ---
+  duration_ms: 0.974936
+  type: 'test'
+  ...
+# Subtest: public greenery only admits authenticated NPC actions; system and external callers cannot bypass it
+ok 7 - public greenery only admits authenticated NPC actions; system and external callers cannot bypass it
+  ---
+  duration_ms: 0.53887
+  type: 'test'
+  ...
+1..7
+# tests 7
+# suites 0
+# pass 7
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 443.028705

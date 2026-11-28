@@ -1,0 +1,208 @@
+[
+  {
+    "test": "civic",
+    "observationOnly": true,
+    "latestConstruction": {
+      "actorId": null,
+      "affectedIds": [
+        "emil"
+      ],
+      "authorizationRef": null,
+      "causationId": "construction-control-complete-project-ee8b365516d429ce47959833-22544",
+      "eventId": "ai-living-world-main:22545",
+      "payload": {
+        "blockedTiles": [
+          {
+            "x": 27,
+            "y": 51
+          },
+          {
+            "x": 30,
+            "y": 51
+          },
+          {
+            "x": 27,
+            "y": 54
+          },
+          {
+            "x": 30,
+            "y": 54
+          }
+        ],
+        "landmark": {
+          "contextId": "park",
+          "id": "pergola-ee8b365516d429ce47959833-lager",
+          "purpose": "EXPLORE",
+          "x": 28,
+          "y": 52
+        },
+        "projectId": "project-ee8b365516d429ce47959833",
+        "structure": {
+          "blueprintId": "neighborhood-pergola-v1",
+          "builtAt": 3630,
+          "doorTile": {
+            "x": 27,
+            "y": 55
+          },
+          "footprint": {
+            "h": 5,
+            "w": 6,
+            "x": 26,
+            "y": 51
+          },
+          "id": "pergola-ee8b365516d429ce47959833",
+          "label": "Gemeinschaftliche Pergola",
+          "parcelId": "extension-south-80-45-lot-2",
+          "storage": {
+            "contextId": "park",
+            "id": "pergola-ee8b365516d429ce47959833-lager",
+            "kind": "SHED",
+            "ownerId": null,
+            "ownerKind": "COMMUNITY",
+            "title": "Materialtruhe \u00b7 Gemeinschaftliche Pergola",
+            "x": 28,
+            "y": 52
+          },
+          "storageTile": {
+            "x": 28,
+            "y": 52
+          },
+          "wallTiles": [
+            {
+              "x": 27,
+              "y": 51
+            },
+            {
+              "x": 30,
+              "y": 51
+            },
+            {
+              "x": 27,
+              "y": 54
+            },
+            {
+              "x": 30,
+              "y": 54
+            }
+          ],
+          "workTile": {
+            "x": 27,
+            "y": 56
+          }
+        }
+      },
+      "recordedAt": "2026-11-26T22:05:21.185Z",
+      "rulesetVersion": 2,
+      "schemaVersion": 2,
+      "seq": 22545,
+      "simMinute": 3630,
+      "type": "ConstructionCompletedV2",
+      "visibility": "PUBLIC",
+      "worldId": "ai-living-world-main"
+    },
+    "journalMaxSeq": 22547
+  },
+  {
+    "test": "green",
+    "observationOnly": true,
+    "latestConstruction": {
+      "actorId": null,
+      "affectedIds": [
+        "emil"
+      ],
+      "authorizationRef": null,
+      "causationId": "construction-control-complete-project-ee8b365516d429ce47959833-22544",
+      "eventId": "ai-living-world-main:22545",
+      "payload": {
+        "blockedTiles": [
+          {
+            "x": 27,
+            "y": 51
+          },
+          {
+            "x": 30,
+            "y": 51
+          },
+          {
+            "x": 27,
+            "y": 54
+          },
+          {
+            "x": 30,
+            "y": 54
+          }
+        ],
+        "landmark": {
+          "contextId": "park",
+          "id": "pergola-ee8b365516d429ce47959833-lager",
+          "purpose": "EXPLORE",
+          "x": 28,
+          "y": 52
+        },
+        "projectId": "project-ee8b365516d429ce47959833",
+        "structure": {
+          "blueprintId": "neighborhood-pergola-v1",
+          "builtAt": 3630,
+          "doorTile": {
+            "x": 27,
+            "y": 55
+          },
+          "footprint": {
+            "h": 5,
+            "w": 6,
+            "x": 26,
+            "y": 51
+          },
+          "id": "pergola-ee8b365516d429ce47959833",
+          "label": "Gemeinschaftliche Pergola",
+          "parcelId": "extension-south-80-45-lot-2",
+          "storage": {
+            "contextId": "park",
+            "id": "pergola-ee8b365516d429ce47959833-lager",
+            "kind": "SHED",
+            "ownerId": null,
+            "ownerKind": "COMMUNITY",
+            "title": "Materialtruhe \u00b7 Gemeinschaftliche Pergola",
+            "x": 28,
+            "y": 52
+          },
+          "storageTile": {
+            "x": 28,
+            "y": 52
+          },
+          "wallTiles": [
+            {
+              "x": 27,
+              "y": 51
+            },
+            {
+              "x": 30,
+              "y": 51
+            },
+            {
+              "x": 27,
+              "y": 54
+            },
+            {
+              "x": 30,
+              "y": 54
+            }
+          ],
+          "workTile": {
+            "x": 27,
+            "y": 56
+          }
+        }
+      },
+      "recordedAt": "2026-11-26T22:05:20.671Z",
+      "rulesetVersion": 2,
+      "schemaVersion": 2,
+      "seq": 22545,
+      "simMinute": 3630,
+      "type": "ConstructionCompletedV2",
+      "visibility": "PUBLIC",
+      "worldId": "ai-living-world-main"
+    },
+    "journalMaxSeq": 24856
+  }
+]
